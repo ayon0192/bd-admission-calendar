@@ -3,10 +3,10 @@ const CACHE_NAME = "admission-calendar-v28-ui-v2";
 const DATA_CACHE = "admission-data-v1";
 const APP_SHELL = [
   "./", "./index.html",
-  "./assets/css/main-shell.css?v=20261128-owner-2",
-  "./assets/js/main-shell.js?v=20261128-owner-2",
-  "./assets/css/ai-assistant.css?v=20261128-ai-1",
-  "./assets/js/ai-assistant.js?v=20261128-ai-1",
+  "./assets/css/main-shell.css?v=20261128-ui-v2",
+  "./assets/js/main-shell.js?v=20261128-ui-v2",
+  "./assets/css/ai-assistant.css?v=20261128-ai-2",
+  "./assets/js/ai-assistant.js?v=20261128-ai-2",
   "./assets/css/owner-select.css?v=20261128-owner-1",
   "./assets/js/owner-select.js?v=20261128-owner-1",
   "./assets/css/release-updates.css?v=20261128-polling-1",
