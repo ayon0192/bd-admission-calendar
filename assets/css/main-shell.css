@@ -526,8 +526,7 @@ a.btn-main:hover{text-decoration:none}
 .topbar-title{font-size:16px}
 .topbar-actions{margin-left:auto}
 .topbar .theme-toggle{width:44px;height:44px;min-width:44px;min-height:44px;border-radius:50%}
-.owner-select-trigger:not(#bdacOwnerSelect *){display:none}
-.main{padding-bottom:calc(var(--bottom-nav-h) + env(safe-area-inset-bottom,0px) + 28px)}
+..main{padding-bottom:calc(var(--bottom-nav-h) + env(safe-area-inset-bottom,0px) + 28px)}
 @media(max-width:700px){
  .topbar{min-height:48px;height:48px;padding:2px 10px}
  .topbar-title{display:block}
@@ -648,3 +647,9 @@ a.btn-main:hover{text-decoration:none}
  .uni-name{font-size:15px}
 }
 @media(prefers-reduced-motion:reduce){.calendar-days,.uni-grid{scroll-behavior:auto}}
+
+.deadline-title-line .verified-mark{width:17px;height:17px;margin-left:auto}
+.deadline-title-line .verified-mark svg{width:16px;height:16px}
+.deadline-title-line h3{flex:1}
+.day-select{line-height:1;display:grid;place-items:center}
+.day-select[aria-current="date"] .cal-day-num{outline:1.5px solid var(--ok-fg);outline-offset:3px;border-radius:50%}
