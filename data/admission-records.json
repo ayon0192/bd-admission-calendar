@@ -101,13 +101,19 @@
       "admissionWebsite": "https://admission.jnu.ac.bd",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admission-portal",
+            "supports": [
+              "official admission portal confirms application portal opening date"
             ]
           }
         ]
@@ -368,23 +374,16 @@
       "shortName": "Medical Colleges — MBBS",
       "institutionGroup": "medical_admission",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
-          {
-            "sourceId": "src-medical-latest-star",
-            "supports": [
-              "DGME Director General's 23 November confirmation after Supreme Court order"
-            ]
-          },
           {
             "sourceId": "src-medical-dgme",
             "supports": [
-              "official DGME notice index; circular still awaited"
+              "official DGME 2026–27 admission instructions"
             ]
           }
-        ],
-        "changeNote": "The 18 December test date was confirmed by the DGME Director General on 23 November after the Appellate Division stayed the High Court restriction; the full DGME circular was not yet published."
+        ]
       }
     },
     {
@@ -393,23 +392,16 @@
       "shortName": "Dental Colleges — BDS",
       "institutionGroup": "medical_admission",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
-          {
-            "sourceId": "src-medical-latest-star",
-            "supports": [
-              "DGME Director General's 23 November confirmation after Supreme Court order"
-            ]
-          },
           {
             "sourceId": "src-medical-dgme",
             "supports": [
-              "official DGME notice index; circular still awaited"
+              "official DGME 2026–27 admission instructions"
             ]
           }
-        ],
-        "changeNote": "The 18 December test date was confirmed by the DGME Director General on 23 November after the Appellate Division stayed the High Court restriction; the full DGME circular was not yet published."
+        ]
       }
     },
     {
@@ -418,19 +410,21 @@
       "shortName": "Armed Forces Medical College",
       "institutionGroup": "specialized_public_institution",
       "verification": {
-        "status": "awaiting_official_notice",
-        "lastVerifiedAt": null,
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
-            "sourceId": "src-afmc-site",
+            "sourceId": "src-afmc-circular",
             "supports": [
-              "official portal checked",
-              "no 2026–27 circular or confirmed dates extracted in this pass"
+              "official 2026–27 AFMC/Army Medical/Navy Medical MBBS circular",
+              "application and admission test schedule",
+              "eligibility and application fee"
             ]
           }
         ]
       },
-      "officialWebsite": "https://www.afmc.edu.bd"
+      "officialWebsite": "https://www.afmc.edu.bd",
+      "admissionWebsite": "http://afmc.teletalk.com.bd"
     },
     {
       "id": "MIST",
@@ -537,6 +531,27 @@
         "changeNote": "The 2026–27 circular is listed on BAU's official notice board. Exact application dates, fee and test time are recorded from the circular text archive; conflicting seat totals are deliberately omitted."
       },
       "officialWebsite": "https://acas.edu.bd"
+    },
+    {
+      "id": "BUP",
+      "name": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস",
+      "shortName": "Bangladesh University of Professionals",
+      "institutionGroup": "general_public_university",
+      "officialWebsite": "https://www.bup.edu.bd",
+      "admissionWebsite": "https://admission.bup.edu.bd",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bup-circular",
+            "supports": [
+              "official 2026–27 undergraduate admission circular",
+              "application window, fee, eligibility and faculty-wise examination schedule"
+            ]
+          }
+        ]
+      }
     }
   ],
   "admissionCycles": [
@@ -630,13 +645,19 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admission-portal",
+            "supports": [
+              "official admission portal confirms application portal opening date"
             ]
           }
         ]
@@ -887,23 +908,16 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
-          {
-            "sourceId": "src-medical-latest-star",
-            "supports": [
-              "DGME Director General's 23 November confirmation after Supreme Court order"
-            ]
-          },
           {
             "sourceId": "src-medical-dgme",
             "supports": [
-              "official DGME notice index; circular still awaited"
+              "official DGME 2026–27 admission instructions"
             ]
           }
-        ],
-        "changeNote": "The 18 December test date was confirmed by the DGME Director General on 23 November after the Appellate Division stayed the High Court restriction; the full DGME circular was not yet published."
+        ]
       }
     },
     {
@@ -912,23 +926,16 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
-          {
-            "sourceId": "src-medical-latest-star",
-            "supports": [
-              "DGME Director General's 23 November confirmation after Supreme Court order"
-            ]
-          },
           {
             "sourceId": "src-medical-dgme",
             "supports": [
-              "official DGME notice index; circular still awaited"
+              "official DGME 2026–27 admission instructions"
             ]
           }
-        ],
-        "changeNote": "The 18 December test date was confirmed by the DGME Director General on 23 November after the Appellate Division stayed the High Court restriction; the full DGME circular was not yet published."
+        ]
       }
     },
     {
@@ -937,13 +944,15 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "awaiting_official_notice",
-        "lastVerifiedAt": null,
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
-            "sourceId": "src-afmc-site",
+            "sourceId": "src-afmc-circular",
             "supports": [
-              "official admission portal checked; 2026–27 admission details not confirmed"
+              "official 2026–27 AFMC/Army Medical/Navy Medical MBBS circular",
+              "application and admission test schedule",
+              "eligibility and application fee"
             ]
           }
         ]
@@ -1046,6 +1055,24 @@
           }
         ],
         "changeNote": "The 2026–27 circular is listed on BAU's official notice board. Exact application dates, fee and test time are recorded from the circular text archive; conflicting seat totals are deliberately omitted."
+      }
+    },
+    {
+      "id": "BUP-2026-27",
+      "universityId": "BUP",
+      "session": "2026-27",
+      "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bup-circular",
+            "supports": [
+              "official 2026–27 Bachelor’s admission circular"
+            ]
+          }
+        ]
       }
     }
   ],
@@ -1531,7 +1558,7 @@
       "unitGroup": "Unit A",
       "application": {
         "applicationUrl": "https://admission.jnu.ac.bd",
-        "opensAt": "2026-11-25T12:00:00+06:00",
+        "opensAt": "2026-11-22T10:00:00+06:00",
         "closesAt": "2026-12-10T23:59:00+06:00",
         "feeBDT": 1200
       },
@@ -1545,13 +1572,19 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admission-portal",
+            "supports": [
+              "official admission portal confirms application portal opening date"
             ]
           }
         ]
@@ -1563,7 +1596,7 @@
       "unitGroup": "Unit E — Fine Arts",
       "application": {
         "applicationUrl": "https://admission.jnu.ac.bd",
-        "opensAt": "2026-11-25T12:00:00+06:00",
+        "opensAt": "2026-11-22T10:00:00+06:00",
         "closesAt": "2026-12-10T23:59:00+06:00",
         "feeBDT": 1500
       },
@@ -1577,13 +1610,19 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admission-portal",
+            "supports": [
+              "official admission portal confirms application portal opening date"
             ]
           }
         ]
@@ -1595,7 +1634,7 @@
       "unitGroup": "Unit B",
       "application": {
         "applicationUrl": "https://admission.jnu.ac.bd",
-        "opensAt": "2026-11-25T12:00:00+06:00",
+        "opensAt": "2026-11-22T10:00:00+06:00",
         "closesAt": "2026-12-10T23:59:00+06:00",
         "feeBDT": 1200
       },
@@ -1609,13 +1648,19 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admission-portal",
+            "supports": [
+              "official admission portal confirms application portal opening date"
             ]
           }
         ]
@@ -1627,7 +1672,7 @@
       "unitGroup": "Unit C",
       "application": {
         "applicationUrl": "https://admission.jnu.ac.bd",
-        "opensAt": "2026-11-25T12:00:00+06:00",
+        "opensAt": "2026-11-22T10:00:00+06:00",
         "closesAt": "2026-12-10T23:59:00+06:00",
         "feeBDT": 1200
       },
@@ -1641,13 +1686,19 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admission-portal",
+            "supports": [
+              "official admission portal confirms application portal opening date"
             ]
           }
         ]
@@ -1659,7 +1710,7 @@
       "unitGroup": "Unit D",
       "application": {
         "applicationUrl": "https://admission.jnu.ac.bd",
-        "opensAt": "2026-11-25T12:00:00+06:00",
+        "opensAt": "2026-11-22T10:00:00+06:00",
         "closesAt": "2026-12-10T23:59:00+06:00",
         "feeBDT": 1200
       },
@@ -1673,13 +1724,19 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admission-portal",
+            "supports": [
+              "official admission portal confirms application portal opening date"
             ]
           }
         ]
@@ -2472,58 +2529,110 @@
       "id": "MBBS-ALL-2026-27",
       "cycleId": "MBBS-2026-27",
       "unitGroup": "MBBS ভর্তি পরীক্ষা",
-      "application": {},
-      "exam": {
-        "dateOnly": "2026-12-18"
+      "application": {
+        "applicationUrl": "https://dgme.teletalk.com.bd",
+        "opensAt": "2026-11-25T18:30:00+06:00",
+        "closesAt": "2026-12-03T23:59:00+06:00",
+        "feeBDT": 1000,
+        "feePaymentDeadlineAt": "2026-12-04T23:59:00+06:00"
       },
-      "circularIds": [],
+      "exam": {
+        "dateOnly": "2026-12-18",
+        "startsAt": "2026-12-18T10:00:00+06:00",
+        "endsAt": "2026-12-18T11:15:00+06:00",
+        "durationMinutes": 75,
+        "format": "MCQ"
+      },
+      "circularIds": [
+        "MBBS-CIRCULAR-2026-27"
+      ],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
-          {
-            "sourceId": "src-medical-latest-star",
-            "supports": [
-              "DGME Director General's 23 November confirmation after Supreme Court order"
-            ]
-          },
           {
             "sourceId": "src-medical-dgme",
             "supports": [
-              "official DGME notice index; circular still awaited"
+              "application dates and fee",
+              "fee payment deadline",
+              "admit card download window",
+              "exam date and time",
+              "eligibility requirements"
             ]
           }
+        ]
+      },
+      "eligibility": {
+        "eligibleHscYears": [
+          2025,
+          2026
         ],
-        "changeNote": "DGME মহাপরিচালকের ২৩ নভেম্বরের বক্তব্য অনুযায়ী আদালতের আদেশের পর ১৮ ডিসেম্বর পরীক্ষা নির্ধারিত; পূর্ণ DGME সার্কুলার প্রকাশিত হলে পুনরায় যাচাই করতে হবে।"
+        "earliestSscYear": 2023,
+        "minimumCombinedGpa": 8.5,
+        "minimumHscBiologyGpa": 3.5,
+        "requiredHscSubjects": [
+          "Biology",
+          "Physics",
+          "Chemistry"
+        ],
+        "notes": [
+          "পার্বত্য চট্টগ্রামের উপজাতীয় ও পার্বত্য জেলার অ-উপজাতীয় প্রার্থীদের জন্য পৃথক GPA শর্ত প্রযোজ্য।"
+        ]
       }
     },
     {
       "id": "BDS-ALL-2026-27",
       "cycleId": "BDS-2026-27",
       "unitGroup": "BDS ভর্তি পরীক্ষা",
-      "application": {},
-      "exam": {
-        "dateOnly": "2026-12-18"
+      "application": {
+        "applicationUrl": "https://dgme.teletalk.com.bd",
+        "opensAt": "2026-11-25T18:30:00+06:00",
+        "closesAt": "2026-12-03T23:59:00+06:00",
+        "feeBDT": 1000,
+        "feePaymentDeadlineAt": "2026-12-04T23:59:00+06:00"
       },
-      "circularIds": [],
+      "exam": {
+        "dateOnly": "2026-12-18",
+        "startsAt": "2026-12-18T10:00:00+06:00",
+        "endsAt": "2026-12-18T11:15:00+06:00",
+        "durationMinutes": 75,
+        "format": "MCQ"
+      },
+      "circularIds": [
+        "BDS-CIRCULAR-2026-27"
+      ],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
-          {
-            "sourceId": "src-medical-latest-star",
-            "supports": [
-              "DGME Director General's 23 November confirmation after Supreme Court order"
-            ]
-          },
           {
             "sourceId": "src-medical-dgme",
             "supports": [
-              "official DGME notice index; circular still awaited"
+              "application dates and fee",
+              "fee payment deadline",
+              "admit card download window",
+              "exam date and time",
+              "eligibility requirements"
             ]
           }
+        ]
+      },
+      "eligibility": {
+        "eligibleHscYears": [
+          2025,
+          2026
         ],
-        "changeNote": "DGME মহাপরিচালকের ২৩ নভেম্বরের বক্তব্য অনুযায়ী আদালতের আদেশের পর ১৮ ডিসেম্বর পরীক্ষা নির্ধারিত; পূর্ণ DGME সার্কুলার প্রকাশিত হলে পুনরায় যাচাই করতে হবে।"
+        "earliestSscYear": 2023,
+        "minimumCombinedGpa": 8.5,
+        "minimumHscBiologyGpa": 3.5,
+        "requiredHscSubjects": [
+          "Biology",
+          "Physics",
+          "Chemistry"
+        ],
+        "notes": [
+          "পার্বত্য চট্টগ্রামের উপজাতীয় ও পার্বত্য জেলার অ-উপজাতীয় প্রার্থীদের জন্য পৃথক GPA শর্ত প্রযোজ্য।"
+        ]
       }
     },
     {
@@ -2815,6 +2924,462 @@
           }
         ],
         "changeNote": "PUST GST গুচ্ছের সদস্য; ইউনিটভিত্তিক যৌথ পরীক্ষার তারিখ GST রুটে দেখানো হয়েছে, পৃথক পরীক্ষা ধরে নেওয়া হয়নি।"
+      }
+    },
+    {
+      "id": "AFMC-ALL-2026-27",
+      "cycleId": "AFMC-2026-27",
+      "unitGroup": "AFMC, 5 Army Medical Colleges and Navy Medical College — MBBS",
+      "application": {
+        "applicationUrl": "http://afmc.teletalk.com.bd",
+        "opensAt": "2026-11-29T12:00:00+06:00",
+        "closesAt": "2027-01-04T23:59:00+06:00",
+        "feeBDT": 1000,
+        "feePaymentDeadlineNote": "অনলাইনে আবেদন করার পরবর্তী ২৪ ঘণ্টার মধ্যে প্রিপেইড টেলিটক দিয়ে ফি জমা দিতে হবে।"
+      },
+      "eligibility": {
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumCombinedGpa": 8.5,
+        "minimumHscBiologyGpa": 3.5,
+        "requiredHscSubjects": [
+          "Biology",
+          "Physics",
+          "Chemistry"
+        ],
+        "maximumAgeYears": 20,
+        "ageAsOfDate": "2026-07-01",
+        "notes": [
+          "AFMC-এর ক্ষেত্রে শারীরিক যোগ্যতা, দৃষ্টিশক্তি ও ডোপ টেস্টের পৃথক শর্ত প্রযোজ্য।",
+          "Army/Navy Medical College-এ ভর্তি হওয়া ক্যাডেটদের AFMC-তে migration-এর সুযোগ নেই।"
+        ]
+      },
+      "exam": {
+        "dateOnly": "2027-01-15",
+        "startsAt": "2027-01-15T10:00:00+06:00",
+        "endsAt": "2027-01-15T11:15:00+06:00",
+        "durationMinutes": 75,
+        "format": "MCQ",
+        "venue": "পরীক্ষাকেন্দ্রের তথ্য বিজ্ঞপ্তি/প্রবেশপত্র অনুযায়ী"
+      },
+      "circularIds": [
+        "AFMC-CIRCULAR-2026-27"
+      ],
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-afmc-circular",
+            "supports": [
+              "application window and fee",
+              "admit card dates",
+              "exam date and time",
+              "academic eligibility"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BUP-FASS-2026-27",
+      "cycleId": "BUP-2026-27",
+      "unitGroup": "Faculty of Arts and Social Sciences (FASS) — Bachelor’s",
+      "programmes": [
+        "BSS (Hons) in Development Studies",
+        "BSS (Hons) in Disaster Management and Resilience",
+        "BSS (Hons) in Economics",
+        "BA (Hons) in English",
+        "BSS (Hons) in Public Administration",
+        "BSS (Hons) in Sociology",
+        "BA (Hons) in Islamic Studies"
+      ],
+      "application": {
+        "applicationUrl": "https://admission.bup.edu.bd",
+        "opensOn": "2026-12-01",
+        "closesOn": "2027-01-05",
+        "feeBDT": 1200,
+        "feeNote": "প্রতি Faculty/প্রোগ্রামের আবেদন ফি ১,২০০ টাকা; প্রযোজ্য service charge অতিরিক্ত।"
+      },
+      "eligibility": {
+        "groupSpecificRequirements": [
+          "Science: combined GPA 8.00",
+          "Business Studies: combined GPA 8.00",
+          "Humanities: combined GPA 7.50"
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "notes": [
+          "Economics-এর জন্য SSC/HSC-এর যেকোনো একটিতে Economics/Accounting/Statistics/Higher Mathematics-এ ন্যূনতম A-; Disaster Management and Resilience-এর জন্য HSC-তে Higher Mathematics/Statistics-এ A-; English-এর জন্য SSC ও HSC উভয়টিতে English-এ A- প্রয়োজন।"
+        ]
+      },
+      "exam": {
+        "dateOnly": "2027-01-16",
+        "startsAt": "2027-01-16T10:30:00+06:00",
+        "endsAt": "2027-01-16T11:30:00+06:00",
+        "durationMinutes": 60,
+        "format": "MCQ",
+        "venue": "Dhaka City"
+      },
+      "circularIds": [
+        "BUP-CIRCULAR-2026-27"
+      ],
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bup-circular",
+            "supports": [
+              "faculty/programme eligibility",
+              "application schedule and fee",
+              "faculty-wise admission test date, time and venue"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BUP-FBS-OTHER-2026-27",
+      "cycleId": "BUP-2026-27",
+      "unitGroup": "Faculty of Business Studies (FBS) — BBA departments",
+      "programmes": [
+        "BBA in Finance & Banking",
+        "BBA in Marketing",
+        "BBA in Accounting & Information Systems",
+        "BBA in Management Studies"
+      ],
+      "application": {
+        "applicationUrl": "https://admission.bup.edu.bd",
+        "opensOn": "2026-12-01",
+        "closesOn": "2027-01-05",
+        "feeBDT": 1200,
+        "feeNote": "প্রতি Faculty/প্রোগ্রামের আবেদন ফি ১,২০০ টাকা; প্রযোজ্য service charge অতিরিক্ত।"
+      },
+      "eligibility": {
+        "groupSpecificRequirements": [
+          "Science: combined GPA 8.50",
+          "Business Studies: combined GPA 8.00",
+          "Humanities: combined GPA 7.50"
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ]
+      },
+      "exam": {
+        "dateOnly": "2027-01-23",
+        "startsAt": "2027-01-23T10:30:00+06:00",
+        "endsAt": "2027-01-23T11:30:00+06:00",
+        "durationMinutes": 60,
+        "format": "MCQ",
+        "venue": "Dhaka City"
+      },
+      "circularIds": [
+        "BUP-CIRCULAR-2026-27"
+      ],
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bup-circular",
+            "supports": [
+              "faculty/programme eligibility",
+              "application schedule and fee",
+              "faculty-wise admission test date, time and venue"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BUP-FBS-GEN-2026-27",
+      "cycleId": "BUP-2026-27",
+      "unitGroup": "BBA-General",
+      "programmes": [
+        "BBA-General"
+      ],
+      "application": {
+        "applicationUrl": "https://admission.bup.edu.bd",
+        "opensOn": "2026-12-01",
+        "closesOn": "2027-01-05",
+        "feeBDT": 1200,
+        "feeNote": "প্রতি Faculty/প্রোগ্রামের আবেদন ফি ১,২০০ টাকা; প্রযোজ্য service charge অতিরিক্ত।"
+      },
+      "eligibility": {
+        "groupSpecificRequirements": [
+          "Science: combined GPA 8.50",
+          "Business Studies: combined GPA 8.00",
+          "Humanities: combined GPA 7.50"
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ]
+      },
+      "exam": {
+        "dateOnly": "2027-01-23",
+        "startsAt": "2027-01-23T15:30:00+06:00",
+        "endsAt": "2027-01-23T16:30:00+06:00",
+        "durationMinutes": 60,
+        "format": "MCQ",
+        "venue": "Dhaka City"
+      },
+      "circularIds": [
+        "BUP-CIRCULAR-2026-27"
+      ],
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bup-circular",
+            "supports": [
+              "faculty/programme eligibility",
+              "application schedule and fee",
+              "faculty-wise admission test date, time and venue"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BUP-FSSS-2026-27",
+      "cycleId": "BUP-2026-27",
+      "unitGroup": "Faculty of Security and Strategic Studies (FSSS)",
+      "programmes": [
+        "BSS (Hons) in International Relations",
+        "LLB (Hons)",
+        "BSS (Hons) in Mass Communication & Journalism",
+        "BSS (Hons) in Peace, Conflict and Human Rights Studies"
+      ],
+      "application": {
+        "applicationUrl": "https://admission.bup.edu.bd",
+        "opensOn": "2026-12-01",
+        "closesOn": "2027-01-05",
+        "feeBDT": 1200,
+        "feeNote": "প্রতি Faculty/প্রোগ্রামের আবেদন ফি ১,২০০ টাকা; প্রযোজ্য service charge অতিরিক্ত।"
+      },
+      "eligibility": {
+        "groupSpecificRequirements": [
+          "Science: combined GPA 8.50",
+          "Business Studies: combined GPA 8.00",
+          "Humanities: combined GPA 8.00"
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ]
+      },
+      "exam": {
+        "dateOnly": "2027-01-22",
+        "startsAt": "2027-01-22T15:30:00+06:00",
+        "endsAt": "2027-01-22T16:30:00+06:00",
+        "durationMinutes": 60,
+        "format": "MCQ",
+        "venue": "Dhaka City"
+      },
+      "circularIds": [
+        "BUP-CIRCULAR-2026-27"
+      ],
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bup-circular",
+            "supports": [
+              "faculty/programme eligibility",
+              "application schedule and fee",
+              "faculty-wise admission test date, time and venue"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BUP-FST-2026-27",
+      "cycleId": "BUP-2026-27",
+      "unitGroup": "Faculty of Science and Technology (FST)",
+      "programmes": [
+        "B.Sc. (Hons) in Environmental Science"
+      ],
+      "application": {
+        "applicationUrl": "https://admission.bup.edu.bd",
+        "opensOn": "2026-12-01",
+        "closesOn": "2027-01-05",
+        "feeBDT": 1200,
+        "feeNote": "একটি আবেদন ফি দিয়ে FST, FET ও FMS—তিনটি Faculty-তে আবেদন করা যায়।"
+      },
+      "eligibility": {
+        "minimumCombinedGpa": 9,
+        "minimumHscGrades": {
+          "Physics": "A",
+          "Chemistry": "A",
+          "Biology": "A",
+          "English": "A-"
+        },
+        "requiredHscSubjects": [
+          "Physics",
+          "Chemistry",
+          "Biology",
+          "English"
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ]
+      },
+      "exam": {
+        "dateOnly": "2027-01-22",
+        "startsAt": "2027-01-22T10:30:00+06:00",
+        "endsAt": "2027-01-22T11:30:00+06:00",
+        "durationMinutes": 60,
+        "format": "MCQ",
+        "venue": "Dhaka City"
+      },
+      "circularIds": [
+        "BUP-CIRCULAR-2026-27"
+      ],
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bup-circular",
+            "supports": [
+              "faculty/programme eligibility",
+              "application schedule and fee",
+              "faculty-wise admission test date, time and venue"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BUP-FET-2026-27",
+      "cycleId": "BUP-2026-27",
+      "unitGroup": "Faculty of Engineering and Technology (FET)",
+      "programmes": [
+        "B.Sc. in Information and Communication Engineering",
+        "B.Sc. in Computer Science and Engineering",
+        "B.Sc. in Data Science",
+        "B.Sc. in Cybersecurity Engineering"
+      ],
+      "application": {
+        "applicationUrl": "https://admission.bup.edu.bd",
+        "opensOn": "2026-12-01",
+        "closesOn": "2027-01-05",
+        "feeBDT": 1200,
+        "feeNote": "একটি আবেদন ফি দিয়ে FST, FET ও FMS—তিনটি Faculty-তে আবেদন করা যায়।"
+      },
+      "eligibility": {
+        "minimumCombinedGpa": 9,
+        "minimumHscGrades": {
+          "Physics": "A",
+          "Chemistry": "A",
+          "Mathematics": "A",
+          "English": "A-"
+        },
+        "requiredHscSubjects": [
+          "Physics",
+          "Chemistry",
+          "Mathematics",
+          "English"
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ]
+      },
+      "exam": {
+        "dateOnly": "2027-01-22",
+        "startsAt": "2027-01-22T10:30:00+06:00",
+        "endsAt": "2027-01-22T11:30:00+06:00",
+        "durationMinutes": 60,
+        "format": "MCQ",
+        "venue": "Dhaka City"
+      },
+      "circularIds": [
+        "BUP-CIRCULAR-2026-27"
+      ],
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bup-circular",
+            "supports": [
+              "faculty/programme eligibility",
+              "application schedule and fee",
+              "faculty-wise admission test date, time and venue"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BUP-FMS-2026-27",
+      "cycleId": "BUP-2026-27",
+      "unitGroup": "Faculty of Medical Studies (FMS)",
+      "programmes": [
+        "Bachelor of Pharmacy (B. Pharm)"
+      ],
+      "application": {
+        "applicationUrl": "https://admission.bup.edu.bd",
+        "opensOn": "2026-12-01",
+        "closesOn": "2027-01-05",
+        "feeBDT": 1200,
+        "feeNote": "একটি আবেদন ফি দিয়ে FST, FET ও FMS—তিনটি Faculty-তে আবেদন করা যায়।"
+      },
+      "eligibility": {
+        "minimumCombinedGpa": 9,
+        "minimumHscGrades": {
+          "Physics": "A",
+          "Chemistry": "A",
+          "Biology": "A",
+          "English": "A-"
+        },
+        "requiredHscSubjects": [
+          "Physics",
+          "Chemistry",
+          "Biology",
+          "English"
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ]
+      },
+      "exam": {
+        "dateOnly": "2027-01-22",
+        "startsAt": "2027-01-22T10:30:00+06:00",
+        "endsAt": "2027-01-22T11:30:00+06:00",
+        "durationMinutes": 60,
+        "format": "MCQ",
+        "venue": "Dhaka City"
+      },
+      "circularIds": [
+        "BUP-CIRCULAR-2026-27"
+      ],
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bup-circular",
+            "supports": [
+              "faculty/programme eligibility",
+              "application schedule and fee",
+              "faculty-wise admission test date, time and venue"
+            ]
+          }
+        ]
       }
     }
   ],
@@ -3401,17 +3966,23 @@
       "type": "application_open",
       "title": "অনলাইন আবেদন শুরু",
       "appliesToAllUnits": true,
-      "startsAt": "2026-11-25T12:00:00+06:00",
-      "dateOnly": "2026-11-25",
+      "startsAt": "2026-11-22T10:00:00+06:00",
+      "dateOnly": "2026-11-22",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admission-portal",
+            "supports": [
+              "official admission portal confirms application portal opening date"
             ]
           }
         ]
@@ -3427,13 +3998,19 @@
       "dateOnly": "2026-12-10",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admission-portal",
+            "supports": [
+              "official admission portal confirms application portal opening date"
             ]
           }
         ]
@@ -3450,13 +4027,19 @@
       "dateOnly": "2027-01-01",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admission-portal",
+            "supports": [
+              "official admission portal confirms application portal opening date"
             ]
           }
         ]
@@ -3473,13 +4056,19 @@
       "dateOnly": "2027-01-08",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admission-portal",
+            "supports": [
+              "official admission portal confirms application portal opening date"
             ]
           }
         ]
@@ -3496,13 +4085,19 @@
       "dateOnly": "2027-01-15",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admission-portal",
+            "supports": [
+              "official admission portal confirms application portal opening date"
             ]
           }
         ]
@@ -3519,13 +4114,19 @@
       "dateOnly": "2027-01-22",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admission-portal",
+            "supports": [
+              "official admission portal confirms application portal opening date"
             ]
           }
         ]
@@ -3542,13 +4143,19 @@
       "dateOnly": "2027-01-23",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admission-portal",
+            "supports": [
+              "official admission portal confirms application portal opening date"
             ]
           }
         ]
@@ -4550,24 +5157,19 @@
       "admissionDetailId": "MBBS-ALL-2026-27",
       "dateOnly": "2026-12-18",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
-          {
-            "sourceId": "src-medical-latest-star",
-            "supports": [
-              "DGME Director General's 23 November confirmation after Supreme Court order"
-            ]
-          },
           {
             "sourceId": "src-medical-dgme",
             "supports": [
-              "official DGME notice index; circular still awaited"
+              "official DGME exam date and time"
             ]
           }
-        ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
-      }
+        ]
+      },
+      "startsAt": "2026-12-18T10:00:00+06:00",
+      "endsAt": "2026-12-18T11:15:00+06:00"
     },
     {
       "id": "BDS-EXAM",
@@ -4577,24 +5179,19 @@
       "admissionDetailId": "BDS-ALL-2026-27",
       "dateOnly": "2026-12-18",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
-          {
-            "sourceId": "src-medical-latest-star",
-            "supports": [
-              "DGME Director General's 23 November confirmation after Supreme Court order"
-            ]
-          },
           {
             "sourceId": "src-medical-dgme",
             "supports": [
-              "official DGME notice index; circular still awaited"
+              "official DGME exam date and time"
             ]
           }
-        ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
-      }
+        ]
+      },
+      "startsAt": "2026-12-18T10:00:00+06:00",
+      "endsAt": "2026-12-18T11:15:00+06:00"
     },
     {
       "id": "CUET-EXAM-TENTATIVE",
@@ -4908,6 +5505,502 @@
         ],
         "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
       }
+    },
+    {
+      "id": "AFMC-APP-OPEN",
+      "cycleId": "AFMC-2026-27",
+      "type": "application_open",
+      "title": "AFMC/Army/Navy Medical অনলাইন আবেদন শুরু",
+      "appliesToAllUnits": true,
+      "startsAt": "2026-11-29T12:00:00+06:00",
+      "dateOnly": "2026-11-29",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-afmc-circular",
+            "supports": [
+              "official admission circular schedule"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "AFMC-APP-DEADLINE",
+      "cycleId": "AFMC-2026-27",
+      "type": "application_deadline",
+      "title": "AFMC/Army/Navy Medical অনলাইন আবেদনের শেষ সময়",
+      "appliesToAllUnits": true,
+      "startsAt": "2027-01-04T23:59:00+06:00",
+      "dateOnly": "2027-01-04",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-afmc-circular",
+            "supports": [
+              "official admission circular schedule"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "AFMC-ADMIT-PERIOD",
+      "cycleId": "AFMC-2026-27",
+      "type": "admit_card_open",
+      "title": "AFMC/Army/Navy Medical প্রবেশপত্র ডাউনলোড",
+      "appliesToAllUnits": true,
+      "dateOnly": "2027-01-12",
+      "dateRange": {
+        "startsOn": "2027-01-12",
+        "endsOn": "2027-01-15"
+      },
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-afmc-circular",
+            "supports": [
+              "official admission circular schedule"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "AFMC-EXAM",
+      "cycleId": "AFMC-2026-27",
+      "type": "admission_test",
+      "title": "AFMC/Army/Navy Medical MBBS ভর্তি পরীক্ষা",
+      "admissionDetailId": "AFMC-ALL-2026-27",
+      "startsAt": "2027-01-15T10:00:00+06:00",
+      "endsAt": "2027-01-15T11:15:00+06:00",
+      "dateOnly": "2027-01-15",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-afmc-circular",
+            "supports": [
+              "official admission circular schedule"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MBBS-APP-OPEN",
+      "cycleId": "MBBS-2026-27",
+      "type": "application_open",
+      "title": "MBBS অনলাইন আবেদন শুরু",
+      "appliesToAllUnits": true,
+      "startsAt": "2026-11-25T18:30:00+06:00",
+      "dateOnly": "2026-11-25",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-medical-dgme",
+            "supports": [
+              "official DGME application, fee, admit-card and examination schedule"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MBBS-APP-DEADLINE",
+      "cycleId": "MBBS-2026-27",
+      "type": "application_deadline",
+      "title": "MBBS অনলাইন আবেদনের শেষ সময়",
+      "appliesToAllUnits": true,
+      "startsAt": "2026-12-03T23:59:00+06:00",
+      "dateOnly": "2026-12-03",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-medical-dgme",
+            "supports": [
+              "official DGME application, fee, admit-card and examination schedule"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MBBS-FEE-DEADLINE",
+      "cycleId": "MBBS-2026-27",
+      "type": "application_deadline",
+      "title": "MBBS ভর্তি আবেদন ফি জমার শেষ সময়",
+      "appliesToAllUnits": true,
+      "startsAt": "2026-12-04T23:59:00+06:00",
+      "dateOnly": "2026-12-04",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-medical-dgme",
+            "supports": [
+              "official DGME application, fee, admit-card and examination schedule"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MBBS-ADMIT-PERIOD",
+      "cycleId": "MBBS-2026-27",
+      "type": "admit_card_open",
+      "title": "MBBS প্রবেশপত্র ডাউনলোডের সময়",
+      "appliesToAllUnits": true,
+      "dateOnly": "2026-12-14",
+      "dateRange": {
+        "startsOn": "2026-12-14",
+        "endsOn": "2026-12-17"
+      },
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-medical-dgme",
+            "supports": [
+              "official DGME application, fee, admit-card and examination schedule"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BDS-APP-OPEN",
+      "cycleId": "BDS-2026-27",
+      "type": "application_open",
+      "title": "BDS অনলাইন আবেদন শুরু",
+      "appliesToAllUnits": true,
+      "startsAt": "2026-11-25T18:30:00+06:00",
+      "dateOnly": "2026-11-25",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-medical-dgme",
+            "supports": [
+              "official DGME application, fee, admit-card and examination schedule"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BDS-APP-DEADLINE",
+      "cycleId": "BDS-2026-27",
+      "type": "application_deadline",
+      "title": "BDS অনলাইন আবেদনের শেষ সময়",
+      "appliesToAllUnits": true,
+      "startsAt": "2026-12-03T23:59:00+06:00",
+      "dateOnly": "2026-12-03",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-medical-dgme",
+            "supports": [
+              "official DGME application, fee, admit-card and examination schedule"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BDS-FEE-DEADLINE",
+      "cycleId": "BDS-2026-27",
+      "type": "application_deadline",
+      "title": "BDS ভর্তি আবেদন ফি জমার শেষ সময়",
+      "appliesToAllUnits": true,
+      "startsAt": "2026-12-04T23:59:00+06:00",
+      "dateOnly": "2026-12-04",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-medical-dgme",
+            "supports": [
+              "official DGME application, fee, admit-card and examination schedule"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BDS-ADMIT-PERIOD",
+      "cycleId": "BDS-2026-27",
+      "type": "admit_card_open",
+      "title": "BDS প্রবেশপত্র ডাউনলোডের সময়",
+      "appliesToAllUnits": true,
+      "dateOnly": "2026-12-14",
+      "dateRange": {
+        "startsOn": "2026-12-14",
+        "endsOn": "2026-12-17"
+      },
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-medical-dgme",
+            "supports": [
+              "official DGME application, fee, admit-card and examination schedule"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BUP-APP-OPEN",
+      "type": "application_open",
+      "title": "BUP স্নাতক প্রোগ্রামে অনলাইন আবেদন শুরু",
+      "appliesToAllUnits": true,
+      "dateOnly": "2026-12-01",
+      "cycleId": "BUP-2026-27",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bup-circular",
+            "supports": [
+              "official BUP 2026–27 admission circular schedule"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BUP-APP-DEADLINE",
+      "type": "application_deadline",
+      "title": "BUP স্নাতক প্রোগ্রামে আবেদনের শেষ দিন",
+      "appliesToAllUnits": true,
+      "dateOnly": "2027-01-05",
+      "cycleId": "BUP-2026-27",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bup-circular",
+            "supports": [
+              "official BUP 2026–27 admission circular schedule"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BUP-ELIGIBLE-LIST",
+      "type": "other",
+      "title": "BUP লিখিত পরীক্ষার যোগ্য প্রার্থীর তালিকা প্রকাশ",
+      "appliesToAllUnits": true,
+      "dateOnly": "2027-01-10",
+      "cycleId": "BUP-2026-27",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bup-circular",
+            "supports": [
+              "official BUP 2026–27 admission circular schedule"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BUP-ADMIT-OPEN",
+      "type": "admit_card_open",
+      "title": "BUP প্রবেশপত্র ডাউনলোড শুরু",
+      "appliesToAllUnits": true,
+      "dateOnly": "2027-01-11",
+      "cycleId": "BUP-2026-27",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bup-circular",
+            "supports": [
+              "official BUP 2026–27 admission circular schedule"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BUP-FASS-EXAM",
+      "type": "admission_test",
+      "title": "BUP FASS ভর্তি পরীক্ষা",
+      "admissionDetailId": "BUP-FASS-2026-27",
+      "startsAt": "2027-01-16T10:30:00+06:00",
+      "endsAt": "2027-01-16T11:30:00+06:00",
+      "dateOnly": "2027-01-16",
+      "cycleId": "BUP-2026-27",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bup-circular",
+            "supports": [
+              "official BUP 2026–27 admission circular schedule"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BUP-FST-EXAM",
+      "type": "admission_test",
+      "title": "BUP FST ভর্তি পরীক্ষা",
+      "admissionDetailId": "BUP-FST-2026-27",
+      "startsAt": "2027-01-22T10:30:00+06:00",
+      "endsAt": "2027-01-22T11:30:00+06:00",
+      "dateOnly": "2027-01-22",
+      "cycleId": "BUP-2026-27",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bup-circular",
+            "supports": [
+              "official BUP 2026–27 admission circular schedule"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BUP-FET-EXAM",
+      "type": "admission_test",
+      "title": "BUP FET ভর্তি পরীক্ষা",
+      "admissionDetailId": "BUP-FET-2026-27",
+      "startsAt": "2027-01-22T10:30:00+06:00",
+      "endsAt": "2027-01-22T11:30:00+06:00",
+      "dateOnly": "2027-01-22",
+      "cycleId": "BUP-2026-27",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bup-circular",
+            "supports": [
+              "official BUP 2026–27 admission circular schedule"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BUP-FMS-EXAM",
+      "type": "admission_test",
+      "title": "BUP FMS ভর্তি পরীক্ষা",
+      "admissionDetailId": "BUP-FMS-2026-27",
+      "startsAt": "2027-01-22T10:30:00+06:00",
+      "endsAt": "2027-01-22T11:30:00+06:00",
+      "dateOnly": "2027-01-22",
+      "cycleId": "BUP-2026-27",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bup-circular",
+            "supports": [
+              "official BUP 2026–27 admission circular schedule"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BUP-FSSS-EXAM",
+      "type": "admission_test",
+      "title": "BUP FSSS ভর্তি পরীক্ষা",
+      "admissionDetailId": "BUP-FSSS-2026-27",
+      "startsAt": "2027-01-22T15:30:00+06:00",
+      "endsAt": "2027-01-22T16:30:00+06:00",
+      "dateOnly": "2027-01-22",
+      "cycleId": "BUP-2026-27",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bup-circular",
+            "supports": [
+              "official BUP 2026–27 admission circular schedule"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BUP-FBS-EXAM",
+      "type": "admission_test",
+      "title": "BUP FBS-এর BBA বিভাগসমূহের ভর্তি পরীক্ষা",
+      "admissionDetailId": "BUP-FBS-OTHER-2026-27",
+      "startsAt": "2027-01-23T10:30:00+06:00",
+      "endsAt": "2027-01-23T11:30:00+06:00",
+      "dateOnly": "2027-01-23",
+      "cycleId": "BUP-2026-27",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bup-circular",
+            "supports": [
+              "official BUP 2026–27 admission circular schedule"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BUP-FBS-GEN-EXAM",
+      "type": "admission_test",
+      "title": "BUP BBA-General ভর্তি পরীক্ষা",
+      "admissionDetailId": "BUP-FBS-GEN-2026-27",
+      "startsAt": "2027-01-23T15:30:00+06:00",
+      "endsAt": "2027-01-23T16:30:00+06:00",
+      "dateOnly": "2027-01-23",
+      "cycleId": "BUP-2026-27",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bup-circular",
+            "supports": [
+              "official BUP 2026–27 admission circular schedule"
+            ]
+          }
+        ]
+      }
     }
   ],
   "examCenters": [],
@@ -5038,6 +6131,82 @@
         ],
         "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
       }
+    },
+    {
+      "id": "AFMC-CIRCULAR-2026-27",
+      "cycleId": "AFMC-2026-27",
+      "title": "AFMC, Army Medical Colleges and Navy Medical College 2026–27 MBBS admission circular",
+      "documentUrl": "https://afmc.edu.bd/upload/FileUpload/1795701753.pdf",
+      "publishedAt": null,
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-afmc-circular",
+            "supports": [
+              "official admission circular for 2026–27"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MBBS-CIRCULAR-2026-27",
+      "cycleId": "MBBS-2026-27",
+      "title": "MBBS 2026–27 admission instructions",
+      "documentUrl": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2026/10/f898eda3-f7e1-44c0-8db9-bd4484f8941d.pdf",
+      "publishedAt": null,
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-medical-dgme",
+            "supports": [
+              "official DGME admission instructions for 2026–27"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BDS-CIRCULAR-2026-27",
+      "cycleId": "BDS-2026-27",
+      "title": "BDS 2026–27 admission instructions",
+      "documentUrl": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2026/10/f898eda3-f7e1-44c0-8db9-bd4484f8941d.pdf",
+      "publishedAt": null,
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-medical-dgme",
+            "supports": [
+              "official DGME admission instructions for 2026–27"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BUP-CIRCULAR-2026-27",
+      "cycleId": "BUP-2026-27",
+      "title": "BUP Bachelor’s and Master’s Admission Circular 2026–27 (undergraduate details)",
+      "documentUrl": "https://www.bup.edu.bd/public/upload/news/20261118_1794972706.pdf",
+      "publishedAt": null,
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bup-circular",
+            "supports": [
+              "official BUP circular dated 17 November 2026"
+            ]
+          }
+        ]
+      }
     }
   ],
   "notices": [
@@ -5093,6 +6262,42 @@
       "title": "৫ ফেব্রুয়ারি ২০২৭: তিন বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষার সম্ভাব্য সূচি-সংঘাত",
       "summary": "প্রথম আলোর ১৬ নভেম্বরের প্রতিবেদনে CU B Unit, Khulna University C Unit এবং CoU A Unit-এর পরীক্ষা একই দিনে নির্ধারিত বলে জানানো হয়েছে। সংশ্লিষ্ট কর্তৃপক্ষ নতুন সংশোধনী না দিলে বর্তমান ঘোষিত তারিখই বহাল থাকবে; নতুন নোটিশ এলে পুনরায় যাচাই করতে হবে।",
       "publishedAt": "2026-11-16T00:00:00+06:00",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "MBBS-NOTICE-2026-27",
+      "cycleId": "MBBS-2026-27",
+      "sourceId": "src-medical-dgme",
+      "title": "২০২৬–২৭ MBBS ভর্তি নির্দেশনা ও সময়সূচি প্রকাশ",
+      "summary": "DGME-এর ২৫ নভেম্বরের সরকারি নির্দেশনায় আবেদন, ফি জমা, প্রবেশপত্র ও ১৮ ডিসেম্বরের পরীক্ষার সময় নিশ্চিত করা হয়েছে।",
+      "publishedAt": null,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "BDS-NOTICE-2026-27",
+      "cycleId": "BDS-2026-27",
+      "sourceId": "src-medical-dgme",
+      "title": "২০২৬–২৭ BDS ভর্তি নির্দেশনা ও সময়সূচি প্রকাশ",
+      "summary": "DGME-এর ২৫ নভেম্বরের সরকারি নির্দেশনায় BDS-এর আবেদন, ফি জমা, প্রবেশপত্র ও অভিন্ন ভর্তি পরীক্ষার সময় নিশ্চিত করা হয়েছে।",
+      "publishedAt": null,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "AFMC-NOTICE-2026-27",
+      "cycleId": "AFMC-2026-27",
+      "sourceId": "src-afmc-circular",
+      "title": "AFMC, Army Medical Colleges ও Navy Medical College ২০২৬–২৭ MBBS ভর্তি বিজ্ঞপ্তি",
+      "summary": "২৬ নভেম্বর প্রকাশিত সরকারি বিজ্ঞপ্তিতে আবেদন ২৯ নভেম্বর–৪ জানুয়ারি এবং পরীক্ষা ১৫ জানুয়ারি নির্ধারণ করা হয়েছে।",
+      "publishedAt": null,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "BUP-NOTICE-2026-27",
+      "cycleId": "BUP-2026-27",
+      "sourceId": "src-bup-circular",
+      "title": "BUP ২০২৬–২৭ স্নাতক ভর্তি বিজ্ঞপ্তি",
+      "summary": "১৭ নভেম্বর ২০২৬-এর BUP বিজ্ঞপ্তিতে স্নাতক প্রোগ্রামের আবেদন ১ ডিসেম্বর–৫ জানুয়ারি, প্রবেশপত্র ১১ জানুয়ারি থেকে এবং Faculty-wise পরীক্ষা ১৬–২৩ জানুয়ারি নির্ধারিত হয়েছে।",
+      "publishedAt": null,
       "reviewStatus": "reviewed"
     }
   ],
@@ -5347,11 +6552,11 @@
     },
     {
       "id": "src-medical-dgme",
-      "label": "Directorate General of Medical Education official notices",
+      "label": "Directorate General of Medical Education official MBBS and BDS admission instructions, 2026–27 (25 November 2026)",
       "sourceType": "official_authority_announcement",
-      "url": "https://dgme.gov.bd/pages/notices",
-      "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "Official DGME notice index; full 2026–27 circular was still awaited on 23 November."
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2026/10/f898eda3-f7e1-44c0-8db9-bd4484f8941d.pdf",
+      "retrievedAt": "2026-11-29T00:53:00+06:00",
+      "documentReference": "DGME memorandum dated 25 November 2026: application 25 Nov–3 Dec, fee payment through 4 Dec, admit-card download 14–17 Dec, exam 18 Dec 10:00–11:15; application fee BDT 1,000; eligibility and seat details."
     },
     {
       "id": "src-medical-latest-star",
@@ -5400,6 +6605,30 @@
       "url": "https://www.prothomalo.com/amp/story/education/admission/sopv7g6sp3",
       "retrievedAt": "2026-11-23T21:23:00+06:00",
       "documentReference": "Reports possible date clash on 5 February 2027 between CU B Unit, KU C Unit and CoU A Unit; no revision reported in that article."
+    },
+    {
+      "id": "src-afmc-circular",
+      "label": "AFMC official 2026–27 MBBS admission circular (published 26 November 2026)",
+      "sourceType": "official_university_notice",
+      "url": "https://afmc.edu.bd/upload/FileUpload/1795701753.pdf",
+      "retrievedAt": "2026-11-29T00:53:00+06:00",
+      "documentReference": "Official circular for AFMC, five Army Medical Colleges and one Navy Medical College; application 29 November 2026–4 January 2027; test 15 January 2027."
+    },
+    {
+      "id": "src-jnu-admission-portal",
+      "label": "Jagannath University official 2026–27 admission portal",
+      "sourceType": "official_admission_portal",
+      "url": "https://admission.jnu.ac.bd/",
+      "retrievedAt": "2026-11-29T00:53:00+06:00",
+      "documentReference": "Official admission portal states the application portal opened 22 November 2026 at 10:00 AM."
+    },
+    {
+      "id": "src-bup-circular",
+      "label": "Bangladesh University of Professionals official 2026–27 Bachelor’s and Master’s admission circular (17 November 2026)",
+      "sourceType": "official_university_notice",
+      "url": "https://www.bup.edu.bd/public/upload/news/20261118_1794972706.pdf",
+      "retrievedAt": "2026-11-29T00:53:00+06:00",
+      "documentReference": "Official circular for Bachelor’s and Master’s programmes; this dataset records only undergraduate programmes."
     }
   ]
 }
