@@ -539,6 +539,29 @@
           }
         ]
       }
+    },
+    {
+      "id": "AAUB",
+      "name": "অ্যাভিয়েশন অ্যান্ড অ্যারোস্পেস বিশ্ববিদ্যালয়, বাংলাদেশ",
+      "shortName": "Aviation and Aerospace University, Bangladesh",
+      "institutionGroup": "specialized_public_institution",
+      "officialWebsite": "https://www.aaub.edu.bd",
+      "admissionWebsite": "https://admission.aaub.edu.bd",
+      "verification": {
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-aaub-admission-portal",
+            "supports": [
+              "official 2026–27 BSc admission portal",
+              "BSc admission test date and venues",
+              "BSc application dates remain unpublished"
+            ]
+          }
+        ],
+        "changeNote": "The official 2026–27 BSc admission portal confirms the 30 January 2027 admission-test date and two listed test venues. BSc application opening/closing dates and the detailed admission circular are not yet published."
+      }
     }
   ],
   "admissionCycles": [
@@ -1047,6 +1070,25 @@
             ]
           }
         ]
+      }
+    },
+    {
+      "id": "AAUB-2026-27",
+      "universityId": "AAUB",
+      "session": "2026-27",
+      "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
+      "verification": {
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-aaub-admission-portal",
+            "supports": [
+              "official 2026–27 BSc admission portal and test date"
+            ]
+          }
+        ],
+        "changeNote": "The official 2026–27 BSc admission portal confirms the 30 January 2027 admission-test date and two listed test venues. BSc application opening/closing dates and the detailed admission circular are not yet published."
       }
     }
   ],
@@ -3367,6 +3409,39 @@
             ]
           }
         ]
+      }
+    },
+    {
+      "id": "AAUB-BSC-2026-27",
+      "cycleId": "AAUB-2026-27",
+      "unitGroup": "BSc Undergraduate Programmes",
+      "programmes": [
+        "BSc in Aerospace Engineering",
+        "BSc in Avionics Engineering",
+        "BSc in Aircraft Maintenance Engineering (Aerospace)",
+        "BSc in Aircraft Maintenance Engineering (Avionics)"
+      ],
+      "application": {
+        "applicationUrl": "https://admission.aaub.edu.bd/"
+      },
+      "exam": {
+        "dateOnly": "2027-01-30",
+        "venue": "AAUB Lalmonirhat Campus and BAF Shaheen College Dhaka"
+      },
+      "verification": {
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-aaub-admission-portal",
+            "supports": [
+              "four BSc programmes",
+              "official BSc test date 30 January 2027",
+              "officially listed exam venues"
+            ]
+          }
+        ],
+        "changeNote": "The official 2026–27 BSc admission portal confirms the 30 January 2027 admission-test date and two listed test venues. BSc application opening/closing dates and the detailed admission circular are not yet published."
       }
     }
   ],
@@ -5949,6 +6024,27 @@
           }
         ]
       }
+    },
+    {
+      "id": "AAUB-EXAM",
+      "cycleId": "AAUB-2026-27",
+      "type": "admission_test",
+      "title": "AAUB BSc ভর্তি পরীক্ষা",
+      "admissionDetailId": "AAUB-BSC-2026-27",
+      "dateOnly": "2027-01-30",
+      "verification": {
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-aaub-admission-portal",
+            "supports": [
+              "official BSc admission test date"
+            ]
+          }
+        ],
+        "changeNote": "The official 2026–27 BSc admission portal confirms the 30 January 2027 admission-test date and two listed test venues. BSc application opening/closing dates and the detailed admission circular are not yet published."
+      }
     }
   ],
   "examCenters": [],
@@ -6232,6 +6328,15 @@
       "sourceId": "src-bup-circular",
       "title": "BUP ২০২৬–২৭ স্নাতক ভর্তি বিজ্ঞপ্তি",
       "summary": "১৭ নভেম্বর ২০২৬-এর BUP বিজ্ঞপ্তিতে স্নাতক প্রোগ্রামের আবেদন ১ ডিসেম্বর–৫ জানুয়ারি, প্রবেশপত্র ১১ জানুয়ারি থেকে এবং Faculty-wise পরীক্ষা ১৬–২৩ জানুয়ারি নির্ধারিত হয়েছে।",
+      "publishedAt": null,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "AAUB-BSC-PORTAL-2026-27",
+      "cycleId": "AAUB-2026-27",
+      "sourceId": "src-aaub-admission-portal",
+      "title": "AAUB ২০২৬–২৭ BSc ভর্তি পরীক্ষার তারিখ প্রকাশ",
+      "summary": "অফিসিয়াল ভর্তি পোর্টালে BSc ভর্তি পরীক্ষার তারিখ ৩০ জানুয়ারি ২০২৭ দেখানো হয়েছে। BSc আবেদন শুরুর/শেষের তারিখ এবং বিস্তারিত সার্কুলার এখনো প্রকাশিত হয়নি।",
       "publishedAt": null,
       "reviewStatus": "reviewed"
     }
@@ -6564,6 +6669,14 @@
       "url": "https://www.bup.edu.bd/public/upload/news/20261118_1794972706.pdf",
       "retrievedAt": "2026-11-29T00:53:00+06:00",
       "documentReference": "Official circular for Bachelor’s and Master’s programmes; this dataset records only undergraduate programmes."
+    },
+    {
+      "id": "src-aaub-admission-portal",
+      "label": "Aviation and Aerospace University, Bangladesh official 2026–27 BSc admission portal",
+      "sourceType": "official_admission_portal",
+      "url": "https://admission.aaub.edu.bd/",
+      "retrievedAt": "2026-11-29T00:53:00+06:00",
+      "documentReference": "Official portal lists four undergraduate BSc programmes and the BSc admission test date as 30 January 2027 at AAUB Lalmonirhat Campus and BAF Shaheen College Dhaka; BSc application start/end dates and circular are not yet published."
     }
   ]
 }
