@@ -2,6 +2,7 @@
 "use strict";
 const fs = require("node:fs");
 const path = require("node:path");
+const { execFileSync } = require("node:child_process");
 const ROOT = path.resolve(__dirname, "..");
 const OUTPUT = path.join(ROOT, "dist");
 const RELEASE_META = '<meta name="calendar-release" content="__CALENDAR_RELEASE_ID__">';
@@ -14,7 +15,8 @@ const FILES = [
 function buildSite() {
   if (OUTPUT === ROOT || !OUTPUT.startsWith(ROOT + path.sep)) throw new Error("Refusing to write outside the project dist directory.");
   fs.rmSync(OUTPUT, { recursive: true, force: true });
-  const releaseId = process.env.CF_PAGES_COMMIT_SHA || process.env.GITHUB_SHA || "local-development";
+  let releaseId = process.env.CF_PAGES_COMMIT_SHA || process.env.GITHUB_SHA || "";
+  if (!releaseId) { try { releaseId = execFileSync("git", ["rev-parse", "--short=12", "HEAD"], { cwd: ROOT, encoding: "utf8" }).trim(); } catch (_) { releaseId = "unversioned-build"; } }
   if (!/^[A-Za-z0-9._-]{1,160}$/.test(releaseId)) throw new Error("Release ID contains unsupported characters.");
   for (const relative of FILES) {
     const source = path.join(ROOT, relative), target = path.join(OUTPUT, relative);
