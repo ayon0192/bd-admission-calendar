@@ -506,29 +506,16 @@
       "institutionGroup": "admission_cluster",
       "admissionWebsite": "https://acas.edu.bd",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
-            "sourceId": "src-agri-bau-circular",
+            "sourceId": "src-agri-official-circular",
             "supports": [
-              "official BAU notice-board circular listing"
-            ]
-          },
-          {
-            "sourceId": "src-agri-test-date-sau",
-            "supports": [
-              "official SAU cluster-test date notice"
-            ]
-          },
-          {
-            "sourceId": "src-agri-circular-copy",
-            "supports": [
-              "circular text details: application window, fee and exam time"
+              "official 2026–27 Agricultural Cluster circular and schedule"
             ]
           }
-        ],
-        "changeNote": "The 2026–27 circular is listed on BAU's official notice board. Exact application dates, fee and test time are recorded from the circular text archive; conflicting seat totals are deliberately omitted."
+        ]
       },
       "officialWebsite": "https://acas.edu.bd"
     },
@@ -1032,29 +1019,16 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
-            "sourceId": "src-agri-bau-circular",
+            "sourceId": "src-agri-official-circular",
             "supports": [
-              "official BAU notice-board circular listing"
-            ]
-          },
-          {
-            "sourceId": "src-agri-test-date-sau",
-            "supports": [
-              "official SAU cluster-test date notice"
-            ]
-          },
-          {
-            "sourceId": "src-agri-circular-copy",
-            "supports": [
-              "circular text details: application window, fee and exam time"
+              "official 2026–27 Agricultural Cluster circular and schedule"
             ]
           }
-        ],
-        "changeNote": "The 2026–27 circular is listed on BAU's official notice board. Exact application dates, fee and test time are recorded from the circular text archive; conflicting seat totals are deliberately omitted."
+        ]
       }
     },
     {
@@ -2453,7 +2427,8 @@
         "applicationUrl": "https://acas.edu.bd/",
         "opensOn": "2026-11-25",
         "closesOn": "2026-12-15",
-        "feeBDT": 1600
+        "feeBDT": 1500,
+        "feeNote": "ট্রানজেকশন চার্জ ১,৫০০ টাকার বাইরে অতিরিক্ত প্রযোজ্য।"
       },
       "exam": {
         "dateOnly": "2027-01-02",
@@ -2464,29 +2439,41 @@
         "AGRI-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
-            "sourceId": "src-agri-bau-circular",
+            "sourceId": "src-agri-official-circular",
             "supports": [
-              "official BAU notice-board circular listing"
-            ]
-          },
-          {
-            "sourceId": "src-agri-test-date-sau",
-            "supports": [
-              "official SAU cluster-test date notice"
-            ]
-          },
-          {
-            "sourceId": "src-agri-circular-copy",
-            "supports": [
-              "circular text details: application window, fee and exam time"
+              "official circular application period and fee",
+              "official total seat count of 3,775",
+              "SSC/HSC eligibility",
+              "admission test date and time"
             ]
           }
+        ]
+      },
+      "seats": 3775,
+      "seatNote": "৯টি কৃষি বিশ্ববিদ্যালয়ের সরকারি বিজ্ঞপ্তিতে ঘোষিত মোট আসন; বিশ্ববিদ্যালয়ের চাহিদায় পরিবর্তন হতে পারে।",
+      "eligibility": {
+        "eligibleSscYears": [
+          2022,
+          2023,
+          2024
         ],
-        "changeNote": "BAU-এর সরকারি নোটিশ বোর্ডে গুচ্ছ সার্কুলার তালিকাভুক্ত; সময়সীমা ও ফি সার্কুলার কপি এবং পরীক্ষার তারিখ সরকারি SAU নোটিশ থেকে নেওয়া হয়েছে।"
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumSscGpa": 4,
+        "minimumHscGpa": 4,
+        "requiredHscSubjects": [
+          "Biology",
+          "Chemistry",
+          "Physics",
+          "Mathematics"
+        ],
+        "requiredHscGroup": "Science"
       }
     },
     {
@@ -5056,29 +5043,16 @@
       "appliesToAllUnits": true,
       "dateOnly": "2026-11-25",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
-            "sourceId": "src-agri-bau-circular",
+            "sourceId": "src-agri-official-circular",
             "supports": [
-              "official BAU notice-board circular listing"
-            ]
-          },
-          {
-            "sourceId": "src-agri-test-date-sau",
-            "supports": [
-              "official SAU cluster-test date notice"
-            ]
-          },
-          {
-            "sourceId": "src-agri-circular-copy",
-            "supports": [
-              "circular text details: application window, fee and exam time"
+              "official Agricultural Cluster circular dates and schedule"
             ]
           }
-        ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        ]
       }
     },
     {
@@ -5089,29 +5063,16 @@
       "appliesToAllUnits": true,
       "dateOnly": "2026-12-15",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
-            "sourceId": "src-agri-bau-circular",
+            "sourceId": "src-agri-official-circular",
             "supports": [
-              "official BAU notice-board circular listing"
-            ]
-          },
-          {
-            "sourceId": "src-agri-test-date-sau",
-            "supports": [
-              "official SAU cluster-test date notice"
-            ]
-          },
-          {
-            "sourceId": "src-agri-circular-copy",
-            "supports": [
-              "circular text details: application window, fee and exam time"
+              "official Agricultural Cluster circular dates and schedule"
             ]
           }
-        ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        ]
       }
     },
     {
@@ -5124,29 +5085,16 @@
       "endsAt": "2027-01-02T12:00:00+06:00",
       "dateOnly": "2027-01-02",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
-            "sourceId": "src-agri-bau-circular",
+            "sourceId": "src-agri-official-circular",
             "supports": [
-              "official BAU notice-board circular listing"
-            ]
-          },
-          {
-            "sourceId": "src-agri-test-date-sau",
-            "supports": [
-              "official SAU cluster-test date notice"
-            ]
-          },
-          {
-            "sourceId": "src-agri-circular-copy",
-            "supports": [
-              "circular text details: application window, fee and exam time"
+              "official Agricultural Cluster circular dates and schedule"
             ]
           }
-        ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        ]
       }
     },
     {
@@ -6104,32 +6052,19 @@
       "id": "AGRI-CIRCULAR-2026-27",
       "cycleId": "AGRI-2026-27",
       "title": "Agricultural Cluster 2026–27 undergraduate admission circular (listed by BAU on 22 November)",
-      "documentUrl": "https://bau.edu.bd/notice-board/1484",
-      "publishedAt": "2026-11-22T00:00:00+06:00",
+      "documentUrl": "https://www.sau.edu.bd/public/uploads/pdf/academic/admission/2026-11-25_6b0664fc479a2.pdf",
+      "publishedAt": null,
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
-            "sourceId": "src-agri-bau-circular",
+            "sourceId": "src-agri-official-circular",
             "supports": [
-              "official BAU notice-board circular listing"
-            ]
-          },
-          {
-            "sourceId": "src-agri-test-date-sau",
-            "supports": [
-              "official SAU cluster-test date notice"
-            ]
-          },
-          {
-            "sourceId": "src-agri-circular-copy",
-            "supports": [
-              "circular text details: application window, fee and exam time"
+              "official signed 2026–27 cluster circular"
             ]
           }
-        ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        ]
       }
     },
     {
@@ -6543,12 +6478,12 @@
       "documentReference": "Archived circular text: applications 25 November–15 December; fee BDT 1,600; test 2 January 2027, 11:00–12:00. Use BAU official notice as issuer validation."
     },
     {
-      "id": "src-agri-test-date-sau",
-      "label": "Sher-e-Bangla Agricultural University official notice — 2 January 2027 cluster test",
-      "sourceType": "official_notice_board",
-      "url": "https://sau.edu.bd/public/home/notices",
-      "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "SAU official notices archive identifies 2 January 2027 agricultural cluster admission test and coordinating responsibility."
+      "id": "src-agri-official-circular",
+      "label": "Agricultural Cluster official 2026–27 admission circular (19 November 2026; published on SAU official site)",
+      "sourceType": "official_university_notice",
+      "url": "https://www.sau.edu.bd/public/uploads/pdf/academic/admission/2026-11-25_6b0664fc479a2.pdf",
+      "retrievedAt": "2026-11-29T00:53:00+06:00",
+      "documentReference": "Central Admission Committee circular: 9 public universities, 3,775 seats, SSC 2022–24 and HSC 2025–26 eligibility, application 25 Nov–15 Dec, BDT 1,500 excluding transaction charge, test 2 Jan 2027 11:00–12:00."
     },
     {
       "id": "src-medical-dgme",
