@@ -46,5 +46,5 @@ test("ics for tentative date forces (সম্ভাব্য) in SUMMARY", () =
 test("UI wires icon-only phone-calendar actions on Today cards, Calendar rows, and Me reminders", () => {
  assert.match(js, /data-ics-id="/);
  assert.match(js, /data-ics-bulk="/);
- assert.match(js, /ক্যালেন্ডারে যোগ করো \(\.ics\)/);
+ assert.match(js, /aria-label="ফোনের ক্যালেন্ডারে যোগ করো"/);
 });
