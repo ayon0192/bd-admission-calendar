@@ -51,7 +51,7 @@ test("official admission dataset is integrated without demo records",()=>{
  assert.doesNotMatch(app,/Sample University|DEMO_EVENTS|ev-buet-exam/);
 });
 
-test("calendar retains month, week, list, search and event filters while empty",()=>{
+test("calendar retains list and month, search and event filters while empty",()=>{
  assert.match(app,/state\.view==="month"/);
  assert.match(app,/state\.view==="month"/); assert.match(app,/state\.view==="list"/);
  assert.match(app,/class="event-list"/);
