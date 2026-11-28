@@ -22,10 +22,10 @@ function check(root = path.resolve(__dirname, "..")) {
   require(/name=["']calendar-release["'] content=["']__CALENDAR_RELEASE_ID__["']/.test(html), "The release marker must appear exactly in the HTML shell.");
   const pageIds = ["page-dashboard", "page-calendar", "page-universities", "page-info", "page-notices", "page-profile"];
   pageIds.forEach(id => require(html.includes('id="' + id + '"'), "Missing page section: " + id));
-  const navPages = ["dashboard", "calendar", "universities", "notices", "profile"];
+  const navPages = ["dashboard", "calendar", "universities", "profile"];
   navPages.forEach(page => require(html.includes('data-page="' + page + '"'), "Missing navigation destination: " + page));
   require(html.includes('id="themeToggle"'), "Single icon theme toggle is missing.");
-  require(html.includes('id="themeToggle"') && html.includes('id="themeToggleSide"'), "Theme buttons are missing.");
+  require(html.includes('id="themeToggle"') && !html.includes('themeToggleSide'), "The single top-bar theme button is missing or duplicated.");
   require(!/themeSelect|themeProfile|paletteProfile|demo-ribbon|demo-tools|compareModal/i.test(html), "Prototype controls or ribbons remain in the production HTML.");
   require(!/<script\b(?![^>]*\bsrc=)[^>]*>/i.test(html), "Inline scripts are forbidden.");
   require(!/<style\b/i.test(html), "Inline style blocks are forbidden.");
@@ -55,8 +55,8 @@ function check(root = path.resolve(__dirname, "..")) {
   require(ownerSelect.includes("function buildChatGptPrompt") && ownerSelect.includes("function explainLocally") && ownerSelectCss.includes(".bdac-owner-select-highlight"), "Owner select must use local prompt generation, local explanations and a self-hosted stylesheet.");
   require(headers.includes("X-Content-Type-Options") && headers.includes("X-Frame-Options") && headers.includes("Referrer-Policy") && headers.includes("Content-Security-Policy"), "Required security response headers are incomplete.");
   require(sw.includes('addEventListener("push"') && sw.includes('addEventListener("notificationclick"'), "Push event handling must be preserved in the service worker.");
-  require(sw.includes("assets/css/main-shell.css?v=20261128-owner-2") && sw.includes("assets/js/main-shell.js?v=20261128-owner-2"), "Service-worker cache must use the redesigned assets.");
-  require(sw.includes("assets/css/ai-assistant.css?v=20261128-ai-1") && sw.includes("assets/js/ai-assistant.js?v=20261128-ai-1"), "Service worker must cache the assistant UI assets.");
+  require(sw.includes("assets/css/main-shell.css?v=20261128-ui-v2") && sw.includes("assets/js/main-shell.js?v=20261128-ui-v2"), "Service-worker cache must use the redesigned assets.");
+  require(sw.includes("assets/css/ai-assistant.css?v=20261128-ai-2") && sw.includes("assets/js/ai-assistant.js?v=20261128-ai-2"), "Service worker must cache the assistant UI assets.");
   require(sw.includes("assets/css/owner-select.css?v=20261128-owner-1") && sw.includes("assets/js/owner-select.js?v=20261128-owner-1"), "Service worker must cache owner-select assets.");
   require(sw.includes("assets/css/release-updates.css?v=20261128-polling-1") && sw.includes("assets/js/release-updates.js?v=20261128-polling-1"), "Service worker must cache the release update assets.");
   require(!/connect-src[^\n]*wss:/i.test(headers), "CSP must not allow an unused WebSocket backend.");
