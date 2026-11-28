@@ -11,10 +11,10 @@
 
 <script src="assets/js/theme-init.js"></script>
 <link rel="preload" href="assets/fonts/hind-siliguri-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/main-shell.css?v=20261127-final-1">
+<link rel="stylesheet" href="assets/css/main-shell.css?v=20261128-owner-2">
 <link rel="stylesheet" href="assets/css/ai-assistant.css?v=20261128-ai-1">
 <link rel="stylesheet" href="assets/css/owner-select.css?v=20261128-owner-1">
-<script src="assets/js/main-shell.js?v=20261127-final-1" defer></script>
+<script src="assets/js/main-shell.js?v=20261128-owner-2" defer></script>
 <script src="assets/js/ai-assistant.js?v=20261128-ai-1" defer></script>
 <script src="assets/js/owner-select.js?v=20261128-owner-1" defer></script>
 </head>
@@ -42,6 +42,9 @@
     <header class="topbar" data-source="index.html#topbar; assets/css/main-shell.css#topbar">
       <div id="topTitle" class="topbar-title">আজ</div>
       <div class="topbar-actions">
+        <button class="icon-btn owner-select-trigger" type="button" data-owner-select-trigger aria-label="নির্বাচন মোড চালু করতে ৭ বার ট্যাপ করুন" title="নির্বাচন মোড চালু করতে ৭ বার ট্যাপ করুন">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg><span>নির্বাচন</span>
+        </button>
         <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="গাঢ় মোডে যাও" title="গাঢ় মোডে যাও">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"/></svg>
         </button>

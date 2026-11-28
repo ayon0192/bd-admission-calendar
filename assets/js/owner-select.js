@@ -67,7 +67,7 @@
   const copyButton = root.querySelector('[data-action="copy"]');
   const outerButton = root.querySelector('[data-action="outer"]');
   const innerButton = root.querySelector('[data-action="inner"]');
-  const logo = document.querySelector("[data-owner-select-trigger]");
+  const triggers = document.querySelectorAll("[data-owner-select-trigger]");
 
   let enabled = false;
   let activationCount = 0;
@@ -392,14 +392,14 @@
     else if (action === "close") disable();
   });
 
-  if (logo) {
-    logo.addEventListener("click", handleLogoActivation);
-    logo.addEventListener("keydown", (event) => {
+  triggers.forEach((trigger) => {
+    trigger.addEventListener("click", handleLogoActivation);
+    trigger.addEventListener("keydown", (event) => {
       if (event.key !== "Enter" && event.key !== " ") return;
       event.preventDefault();
       handleLogoActivation();
     });
-  }
+  });
 
   document.addEventListener("click", captureSelectionClick, true);
   document.addEventListener("submit", captureSelectionSubmit, true);

@@ -6,10 +6,18 @@ const path = require("node:path");
 const ROOT = path.resolve(__dirname, "..");
 function read(relative) { return fs.readFileSync(path.join(ROOT, relative), "utf8"); }
 
-test("owner mode activates from the hidden logo and excludes its own toolbar from selection", () => {
+test("owner mode activates from visible desktop and mobile triggers and excludes its own toolbar from selection", () => {
   const js = read("assets/js/owner-select.js");
   const html = read("index.html");
   assert.match(html, /data-owner-select-trigger/);
+  const topbarStart = html.indexOf('<header class="topbar"');
+  const topbarEnd = html.indexOf("</header>", topbarStart);
+  assert.ok(topbarStart >= 0 && topbarEnd > topbarStart, "topbar must exist");
+  const topbar = html.slice(topbarStart, topbarEnd);
+  assert.match(topbar, /data-owner-select-trigger/);
+  assert.match(topbar, /নির্বাচন/);
+  assert.ok(js.includes('document.querySelectorAll("[data-owner-select-trigger]")'));
+  assert.ok(js.includes("triggers.forEach((trigger) => {"));
   assert.match(js, /ACTIVATION_TAPS\s*=\s*7/);
   assert.match(js, /data-owner-select-ui/);
   assert.match(js, /isOwnerUiTarget/);
@@ -74,6 +82,7 @@ test("main page sections carry source markers and toolbar markup is isolated", (
   assert.match(html, /assets\/css\/owner-select\.css/);
   assert.match(html, /assets\/js\/owner-select\.js/);
   assert.match(read("assets/css/owner-select.css"), /bdac-owner-select-highlight/);
+  assert.match(read("assets/css/main-shell.css"), /\.owner-select-trigger/);
 });
 
 test("owner mode assets are included in build output and offline cache with a new cache version", () => {
@@ -82,8 +91,8 @@ test("owner mode assets are included in build output and offline cache with a ne
   const sw = read("sw.js");
   assert.match(builder, /assets\/css\/owner-select\.css/);
   assert.match(builder, /assets\/js\/owner-select\.js/);
-  assert.match(build, /admission-calendar-v26/);
-  assert.match(sw, /admission-calendar-v26/);
+  assert.match(build, /admission-calendar-v27/);
+  assert.match(sw, /admission-calendar-v27/);
   assert.match(sw, /owner-select\.css/);
   assert.match(sw, /owner-select\.js/);
 });
