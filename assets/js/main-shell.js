@@ -322,15 +322,14 @@ function checklistHtml(e){
   return '<label class="check-chip" for="'+id+'"><input type="checkbox" id="'+id+'" data-check-key="'+esc(key)+'" data-check-step="'+s.key+'" data-event="'+esc(e.id)+'"'+(s.on?" checked":"")+'><span>'+esc(s.label)+'</span></label>';}).join("")+'</fieldset>';
 }
 function deadlineCard(e){
- const sv=statusView(e),c=countdownInfo(e),p=dateParts(e.date),known=evTimeKnown(e);
- const iso=known?e.date+"T"+e.time+":00+06:00":e.date;
+ const sv=statusView(e),c=countdownInfo(e),p=dateParts(e.date),known=evTimeKnown(e),iso=known?e.date+"T"+e.time+":00+06:00":e.date;
  const status=sv.key==="confirmed"?'<span class="verified-mark" role="img" aria-label="অফিসিয়াল সূত্রে নিশ্চিত" title="অফিসিয়াল সূত্রে নিশ্চিত"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 9 4-1 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>':badgeHtml(sv);
  const when=known?esc(timeLabel(e.time)):"সময় প্রকাশিত নয়";
  return '<article class="deadline-card" data-id="'+esc(e.id)+'" data-status="'+sv.key+'" data-urgency="'+c.urgency+'">'+
   '<div class="deadline-top"><div class="dl-date" aria-hidden="true"><strong>'+p.day.toLocaleString("bn-BD")+'</strong><span>'+esc(p.month)+'</span></div>'+
-  '<div class="deadline-heading"><div class="deadline-title-line"><h3>'+esc(e.university)+'</h3><span class="count-chip" data-end-id="'+esc(e.id)+'">'+esc(c.text)+'</span></div>'+
+  '<div class="deadline-heading"><div class="deadline-title-line"><h3>'+esc(e.university)+'</h3>'+(sv.key==="confirmed"?status:"")+'<span class="count-chip" data-end-id="'+esc(e.id)+'">'+esc(c.text)+'</span></div>'+
   '<p class="dl-meta">'+esc(TYPE_LABEL[e.type]||"ইভেন্ট")+' · '+esc(unitLabel(e.unit))+'</p>'+
-  '<p class="dl-meta deadline-time"><time datetime="'+iso+'">'+when+'</time></p><div class="deadline-status">'+status+'</div></div></div>'+
+  '<p class="dl-meta deadline-time"><time datetime="'+iso+'">'+when+'</time></p><div class="deadline-status">'+(sv.key==="confirmed"?"":status)+'</div></div></div>'+
   '<div class="deadline-actions">'+mainAction(e)+icsButtonHtml(e)+'</div>'+checklistHtml(e)+'</article>';
 }
 function miniMonthHtml(){
@@ -839,7 +838,7 @@ function renderCalendarView(events){
   const calendar='<div class="calendar-wrap"><div class="calendar-head">'+weekDayHeaders(CALENDAR_WEEK_START).map(x=>'<span>'+x+'</span>').join("")+'</div><div class="calendar-days">'+grid.cells.map(c=>{
    const ev=events.filter(x=>eventMatchesDate(x,c.key));
    const dots=ev.slice(0,3).map(x=>{const sh=eventTypeShape(x.type);return '<i class="cal-dot '+sh.cls+'" aria-hidden="true">'+sh.sym+'</i>';}).join("")+(ev.length>3?'<span class="day-more">+'+(ev.length-3).toLocaleString("bn-BD")+'</span>':"");
-   return '<div class="day'+(c.inMonth?"":" muted-day")+'"><button type="button" class="day-select" data-select-date="'+c.key+'" aria-pressed="'+(c.key===selected)+'" aria-label="'+esc(dateLabel(c.key))+(ev.length?", "+ev.length.toLocaleString("bn-BD")+"টি ইভেন্ট":"")+'"><span class="cal-day-num">'+c.day.toLocaleString("bn-BD")+'</span></button><div class="day-dots">'+dots+'</div></div>';
+   return '<div class="day'+(c.inMonth?"":" muted-day")+'"><button type="button" class="day-select" data-select-date="'+c.key+'" aria-current="'+(c.key===todayKey?"date":"false")+'" aria-pressed="'+(c.key===selected)+'" aria-label="'+esc(dateLabel(c.key))+(ev.length?", "+ev.length.toLocaleString("bn-BD")+"টি ইভেন্ট":"")+'"><span class="cal-day-num">'+c.day.toLocaleString("bn-BD")+'</span></button><div class="day-dots">'+dots+'</div></div>';
   }).join("")+'</div></div>';
   const dayEvents=events.filter(x=>eventMatchesDate(x,selected)).sort((a,b)=>((TYPE_ORDER[a.type]??9)-(TYPE_ORDER[b.type]??9))||a.university.localeCompare(b.university,"bn"));
   return calendar+'<section class="calendar-selected selected-day-events"><h3>'+esc(dateLabel(selected))+'</h3>'+(dayEvents.length?'<div class="event-list">'+dayEvents.map(e=>renderCalEventRow(e,true)).join("")+'</div>':emptyState("এই দিনে কোনো ইভেন্ট নেই","অন্য তারিখ বেছে দেখো।"))+'</section>';
@@ -941,7 +940,7 @@ function renderUniTabPanel(u,records,events){
  if(tab==="sources"){
   const uniNotices=buildNoticeFeed(ADMISSION_CIRCULARS,ADMISSION_NOTICES,ADMISSION_SOURCES).filter(x=>x.universityId===u.id);
   const noticeHtml=uniNotices.length?uniNotices.map(renderNoticeCardHtml).join(""):"";
-  const srcs=(u.sources||[]).map(s=>{const full=ADMISSION_SOURCES.find(x=>x.url===s.url||x.label===s.label);const dt=full&&full.retrievedAt?dateLabel(full.retrievedAt.slice(0,10)):"তারিখ উল্লেখ নেই";return '<div class="card-flat"><a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.label)+' · নতুন ট্যাবে খুলবে</a><p class="micro">যাচাইয়ের তারিখ: '+esc(dt)+'</p></div>';}).join("");
+  const srcs=(u.sources||[]).map(s=>{const full=ADMISSION_SOURCES.find(x=>x.url===s.url||x.label===s.label);const dt=full&&full.retrievedAt?dateLabel(full.retrievedAt.slice(0,10)):"তারিখ উল্লেখ নেই";return '<div class="card-flat"><a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.label)+'</a><p class="micro">যাচাইয়ের তারিখ: '+esc(dt)+'</p></div>';}).join("");
   const evHtml=events.length?'<div class="event-list">'+events.map(renderCalEventRow).join("")+'</div>':renderUniMissingState(u,"এই প্রতিষ্ঠানের ২০২৬–২৭ শিক্ষাবর্ষের কোনো ইভেন্ট এখনো ক্যালেন্ডারে যুক্ত হয়নি।");
   return '<div class="stack-sm"><h3>তারিখ ও সময়সূচি</h3>'+evHtml+(noticeHtml?'<h3>বিজ্ঞপ্তি</h3>'+noticeHtml:"")+(srcs?'<h3>অফিসিয়াল উৎস</h3>'+srcs:"")+'</div>';
  }
@@ -957,7 +956,7 @@ function renderUniTabPanel(u,records,events){
   const openText=(a.opensAt||a.opensOn)?formatIsoDhaka(a.opensAt,a.opensOn,d.status):missingFieldLabel(d.status,"applicable");
   const closeText=(a.closesAt||a.closesOn)?formatIsoDhaka(a.closesAt,a.closesOn,d.status):missingFieldLabel(d.status,"applicable");
   const feeText=a.feeBDT!=null?a.feeBDT.toLocaleString("bn-BD")+" টাকা":missingFieldLabel(d.status,"applicable");
-  const appLink=safeUrl(a.applicationUrl)?'<a class="btn btn-main" href="'+esc(a.applicationUrl)+'" target="_blank" rel="noopener noreferrer">অফিসিয়াল আবেদন পোর্টাল · নতুন ট্যাবে খুলবে</a>':"";
+  const appLink=safeUrl(a.applicationUrl)?'<a class="btn btn-main" href="'+esc(a.applicationUrl)+'" target="_blank" rel="noopener noreferrer">অফিসিয়াল আবেদন পোর্টাল</a>':"";
   return picker+'<section class="info-section stack-sm"><div class="row between wrap"><h3>'+esc(unitLabel(d.unit))+'</h3>'+badgeHtml(statusView(d))+'</div>'+(unitVer?'<p class="micro">'+esc(unitVer)+'</p>':"")+
    '<p><strong>যোগ্যতা:</strong> '+esc(eligText)+'</p>'+
    '<p><strong>আবেদন শুরু:</strong> '+esc(openText)+'</p>'+
@@ -1073,9 +1072,9 @@ function noticeSourceBadgeHtml(item){
 }
 function noticeActionHtml(item){
  const href=safeUrl(item.url);if(!href)return "";
- if(!item.official)return '<a class="btn" href="'+esc(href)+'" target="_blank" rel="noopener noreferrer">'+esc(item.university)+'-এর সংবাদ প্রতিবেদন পড়ো (অফিসিয়াল নয়) · নতুন ট্যাবে খুলবে</a>';
+ if(!item.official)return '<a class="btn" href="'+esc(href)+'" target="_blank" rel="noopener noreferrer">'+esc(item.university)+'-এর সংবাদ প্রতিবেদন পড়ো (অফিসিয়াল নয়)</a>';
  const kindTxt=item.isPdf?"মূল বিজ্ঞপ্তি (PDF) খোলো":(item.isCircular?"মূল বিজ্ঞপ্তি খোলো":"অফিসিয়াল নোটিশ খোলো");
- return '<a class="btn btn-main" href="'+esc(href)+'" target="_blank" rel="noopener noreferrer">'+esc(item.university)+'-এর '+kindTxt+' · নতুন ট্যাবে খুলবে</a>';
+ return '<a class="btn btn-main" href="'+esc(href)+'" target="_blank" rel="noopener noreferrer">'+esc(item.university)+'-এর '+kindTxt+'</a>';
 }
 function renderNoticeCardHtml(item){
  const dateText=item.publishedAt?dateLabel(item.publishedAt.slice(0,10)):"প্রকাশের তারিখ প্রকাশিত হয়নি";
