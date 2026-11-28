@@ -655,3 +655,5 @@ a.btn-main:hover{text-decoration:none}
 .day-select[aria-current="date"] .cal-day-num{outline:1.5px solid var(--ok-fg);outline-offset:3px;border-radius:50%}
 
 .deadline-status:empty{display:none}
+
+.cal-event-foot .btn{min-height:44px}
