@@ -19,10 +19,10 @@ test("no unknown-time fallback claims সময় ঘোষিত হয়ন�
  assert.doesNotMatch(js, /সময় ঘোষিত হয়নি/);
 });
 
-test("final stylesheet keeps token-only rule without raw hex, gradients, blur or 44px", () => {
+test("final stylesheet keeps token-only rules and uses approved 44px touch targets", () => {
  assert.doesNotMatch(css, /#[0-9a-fA-F]{3,8}\b/);
  assert.doesNotMatch(css, /gradient|backdrop-filter|outline:\s*(none|0)/);
- assert.doesNotMatch(css, /(?:min-height|min-width|height|width):44px/);
+ assert.match(css, /min-height:44px/);
 });
 
 test("asset versions match across html, sw, build, and release checks", () => {
