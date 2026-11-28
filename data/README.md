@@ -2,14 +2,14 @@
 
 Canonical structured dataset: `admission-records.json`.
 
-## Coverage at this revision — checked 23 November 2026
+## Coverage at this revision — checked 29 November 2026
 
 - 24 route/institution records and 24 admission-cycle records are retained, including BUP's undergraduate cycle and AAUB's specialized BSc route.
 - Current dataset: 61 unit/detail records, 107 calendar events, 10 circular/official-announcement records, 11 reviewed notices and 44 source records.
 - Full official circular/portal dates are available for DU, RU, JU, JnU, KUET and BUTEX. Official CoU press releases now confirm its revised application window and unit-wise test schedule.
 - Authority-announced schedules have also been added for BUET, CU, Khulna University, SUST, RUET, GST, the Agricultural Cluster, MBBS and BDS. MIST details are recorded from a full archived copy of its 2026–27 notice and remain labelled authority-announced pending direct portal extraction.
 - CUET's 23 January 2027 date is explicitly tentative because CUET's own page describes it as a probable date.
-- IUT and AFMC remain awaiting a verifiable 2026–27 undergraduate circular in the sources checked.
+- IUT remains awaiting a verifiable 2026–27 undergraduate circular in the sources checked. AFMC's official 26 November circular has since been verified and is documented below.
 - PUST and BAU are listed as cluster participants; their shared test dates are shown under the respective GST/Agricultural Cluster routes to avoid duplicate calendar events.
 - A schedule-conflict notice flags the 5 February 2027 overlap reported for CU B Unit, Khulna University C Unit and CoU A Unit. No assumed rescheduling has been made.
 - DU's special notice extended the application deadline to 28 November 2026 at 00:00. Earlier deadlines are superseded.
