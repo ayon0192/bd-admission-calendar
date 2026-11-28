@@ -531,7 +531,7 @@ a.btn-main:hover{text-decoration:none}
  .topbar{min-height:48px;height:48px;padding:2px 10px}
  .topbar-title{display:block}
  .topbar-actions{gap:0}
- .main{padding:12px 12px calc(var(--bottom-nav-h) + env(safe-area-inset-bottom,0px) + 32px)}
+ .main{padding:12px 12px calc(var(--bottom-nav-h) + env(safe-area-inset-bottom,0px) + 64px)}
  .mobile-nav{grid-template-columns:repeat(4,minmax(0,1fr));min-height:var(--bottom-nav-h);padding:3px 4px calc(3px + env(safe-area-inset-bottom,0px))}
  .mobile-nav button{min-height:44px;font-size:12px;gap:2px}
  .mobile-nav button svg{width:19px;height:19px}
@@ -545,7 +545,7 @@ a.btn-main:hover{text-decoration:none}
 .goal-chip{min-height:44px;padding:5px 10px;border-radius:10px;font-size:14px}
 .today-deadlines{gap:7px}
 .today-deadlines>h2{font-size:16px}
-.today .deadline-card{display:grid;grid-template-columns:minmax(0,1fr);gap:7px;padding:9px 10px;border:1px solid var(--border);border-radius:12px;box-shadow:none;background:var(--card)}
+.today .deadline-card{display:grid;grid-template-columns:minmax(0,1fr);gap:5px;padding:6px 9px;border:1px solid var(--border);border-radius:12px;box-shadow:none;background:var(--card)}
 .deadline-top{display:grid;grid-template-columns:48px minmax(0,1fr);gap:9px;align-items:center}
 .dl-date{width:48px;min-height:48px;height:48px;border-radius:9px}
 .dl-date strong{font-size:23px;line-height:1}
@@ -653,3 +653,5 @@ a.btn-main:hover{text-decoration:none}
 .deadline-title-line h3{flex:1}
 .day-select{line-height:1;display:grid;place-items:center}
 .day-select[aria-current="date"] .cal-day-num{outline:1.5px solid var(--ok-fg);outline-offset:3px;border-radius:50%}
+
+.deadline-status:empty{display:none}
