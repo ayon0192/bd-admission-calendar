@@ -417,7 +417,7 @@ function validateStore(raw,ctx){
  if(raw.onboarding&&typeof raw.onboarding==="object")o.onboarding={done:raw.onboarding.done===true,step:Number.isInteger(raw.onboarding.step)&&raw.onboarding.step>=0&&raw.onboarding.step<=3?raw.onboarding.step:0};
  o.targets=cleanTargets(raw.targets,{groups:null,universities:null,units:null,types:null}).targets;
  if(raw.calendar&&typeof raw.calendar==="object"){
-  o.calendar.view=["list","month","week"].includes(raw.calendar.view)?raw.calendar.view:"list";
+  o.calendar.view=["list","month"].includes(raw.calendar.view)?raw.calendar.view:"list";
   o.calendar.onlyMyTargets=raw.calendar.onlyMyTargets!==false;
   const f=raw.calendar.filters;if(f&&typeof f==="object")for(const k of Object.keys(o.calendar.filters))o.calendar.filters[k]=cleanIds(f[k],null).ids;
  }
@@ -461,7 +461,7 @@ function showStorageNote(){
 }
 function flushV2(){clearTimeout(v2Timer);v2Timer=0;if(!v2Memory)return;try{localStorage.setItem(V2_KEY,JSON.stringify(v2Memory));state.storageBlocked=false;}catch(err){state.storageBlocked=true;}showStorageNote();}
 function getSavedPrefs(){const o=loadV2();return {theme:o.theme,calendarView:o.calendar.view,onlyMyTargets:o.calendar.onlyMyTargets,calendarFilters:o.calendar.filters,reminderFilters:o.reminders.filters};}
-function persistPrefs(){const o=loadV2();o.theme=state.theme==="dark"?"dark":"light";o.targets=state.targets;o.onboarding=state.onboarding;o.calendar.view=["list","month","week"].includes(state.view)?state.view:"list";o.calendar.onlyMyTargets=state.onlyMyTargets!==false;o.calendar.filters={universityIds:state.calendarFilters.universityIds,unitIds:state.calendarFilters.unitIds,eventTypeIds:state.calendarFilters.eventTypeIds};o.reminders.filters=Object.assign({},state.reminderFilters);saveV2();}
+function persistPrefs(){const o=loadV2();o.theme=state.theme==="dark"?"dark":"light";o.targets=state.targets;o.onboarding=state.onboarding;o.calendar.view=["list","month"].includes(state.view)?state.view:"list";o.calendar.onlyMyTargets=state.onlyMyTargets!==false;o.calendar.filters={universityIds:state.calendarFilters.universityIds,unitIds:state.calendarFilters.unitIds,eventTypeIds:state.calendarFilters.eventTypeIds};o.reminders.filters=Object.assign({},state.reminderFilters);saveV2();}
 function applyStoredTargets(){
  const o=loadV2(),c=cleanTargets(o.targets,storeCtx());
  state.targets=c.targets;state.onboarding=o.onboarding;state.pruned=c.removed;
