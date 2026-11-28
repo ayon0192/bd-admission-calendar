@@ -256,7 +256,7 @@
       "institutionGroup": "engineering_university",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
             "sourceId": "src-cuet-official-date",
@@ -269,9 +269,15 @@
             "supports": [
               "chairman/PRO confirmation reported by Daily Sun"
             ]
+          },
+          {
+            "sourceId": "src-cuet-admission-page",
+            "supports": [
+              "current official admission page says no undergraduate test is currently scheduled"
+            ]
           }
         ],
-        "changeNote": "CUET's own page describes 23 January 2027 as a probable date; final circular and application timeline are still pending."
+        "changeNote": "CUET's 19 September official academic-information notice called 23 January 2027 a probable test date, but its current official Admission page says no undergraduate admission test is presently scheduled. Keep the date tentative; application dates and final circular are unpublished."
       }
     },
     {
@@ -460,7 +466,7 @@
       "institutionGroup": "specialized_public_institution",
       "verification": {
         "status": "awaiting_official_notice",
-        "lastVerifiedAt": null,
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
             "sourceId": "src-iut-notices",
@@ -469,7 +475,8 @@
               "no 2026–27 circular or confirmed dates extracted in this pass"
             ]
           }
-        ]
+        ],
+        "changeNote": "Official IUT notice portal was rechecked on 29 November 2026; it still shows the 2025–26 cycle closed and contains no 2026–27 undergraduate notice. Keep awaiting official notice."
       },
       "officialWebsite": "https://www.iutoic-dhaka.edu",
       "admissionWebsite": "https://admission.iutoic-dhaka.edu"
@@ -806,7 +813,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
             "sourceId": "src-cuet-official-date",
@@ -819,9 +826,15 @@
             "supports": [
               "chairman/PRO confirmation reported by Daily Sun"
             ]
+          },
+          {
+            "sourceId": "src-cuet-admission-page",
+            "supports": [
+              "current official admission page says no undergraduate test is currently scheduled"
+            ]
           }
         ],
-        "changeNote": "CUET's own page describes 23 January 2027 as a probable date; final circular and application timeline are still pending."
+        "changeNote": "CUET's 19 September official academic-information notice called 23 January 2027 a probable test date, but its current official Admission page says no undergraduate admission test is presently scheduled. Keep the date tentative; application dates and final circular are unpublished."
       }
     },
     {
@@ -1000,7 +1013,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "awaiting_official_notice",
-        "lastVerifiedAt": null,
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
             "sourceId": "src-iut-notices",
@@ -1008,7 +1021,8 @@
               "official admission portal checked; 2026–27 admission details not confirmed"
             ]
           }
-        ]
+        ],
+        "changeNote": "Official IUT notice portal was rechecked on 29 November 2026; it still shows the 2025–26 cycle closed and contains no 2026–27 undergraduate notice. Keep awaiting official notice."
       }
     },
     {
@@ -2677,7 +2691,7 @@
       "circularIds": [],
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
             "sourceId": "src-cuet-official-date",
@@ -2690,9 +2704,15 @@
             "supports": [
               "chairman/PRO confirmation reported by Daily Sun"
             ]
+          },
+          {
+            "sourceId": "src-cuet-admission-page",
+            "supports": [
+              "current official admission page says no undergraduate test is currently scheduled"
+            ]
           }
         ],
-        "changeNote": "Official page labels the date as probable; do not treat as final."
+        "changeNote": "CUET's 19 September official academic-information notice called 23 January 2027 a probable test date, but its current official Admission page says no undergraduate admission test is presently scheduled. Keep the date tentative; application dates and final circular are unpublished."
       }
     },
     {
@@ -5225,7 +5245,7 @@
       "dateOnly": "2027-01-23",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
         "sources": [
           {
             "sourceId": "src-cuet-official-date",
@@ -5238,9 +5258,15 @@
             "supports": [
               "chairman/PRO confirmation reported by Daily Sun"
             ]
+          },
+          {
+            "sourceId": "src-cuet-admission-page",
+            "supports": [
+              "current official admission page says no undergraduate test is currently scheduled"
+            ]
           }
         ],
-        "changeNote": "সম্ভাব্য; চূড়ান্ত বিজ্ঞপ্তির অপেক্ষায়।"
+        "changeNote": "CUET's 19 September official academic-information notice called 23 January 2027 a probable test date, but its current official Admission page says no undergraduate admission test is presently scheduled. Keep the date tentative; application dates and final circular are unpublished."
       }
     },
     {
@@ -6419,8 +6445,8 @@
       "label": "IUT official admission portal notices",
       "sourceType": "official_admission_portal",
       "url": "https://admission.iutoic-dhaka.edu/notice",
-      "retrievedAt": "2026-11-23T20:05:00+06:00",
-      "documentReference": "The retrieved portal identifies 2025–26 admission as closed; no 2026–27 cycle verified."
+      "retrievedAt": "2026-11-29T00:53:00+06:00",
+      "documentReference": "Checked 29 November 2026: portal still labels its cycle 2025–2026 and shows admission closed; no 2026–27 undergraduate circular or dates are listed."
     },
     {
       "id": "src-afmc-site",
@@ -6677,6 +6703,14 @@
       "url": "https://admission.aaub.edu.bd/",
       "retrievedAt": "2026-11-29T00:53:00+06:00",
       "documentReference": "Official portal lists four undergraduate BSc programmes and the BSc admission test date as 30 January 2027 at AAUB Lalmonirhat Campus and BAF Shaheen College Dhaka; BSc application start/end dates and circular are not yet published."
+    },
+    {
+      "id": "src-cuet-admission-page",
+      "label": "CUET official 2026–27 undergraduate admission page — no test currently scheduled",
+      "sourceType": "official_admission_portal",
+      "url": "https://cuet.ac.bd/admission",
+      "retrievedAt": "2026-11-29T00:53:00+06:00",
+      "documentReference": "Current official Admission page says no undergraduate admission test is currently scheduled; the 23 January 2027 date remains only a probable date on CUET's 19 September academic-information notice."
     }
   ]
 }
