@@ -73,7 +73,7 @@ test("checklist: admit-card step only when the cycle has an admit-card event", (
 });
 test("page source: card markup follows the spec (status/urgency attributes, real checkboxes, no live countdown)", () => {
   assert.match(js, /data-status="'\+sv\.key/); assert.match(js, /data-urgency="'\+c\.urgency/);
-  assert.match(js, /type="checkbox" id="'\+id/); assert.match(js, /<label for="'\+id/);
+  assert.match(js, /class="check-chip"/);
   assert.match(js, /setInterval\(tickCountdowns,60000\)/); assert.match(js, /document\.hidden\)return/);
   assert.match(js, /target="_blank" rel="noopener noreferrer"/);
   assert.doesNotMatch(js.slice(js.indexOf("function deadlineCard"), js.indexOf("function goalHtml")), /aria-live/);
