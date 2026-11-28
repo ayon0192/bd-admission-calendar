@@ -46,6 +46,6 @@ test("long lists chunk at 20 with আরও দেখাও, content-visibility 
  assert.match(js, /data-show-more="uni"/);
  assert.match(js, /data-show-more="notice"/);
  assert.match(js, /আরও দেখাও/);
- assert.match(js, /তুমি অফলাইনে আছ। শেষবার সংরক্ষিত তথ্য দেখাচ্ছি/);
+ assert.match(js, /অফলাইন মোড · শেষবার সংরক্ষিত তথ্য দেখাচ্ছি/);
  assert.match(css, /content-visibility:auto/);
 });
