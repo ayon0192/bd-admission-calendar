@@ -507,7 +507,7 @@ function applicationsHtml(){
 }
 function remindersHtml(){
  const on=loadV2().reminders.offsetsMinutes;
- return '<section class="rail-card"><h2>রিমাইন্ডার</h2><p class="micro">বাছা সময়গুলো ক্যালেন্ডার ফাইল (.ics) বানানোর সময় কাজে লাগবে।</p><fieldset class="checklist"><legend>কখন মনে করিয়ে দেব?</legend>'+OFFSET_CHOICES.map(o=>'<div class="check-row"><input type="checkbox" id="off-'+o[0]+'" data-offset="'+o[0]+'"'+(on.includes(o[0])?" checked":"")+'><label for="off-'+o[0]+'">'+o[1]+'</label></div>').join("")+'</fieldset><button type="button" class="btn btn-main" data-ics-bulk="1">ক্যালেন্ডারে যোগ করো (.ics)</button><p class="micro" id="icsBulkStatus" role="status"></p><p class="micro">নোটিফিকেশন এখন বন্ধ আছে। চালু করার বাটন না চাপলে কোনো অনুমতি চাওয়া হবে না।</p></section>';
+ return '<section class="rail-card"><h2>রিমাইন্ডার</h2><p class="micro">বাছা সময়গুলো ফোনের ক্যালেন্ডারে যোগ করার সময় কাজে লাগবে।</p><fieldset class="checklist"><legend>কখন মনে করিয়ে দেব?</legend>'+OFFSET_CHOICES.map(o=>'<div class="check-row"><input type="checkbox" id="off-'+o[0]+'" data-offset="'+o[0]+'"'+(on.includes(o[0])?" checked":"")+'><label for="off-'+o[0]+'">'+o[1]+'</label></div>').join("")+'</fieldset><button type="button" class="btn btn-main" data-ics-bulk="1">সব আসন্ন তারিখ ফোনের ক্যালেন্ডারে যোগ করো</button><p class="micro" id="icsBulkStatus" role="status"></p><p class="micro">নোটিফিকেশন এখন বন্ধ আছে। চালু করার বাটন না চাপলে কোনো অনুমতি চাওয়া হবে না।</p></section>';
 }
 function dataHtml(){
  return '<section class="rail-card"><h2>ডেটা</h2><div class="stack-sm"><button class="btn" type="button" data-pf="export">পছন্দ এক্সপোর্ট (ফাইল)</button><button class="btn" type="button" data-pf="import">ফাইল থেকে ইমপোর্ট</button><input type="file" id="importFile" accept="application/json,.json" hidden>'+
@@ -517,11 +517,12 @@ function dataHtml(){
 function renderProfile(){
  const root=$("page-profile");
  if(state.wizard){root.innerHTML='<div class="me">'+wizardHtml()+'</div>';return;}
- const dark=state.theme==="dark",summary=targetSummary(state.targets);
+ const dark=state.theme==="dark",summary=targetSummary(state.targets),updated=dataUpdatedLabel();
  root.innerHTML='<header class="today-head"><h1>আমি</h1><p class="subtext">তোমার পছন্দ শুধু এই ফোনের ব্রাউজারে থাকে। কোনো লগইন নেই।</p></header>'+prunedNote()+
   '<div class="me"><div class="me-col"><section class="rail-card"><h2>আমার লক্ষ্য</h2>'+(summary?'<p>'+esc(summary)+'</p>':'<p class="micro">এখনো লক্ষ্য ঠিক করা হয়নি।</p>')+'<button class="btn" type="button" data-pf="wizard">'+(summary?"বদলাও":"লক্ষ্য ঠিক করো")+'</button></section>'+applicationsHtml()+remindersHtml()+'</div>'+
   '<div class="me-col"><section class="rail-card"><h2>চেহারা</h2><button class="btn" type="button" data-pf="theme" aria-pressed="'+dark+'">'+(dark?"হালকা মোডে ফেরো":"গাঢ় মোড চালু করো")+'</button></section>'+
-  '<section class="rail-card"><h2>গোপনীয়তা</h2><p>তোমার পছন্দ শুধু এই ফোনের ব্রাউজারে থাকে। কোনো লগইন নেই।</p></section>'+dataHtml()+'</div></div>';
+  '<section class="rail-card"><h2>গোপনীয়তা</h2><p>তোমার পছন্দ শুধু এই ফোনের ব্রাউজারে থাকে। কোনো লগইন নেই।</p></section>'+dataHtml()+'</div></div>'+
+  '<p class="micro today-foot">তথ্য হালনাগাদ: '+(updated?esc(updated):"প্রকাশিত হয়নি")+' · '+UNIVERSITIES.length.toLocaleString("bn-BD")+'টি প্রতিষ্ঠান · '+ADMISSION_EVENTS.length.toLocaleString("bn-BD")+'টি ইভেন্ট।</p>';
 }
 function focusEl(id){const el=$(id);if(el){el.setAttribute("tabindex","-1");el.focus();}}
 function downloadPrefs(){
