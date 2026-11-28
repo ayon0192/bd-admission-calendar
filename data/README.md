@@ -5,7 +5,7 @@ Canonical structured dataset: `admission-records.json`.
 ## Coverage at this revision — checked 23 November 2026
 
 - 23 route/institution records and 23 admission-cycle records are retained, including BUP's newly verified 2026–27 undergraduate cycle.
-- Current dataset: 60 unit/detail records, 107 calendar events, 10 circular/official-announcement records, 10 reviewed notices and 41 source records.
+- Current dataset: 60 unit/detail records, 106 calendar events, 10 circular/official-announcement records, 10 reviewed notices and 41 source records.
 - Full official circular/portal dates are available for DU, RU, JU, JnU, KUET and BUTEX. Official CoU press releases now confirm its revised application window and unit-wise test schedule.
 - Authority-announced schedules have also been added for BUET, CU, Khulna University, SUST, RUET, GST, the Agricultural Cluster, MBBS and BDS. MIST details are recorded from a full archived copy of its 2026–27 notice and remain labelled authority-announced pending direct portal extraction.
 - CUET's 23 January 2027 date is explicitly tentative because CUET's own page describes it as a probable date.
