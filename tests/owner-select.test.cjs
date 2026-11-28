@@ -72,6 +72,50 @@ test("browser explanations and prompts normalize whitespace and contain real lin
   assert.doesNotMatch(js, /fetch\([^)]*prompt/i);
 });
 
+test("ChatGPT prompt has the required eight sections in order, preserves owner text, and records selection-time screen and theme", () => {
+  const js = read("assets/js/owner-select.js");
+  const sections = [
+    "১) প্রকল্পের প্রসঙ্গ",
+    "২) মালিকের ইচ্ছা",
+    "৩) নির্বাচিত উপাদান",
+    "৪) বর্তমান স্টাইল",
+    "৫) সম্ভাব্য ফাইল",
+    "৬) সেকশন চিহ্ন",
+    "৭) পরিবর্তনের নিয়ম",
+    "৮) বাস্তবায়নের নির্দেশ"
+  ];
+  let previous = -1;
+  for (const section of sections) {
+    const index = js.indexOf('"' + section + '"');
+    assert.ok(index > previous, section + " must appear in the required order");
+    previous = index;
+  }
+  assert.match(js, /"রিপোজিটরি: ayon0192\/bd-admission-calendar"/);
+  assert.match(js, /"বেস শাখা: main"/);
+  assert.match(js, /intentInput\.value;\s*if \(!intent\.trim\(\)\)/);
+  assert.doesNotMatch(js, /"মালিকের ইচ্ছা"[\s\S]{0,100}intent\.trim\(\)/);
+  assert.match(js, /নির্বাচনের সময় স্ক্রিন:/);
+  assert.match(js, /viewportWidth/);
+  assert.match(js, /dataset\.theme === "dark"/);
+  assert.match(js, /কম্পিউটেড স্টাইল:/);
+  assert.match(js, /অবস্থান:/);
+  assert.match(js, /data-source \/ কোড মার্কার:/);
+  assert.match(js, /বর্তমান DOM ও কোড পুনরায় যাচাই/);
+});
+
+test("Selector metadata excludes every Owner Select Mode class from selected classes and every selector-path ancestor", () => {
+  const js = read("assets/js/owner-select.js");
+  assert.match(js, /function isOwnerSelectClass\(name\)/);
+  assert.match(js, /name === "bdac-owner-select-active"/);
+  assert.match(js, /name\.startsWith\(OWNER_SELECT_CLASS_PREFIX\)/);
+  assert.match(js, /OWNER_SELECT_CLASSES = new Set\(\["owner-select-trigger"\]\)/);
+  assert.match(js, /function publicElementClasses\(element\)/);
+  assert.match(js, /const classes = publicElementClasses\(current\)/);
+  assert.match(js, /classes: publicElementClasses\(element\)/);
+  assert.doesNotMatch(js, /filter\(\(name\) => name !== HIGHLIGHT_CLASS\)/);
+  assert.match(js, /!isOwnerUiTarget\(node\)/);
+});
+
 test("main page sections carry source markers and toolbar markup is isolated", () => {
   const html = read("index.html");
   for (const id of ["page-dashboard", "page-calendar", "page-universities", "page-info", "page-notices", "page-profile"]) {
