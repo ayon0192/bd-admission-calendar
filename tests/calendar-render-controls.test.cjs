@@ -15,7 +15,7 @@ test("calendar assets and service-worker cache use the same fresh version", () =
   assert.equal(assets.length, 2);
   assert.equal(new Set(assets.map(m => m[2])).size, 1);
   assert.deepEqual(workerAssets.map(m => m[1]), assets.map(m => m[2]));
-  assert.match(worker, /const CACHE_NAME = "admission-calendar-v\d+"/);
+  assert.match(worker, /const CACHE_NAME = "admission-calendar-v\d+(?:-[^"]+)?"/);
 });
 
 test("offline worker caches shell stale-while-revalidate, dataset network-first, and clears older caches", () => {
@@ -63,7 +63,7 @@ test("theme control is an icon-only toggle on topbar with >= 44px target and mod
   assert.equal(visibleText, "", "topbar theme button must not contain visible text");
   assert.doesNotMatch(html, /<select[^>]*(?:id|name)=["']theme/i);
   assert.match(app, /applyTheme\(\)/);
-  assert.match(css, /\.icon-btn\{width:var\(--tap\);height:var\(--tap\)/);
+  assert.match(css, /\.icon-btn\{width:var\(--tap\);height:var\(--tap\)/);\n  assert.match(css, /--tap:44px/);
 });
 
 test("calendar search debounces input and view switcher persists view choice", () => {
