@@ -823,9 +823,9 @@ function renderCalendar(){
   '<div class="cal-layout">'+
   '<aside id="calFilterHost" class="cal-filter-host'+(desktop?" is-rail":" is-sheet")+(openSheet?" open":"")+'" '+hostAttrs+'><div class="cal-filter-card">'+renderFilterPanelMarkup(events.length)+'</div></aside>'+
   '<div class="cal-main">'+
-  '<div class="cal-topbar"><div class="cal-search-wrap"><label class="sr-only" for="calendarSearch">বিশ্ববিদ্যালয় বা ইভেন্ট খোঁজো</label><input class="input" id="calendarSearch" type="search" placeholder="বিশ্ববিদ্যালয় বা ইভেন্ট খোঁজো" value="'+esc(state.search)+'" autocomplete="off"></div>'+
-  '<button type="button" class="btn cal-filter-btn" id="calFilterOpenBtn" aria-expanded="'+String(openSheet)+'" aria-controls="calFilterHost">ফিল্টার <span class="badge" data-tone="info" id="calFilterCount"'+(chipCount?"":' hidden')+'>'+chipCount.toLocaleString("bn-BD")+'</span></button></div>'+
-  '<div class="cal-switch-row"><div class="pill-tabs" role="group" aria-label="ক্যালেন্ডার ভিউ">'+
+  '<div class="cal-topbar"><div class="cal-search-wrap"><label class="sr-only" for="calendarSearch">বিশ্ববিদ্যালয় বা ইভেন্ট খোঁজো</label><input class="input" id="calendarSearch" type="search" placeholder="বিশ্ববিদ্যালয় বা ইভেন্ট খোঁজো" value="'+esc(state.search)+'" autocomplete="off"></div></div>'+
+  '<div class="cal-switch-row"><button type="button" class="btn cal-filter-btn" id="calFilterOpenBtn" aria-expanded="'+String(openSheet)+'" aria-controls="calFilterHost">ফিল্টার <span class="badge" data-tone="info" id="calFilterCount"'+(chipCount?"":' hidden')+'>'+chipCount.toLocaleString("bn-BD")+'</span></button>'+
+  '<div class="pill-tabs" role="group" aria-label="ক্যালেন্ডার ভিউ">'+
   '<button type="button" class="tab'+(state.view==="list"?" active":"")+'" data-view="list" aria-pressed="'+String(state.view==="list")+'">তালিকা</button>'+
   '<button type="button" class="tab'+(state.view==="month"?" active":"")+'" data-view="month" aria-pressed="'+String(state.view==="month")+'">মাস</button>'+
   '</div><p class="cal-result-count" id="calResultCount" role="status" aria-live="polite">'+resultCountText(events.length)+'</p></div>'+
