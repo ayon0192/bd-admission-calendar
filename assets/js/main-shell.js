@@ -904,7 +904,7 @@ function starButtonHtml(u){
 }
 function renderUniCardHtml(u){
  const sv=statusView(u),next=nextEventForUni(u.id,ADMISSION_EVENTS,dhakaToday());
- const nextText=next?(esc(u.groupLabel||UNI_GROUP_SHORT[u.institutionGroup]||"প্রতিষ্ঠান")+" · "+esc(TYPE_LABEL[next.type]||"তারিখ")+" "+esc(dateLabel(next.date).replace(/,\s*\d{4}$/,""))):(esc(u.groupLabel||"প্রতিষ্ঠান")+" · "+esc(missingFieldLabel(u.status,"applicable")));
+ const nextText=next?(esc(u.groupLabel||UNI_GROUP_SHORT[u.institutionGroup]||"প্রতিষ্ঠান")+" · "+esc(TYPE_LABEL[next.type]||"তারিখ")+" "+esc(dateLabel(next.date).replace(/,\s*[০-৯0-9]{4}$/,""))):(esc(u.groupLabel||"প্রতিষ্ঠান")+" · "+esc(missingFieldLabel(u.status,"applicable")));
  const status=sv.key==="confirmed"?'<span class="verified-mark" role="img" aria-label="অফিসিয়াল সূত্রে নিশ্চিত" title="অফিসিয়াল সূত্রে নিশ্চিত"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 9 4-1 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>':badgeHtml(sv);
  return '<article class="uni-row" data-uni-row="'+esc(u.id)+'"><button type="button" class="uni-row-main" data-uni="'+esc(u.id)+'"><strong class="uni-name">'+esc(u.name)+'</strong><span class="uni-next">'+nextText+'</span></button><div class="uni-row-actions">'+status+starButtonHtml(u)+'</div></article>';
 }
