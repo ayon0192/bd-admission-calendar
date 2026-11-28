@@ -295,8 +295,7 @@ function downloadIcsFile(filename,icsText){
  setTimeout(()=>URL.revokeObjectURL(a.href),1500);
 }
 function icsButtonHtml(e){
- const title=e.title||TYPE_LABEL[e.type]||"ভর্তি কার্যক্রম";
- return '<button type="button" class="icon-btn calendar-add-btn" data-ics-id="'+esc(e.id)+'" aria-label="'+esc(e.university+" — "+title+" ফোনের ক্যালেন্ডারে যোগ করো")+'" title="ফোনের ক্যালেন্ডারে যোগ করো"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M12 13v5M9.5 15.5h5"/></svg></button>';
+ return '<button type="button" class="icon-btn calendar-add-btn" data-ics-id="'+esc(e.id)+'" aria-label="ফোনের ক্যালেন্ডারে যোগ করো" title="ফোনের ক্যালেন্ডারে যোগ করো"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M12 13v5M9.5 15.5h5"/></svg></button>';
 }
 function bulkIcsEvents(){
  const today=dhakaToday();
