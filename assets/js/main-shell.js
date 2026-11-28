@@ -30,9 +30,17 @@ function syncRouteFromHash(){
   if(state.selectedUni){state.universityView="detail";state.uniTab=tab;}else state.universityView="list";
   return "universities";
  }
+ if(root==="notices"){
+  const targetHash="universities/notices";
+  if(typeof history!=="undefined"&&history.replaceState)history.replaceState(null,"","#"+targetHash);
+  else location.hash=targetHash;
+  state.page="universities";state.universityView="notices";
+  return "universities";
+ }
  const p=ROUTES[root]||"dashboard";
  if(p==="universities"){
-  if(parts[1]&&UNIVERSITIES.some(u=>u.id===parts[1])){
+  if(parts[1]==="notices"){state.universityView="notices";}
+  else if(parts[1]&&UNIVERSITIES.some(u=>u.id===parts[1])){
    if(state.selectedUni!==parts[1]){state.selectedUni=parts[1];state.selectedUniUnit=defaultUniUnit(parts[1]);}
    state.universityView="detail";
    state.uniTab=VALID_UNI_TABS.includes(parts[2])?parts[2]:"overview";
@@ -137,14 +145,10 @@ function nearestDeadlines(){return activeEvents().filter(e=>e.type==="applicatio
 function deadlineGroup(e){return e.type==="application_deadline";}
 function stateBanner(){
  const el=$("stateBanner");if(!el)return;
- const updated=dataUpdatedLabel()||"সাম্প্রতিক সংস্করণ";
  if(typeof navigator!=="undefined"&&navigator.onLine===false){
-  el.innerHTML='<div class="state-bar" role="status"><span class="state-dot warning"></span><strong>অফলাইন মোড</strong><span>তুমি অফলাইনে আছ। শেষবার সংরক্ষিত তথ্য দেখাচ্ছি ('+esc(updated)+')। সিদ্ধান্তের আগে অফিসিয়াল সাইটে মিলিয়ে নাও।</span></div>';
-  return;
- }
- const confirmed=ADMISSION_EVENTS.filter(x=>x.verified&&!x.conflict).length;
- const tentative=ADMISSION_EVENTS.filter(x=>!x.verified&&!x.conflict).length;
- el.innerHTML='<div class="state-bar"><span class="state-dot info"></span><strong>ভর্তি-তথ্য হালনাগাদ</strong><span>'+UNIVERSITIES.length.toLocaleString("bn-BD")+'টি রুট · '+confirmed.toLocaleString("bn-BD")+'টি নিশ্চিত ইভেন্ট · '+tentative.toLocaleString("bn-BD")+'টি সম্ভাব্য তারিখ · হালনাগাদ: '+esc(updated)+'।</span></div>';
+  const updated=dataUpdatedLabel()||"সাম্প্রতিক সংস্করণ";
+  el.innerHTML='<p class="offline-note" role="status">অফলাইন মোড · শেষবার সংরক্ষিত তথ্য দেখাচ্ছি ('+esc(updated)+')। সিদ্ধান্তের আগে অফিসিয়াল সাইটে মিলিয়ে নাও।</p>';
+ }else el.innerHTML="";
 }
 function pageHead(kicker,title,desc,action=""){return `<div class="page-head"><div><div class="eyebrow">${kicker}</div><h1>${title}</h1><p class="subtext">${desc}</p></div>${action}</div>`;}
 function emptyState(title,desc,button=""){return `<div class="empty-state"><div class="empty-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 9h18M8 13h3M8 17h5"/></svg></div><h3>${title}</h3><p>${desc}</p>${button}</div>`;}
@@ -167,13 +171,18 @@ function reasonText(e){
 
 /* ==== TODAY-LOGIC-START (pure functions, no DOM; unit-tested) ==== */
 const DHAKA_TZ="Asia/Dhaka";
-const CHECK_STEPS=[["form","ফর্ম পূরণ"],["fee","ফি জমা"],["admit","প্রবেশপত্র ডাউনলোড"]];
+const CHECK_STEPS=[["form","ফর্ম"],["fee","ফি"],["admit","প্রবেশপত্র"]];
 const DEADLINE_TYPES=["application_deadline","admit_card_deadline"];
 function dhakaToday(now=Date.now()){return new Intl.DateTimeFormat("en-CA",{timeZone:DHAKA_TZ,year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(now));}
 function dayDiff(from,to){const f=s=>{const [y,m,d]=s.split("-").map(Number);return Date.UTC(y,m-1,d);};return Math.round((f(to)-f(from))/864e5);}
 function evTimeKnown(e){return !!e.time&&e.time!=="00:00";}
 function evEndMs(e){return Date.parse(e.date+"T"+(evTimeKnown(e)?e.time+":00":"23:59:59")+"+06:00");}
-function timeLabel(t){return new Intl.DateTimeFormat("bn-BD",{hour:"numeric",minute:"2-digit",hour12:true,timeZone:"UTC"}).format(new Date("1970-01-01T"+t+":00Z"));}
+function timeLabel(t){
+ const parts=String(t||"00:00").split(":").map(Number),h=parts[0]||0,m=parts[1]||0;
+ const period=h<=3||h>=19?"রাত":h<=5?"ভোর":h<=11?"সকাল":h<=14?"দুপুর":h<=16?"বিকাল":"সন্ধ্যা";
+ const hour=(h%12||12).toLocaleString("bn-BD"),minute=String(m).padStart(2,"0").replace(/[0-9]/g,d=>"০১২৩৪৫৬৭৮৯"[Number(d)]);
+ return period+" "+hour+":"+minute;
+}
 function countdownInfo(e,now=Date.now()){
  const bn=x=>x.toLocaleString("bn-BD"),known=evTimeKnown(e),end=evEndMs(e),n=dayDiff(dhakaToday(now),e.date);
  if(n<0||(known&&end<now))return {text:"শেষ হয়েছে",urgency:"past"};
@@ -182,8 +191,8 @@ function countdownInfo(e,now=Date.now()){
  if(n>=2)return {text:"আর "+bn(n)+" দিন",urgency:"near"};
  const ms=Math.max(0,end-now),h=Math.floor(ms/36e5),m=Math.floor(ms%36e5/6e4);
  const left=(h?bn(h)+" ঘণ্টা":"")+(h&&m?" ":"")+(m||!h?bn(m)+" মিনিট":"");
- if(n===1)return known?{text:"আর "+left,urgency:"now"}:{text:"আগামীকাল — সময় প্রকাশিত নয়",urgency:"now"};
- return known?{text:"আজ "+timeLabel(e.time)+"-এ শেষ — আর "+left,urgency:"now"}:{text:"আজকের মধ্যে — সময় প্রকাশিত নয়",urgency:"now"};
+ if(n===1)return known?{text:"আর "+left,urgency:"now"}:{text:"আগামীকাল",urgency:"now"};
+ return known?{text:"আজ "+timeLabel(e.time)+"-এ শেষ — আর "+left,urgency:"now"}:{text:"আজকের মধ্যে",urgency:"now"};
 }
 function appKey(e){return e.cycleId+":"+(e.unitId||"all");}
 function stepsFor(e,events){
@@ -286,8 +295,7 @@ function downloadIcsFile(filename,icsText){
  setTimeout(()=>URL.revokeObjectURL(a.href),1500);
 }
 function icsButtonHtml(e){
- const title=e.title||TYPE_LABEL[e.type]||"ভর্তি কার্যক্রম";
- return '<button type="button" class="btn small" data-ics-id="'+esc(e.id)+'" aria-label="'+esc(e.university+" — "+title+" ক্যালেন্ডারে যোগ করো (.ics)")+'">ক্যালেন্ডারে যোগ করো (.ics)</button>';
+ return '<button type="button" class="icon-btn calendar-add-btn" data-ics-id="'+esc(e.id)+'" aria-label="ফোনের ক্যালেন্ডারে যোগ করো" title="ফোনের ক্যালেন্ডারে যোগ করো"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M12 13v5M9.5 15.5h5"/></svg></button>';
 }
 function bulkIcsEvents(){
  const today=dhakaToday();
@@ -301,20 +309,27 @@ function bulkIcsEvents(){
 }
 function mainAction(e){
  const uni=UNIVERSITIES.find(u=>u.id===e.universityId),portal=safeUrl(uni&&uni.admissionWebsite),notice=safeUrl(e.sourceUrl);
- const ext=(href,text)=>'<a class="btn btn-main" href="'+esc(href)+'" target="_blank" rel="noopener noreferrer">'+text+' · নতুন ট্যাবে খুলবে</a>';
- if(portal)return ext(portal,e.type==="admit_card_deadline"?"অফিসিয়াল সাইটে প্রবেশপত্র নাও":"অফিসিয়াল সাইটে আবেদন করো");
- if(notice)return ext(notice,"বিজ্ঞপ্তি পড়ো");
+ const text=e.type==="admit_card_deadline"?"প্রবেশপত্র নাও · অফিসিয়াল সাইট":"আবেদন করো · অফিসিয়াল সাইট";
+ const ext=(href,label)=>'<a class="btn btn-main" href="'+esc(href)+'" target="_blank" rel="noopener noreferrer" aria-label="'+esc(label+" — নতুন ট্যাবে খুলবে")+'">'+label+'</a>';
+ if(portal)return ext(portal,text);
+ if(notice)return ext(notice,"বিজ্ঞপ্তি পড়ো · অফিসিয়াল সূত্র");
  return '<button class="btn btn-main" type="button" data-action="event-detail" data-id="'+esc(e.id)+'">উৎস দেখো</button>';
 }
 function checklistHtml(e){
  const key=appKey(e);
- return '<fieldset class="checklist"><legend>আমার ধাপ</legend>'+checklistOf(e).map(s=>{const id="chk-"+key.replace(/[^A-Za-z0-9_-]/g,"_")+"-"+s.key+"-"+e.id.replace(/[^A-Za-z0-9_-]/g,"_");
-  return '<div class="check-row"><input type="checkbox" id="'+id+'" data-check-key="'+esc(key)+'" data-check-step="'+s.key+'" data-event="'+esc(e.id)+'"'+(s.on?" checked":"")+'><label for="'+id+'">'+esc(s.label)+'</label></div>';}).join("")+'<p class="cheer" data-cheer role="status"></p></fieldset>';
+ return '<fieldset class="checklist" aria-label="আবেদনের ধাপ">'+checklistOf(e).map(s=>{const id="chk-"+key.replace(/[^A-Za-z0-9_-]/g,"_")+"-"+s.key+"-"+e.id.replace(/[^A-Za-z0-9_-]/g,"_");
+  return '<label class="check-chip" for="'+id+'"><input type="checkbox" id="'+id+'" data-check-key="'+esc(key)+'" data-check-step="'+s.key+'" data-event="'+esc(e.id)+'"'+(s.on?" checked":"")+'><span>'+esc(s.label)+'</span></label>';}).join("")+'</fieldset>';
 }
 function deadlineCard(e){
- const sv=statusView(e),c=countdownInfo(e),p=dateParts(e.date),known=evTimeKnown(e);
- const iso=known?e.date+"T"+e.time+":00+06:00":e.date;
- return '<article class="deadline-card" data-id="'+esc(e.id)+'" data-status="'+sv.key+'" data-urgency="'+c.urgency+'"><div class="dl-date" aria-hidden="true"><strong>'+p.day.toLocaleString("bn-BD")+'</strong><span>'+esc(p.month)+'</span></div><div class="dl-body"><h3>'+esc(e.university)+'</h3><p class="dl-meta">'+esc(TYPE_LABEL[e.type]||"ইভেন্ট")+' · '+esc(unitLabel(e.unit))+'</p><p class="dl-meta"><time datetime="'+iso+'">'+esc(dateLabel(e.date))+'</time> · '+(known?esc(timeLabel(e.time)):"সময় প্রকাশিত নয়")+'</p><div class="dl-chips">'+badgeHtml(sv)+'<span class="count-chip" data-end-id="'+esc(e.id)+'">'+esc(c.text)+'</span></div>'+mainAction(e)+icsButtonHtml(e)+checklistHtml(e)+'</div></article>';
+ const sv=statusView(e),c=countdownInfo(e),p=dateParts(e.date),known=evTimeKnown(e),iso=known?e.date+"T"+e.time+":00+06:00":e.date;
+ const status=sv.key==="confirmed"?'<span class="verified-mark" role="img" aria-label="অফিসিয়াল সূত্রে নিশ্চিত" title="অফিসিয়াল সূত্রে নিশ্চিত"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 9 4-1 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>':badgeHtml(sv);
+ const when=known?esc(timeLabel(e.time)):"সময় প্রকাশিত নয়";
+ return '<article class="deadline-card" data-id="'+esc(e.id)+'" data-status="'+sv.key+'" data-urgency="'+c.urgency+'">'+
+  '<div class="deadline-top"><div class="dl-date" aria-hidden="true"><strong>'+p.day.toLocaleString("bn-BD")+'</strong><span>'+esc(p.month)+'</span></div>'+
+  '<div class="deadline-heading"><div class="deadline-title-line"><h3>'+esc(e.university)+'</h3>'+(sv.key==="confirmed"?status:"")+'<span class="count-chip" data-end-id="'+esc(e.id)+'">'+esc(c.text)+'</span></div>'+
+  '<p class="dl-meta">'+esc(TYPE_LABEL[e.type]||"ইভেন্ট")+' · '+esc(unitLabel(e.unit))+'</p>'+
+  '<p class="dl-meta deadline-time"><time datetime="'+iso+'">'+when+'</time></p><div class="deadline-status">'+(sv.key==="confirmed"?"":status)+'</div></div></div>'+
+  '<div class="deadline-actions">'+mainAction(e)+icsButtonHtml(e)+'</div>'+checklistHtml(e)+'</article>';
 }
 function miniMonthHtml(){
  const t=dhakaToday(),[y,m]=t.split("-").map(Number),first=new Date(Date.UTC(y,m-1,1)),days=new Date(Date.UTC(y,m,0)).getUTCDate();
@@ -336,7 +351,7 @@ function noticeBadge(n){
 }
 function newNoticesHtml(){
  const list=ADMISSION_NOTICES.slice(0,2);
- return '<section class="rail-card"><div class="section-head"><h2>নতুন বিজ্ঞপ্তি</h2><button class="text-button" type="button" data-page="notices">সব নোটিশ</button></div>'+(list.length?list.map(n=>'<div class="fold-row"><strong>'+esc(n.university)+'</strong><span class="dl-meta">'+esc(n.title)+'</span>'+noticeBadge(n)+(safeUrl(n.url)?'<a href="'+esc(n.url)+'" target="_blank" rel="noopener noreferrer">পড়ো · নতুন ট্যাবে খুলবে</a>':"")+'</div>').join(""):'<p class="micro">এখনো কোনো নতুন বিজ্ঞপ্তি যোগ হয়নি।</p>')+'</section>';
+ return '<details class="fold"><summary>নতুন বিজ্ঞপ্তি ('+list.length.toLocaleString("bn-BD")+') ▾</summary>'+(list.length?list.map(n=>'<div class="fold-row"><strong>'+esc(n.university)+'</strong><span class="dl-meta">'+esc(n.title)+'</span>'+noticeBadge(n)+(safeUrl(n.url)?'<a href="'+esc(n.url)+'" target="_blank" rel="noopener noreferrer">পড়ো</a>':"")+'</div>').join(""):'<p class="micro">এখনো কোনো নতুন বিজ্ঞপ্তি যোগ হয়নি।</p>')+'<a class="text-button" href="#universities/notices">সব বিজ্ঞপ্তি দেখো</a></details>';
 }
 function dataUpdatedLabel(){
  const t=ADMISSION_SOURCES.map(s=>s.retrievedAt||"").filter(Boolean).sort().pop();
@@ -347,10 +362,10 @@ function renderDashboard(){
  const top=pickTop3(ADMISSION_EVENTS,{now,hasTarget:!targetsEmpty(state.targets),targetScore:preferenceGroup,isDone:isAppDone});
  const updated=dataUpdatedLabel();
  root.innerHTML='<div class="today"><div class="today-main"><header class="today-head"><h1>'+esc(greetingText())+'</h1><p class="subtext">চলো দেখি সামনে কী আছে।</p></header>'+goalHtml()+
-  '<section class="stack-sm" aria-labelledby="nearTitle"><h2 id="nearTitle">কাছের ৩টি ডেডলাইন</h2>'+(top.length?top.map(deadlineCard).join(""):emptyState("এই মুহূর্তে কোনো পাকা ডেডলাইন নেই","সম্ভাব্য তারিখ দেখো বা ফিল্টার বদলাও। এটা স্বাভাবিক — নতুন তারিখ এলে এখানে দেখা যাবে।",'<button class="btn" type="button" data-page="calendar">ক্যালেন্ডার দেখো</button>'))+'</section>'+
+  '<section class="stack-sm today-deadlines" aria-labelledby="nearTitle"><h2 id="nearTitle">কাছের ৩টি ডেডলাইন</h2>'+(top.length?top.map(deadlineCard).join(""):emptyState("এই মুহূর্তে কোনো পাকা ডেডলাইন নেই","সম্ভাব্য তারিখ দেখো বা ফিল্টার বদলাও।",'<button class="btn" type="button" data-page="calendar">ক্যালেন্ডার দেখো</button>'))+'</section>'+
   '<p><button class="text-button" type="button" data-page="calendar">সব ডেডলাইন দেখো</button></p></div>'+
-  '<aside class="today-rail" aria-label="আরও তথ্য">'+miniMonthHtml()+possibleHtml()+newNoticesHtml()+'</aside></div>'+
-  '<p class="micro today-foot">'+(updated?"ডেটা সর্বশেষ হালনাগাদ: "+esc(updated)+"। ":"")+'সিদ্ধান্তের আগে অফিসিয়াল সাইটে মিলিয়ে নাও।</p>';
+  '<aside class="today-rail" aria-label="আরও তথ্য">'+possibleHtml()+newNoticesHtml()+'</aside></div>'+
+  '<p class="micro today-foot">তথ্য হালনাগাদ: '+(updated?esc(updated):"প্রকাশিত হয়নি")+' · সিদ্ধান্তের আগে অফিসিয়াল সাইটে মিলিয়ে নাও।</p>';
  startTodayTimer();
 }
 /* ==== STORE-LOGIC-START (pure functions, no DOM; unit-tested) ==== */
@@ -402,7 +417,7 @@ function validateStore(raw,ctx){
  if(raw.onboarding&&typeof raw.onboarding==="object")o.onboarding={done:raw.onboarding.done===true,step:Number.isInteger(raw.onboarding.step)&&raw.onboarding.step>=0&&raw.onboarding.step<=3?raw.onboarding.step:0};
  o.targets=cleanTargets(raw.targets,{groups:null,universities:null,units:null,types:null}).targets;
  if(raw.calendar&&typeof raw.calendar==="object"){
-  o.calendar.view=["list","month","week"].includes(raw.calendar.view)?raw.calendar.view:"list";
+  o.calendar.view=["list","month"].includes(raw.calendar.view)?raw.calendar.view:"list";
   o.calendar.onlyMyTargets=raw.calendar.onlyMyTargets!==false;
   const f=raw.calendar.filters;if(f&&typeof f==="object")for(const k of Object.keys(o.calendar.filters))o.calendar.filters[k]=cleanIds(f[k],null).ids;
  }
@@ -446,7 +461,7 @@ function showStorageNote(){
 }
 function flushV2(){clearTimeout(v2Timer);v2Timer=0;if(!v2Memory)return;try{localStorage.setItem(V2_KEY,JSON.stringify(v2Memory));state.storageBlocked=false;}catch(err){state.storageBlocked=true;}showStorageNote();}
 function getSavedPrefs(){const o=loadV2();return {theme:o.theme,calendarView:o.calendar.view,onlyMyTargets:o.calendar.onlyMyTargets,calendarFilters:o.calendar.filters,reminderFilters:o.reminders.filters};}
-function persistPrefs(){const o=loadV2();o.theme=state.theme==="dark"?"dark":"light";o.targets=state.targets;o.onboarding=state.onboarding;o.calendar.view=["list","month","week"].includes(state.view)?state.view:"list";o.calendar.onlyMyTargets=state.onlyMyTargets!==false;o.calendar.filters={universityIds:state.calendarFilters.universityIds,unitIds:state.calendarFilters.unitIds,eventTypeIds:state.calendarFilters.eventTypeIds};o.reminders.filters=Object.assign({},state.reminderFilters);saveV2();}
+function persistPrefs(){const o=loadV2();o.theme=state.theme==="dark"?"dark":"light";o.targets=state.targets;o.onboarding=state.onboarding;o.calendar.view=["list","month"].includes(state.view)?state.view:"list";o.calendar.onlyMyTargets=state.onlyMyTargets!==false;o.calendar.filters={universityIds:state.calendarFilters.universityIds,unitIds:state.calendarFilters.unitIds,eventTypeIds:state.calendarFilters.eventTypeIds};o.reminders.filters=Object.assign({},state.reminderFilters);saveV2();}
 function applyStoredTargets(){
  const o=loadV2(),c=cleanTargets(o.targets,storeCtx());
  state.targets=c.targets;state.onboarding=o.onboarding;state.pruned=c.removed;
@@ -463,8 +478,8 @@ function targetSummary(t){
 function preferenceGroup(e){return matchesTargets(e,state.targets,unitOwners())?0:2;}
 function prunedNote(){return state.pruned?'<p class="notice-line" role="status">তোমার লক্ষ্য থেকে '+state.pruned.toLocaleString("bn-BD")+'টি প্রতিষ্ঠান বা ইউনিট বাদ দিয়েছি, কারণ ডেটায় সেগুলো আর নেই।</p>':"";}
 function goalHtml(){
- if(targetsEmpty(state.targets))return prunedNote()+'<section class="goal-card"><div><h2>লক্ষ্য বেছে নাও (২ মিনিট)</h2><p class="micro">তাহলে তোমার জন্য জরুরি তারিখ আগে দেখাব।</p></div><button class="btn" type="button" data-pf="wizard">লক্ষ্য ঠিক করো</button></section>';
- return prunedNote()+'<section class="goal-chip"><span>তোমার লক্ষ্য: <strong>'+esc(targetSummary(state.targets))+'</strong></span><button class="text-button" type="button" data-pf="wizard">বদলাও</button></section>';
+ if(targetsEmpty(state.targets))return prunedNote()+'<button class="goal-prompt" type="button" data-pf="wizard">লক্ষ্য বেছে নাও <span aria-hidden="true">→</span></button>';
+ return prunedNote()+'<div class="goal-chip"><span>তোমার লক্ষ্য: <strong>'+esc(targetSummary(state.targets))+'</strong></span><button class="text-button" type="button" data-pf="wizard">বদলাও</button></div>';
 }
 function chipHtml(name,value,label,on){return '<label class="chip"><input type="checkbox" data-wiz="'+name+'" value="'+esc(value)+'"'+(on?" checked":"")+'><span>'+esc(label)+'</span></label>';}
 function wizardHtml(){
@@ -491,7 +506,7 @@ function applicationsHtml(){
 }
 function remindersHtml(){
  const on=loadV2().reminders.offsetsMinutes;
- return '<section class="rail-card"><h2>রিমাইন্ডার</h2><p class="micro">বাছা সময়গুলো ক্যালেন্ডার ফাইল (.ics) বানানোর সময় কাজে লাগবে।</p><fieldset class="checklist"><legend>কখন মনে করিয়ে দেব?</legend>'+OFFSET_CHOICES.map(o=>'<div class="check-row"><input type="checkbox" id="off-'+o[0]+'" data-offset="'+o[0]+'"'+(on.includes(o[0])?" checked":"")+'><label for="off-'+o[0]+'">'+o[1]+'</label></div>').join("")+'</fieldset><button type="button" class="btn btn-main" data-ics-bulk="1">ক্যালেন্ডারে যোগ করো (.ics)</button><p class="micro" id="icsBulkStatus" role="status"></p><p class="micro">নোটিফিকেশন এখন বন্ধ আছে। চালু করার বাটন না চাপলে কোনো অনুমতি চাওয়া হবে না।</p></section>';
+ return '<section class="rail-card"><h2>রিমাইন্ডার</h2><p class="micro">বাছা সময়গুলো ফোনের ক্যালেন্ডারে যোগ করার সময় কাজে লাগবে।</p><fieldset class="checklist"><legend>কখন মনে করিয়ে দেব?</legend>'+OFFSET_CHOICES.map(o=>'<div class="check-row"><input type="checkbox" id="off-'+o[0]+'" data-offset="'+o[0]+'"'+(on.includes(o[0])?" checked":"")+'><label for="off-'+o[0]+'">'+o[1]+'</label></div>').join("")+'</fieldset><button type="button" class="btn btn-main" data-ics-bulk="1">সব আসন্ন তারিখ ফোনের ক্যালেন্ডারে যোগ করো</button><p class="micro" id="icsBulkStatus" role="status"></p><p class="micro">নোটিফিকেশন এখন বন্ধ আছে। চালু করার বাটন না চাপলে কোনো অনুমতি চাওয়া হবে না।</p></section>';
 }
 function dataHtml(){
  return '<section class="rail-card"><h2>ডেটা</h2><div class="stack-sm"><button class="btn" type="button" data-pf="export">পছন্দ এক্সপোর্ট (ফাইল)</button><button class="btn" type="button" data-pf="import">ফাইল থেকে ইমপোর্ট</button><input type="file" id="importFile" accept="application/json,.json" hidden>'+
@@ -501,11 +516,12 @@ function dataHtml(){
 function renderProfile(){
  const root=$("page-profile");
  if(state.wizard){root.innerHTML='<div class="me">'+wizardHtml()+'</div>';return;}
- const dark=state.theme==="dark",summary=targetSummary(state.targets);
+ const dark=state.theme==="dark",summary=targetSummary(state.targets),updated=dataUpdatedLabel();
  root.innerHTML='<header class="today-head"><h1>আমি</h1><p class="subtext">তোমার পছন্দ শুধু এই ফোনের ব্রাউজারে থাকে। কোনো লগইন নেই।</p></header>'+prunedNote()+
   '<div class="me"><div class="me-col"><section class="rail-card"><h2>আমার লক্ষ্য</h2>'+(summary?'<p>'+esc(summary)+'</p>':'<p class="micro">এখনো লক্ষ্য ঠিক করা হয়নি।</p>')+'<button class="btn" type="button" data-pf="wizard">'+(summary?"বদলাও":"লক্ষ্য ঠিক করো")+'</button></section>'+applicationsHtml()+remindersHtml()+'</div>'+
   '<div class="me-col"><section class="rail-card"><h2>চেহারা</h2><button class="btn" type="button" data-pf="theme" aria-pressed="'+dark+'">'+(dark?"হালকা মোডে ফেরো":"গাঢ় মোড চালু করো")+'</button></section>'+
-  '<section class="rail-card"><h2>গোপনীয়তা</h2><p>তোমার পছন্দ শুধু এই ফোনের ব্রাউজারে থাকে। কোনো লগইন নেই।</p></section>'+dataHtml()+'</div></div>';
+  '<section class="rail-card"><h2>গোপনীয়তা</h2><p>তোমার পছন্দ শুধু এই ফোনের ব্রাউজারে থাকে। কোনো লগইন নেই।</p></section>'+dataHtml()+'</div></div>'+
+  '<p class="micro today-foot">তথ্য হালনাগাদ: '+(updated?esc(updated):"প্রকাশিত হয়নি")+' · '+UNIVERSITIES.length.toLocaleString("bn-BD")+'টি প্রতিষ্ঠান · '+ADMISSION_EVENTS.length.toLocaleString("bn-BD")+'টি ইভেন্ট।</p>';
 }
 function focusEl(id){const el=$(id);if(el){el.setAttribute("tabindex","-1");el.focus();}}
 function downloadPrefs(){
@@ -735,22 +751,25 @@ function renderCalChipsHtml(){
  if(!chips.length)return "";
  return '<div class="cal-chips" role="list" aria-label="সক্রিয় ফিল্টার">'+chips.map(c=>'<button type="button" class="cal-chip" data-remove-cal-filter="'+esc(c.kind)+'" data-remove-cal-value="'+esc(c.value)+'" aria-label="'+esc(c.removeAria)+'"><span>'+esc(c.label)+'</span><span aria-hidden="true">✕</span></button>').join("")+'<button type="button" class="text-button" data-multi-filter-reset="calendar">সব মুছো</button></div>';
 }
-function renderCalEventRow(e){
+function renderCalEventRow(e,compactDate=false){
  const sv=statusView(e),sh=eventTypeShape(e.type),c=countdownInfo(e),known=evTimeKnown(e);
  const dateText=e.dateEnd?dateLabel(e.date)+" – "+dateLabel(e.dateEnd):dateLabel(e.date);
  const timeText=known?timeLabel(e.time):"সময় প্রকাশিত নয়";
  const urgentChip=c.urgency==="past"?'<span class="count-chip">শেষ হয়েছে</span>':'<span class="count-chip" data-urgency="'+c.urgency+'">'+esc(c.text)+'</span>';
  const title=e.title||TYPE_LABEL[e.type]||"ভর্তি কার্যক্রম";
+ const status=sv.key==="confirmed"?'<span class="verified-mark" role="img" aria-label="অফিসিয়াল সূত্রে নিশ্চিত" title="অফিসিয়াল সূত্রে নিশ্চিত"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 9 4-1 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>':badgeHtml(sv);
+ const possessive=e.university.endsWith("য়")?e.university.slice(0,-1)+"য়ের":e.university+"-এর";
+ const detailLabel=compactDate?possessive+" বিস্তারিত":"বিস্তারিত";
  return '<article class="cal-event-row" data-status="'+sv.key+'" data-urgency="'+c.urgency+'">'+
-  '<div class="cal-event-top"><span class="cal-type-badge" data-kind="'+sh.cls+'"><span aria-hidden="true">'+sh.sym+'</span> '+esc(TYPE_LABEL[e.type]||sh.label)+'</span>'+badgeHtml(sv)+'</div>'+
+  '<div class="cal-event-top"><span class="cal-type-badge" data-kind="'+sh.cls+'"><span aria-hidden="true">'+sh.sym+'</span> '+esc(TYPE_LABEL[e.type]||sh.label)+'</span>'+status+'</div>'+
   '<h4 class="cal-event-uni">'+esc(e.university)+'</h4>'+
   '<p class="dl-meta">'+esc(title)+' · '+esc(unitLabel(e.unit))+'</p>'+
-  '<p class="dl-meta">'+esc(dateText)+' · '+esc(timeText)+'</p>'+
-  '<div class="cal-event-foot">'+urgentChip+'<div class="row wrap">'+icsButtonHtml(e)+'<button class="btn small" type="button" data-action="event-detail" data-id="'+esc(e.id)+'">বিস্তারিত দেখো<span class="sr-only"> — '+esc(e.university)+' · '+esc(title)+'</span></button></div></div></article>';
+  '<p class="dl-meta cal-event-time">'+(compactDate?esc(timeText):esc(dateText)+" · "+esc(timeText))+'</p>'+
+  '<div class="cal-event-foot">'+urgentChip+'<div class="row wrap">'+icsButtonHtml(e)+'<button class="btn small" type="button" data-action="event-detail" data-id="'+esc(e.id)+'">'+esc(detailLabel)+'<span class="sr-only"> — '+esc(e.university)+' · '+esc(title)+'</span></button></div></div></article>';
 }
 function renderCalendarLegend(){
  const items=[["open","●","আবেদন শুরু"],["deadline","◆","আবেদনের শেষ"],["admit","▲","প্রবেশপত্র"],["exam","■","ভর্তি পরীক্ষা"],["result","★","ফল"]];
- return '<div class="cal-legend" aria-label="চিহ্ন পরিচিতি">'+items.map(x=>'<span class="cal-legend-item"><span class="cal-dot '+x[0]+'" aria-hidden="true">'+x[1]+'</span>'+x[2]+'</span>').join("")+'<span class="cal-legend-item"><span class="badge" data-tone="maybe">সম্ভাব্য</span> এখনো পাকা নয়</span></div>';
+ return '<details class="cal-legend-fold"><summary>চিহ্নের অর্থ ▾</summary><div class="cal-legend" aria-label="চিহ্ন পরিচিতি">'+items.map(x=>'<span class="cal-legend-item"><span class="cal-dot '+x[0]+'" aria-hidden="true">'+x[1]+'</span>'+x[2]+'</span>').join("")+'<span class="cal-legend-item"><span class="badge" data-tone="maybe">সম্ভাব্য</span> — এখনো পাকা নয়</span></div></details>';
 }
 function renderCalendarEmpty(){
  const btns=[];
@@ -797,24 +816,21 @@ function renderCalendar(){
  const root=$("page-calendar");if(!root)return;
  const events=filteredCalendarEvents(),desktop=isDesktopCal(),openSheet=!desktop&&state.filterSheetOpen;
  const chipCount=activeCalendarChips().length;
- const periodTitle=state.view==="month"?monthLabel(state.month,state.year):state.view==="week"?(dateLabel(state.weekStart)+" – "+dateLabel(addDaysISO(state.weekStart,6))):"";
- const periodNav=state.view==="list"?"":'<div class="cal-period-bar"><h2>'+esc(periodTitle)+'</h2><div class="row"><button class="btn" type="button" data-action="prev-month">← '+(state.view==="week"?"আগের সপ্তাহ":"আগের মাস")+'</button><button class="btn" type="button" data-action="next-month">'+(state.view==="week"?"পরের সপ্তাহ":"পরের মাস")+' →</button></div></div>';
+ const periodTitle=state.view==="month"?monthLabel(state.month,state.year):"";
+ const periodNav=state.view==="month"?'<div class="cal-period-bar"><h2>'+esc(periodTitle)+'</h2><div class="row"><button class="btn" type="button" data-action="prev-month" aria-label="আগের মাস">←</button><button class="btn" type="button" data-action="next-month" aria-label="পরের মাস">→</button></div></div>':"";
  const hostAttrs=desktop?'aria-label="ক্যালেন্ডার ফিল্টার"':'role="dialog" aria-modal="true" aria-labelledby="filterSheetTitle"'+(openSheet?"":' hidden inert');
- root.innerHTML=pageHead("ভর্তি সময়সূচি","ক্যালেন্ডার","তালিকা, মাস বা সপ্তাহে তারিখ দেখো; সার্চ ও ফিল্টার সব ভিউতেই কাজ করবে।")+
+ root.innerHTML='<header class="calendar-page-head"><h1>ক্যালেন্ডার</h1></header>'+
   '<div class="cal-layout">'+
   '<aside id="calFilterHost" class="cal-filter-host'+(desktop?" is-rail":" is-sheet")+(openSheet?" open":"")+'" '+hostAttrs+'><div class="cal-filter-card">'+renderFilterPanelMarkup(events.length)+'</div></aside>'+
   '<div class="cal-main">'+
-  '<div class="cal-topbar"><div class="cal-search-wrap"><label class="sr-only" for="calendarSearch">বিশ্ববিদ্যালয় বা ইভেন্ট খোঁজো</label><input class="input" id="calendarSearch" type="search" placeholder="বিশ্ববিদ্যালয় বা ইভেন্ট খোঁজো" value="'+esc(state.search)+'" autocomplete="off"></div>'+
-  '<button type="button" class="btn cal-filter-btn" id="calFilterOpenBtn" aria-expanded="'+String(openSheet)+'" aria-controls="calFilterHost">ফিল্টার <span class="badge" data-tone="info" id="calFilterCount"'+(chipCount?"":' hidden')+'>'+chipCount.toLocaleString("bn-BD")+'</span></button></div>'+
-  '<div class="cal-switch-row"><div class="pill-tabs" role="group" aria-label="ক্যালেন্ডার ভিউ">'+
-  '<button type="button" class="tab'+(state.view==="list"?" active":"")+'" data-view="list">তালিকা</button>'+
-  '<button type="button" class="tab'+(state.view==="month"?" active":"")+'" data-view="month">মাস</button>'+
-  '<button type="button" class="tab cal-desktop-tab'+(state.view==="week"?" active":"")+'" data-view="week">সপ্তাহ</button>'+
+  '<div class="cal-topbar"><div class="cal-search-wrap"><label class="sr-only" for="calendarSearch">বিশ্ববিদ্যালয় বা ইভেন্ট খোঁজো</label><input class="input" id="calendarSearch" type="search" placeholder="বিশ্ববিদ্যালয় বা ইভেন্ট খোঁজো" value="'+esc(state.search)+'" autocomplete="off"></div></div>'+
+  '<div class="cal-switch-row"><button type="button" class="btn cal-filter-btn" id="calFilterOpenBtn" aria-expanded="'+String(openSheet)+'" aria-controls="calFilterHost">ফিল্টার <span class="badge" data-tone="info" id="calFilterCount"'+(chipCount?"":' hidden')+'>'+chipCount.toLocaleString("bn-BD")+'</span></button>'+
+  '<div class="pill-tabs" role="group" aria-label="ক্যালেন্ডার ভিউ">'+
+  '<button type="button" class="tab'+(state.view==="list"?" active":"")+'" data-view="list" aria-pressed="'+String(state.view==="list")+'">তালিকা</button>'+
+  '<button type="button" class="tab'+(state.view==="month"?" active":"")+'" data-view="month" aria-pressed="'+String(state.view==="month")+'">মাস</button>'+
   '</div><p class="cal-result-count" id="calResultCount" role="status" aria-live="polite">'+resultCountText(events.length)+'</p></div>'+
-  '<div id="calActiveChips">'+renderCalChipsHtml()+'</div>'+
-  periodNav+
-  '<div id="calResults">'+renderCalendarResultsHtml(events)+'</div>'+
-  renderCalendarLegend()+
+  '<div id="calActiveChips">'+renderCalChipsHtml()+'</div>'+periodNav+
+  '<div id="calResults">'+renderCalendarResultsHtml(events)+'</div>'+renderCalendarLegend()+
   '</div></div>';
 }
 function renderCalendarView(events){
@@ -824,22 +840,17 @@ function renderCalendarView(events){
   const calendar='<div class="calendar-wrap"><div class="calendar-head">'+weekDayHeaders(CALENDAR_WEEK_START).map(x=>'<span>'+x+'</span>').join("")+'</div><div class="calendar-days">'+grid.cells.map(c=>{
    const ev=events.filter(x=>eventMatchesDate(x,c.key));
    const dots=ev.slice(0,3).map(x=>{const sh=eventTypeShape(x.type);return '<i class="cal-dot '+sh.cls+'" aria-hidden="true">'+sh.sym+'</i>';}).join("")+(ev.length>3?'<span class="day-more">+'+(ev.length-3).toLocaleString("bn-BD")+'</span>':"");
-   const chips=ev.slice(0,2).map(x=>{const sh=eventTypeShape(x.type);return '<button type="button" class="day-event '+sh.cls+'" data-action="event-detail" data-id="'+esc(x.id)+'">'+(!x.verified?"সম্ভাব্য: ":sh.sym+" ")+esc(x.university.replace("বিশ্ববিদ্যালয়","বি."))+'</button>';}).join("")+(ev.length>2?'<span class="day-more">+'+(ev.length-2).toLocaleString("bn-BD")+'</span>':"");
-   return '<div class="day'+(c.inMonth?"":" muted-day")+'"><button type="button" class="day-select" data-select-date="'+c.key+'" aria-pressed="'+(c.key===selected)+'" aria-label="'+esc(dateLabel(c.key))+(ev.length?", "+ev.length.toLocaleString("bn-BD")+"টি ইভেন্ট":"")+'"><span>'+c.day.toLocaleString("bn-BD")+'</span></button><div class="day-dots">'+dots+'</div><div class="day-events">'+chips+'</div></div>';
+   return '<div class="day'+(c.inMonth?"":" muted-day")+'"><button type="button" class="day-select" data-select-date="'+c.key+'" aria-current="'+(c.key===todayKey?"date":"false")+'" aria-pressed="'+(c.key===selected)+'" aria-label="'+esc(dateLabel(c.key))+(ev.length?", "+ev.length.toLocaleString("bn-BD")+"টি ইভেন্ট":"")+'"><span class="cal-day-num">'+c.day.toLocaleString("bn-BD")+'</span></button><div class="day-dots">'+dots+'</div></div>';
   }).join("")+'</div></div>';
   const dayEvents=events.filter(x=>eventMatchesDate(x,selected)).sort((a,b)=>((TYPE_ORDER[a.type]??9)-(TYPE_ORDER[b.type]??9))||a.university.localeCompare(b.university,"bn"));
-  return calendar+'<section class="calendar-selected selected-day-events"><h3>'+esc(dateLabel(selected))+' · নির্বাচিত দিনের ইভেন্ট</h3>'+(dayEvents.length?'<div class="event-list">'+dayEvents.map(renderCalEventRow).join("")+'</div>':emptyState("এই দিনে কোনো ইভেন্ট নেই","অন্য তারিখ বেছে দেখো।"))+'</section>';
- }
- if(state.view==="week"){
-  const end=addDaysISO(state.weekStart,6),weekEvents=events.filter(x=>(x.dateEnd?(x.dateEnd>=state.weekStart&&x.date<=end):(x.date>=state.weekStart&&x.date<=end))).sort((a,b)=>a.date.localeCompare(b.date)||((TYPE_ORDER[a.type]??9)-(TYPE_ORDER[b.type]??9)));
-  return '<div class="event-list">'+(weekEvents.map(renderCalEventRow).join("")||emptyState("এই সপ্তাহে ইভেন্ট নেই","অন্য সপ্তাহ দেখো।"))+'</div>';
+  return calendar+'<section class="calendar-selected selected-day-events"><h3>'+esc(dateLabel(selected))+'</h3>'+(dayEvents.length?'<div class="event-list">'+dayEvents.map(e=>renderCalEventRow(e,true)).join("")+'</div>':emptyState("এই দিনে কোনো ইভেন্ট নেই","অন্য তারিখ বেছে দেখো।"))+'</section>';
  }
  const limit=state.calLimit||20,sorted=(events||[]).slice().sort((a,b)=>a.date.localeCompare(b.date)||((TYPE_ORDER[a.type]??9)-(TYPE_ORDER[b.type]??9))||a.university.localeCompare(b.university,"bn")||a.id.localeCompare(b.id));
  const slice=sorted.slice(0,limit),groups=groupEventsByDate(slice,TYPE_ORDER),rem=sorted.length-slice.length;
  return '<div class="event-list">'+groups.map(g=>'<section class="cal-date-group"><h3 class="cal-date-sticky">'+esc(dateLabel(g.date))+'</h3><div class="event-list">'+g.items.map(renderCalEventRow).join("")+'</div></section>').join("")+(rem>0?'<button type="button" class="btn" data-show-more="cal">আরও দেখাও ('+rem.toLocaleString("bn-BD")+'টি বাকি)</button>':"")+'</div>';
 }
 /* ==== UNI-LOGIC-START (pure functions, no DOM; unit-tested) ==== */
-const UNI_TABS=[["overview","সারসংক্ষেপ"],["eligibility","যোগ্যতা ও আবেদন"],["exam","পরীক্ষা"],["syllabus","সিলেবাস ও আসন"],["sources","উৎস ও তারিখ"]];
+const UNI_TABS=[["overview","সারসংক্ষেপ"],["eligibility","যোগ্যতা ও আবেদন"],["exam","পরীক্ষা"],["syllabus","সিলেবাস ও আসন"],["sources","উৎস ও বিজ্ঞপ্তি"]];
 const UNI_GROUP_SHORT={engineering_university:"প্রকৌশল",medical_admission:"মেডিকেল",general_public_university:"সাধারণ",specialized_public_institution:"বিশেষায়িত",admission_cluster:"গুচ্ছ"};
 function mapInfoTopicToUniTab(topic){return ({eligibility:"eligibility",application:"eligibility",exam:"exam",syllabus:"syllabus",seats:"syllabus"})[topic]||"overview";}
 function uniGroupOptions(universities){
@@ -890,17 +901,14 @@ function sourceDatesForUrls(sources){
 }
 function isUniTargeted(uniId){return Array.isArray(state.targets.universityIds)&&state.targets.universityIds.includes(uniId);}
 function starButtonHtml(u){
- const on=isUniTargeted(u.id);
- const label=on?(u.name+" লক্ষ্য থেকে সরাও"):(u.name+" লক্ষ্যে যোগ করো");
- return '<button type="button" class="btn uni-star-btn'+(on?" is-on":"")+'" data-action="favourite" data-id="'+esc(u.id)+'" aria-pressed="'+String(on)+'" aria-label="'+esc(label)+'">'+(on?"★ লক্ষ্যে আছে":"☆ লক্ষ্যে যোগ করো")+'</button>';
+ const on=isUniTargeted(u.id),label=on?(u.name+" লক্ষ্য থেকে সরাও"):(u.name+" লক্ষ্যে যোগ করো");
+ return '<button type="button" class="uni-star-btn'+(on?" is-on":"")+'" data-action="favourite" data-id="'+esc(u.id)+'" aria-pressed="'+String(on)+'" aria-label="'+esc(label)+'" title="'+esc(label)+'">'+(on?"★":"☆")+'</button>';
 }
 function renderUniCardHtml(u){
  const sv=statusView(u),next=nextEventForUni(u.id,ADMISSION_EVENTS,dhakaToday());
- const nextText=next?("পরবর্তী তারিখ: "+dateLabel(next.date)+" ("+(TYPE_LABEL[next.type]||"ইভেন্ট")+(!next.verified?" · সম্ভাব্য":"")+")"):("পরবর্তী তারিখ: "+missingFieldLabel(u.status,"applicable"));
- return '<article class="uni-card">'+
-  '<div class="uni-card-head"><div><h2 class="uni-name">'+esc(u.name)+'</h2><p class="dl-meta">'+esc(u.short)+' · '+esc(u.groupLabel||"")+'</p></div>'+badgeHtml(sv)+'</div>'+
-  '<p class="uni-next">'+esc(nextText)+'</p>'+
-  '<div class="uni-card-actions"><button type="button" class="btn btn-main" data-uni="'+esc(u.id)+'">'+esc(u.name)+'র বিস্তারিত দেখো</button>'+starButtonHtml(u)+'</div></article>';
+ const nextText=next?(esc(u.groupLabel||UNI_GROUP_SHORT[u.institutionGroup]||"প্রতিষ্ঠান")+" · "+esc(TYPE_LABEL[next.type]||"তারিখ")+" "+esc(dateLabel(next.date).replace(/,\s*[০-৯0-9]{4}$/,""))):(esc(u.groupLabel||"প্রতিষ্ঠান")+" · "+esc(missingFieldLabel(u.status,"applicable")));
+ const status=sv.key==="confirmed"?'<span class="verified-mark" role="img" aria-label="অফিসিয়াল সূত্রে নিশ্চিত" title="অফিসিয়াল সূত্রে নিশ্চিত"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 9 4-1 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>':badgeHtml(sv);
+ return '<article class="uni-row" data-uni-row="'+esc(u.id)+'"><button type="button" class="uni-row-main" data-uni="'+esc(u.id)+'"><strong class="uni-name">'+esc(u.name)+'</strong><span class="uni-next">'+nextText+'</span></button><div class="uni-row-actions">'+status+starButtonHtml(u)+'</div></article>';
 }
 function updateUniCardsOnly(){
  const host=$("uniCards");if(!host)return;
@@ -932,9 +940,11 @@ function renderUniTabPanel(u,records,events){
    '</section>'+(records.length?renderUniPicker(u,records):"");
  }
  if(tab==="sources"){
-  const srcs=(u.sources||[]).map(s=>{const full=ADMISSION_SOURCES.find(x=>x.url===s.url||x.label===s.label);const dt=full&&full.retrievedAt?dateLabel(full.retrievedAt.slice(0,10)):"তারিখ উল্লেখ নেই";return '<div class="card-flat"><a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.label)+' · নতুন ট্যাবে খুলবে</a><p class="micro">যাচাইয়ের তারিখ: '+esc(dt)+'</p></div>';}).join("");
+  const uniNotices=buildNoticeFeed(ADMISSION_CIRCULARS,ADMISSION_NOTICES,ADMISSION_SOURCES).filter(x=>x.universityId===u.id);
+  const noticeHtml=uniNotices.length?uniNotices.map(renderNoticeCardHtml).join(""):"";
+  const srcs=(u.sources||[]).map(s=>{const full=ADMISSION_SOURCES.find(x=>x.url===s.url||x.label===s.label);const dt=full&&full.retrievedAt?dateLabel(full.retrievedAt.slice(0,10)):"তারিখ উল্লেখ নেই";return '<div class="card-flat"><a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.label)+'</a><p class="micro">যাচাইয়ের তারিখ: '+esc(dt)+'</p></div>';}).join("");
   const evHtml=events.length?'<div class="event-list">'+events.map(renderCalEventRow).join("")+'</div>':renderUniMissingState(u,"এই প্রতিষ্ঠানের ২০২৬–২৭ শিক্ষাবর্ষের কোনো ইভেন্ট এখনো ক্যালেন্ডারে যুক্ত হয়নি।");
-  return '<div class="stack-sm"><h3>তারিখ ও সময়সূচি</h3>'+evHtml+'<h3>অফিসিয়াল ও তথ্যসূত্র</h3>'+(srcs||renderUniMissingState(u,"কোনো উৎস এখনো যুক্ত হয়নি।"))+'</div>';
+  return '<div class="stack-sm"><h3>তারিখ ও সময়সূচি</h3>'+evHtml+(noticeHtml?'<h3>বিজ্ঞপ্তি</h3>'+noticeHtml:"")+(srcs?'<h3>অফিসিয়াল উৎস</h3>'+srcs:"")+'</div>';
  }
  if(!records.length)return renderUniMissingState(u,"এই প্রতিষ্ঠানের ২০২৬–২৭ শিক্ষাবর্ষের বিস্তারিত সার্কুলার এখনো প্রকাশিত হয়নি।");
  const picker=renderUniPicker(u,records);
@@ -948,7 +958,7 @@ function renderUniTabPanel(u,records,events){
   const openText=(a.opensAt||a.opensOn)?formatIsoDhaka(a.opensAt,a.opensOn,d.status):missingFieldLabel(d.status,"applicable");
   const closeText=(a.closesAt||a.closesOn)?formatIsoDhaka(a.closesAt,a.closesOn,d.status):missingFieldLabel(d.status,"applicable");
   const feeText=a.feeBDT!=null?a.feeBDT.toLocaleString("bn-BD")+" টাকা":missingFieldLabel(d.status,"applicable");
-  const appLink=safeUrl(a.applicationUrl)?'<a class="btn btn-main" href="'+esc(a.applicationUrl)+'" target="_blank" rel="noopener noreferrer">অফিসিয়াল আবেদন পোর্টাল · নতুন ট্যাবে খুলবে</a>':"";
+  const appLink=safeUrl(a.applicationUrl)?'<a class="btn btn-main" href="'+esc(a.applicationUrl)+'" target="_blank" rel="noopener noreferrer">অফিসিয়াল আবেদন পোর্টাল</a>':"";
   return picker+'<section class="info-section stack-sm"><div class="row between wrap"><h3>'+esc(unitLabel(d.unit))+'</h3>'+badgeHtml(statusView(d))+'</div>'+(unitVer?'<p class="micro">'+esc(unitVer)+'</p>':"")+
    '<p><strong>যোগ্যতা:</strong> '+esc(eligText)+'</p>'+
    '<p><strong>আবেদন শুরু:</strong> '+esc(openText)+'</p>'+
@@ -976,15 +986,17 @@ function renderUniTabPanel(u,records,events){
 }
 function renderUniversities(){
  const root=$("page-universities");if(!root)return;
- if(!UNIVERSITIES.length){root.innerHTML=pageHead("প্রতিষ্ঠান খোঁজো","ভার্সিটি","")+dataStateEmpty("বিশ্ববিদ্যালয়ের তালিকা এখনো যোগ করা হয়নি");return;}
+ if(state.universityView==="notices"){renderNotices();return;}
+ if(!UNIVERSITIES.length){root.innerHTML='<h1>ভার্সিটি</h1>'+dataStateEmpty("বিশ্ববিদ্যালয়ের তালিকা এখনো যোগ করা হয়নি");return;}
  if(state.universityView!=="detail"){
-  const groups=uniGroupOptions(UNIVERSITIES);
+  const groups=[{value:"all",label:"সব"},{value:"general_public_university",label:"সাধারণ"},{value:"engineering_university",label:"প্রকৌশল"},{value:"specialized_public_institution",label:"বিশেষায়িত"},{value:"medical_admission",label:"মেডিকেল"},{value:"admission_cluster",label:"গুচ্ছ"}];
   const list=filterUniversities(UNIVERSITIES,state.uniSearch,state.uniGroup);
-  root.innerHTML=pageHead("প্রতিষ্ঠান খোঁজো","ভার্সিটি","নাম বা ধরন বেছে প্রতিষ্ঠান খোঁজো; বিস্তারিতে যোগ্যতা, পরীক্ষা, আসন ও তারিখ পাবে।")+
-   '<div class="uni-controls"><div class="field"><label class="label" for="uniSearch">বিশ্ববিদ্যালয় খুঁজো</label><input class="input" id="uniSearch" type="search" placeholder="নাম লিখে খুঁজো..." value="'+esc(state.uniSearch)+'" autocomplete="off"></div>'+
+  root.innerHTML='<header class="uni-page-head"><h1>ভার্সিটি</h1></header>'+
+   '<a class="all-notices-row" href="#universities/notices"><span aria-hidden="true">▤</span><strong>সব বিজ্ঞপ্তি ও সরকারি সূত্র</strong><span aria-hidden="true">→</span></a>'+
+   '<div class="uni-controls"><div class="field"><label class="sr-only" for="uniSearch">বিশ্ববিদ্যালয়ের নাম লিখে খোঁজো</label><input class="input" id="uniSearch" type="search" placeholder="নাম লিখে খোঁজো" value="'+esc(state.uniSearch)+'" autocomplete="off"></div>'+
    '<div class="uni-group-scroll" role="group" aria-label="প্রতিষ্ঠানের ধরন">'+groups.map(g=>'<button type="button" class="uni-chip'+(state.uniGroup===g.value?" active":"")+'" data-unigroup="'+esc(g.value)+'" aria-pressed="'+String(state.uniGroup===g.value)+'">'+esc(g.label)+'</button>').join("")+'</div>'+
-   '<p class="cal-result-count" id="uniCount" role="status" aria-live="polite">'+list.length.toLocaleString("bn-BD")+'টি প্রতিষ্ঠান দেখানো হচ্ছে</p></div>'+
-   '<div class="uni-grid" id="uniCards">'+(list.length?(list.slice(0,state.uniLimit||20).map(renderUniCardHtml).join("")+(list.length>(state.uniLimit||20)?'<button type="button" class="btn" data-show-more="uni">আরও দেখাও ('+(list.length-(state.uniLimit||20)).toLocaleString("bn-BD")+'টি বাকি)</button>':"")):emptyState("কোনো প্রতিষ্ঠান মেলেনি","অন্য নাম লিখে খোঁজো বা ধরন বদলে \"সব\" বেছে নাও।",'<button type="button" class="btn" data-uni-reset>সব দেখাও</button>'))+'</div>';
+   '<p class="cal-result-count" id="uniCount" role="status" aria-live="polite">'+list.length.toLocaleString("bn-BD")+'টি প্রতিষ্ঠান</p></div>'+
+   '<div class="uni-grid" id="uniCards">'+(list.length?(list.slice(0,state.uniLimit||20).map(renderUniCardHtml).join("")+(list.length>(state.uniLimit||20)?'<button type="button" class="btn" data-show-more="uni">আরও দেখাও ('+(list.length-(state.uniLimit||20)).toLocaleString("bn-BD")+'টি বাকি)</button>':"")):emptyState("কোনো প্রতিষ্ঠান মেলেনি","অন্য নাম লিখে খোঁজো বা ধরন বদলে “সব” বেছে নাও।",'<button type="button" class="btn" data-uni-reset>সব দেখাও</button>'))+'</div>';
   return;
  }
  const u=UNIVERSITIES.find(x=>x.id===state.selectedUni)||null;
@@ -995,9 +1007,9 @@ function renderUniversities(){
  const link=safeUrl(u.admissionWebsite||u.officialWebsite);
  const activeTab=VALID_UNI_TABS.includes(state.uniTab)?state.uniTab:"overview";
  root.innerHTML='<header class="uni-detail-head"><div class="uni-detail-top"><button class="btn" type="button" data-back-universities aria-label="বিশ্ববিদ্যালয়ের তালিকায় ফেরত যাও">← তালিকায় ফেরত</button>'+starButtonHtml(u)+'</div>'+
-  '<h1>'+esc(u.name)+'</h1><p class="subtext">'+esc(u.short)+' · '+esc(u.groupLabel||"")+'</p>'+
-  '<div class="row wrap">'+badgeHtml(statusView(u))+(link?'<a class="btn btn-main" href="'+esc(link)+'" target="_blank" rel="noopener noreferrer">অফিসিয়াল সাইট · নতুন ট্যাবে খুলবে</a>':"")+'</div></header>'+
-  '<div class="uni-tabs" role="tablist" aria-label="প্রতিষ্ঠানের তথ্য">'+UNI_TABS.map(([id,lbl])=>'<button type="button" role="tab" class="tab'+(activeTab===id?" active":"")+'" id="uniTab-'+id+'" aria-selected="'+String(activeTab===id)+'" aria-controls="uniPanel-'+id+'" tabindex="'+(activeTab===id?"0":"-1")+'" data-unitab="'+id+'">'+lbl+'</button>').join("")+'</div>'+
+  '<h1>'+esc(u.name)+'</h1><p class="subtext">'+esc(u.groupLabel||"")+'</p>'+
+  '<div class="row wrap">'+badgeHtml(statusView(u))+(link?'<a class="btn btn-main" href="'+esc(link)+'" target="_blank" rel="noopener noreferrer">অফিসিয়াল সাইট</a>':"")+'</div></header>'+
+  '<div class="uni-tabs" role="tablist" aria-label="প্রতিষ্ঠানের তথ্য">'+UNI_TABS.map(([id,lbl])=>'<button type="button" role="tab" class="tab'+(activeTab===id?" active":"")+'" id="uniTab-'+id+'" aria-selected="'+String(activeTab===id)+'" aria-current="'+String(activeTab===id?"page":"false")+'" aria-controls="uniPanel-'+id+'" tabindex="'+(activeTab===id?"0":"-1")+'" data-unitab="'+id+'">'+lbl+'</button>').join("")+'</div>'+
   '<div class="uni-tabpanel" role="tabpanel" id="uniPanel-'+activeTab+'" aria-labelledby="uniTab-'+activeTab+'" tabindex="0">'+renderUniTabPanel(u,records,events)+'</div>';
 }
 function renderInfo(){}
@@ -1062,9 +1074,9 @@ function noticeSourceBadgeHtml(item){
 }
 function noticeActionHtml(item){
  const href=safeUrl(item.url);if(!href)return "";
- if(!item.official)return '<a class="btn" href="'+esc(href)+'" target="_blank" rel="noopener noreferrer">'+esc(item.university)+'-এর সংবাদ প্রতিবেদন পড়ো (অফিসিয়াল নয়) · নতুন ট্যাবে খুলবে</a>';
+ if(!item.official)return '<a class="btn" href="'+esc(href)+'" target="_blank" rel="noopener noreferrer">'+esc(item.university)+'-এর সংবাদ প্রতিবেদন পড়ো (অফিসিয়াল নয়)</a>';
  const kindTxt=item.isPdf?"মূল বিজ্ঞপ্তি (PDF) খোলো":(item.isCircular?"মূল বিজ্ঞপ্তি খোলো":"অফিসিয়াল নোটিশ খোলো");
- return '<a class="btn btn-main" href="'+esc(href)+'" target="_blank" rel="noopener noreferrer">'+esc(item.university)+'-এর '+kindTxt+' · নতুন ট্যাবে খুলবে</a>';
+ return '<a class="btn btn-main" href="'+esc(href)+'" target="_blank" rel="noopener noreferrer">'+esc(item.university)+'-এর '+kindTxt+'</a>';
 }
 function renderNoticeCardHtml(item){
  const dateText=item.publishedAt?dateLabel(item.publishedAt.slice(0,10)):"প্রকাশের তারিখ প্রকাশিত হয়নি";
@@ -1083,29 +1095,20 @@ function renderNoticeListOnly(feed){
  host.innerHTML=sl.length?(sl.map(renderNoticeCardHtml).join("")+(rem>0?'<button type="button" class="btn" data-show-more="notice">আরও দেখাও ('+rem.toLocaleString("bn-BD")+'টি বাকি)</button>':"")):emptyState("এই খোঁজে কোনো নোটিশ নেই","অন্য শব্দ দিয়ে খোঁজো বা ধরন বদলে \"সব\" বেছে নাও।",'<button type="button" class="btn" data-notice-reset>সব দেখাও</button>');
 }
 function renderNotices(){
- const root=$("page-notices");if(!root)return;
+ const embedded=state.page==="universities"&&state.universityView==="notices";
+ const root=embedded?$("page-universities"):$("page-notices");if(!root)return;
  const feed=buildNoticeFeed(ADMISSION_CIRCULARS,ADMISSION_NOTICES,ADMISSION_SOURCES);
- const kinds=availableNoticeKinds(feed);
- const list=filterNoticeFeed(feed,state.noticeSearch,state.noticeKind);
- const stats=noticeSummaryStats(ADMISSION_EVENTS,ADMISSION_SOURCES);
- const updated=dataUpdatedLabel()||"প্রকাশিত হয়নি";
- const tiles='<section class="notice-tiles" aria-label="নোটিশ সারসংক্ষেপ">'+
-  '<div class="rail-card"><span class="micro">সর্বশেষ হালনাগাদ</span><strong>'+esc(updated)+'</strong></div>'+
-  '<div class="rail-card"><span class="micro">অফিসিয়াল উৎস</span><strong>'+stats.officialSources.toLocaleString("bn-BD")+'টি</strong></div>'+
-  '<div class="rail-card"><span class="micro">সম্ভাব্য ও গৌণ সূত্র</span><strong>'+stats.tentativeOrThird.toLocaleString("bn-BD")+'টি</strong></div></section>';
+ const kinds=availableNoticeKinds(feed),list=filterNoticeFeed(feed,state.noticeSearch,state.noticeKind);
  const filterChips='<div class="notice-chips" role="group" aria-label="উৎসের ধরন">'+kinds.map(k=>'<button type="button" class="uni-chip'+(state.noticeKind===k.value?" active":"")+'" data-notice-kind="'+esc(k.value)+'" aria-pressed="'+String(state.noticeKind===k.value)+'">'+esc(k.label)+'</button>').join("")+'</div>';
  const regRows=ADMISSION_SOURCES.map(s=>{
-  const official=s.sourceType!=="third_party_discovery_only";
-  const badge=official?'<span class="badge" data-tone="ok">অফিসিয়াল</span>':'<span class="badge" data-tone="neutral">সংবাদসূত্র — অফিসিয়াল নয়</span>';
+  const official=s.sourceType!=="third_party_discovery_only",badge=official?'<span class="badge" data-tone="ok">অফিসিয়াল</span>':'<span class="badge" data-tone="neutral">সংবাদসূত্র — অফিসিয়াল নয়</span>';
   const dt=s.retrievedAt?dateLabel(s.retrievedAt.slice(0,10)):"প্রকাশিত হয়নি";
-  return '<div class="fold-row">'+badge+'<a href="'+esc(safeUrl(s.url))+'" target="_blank" rel="noopener noreferrer">'+esc(s.label)+' · নতুন ট্যাবে খুলবে</a><span class="micro">'+esc(s.documentReference||"অফিসিয়াল উৎস")+' · যাচাই: '+esc(dt)+'</span></div>';
+  return '<div class="fold-row">'+badge+'<a href="'+esc(safeUrl(s.url))+'" target="_blank" rel="noopener noreferrer">'+esc(s.label)+'</a><span class="micro">'+esc(s.documentReference||"অফিসিয়াল উৎস")+' · যাচাই: '+esc(dt)+'</span></div>';
  }).join("");
- root.innerHTML=pageHead("অফিসিয়াল আপডেট","নোটিশ","মূল ভর্তি বিজ্ঞপ্তি (PDF), অফিসিয়াল নোটিশ এবং গৌণ সূত্র আলাদা ব্যাজসহ।")+tiles+
-  '<div class="notice-layout">'+
-  '<aside class="notice-filter-rail" aria-label="নোটিশ ফিল্টার"><div class="field"><label class="label" for="noticeSearch">নোটিশ খুঁজো</label><input class="input" id="noticeSearch" type="search" placeholder="নোটিশ, বিজ্ঞপ্তি বা বিশ্ববিদ্যালয় খোঁজো" value="'+esc(state.noticeSearch)+'" autocomplete="off"></div>'+filterChips+'</aside>'+
-  '<div class="notice-main"><p class="cal-result-count" id="noticeCount" role="status" aria-live="polite">'+list.length.toLocaleString("bn-BD")+'টি নোটিশ দেখানো হচ্ছে</p>'+
-  '<div class="notice-list" id="noticeCards">'+(list.length?(list.slice(0,state.noticeLimit||20).map(renderNoticeCardHtml).join("")+(list.length>(state.noticeLimit||20)?'<button type="button" class="btn" data-show-more="notice">আরও দেখাও ('+(list.length-(state.noticeLimit||20)).toLocaleString("bn-BD")+'টি বাকি)</button>':"")):emptyState("এই খোঁজে কোনো নোটিশ নেই","অন্য শব্দ দিয়ে খোঁজো বা ধরন বদলে \"সব\" বেছে নাও।",'<button type="button" class="btn" data-notice-reset>সব দেখাও</button>'))+'</div>'+
-  '<details class="fold"><summary>সরকারি উৎস রেজিস্টার · '+ADMISSION_SOURCES.length.toLocaleString("bn-BD")+'টি উৎস</summary><p class="micro">উৎসের পৃষ্ঠা দেখা হয়েছে; প্রতিটি পৃষ্ঠা যে পূর্ণ বিজ্ঞপ্তি প্রকাশ করেছে, তা ধরে নেওয়া হয়নি।</p>'+regRows+'</details>'+
+ root.innerHTML='<header class="notice-page-head"><button class="text-button" type="button" data-back-universities>← ভার্সিটি</button><h1>সব বিজ্ঞপ্তি ও সরকারি সূত্র</h1></header>'+
+  '<div class="notice-layout"><aside class="notice-filter-rail"><label class="sr-only" for="noticeSearch">নোটিশ খোঁজো</label><input class="input" id="noticeSearch" type="search" placeholder="নোটিশ, বিজ্ঞপ্তি বা বিশ্ববিদ্যালয় খোঁজো" value="'+esc(state.noticeSearch)+'" autocomplete="off">'+filterChips+'</aside>'+
+  '<div class="notice-main"><p class="cal-result-count" id="noticeCount" role="status" aria-live="polite">'+list.length.toLocaleString("bn-BD")+'টি নোটিশ</p><div class="notice-list" id="noticeCards">'+(list.length?(list.slice(0,state.noticeLimit||20).map(renderNoticeCardHtml).join("")+(list.length>(state.noticeLimit||20)?'<button type="button" class="btn" data-show-more="notice">আরও দেখাও ('+(list.length-(state.noticeLimit||20)).toLocaleString("bn-BD")+'টি বাকি)</button>':"")):emptyState("এই খোঁজে কোনো নোটিশ নেই","অন্য শব্দ দিয়ে খোঁজো বা ধরন বদলে “সব” বেছে নাও।",'<button type="button" class="btn" data-notice-reset>সব দেখাও</button>'))+'</div>'+
+  (ADMISSION_SOURCES.length?'<details class="fold"><summary>সরকারি উৎস রেজিস্টার · '+ADMISSION_SOURCES.length.toLocaleString("bn-BD")+'টি উৎস</summary><p class="micro">উৎসের পৃষ্ঠা দেখা হয়েছে; প্রতিটি পৃষ্ঠা যে পূর্ণ বিজ্ঞপ্তি প্রকাশ করেছে, তা ধরে নেওয়া হয়নি।</p>'+regRows+'</details>':"")+
   '</div></div>';
 }
 function setPreference(key,value){state[key]=value;persistPrefs();renderAll();}
@@ -1173,6 +1176,7 @@ function bindGlobal(){
   if(more){const w=more.dataset.showMore;if(w==="cal"){state.calLimit+=20;updateCalendarResults();}else if(w==="uni"){state.uniLimit+=20;updateUniCardsOnly();}else if(w==="notice"){state.noticeLimit+=20;renderNoticeListOnly(buildNoticeFeed(ADMISSION_CIRCULARS,ADMISSION_NOTICES,ADMISSION_SOURCES));}return;}
   const icsBulk=e.target.closest("[data-ics-bulk]");if(icsBulk){const list=bulkIcsEvents(),st=$("icsBulkStatus");if(!list.length){if(st)st.textContent="এই মুহূর্তে রপ্তানি করার মতো আসন্ন পাকা তারিখ নেই।";return;}const off=loadV2().reminders.offsetsMinutes;downloadIcsFile("bd-admission-"+dhakaToday()+".ics",buildIcsCalendar(list,off));if(st)st.textContent=list.length.toLocaleString("bn-BD")+"টি ইভেন্টের ক্যালেন্ডার ফাইল নামানো হয়েছে।";return;}
   const day=e.target.closest("[data-select-date]");if(day){state.selectedDate=day.dataset.selectDate;renderCalendar();return;}
+  const uniRow=e.target.closest("[data-uni-row]");if(uniRow&&!e.target.closest("button,a")){state.uniScrollY=window.scrollY||0;state.selectedUni=uniRow.dataset.uniRow;state.selectedUniUnit=defaultUniUnit(state.selectedUni);state.uniTab="overview";state.universityView="detail";location.hash="universities/"+encodeURIComponent(state.selectedUni)+"/overview";return;}
   const multiAction=e.target.closest("[data-multi-filter-action]");if(multiAction){const container=multiAction.closest("[data-multi-filter]");updateMultiFilterFromContainer(container,multiAction.dataset.multiFilterAction);return;}
   const multiReset=e.target.closest("[data-multi-filter-reset]");if(multiReset){resetMultiFilters(multiReset.dataset.multiFilterReset);return;}
   const action=e.target.closest("[data-action]");
@@ -1269,7 +1273,7 @@ function init(){
  bindToday();bindProfile();
  const pref=getSavedPrefs();
  applyStoredTargets();
- Object.assign(state,{favouriteUniversity:typeof pref.favouriteUniversity==="string"?pref.favouriteUniversity:"",favouriteUnit:pref.favouriteUnit??"",targetExam:pref.targetExam??"",theme:pref.theme==="light"||pref.theme==="dark"?pref.theme:"light",view:["list","month","week"].includes(pref.calendarView)?pref.calendarView:"list",onlyMyTargets:pref.onlyMyTargets!==false,calendarFilters:{universityIds:safeFilterIds(pref.calendarFilters&&pref.calendarFilters.universityIds),unitIds:safeFilterIds(pref.calendarFilters&&pref.calendarFilters.unitIds),eventTypeIds:safeFilterIds(pref.calendarFilters&&pref.calendarFilters.eventTypeIds)},reminderFilters:{institutionGroupIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.institutionGroupIds),universityIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.universityIds),cycleIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.cycleIds),unitIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.unitIds),eventTypeIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.eventTypeIds)},palette:"green"});
+ Object.assign(state,{favouriteUniversity:typeof pref.favouriteUniversity==="string"?pref.favouriteUniversity:"",favouriteUnit:pref.favouriteUnit??"",targetExam:pref.targetExam??"",theme:pref.theme==="light"||pref.theme==="dark"?pref.theme:"light",view:["list","month"].includes(pref.calendarView)?pref.calendarView:"list",onlyMyTargets:pref.onlyMyTargets!==false,calendarFilters:{universityIds:safeFilterIds(pref.calendarFilters&&pref.calendarFilters.universityIds),unitIds:safeFilterIds(pref.calendarFilters&&pref.calendarFilters.unitIds),eventTypeIds:safeFilterIds(pref.calendarFilters&&pref.calendarFilters.eventTypeIds)},reminderFilters:{institutionGroupIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.institutionGroupIds),universityIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.universityIds),cycleIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.cycleIds),unitIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.unitIds),eventTypeIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.eventTypeIds)},palette:"green"});
  const date=new Date(todayKey+"T00:00:00Z");
  state.month=date.getUTCMonth()+1;state.year=date.getUTCFullYear();state.selectedDate=todayKey;
  state.weekStart=startOfWeekISO(todayKey,CALENDAR_WEEK_START);

@@ -15,7 +15,7 @@ test("calendar assets and service-worker cache use the same fresh version", () =
   assert.equal(assets.length, 2);
   assert.equal(new Set(assets.map(m => m[2])).size, 1);
   assert.deepEqual(workerAssets.map(m => m[1]), assets.map(m => m[2]));
-  assert.match(worker, /const CACHE_NAME = "admission-calendar-v\d+"/);
+  assert.match(worker, /const CACHE_NAME = "admission-calendar-v\d+(?:-[^"]+)?"/);
 });
 
 test("offline worker caches shell stale-while-revalidate, dataset network-first, and clears older caches", () => {
@@ -55,7 +55,7 @@ test("notices distinguish official circulars/notices from third-party news disco
   assert.match(app, /data-official="/);
 });
 
-test("theme control is an icon-only toggle on topbar with >= 48px target and mode-aware glyph", () => {
+test("theme control is an icon-only toggle on topbar with >= 44px target and mode-aware glyph", () => {
   const button = html.match(/<button[^>]*id="themeToggle"[^>]*>[\s\S]*?<\/button>/);
   assert.ok(button, "theme toggle button exists");
   assert.match(button[0], /<svg[\s\S]*aria-hidden="true"/);

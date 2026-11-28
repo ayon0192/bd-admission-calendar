@@ -25,3 +25,10 @@
 @media(min-width:701px){.bdac-ai__launcher{bottom:22px}.bdac-ai__panel{bottom:88px}}
 @media(max-width:380px){.bdac-ai__launcher{right:12px;min-height:50px;min-width:54px}.bdac-ai__panel{right:8px;width:calc(100vw - 16px);bottom:calc(var(--bottom-nav-h,64px) + env(safe-area-inset-bottom,0px) + 74px)}}
 @media(prefers-reduced-motion:reduce){.bdac-ai__panel,.bdac-ai__launcher{scroll-behavior:auto;transition:none}}
+
+.bdac-ai__launcher{width:48px;height:48px;min-width:48px;min-height:48px;padding:0;border-radius:50%;right:12px;bottom:calc(var(--bottom-nav-h,60px) + env(safe-area-inset-bottom,0px) + 8px);gap:0}
+.bdac-ai__launcher span{display:none}
+.bdac-ai__launcher svg{width:22px;height:22px}
+.bdac-ai__panel{bottom:calc(var(--bottom-nav-h,60px) + env(safe-area-inset-bottom,0px) + 66px)}
+.bdac-ai__select{min-height:44px;padding:6px 10px;border:1px solid var(--border);border-radius:10px;background:var(--card);color:var(--text);font:600 13px/1.2 var(--font-sans);white-space:nowrap}
+@media(min-width:701px){.bdac-ai__launcher{bottom:20px}.bdac-ai__panel{bottom:82px}}

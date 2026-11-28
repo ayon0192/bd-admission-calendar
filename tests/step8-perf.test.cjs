@@ -23,9 +23,9 @@ test("service worker caches the redesigned shell, AI, owner-select and release a
  assert.match(sw, /X-Calendar-Cache/);
  assert.match(sw, /release-updates\.css\?v=20261128-polling-1/);
  assert.match(sw, /release-updates\.js\?v=20261128-polling-1/);
- assert.match(sw, /ai-assistant\.css\?v=20261128-ai-1/);
- assert.match(sw, /ai-assistant\.js\?v=20261128-ai-1/);
- assert.match(sw, /admission-calendar-v27/);
+ assert.match(sw, /ai-assistant\.css\?v=20261128-ai-2/);
+ assert.match(sw, /ai-assistant\.js\?v=20261128-ai-2/);
+ assert.match(sw, /admission-calendar-v28-ui-v2/);
   assert.match(sw, /owner-select\.css/);
   assert.match(sw, /owner-select\.js/);
 });
@@ -46,6 +46,6 @@ test("long lists chunk at 20 with আরও দেখাও, content-visibility 
  assert.match(js, /data-show-more="uni"/);
  assert.match(js, /data-show-more="notice"/);
  assert.match(js, /আরও দেখাও/);
- assert.match(js, /তুমি অফলাইনে আছ। শেষবার সংরক্ষিত তথ্য দেখাচ্ছি/);
+ assert.match(js, /অফলাইন মোড · শেষবার সংরক্ষিত তথ্য দেখাচ্ছি/);
  assert.match(css, /content-visibility:auto/);
 });

@@ -8,14 +8,14 @@ const app = fs.readFileSync(path.join(root, "assets/js/main-shell.js"), "utf8");
 const core = require(path.join(root, "assets/js/admission-core.js"));
 const dataset = JSON.parse(fs.readFileSync(path.join(root, "data/admission-records.json"), "utf8"));
 
-test("Me page (#page-profile) exists in shell and uses four reminder time toggles plus .ics export", () => {
+test("Me page (#page-profile) exists in shell and uses four reminder time toggles and an accessible phone-calendar action", () => {
   assert.ok(html.includes('id="page-profile"'));
   assert.ok(html.includes('data-page="profile"'));
   for (const m of [10080, 4320, 1440, 180]) {
     assert.ok(app.includes("[" + m + ","), "missing offset " + m);
   }
   assert.match(app, /data-ics-bulk="1"/);
-  assert.match(app, /ক্যালেন্ডারে যোগ করো \(\.ics\)/);
+  assert.match(app, /aria-label="ফোনের ক্যালেন্ডারে যোগ করো"/);
 });
 
 test("empty reminder filters match all eligible confirmed/announced non-range events in core", () => {

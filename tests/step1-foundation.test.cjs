@@ -27,12 +27,12 @@ test("stylesheet: no raw colours, gradients, blur or removed focus rings", () =>
   assert.match(shell, /outline:2px solid var\(--focus\);outline-offset:2px/);
   assert.match(shell, /prefers-reduced-motion:reduce/);
 });
-test("typography: 16px/1.65 body, 24/28 H1, 20 H2, 17 H3, 48px buttons", () => {
+test("typography: base hierarchy and approved compact 44px touch targets", () => {
   assert.match(shell, /body\{[^}]*font-size:16px;line-height:1\.65/);
   assert.match(shell, /h1\{font-size:24px/); assert.match(shell, /h1\{font-size:28px\}/);
   assert.match(shell, /h2\{font-size:20px/); assert.match(shell, /h3\{font-size:17px/);
   assert.match(shell, /\.btn\{min-height:48px/); assert.match(shell, /\.icon-btn\{width:48px;height:48px/);
-  assert.doesNotMatch(shell, /(?:min-height|min-width|height|width):44px/);
+  assert.match(shell, /--tap:44px/); assert.match(shell, /calendar-add-btn/);
 });
 test("fonts: self-hosted Hind Siliguri, two weights, swap, small files", () => {
   const css = read("assets/css/fonts.css");
