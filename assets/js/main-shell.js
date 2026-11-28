@@ -758,12 +758,14 @@ function renderCalEventRow(e,compactDate=false){
  const urgentChip=c.urgency==="past"?'<span class="count-chip">শেষ হয়েছে</span>':'<span class="count-chip" data-urgency="'+c.urgency+'">'+esc(c.text)+'</span>';
  const title=e.title||TYPE_LABEL[e.type]||"ভর্তি কার্যক্রম";
  const status=sv.key==="confirmed"?'<span class="verified-mark" role="img" aria-label="অফিসিয়াল সূত্রে নিশ্চিত" title="অফিসিয়াল সূত্রে নিশ্চিত"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 9 4-1 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>':badgeHtml(sv);
+ const possessive=e.university.endsWith("য়")?e.university.slice(0,-1)+"য়ের":e.university+"-এর";
+ const detailLabel=compactDate?possessive+" বিস্তারিত":"বিস্তারিত";
  return '<article class="cal-event-row" data-status="'+sv.key+'" data-urgency="'+c.urgency+'">'+
   '<div class="cal-event-top"><span class="cal-type-badge" data-kind="'+sh.cls+'"><span aria-hidden="true">'+sh.sym+'</span> '+esc(TYPE_LABEL[e.type]||sh.label)+'</span>'+status+'</div>'+
   '<h4 class="cal-event-uni">'+esc(e.university)+'</h4>'+
   '<p class="dl-meta">'+esc(title)+' · '+esc(unitLabel(e.unit))+'</p>'+
   '<p class="dl-meta cal-event-time">'+(compactDate?esc(timeText):esc(dateText)+" · "+esc(timeText))+'</p>'+
-  '<div class="cal-event-foot">'+urgentChip+'<div class="row wrap">'+icsButtonHtml(e)+'<button class="btn small" type="button" data-action="event-detail" data-id="'+esc(e.id)+'">বিস্তারিত<span class="sr-only"> — '+esc(e.university)+' · '+esc(title)+'</span></button></div></div></article>';
+  '<div class="cal-event-foot">'+urgentChip+'<div class="row wrap">'+icsButtonHtml(e)+'<button class="btn small" type="button" data-action="event-detail" data-id="'+esc(e.id)+'">'+esc(detailLabel)+'<span class="sr-only"> — '+esc(e.university)+' · '+esc(title)+'</span></button></div></div></article>';
 }
 function renderCalendarLegend(){
  const items=[["open","●","আবেদন শুরু"],["deadline","◆","আবেদনের শেষ"],["admit","▲","প্রবেশপত্র"],["exam","■","ভর্তি পরীক্ষা"],["result","★","ফল"]];
