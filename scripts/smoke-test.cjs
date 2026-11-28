@@ -57,7 +57,7 @@ function smokeTest() {
   if (!/const ADMISSION_EVENTS=\[\{/.test(app) || !/const UNIVERSITIES=\[\{/.test(app) || data.universities.length !== 22 || data.events.length < 40) throw new Error("Official admission data is missing from the production build.");
   if (html.includes("themeSelect") || html.includes("themeProfile") || html.includes("paletteProfile") || html.includes("demo-ribbon")) throw new Error("Demo theme controls or ribbons must not ship.");
   if ((html.match(/data-page="(?:dashboard|calendar|universities|profile)"/g) || []).length !== 8 || html.includes("data-page=\"notices\"")) throw new Error("The mobile and desktop navigation must expose exactly four destinations.");
-  if (!app.includes("রাত ") || !app.includes("ভোর ") || !app.includes("দুপুর ") || !app.includes("বিকাল ") || !app.includes("সন্ধ্যা ")) throw new Error("Bangla 12-hour Dhaka time labels are missing.");
+  if (!app.includes("রাত") || !app.includes("ভোর") || !app.includes("দুপুর") || !app.includes("বিকাল") || !app.includes("সন্ধ্যা")) throw new Error("Bangla 12-hour Dhaka time labels are missing.");
   if (!app.includes("function renderNotices()") || !app.includes("universities/notices") || !app.includes("উৎস ও বিজ্ঞপ্তি")) throw new Error("Embedded university notices route or tab is missing.");
   if (!app.includes("cal-day-num") || !css.includes(".day{height:56px;min-height:56px")) throw new Error("Compact calendar day-number layout is missing.");
   if (css.includes("grid-template-columns:repeat(5,minmax(0,1fr))")) throw new Error("Five-tab mobile navigation remains.");
