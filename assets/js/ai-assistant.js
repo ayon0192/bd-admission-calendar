@@ -18,7 +18,7 @@
     </button>
     <section class="bdac-ai__panel" id="bdacAiPanel" role="dialog" aria-label="ভর্তি সহায়িকা এআই" aria-modal="false" hidden>
       <header class="bdac-ai__header">
-        <div><strong>ভর্তি সহায়িকা এআই</strong><small>শুধু সাইটের তথ্য থেকে উত্তর</small></div>
+        <div><strong>ভর্তি সহায়িকা এআই</strong><small>শুধু সাইটের তথ্য থেকে উত্তর</small></div><button class="bdac-ai__select" type="button" data-owner-select-trigger aria-label="পৃষ্ঠার উপাদান নির্বাচন মোড চালু করো" title="পৃষ্ঠার উপাদান নির্বাচন মোড চালু করো">উপাদান নির্বাচন</button>
         <button class="bdac-ai__close" type="button" aria-label="চ্যাট বন্ধ করো">×</button>
       </header>
       <div class="bdac-ai__messages" role="log" aria-live="polite" aria-relevant="additions text"></div>
