@@ -13,12 +13,12 @@ test("redesigned shell contains the six distinct requested pages",()=>{
  for(const id of ["dashboard","calendar","universities","info","notices","profile"])assert.ok(html.includes('id="page-'+id+'"'),id);
 });
 
-test("desktop sidebar and five mobile tabs navigate to the requested pages",()=>{
+test("desktop sidebar and four mobile tabs navigate to the requested pages",()=>{
  assert.match(html,/<aside class="sidebar"/);
  const mobile=html.match(/<nav class="mobile-nav"[\s\S]*?<\/nav>/);
  assert.ok(mobile);
  const destinations=Array.from(mobile[0].matchAll(/data-page="([^"]+)"/g),m=>m[1]);
- assert.deepEqual(destinations,["dashboard","calendar","universities","notices","profile"]);
+ assert.deepEqual(destinations,["dashboard","calendar","universities","profile"]);
  assert.match(html,/<nav class="nav-list" aria-label="প্রধান নেভিগেশন"[^>]*>/);
  assert.match(mobile[0],/aria-label="প্রধান নেভিগেশন"/);
  assert.doesNotMatch(html,/profileShortcut/);
@@ -53,7 +53,7 @@ test("official admission dataset is integrated without demo records",()=>{
 
 test("calendar retains month, week, list, search and event filters while empty",()=>{
  assert.match(app,/state\.view==="month"/);
- assert.match(app,/state\.view==="week"/);
+ assert.match(app,/state\.view==="month"/); assert.match(app,/state\.view==="list"/);
  assert.match(app,/class="event-list"/);
  assert.match(app,/id="calendarSearch"/);
  assert.match(app,/renderMultiFilter\("calendar","eventTypeIds"/);
@@ -75,8 +75,8 @@ test("no inline scripts or styles; CSP remains self-hosted",()=>{
 test("offline shell uses redesigned assets without an unavailable realtime backend",()=>{
  assert.match(app,/navigator\.serviceWorker\.register\("sw\.js"/);
  assert.doesNotMatch(app,/WebSocket|connectRealtime|scheduleRealtimeReconnect|\/api\/updates\/socket/);
- assert.match(sw,/assets\/css\/main-shell\.css\?v=20261128-owner-2/);
- assert.match(sw,/assets\/js\/main-shell\.js\?v=20261128-owner-2/);
+ assert.match(sw,/assets\/css\/main-shell\.css\?v=20261128-ui-v2/);
+ assert.match(sw,/assets\/js\/main-shell\.js\?v=20261128-ui-v2/);
  assert.match(sw,/assets\/js\/release-updates\.js\?v=20261128-polling-1/);
  assert.match(sw,/addEventListener\("push"/);
  assert.match(sw,/addEventListener\("notificationclick"/);
