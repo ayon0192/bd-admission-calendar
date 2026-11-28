@@ -6473,11 +6473,11 @@
     },
     {
       "id": "src-afmc-site",
-      "label": "AFMC official website",
+      "label": "AFMC official institutional website",
       "sourceType": "official_admission_portal",
       "url": "https://www.afmc.edu.bd/",
-      "retrievedAt": "2026-11-23T20:05:00+06:00",
-      "documentReference": "Official notice index checked; no 2026–27 admission circular verified in the retrieved page."
+      "retrievedAt": "2026-11-29T00:53:00+06:00",
+      "documentReference": "Institution homepage only; the current 2026–27 AFMC/Army/Navy Medical admission circular is directly recorded under src-afmc-circular. This homepage source is not used as evidence for circular dates or eligibility."
     },
     {
       "id": "src-butex-portal",
