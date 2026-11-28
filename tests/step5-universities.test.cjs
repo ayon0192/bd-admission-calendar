@@ -46,8 +46,8 @@ test("universities detail uses ARIA tabs, contextual buttons, star toggle and #i
  assert.match(js, /role="tab"/);
  assert.match(js, /role="tabpanel"/);
  assert.match(js, /ArrowRight/);
- assert.match(js, /র বিস্তারিত দেখো/);
- assert.match(js, /লক্ষ্যে যোগ করো/);
+ assert.match(js, /class="uni-row"/);
+ assert.match(js, /aria-pressed=/);
  assert.match(js, /if\(root==="info"\)/);
  assert.match(js, /একটি ইউনিট বেছে নাও/);
  assert.doesNotMatch(css.slice(css.indexOf("/* ---- ভার্সিটি")), /#[0-9a-fA-F]{3,8}\b|gradient|backdrop-filter/);
