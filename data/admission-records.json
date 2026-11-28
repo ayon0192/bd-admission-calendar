@@ -6625,11 +6625,11 @@
     },
     {
       "id": "src-agri-circular-copy",
-      "label": "Agricultural Cluster 2026–27 circular — archived document text",
+      "label": "Archived secondary Agricultural Cluster circular copy — conflicting fee/seat count; superseded by official circular",
       "sourceType": "third_party_discovery_only",
       "url": "https://students.bd/bn/notice/agricultural-cluster-admission-circular-2026-2027",
       "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "Archived circular text: applications 25 November–15 December; fee BDT 1,600; test 2 January 2027, 11:00–12:00. Use BAU official notice as issuer validation."
+      "documentReference": "This archived secondary copy reports BDT 1,600 and a conflicting seat total. The signed official circular (src-agri-official-circular) confirms BDT 1,500 excluding transaction charge and 3,775 seats; use the official source for verified values."
     },
     {
       "id": "src-agri-official-circular",
