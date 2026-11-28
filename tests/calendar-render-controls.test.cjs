@@ -55,7 +55,7 @@ test("notices distinguish official circulars/notices from third-party news disco
   assert.match(app, /data-official="/);
 });
 
-test("theme control is an icon-only toggle on topbar with >= 48px target and mode-aware glyph", () => {
+test("theme control is an icon-only toggle on topbar with >= 44px target and mode-aware glyph", () => {
   const button = html.match(/<button[^>]*id="themeToggle"[^>]*>[\s\S]*?<\/button>/);
   assert.ok(button, "theme toggle button exists");
   assert.match(button[0], /<svg[\s\S]*aria-hidden="true"/);
