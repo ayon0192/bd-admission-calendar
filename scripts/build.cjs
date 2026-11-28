@@ -44,7 +44,7 @@ function buildSite() {
   }
   fs.writeFileSync(htmlPath, htmlWithReleaseClient, "utf8");
 
-  const assetVersion = "20261128-owner-2";
+  const assetVersion = "20261128-ui-v2";
   const updatedHtml = fs.readFileSync(htmlPath, "utf8")
     .replace(/assets\/js\/main-shell\.js\?v=[^"]+/g, "assets/js/main-shell.js?v=" + assetVersion)
     .replace(/assets\/css\/main-shell\.css\?v=[^"]+/g, "assets/css/main-shell.css?v=" + assetVersion);
