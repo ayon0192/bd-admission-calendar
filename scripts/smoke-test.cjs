@@ -56,6 +56,12 @@ function smokeTest() {
   if (!html.includes('id="themeToggle"') || !app.includes("function applyTheme()") || !app.includes("button.setAttribute(\"aria-pressed\"")) throw new Error("Single-button theme toggle is missing.");
   if (!/const ADMISSION_EVENTS=\[\{/.test(app) || !/const UNIVERSITIES=\[\{/.test(app) || data.universities.length !== 22 || data.events.length < 40) throw new Error("Official admission data is missing from the production build.");
   if (html.includes("themeSelect") || html.includes("themeProfile") || html.includes("paletteProfile") || html.includes("demo-ribbon")) throw new Error("Demo theme controls or ribbons must not ship.");
+  if ((html.match(/data-page="(?:dashboard|calendar|universities|profile)"/g) || []).length !== 8 || html.includes("data-page=\"notices\"")) throw new Error("The mobile and desktop navigation must expose exactly four destinations.");
+  if (!app.includes("রাত ") || !app.includes("ভোর ") || !app.includes("দুপুর ") || !app.includes("বিকাল ") || !app.includes("সন্ধ্যা ")) throw new Error("Bangla 12-hour Dhaka time labels are missing.");
+  if (!app.includes("function renderNotices()") || !app.includes("universities/notices") || !app.includes("উৎস ও বিজ্ঞপ্তি")) throw new Error("Embedded university notices route or tab is missing.");
+  if (!app.includes("cal-day-num") || !css.includes(".day{height:56px;min-height:56px")) throw new Error("Compact calendar day-number layout is missing.");
+  if (css.includes("grid-template-columns:repeat(5,minmax(0,1fr))")) throw new Error("Five-tab mobile navigation remains.");
+  if (html.includes("নির্বাচন মোড চালু করতে ৭ বার ট্যাপ করুন")) throw new Error("The owner selection trigger remains in the top bar.");
   if (/<script\b(?![^>]*\bsrc=)/i.test(html) || /<style\b/i.test(html) || /\sstyle\s*=/i.test(html)) throw new Error("Inline script/style markup is not allowed by the production CSP.");
   if (!app.includes('navigator.serviceWorker.register("sw.js"')) throw new Error("Offline app-shell registration is missing.");
   if (/WebSocket|connectRealtime|scheduleRealtimeReconnect|\/api\/updates\/socket/.test(app)) throw new Error("An unavailable realtime backend must not be referenced by the application shell.");
