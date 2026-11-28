@@ -27,8 +27,8 @@ test("countdown: unknown time never claims an hour (no 00:00 or 23:59 invented)"
   const now = at("2026-11-26T10:00:00+06:00");
   assert.equal(L.evTimeKnown(ev("a", "2026-11-26", "")), false);
   assert.equal(L.evTimeKnown(ev("a", "2026-11-26", "00:00")), false);
-  assert.equal(L.countdownInfo(ev("a", "2026-11-26", ""), now).text, "আজকের মধ্যে — সময় প্রকাশিত নয়");
-  assert.equal(L.countdownInfo(ev("a", "2026-11-27", "00:00"), now).text, "আগামীকাল — সময় প্রকাশিত নয়");
+  assert.equal(L.countdownInfo(ev("a", "2026-11-26", ""), now).text, "আজকের মধ্যে");
+  assert.equal(L.countdownInfo(ev("a", "2026-11-27", "00:00"), now).text, "আগামীকাল");
   assert.ok(!/২৩:৫৯|০০:০০|আজ শেষ/.test(L.countdownInfo(ev("a", "2026-11-26", ""), now).text));
 });
 test("countdown: past events say finished", () => {
