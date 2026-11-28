@@ -4,8 +4,8 @@ Canonical structured dataset: `admission-records.json`.
 
 ## Coverage at this revision — checked 23 November 2026
 
-- 22 route/institution records and 22 admission-cycle records are retained; the project scope has not been expanded.
-- Current dataset: 52 unit/detail records, 83 calendar events, 6 circular/official-announcement records, 6 reviewed notices and 38 source records.
+- 23 route/institution records and 23 admission-cycle records are retained, including BUP's newly verified 2026–27 undergraduate cycle.
+- Current dataset: 60 unit/detail records, 107 calendar events, 10 circular/official-announcement records, 10 reviewed notices and 41 source records.
 - Full official circular/portal dates are available for DU, RU, JU, JnU, KUET and BUTEX. Official CoU press releases now confirm its revised application window and unit-wise test schedule.
 - Authority-announced schedules have also been added for BUET, CU, Khulna University, SUST, RUET, GST, the Agricultural Cluster, MBBS and BDS. MIST details are recorded from a full archived copy of its 2026–27 notice and remain labelled authority-announced pending direct portal extraction.
 - CUET's 23 January 2027 date is explicitly tentative because CUET's own page describes it as a probable date.
@@ -48,3 +48,12 @@ node scripts/build.cjs
 ```
 
 The build validates the JSON, generates the shell's university/event/detail/circular/notice/source collections through `scripts/integrate-admission-data.cjs`, and copies the canonical JSON to `dist/data/admission-records.json`. The dashboard, calendar, university directory/detail, admission-information and notices pages consume the generated records. The offline service worker deliberately does not cache the admission dataset.
+
+
+## Latest audit — 29 November 2026
+
+- Jagannath University’s official 2026–27 admission portal identifies the application opening as 22 November 2026 at 10:00; the earlier 25 November value has been corrected. The 10 December closing date and published unit-wise exam dates are unchanged.
+- DGME’s official 25 November MBBS/BDS instructions now confirm applications 25 November–3 December, fee payment through 4 December, admit-card download 14–17 December, and the common test on 18 December 10:00–11:15. Application fee is BDT 1,000. Eligibility and official notice links are recorded separately for MBBS and BDS.
+- AFMC’s official 26 November circular covers AFMC, five Army Medical Colleges and one Navy Medical College. Applications run 29 November 2026–4 January 2027; the test is 15 January 2027, 10:00–11:15; application fee BDT 1,000. AFMC-specific physical criteria are distinguished from common academic eligibility.
+- BUP’s official 17 November 2026 circular was added as a public-university undergraduate route. Only Bachelor’s programmes are included; postgraduate programmes are excluded. Application dates are 1 December 2026–5 January 2027, eligible-candidate list 10 January, admit-card download from 11 January, and faculty-wise tests 16–23 January. FST/FET/FMS share one application fee when applying to all three faculties.
+- BUP’s circular does not publish a final-result or admission/waitlist schedule; no such dates have been inferred.
