@@ -14,8 +14,8 @@ const ids = list => new Set(list.map(x => x.id));
 for (const collection of Core.COLLECTIONS) {
   if (ids(data[collection]).size !== data[collection].length) throw new Error(collection + " contains duplicate IDs.");
 }
-if (data.universities.length !== 22) throw new Error("Expected exactly 22 admission routes.");
-if (data.admissionCycles.length !== 22) throw new Error("Expected one 2026-27 cycle per route.");
+if (data.universities.length !== 24) throw new Error("Expected exactly 24 admission routes.");
+if (data.admissionCycles.length !== 24) throw new Error("Expected one 2026-27 cycle per route.");
 const event = id => data.events.find(x => x.id === id);
 if (!event("DU-APP-DEADLINE") || event("DU-APP-DEADLINE").startsAt !== "2026-11-28T00:00:00+06:00") throw new Error("DU extended deadline is missing or incorrect.");
 if (event("RU-A-EXAM")?.dateOnly !== "2027-02-20" || event("RU-B-EXAM")?.dateOnly !== "2027-02-12" || event("RU-C-EXAM")?.dateOnly !== "2027-02-13") throw new Error("RU official unit exam dates are missing or incorrect.");

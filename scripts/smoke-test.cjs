@@ -54,7 +54,7 @@ function smokeTest() {
   const requiredPages = ["page-dashboard", "page-calendar", "page-universities", "page-info", "page-notices", "page-profile"];
   if (requiredPages.some(id => !html.includes('id="' + id + '"'))) throw new Error("The redesigned six-page shell is incomplete.");
   if (!html.includes('id="themeToggle"') || !app.includes("function applyTheme()") || !app.includes("button.setAttribute(\"aria-pressed\"")) throw new Error("Single-button theme toggle is missing.");
-  if (!/const ADMISSION_EVENTS=\[\{/.test(app) || !/const UNIVERSITIES=\[\{/.test(app) || data.universities.length !== 22 || data.events.length < 40) throw new Error("Official admission data is missing from the production build.");
+  if (!/const ADMISSION_EVENTS=\[\{/.test(app) || !/const UNIVERSITIES=\[\{/.test(app) || data.universities.length !== 24 || data.events.length < 40) throw new Error("Official admission data is missing from the production build.");
   if (html.includes("themeSelect") || html.includes("themeProfile") || html.includes("paletteProfile") || html.includes("demo-ribbon")) throw new Error("Demo theme controls or ribbons must not ship.");
   if ((html.match(/data-page="(?:dashboard|calendar|universities|profile)"/g) || []).length !== 8 || html.includes("data-page=\"notices\"")) throw new Error("The mobile and desktop navigation must expose exactly four destinations.");
   if (!app.includes("রাত") || !app.includes("ভোর") || !app.includes("দুপুর") || !app.includes("বিকাল") || !app.includes("সন্ধ্যা")) throw new Error("Bangla 12-hour Dhaka time labels are missing.");

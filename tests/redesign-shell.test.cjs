@@ -40,7 +40,7 @@ test("theme has exactly one icon-only toggle, no theme select, and persists loca
 
 test("official admission dataset is integrated without demo records",()=>{
  const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
- assert.equal(data.universities.length,22);
+ assert.equal(data.universities.length,24);
  assert.ok(data.events.length>=40);
  assert.match(app,/const ADMISSION_EVENTS=\[\{/);
  assert.match(app,/const UNIVERSITIES=\[\{/);

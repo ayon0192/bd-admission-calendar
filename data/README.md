@@ -2,14 +2,14 @@
 
 Canonical structured dataset: `admission-records.json`.
 
-## Coverage at this revision — checked 23 November 2026
+## Coverage at this revision — checked 29 November 2026
 
-- 22 route/institution records and 22 admission-cycle records are retained; the project scope has not been expanded.
-- Current dataset: 52 unit/detail records, 83 calendar events, 6 circular/official-announcement records, 6 reviewed notices and 38 source records.
+- 24 route/institution records and 24 admission-cycle records are retained, including BUP's undergraduate cycle and AAUB's specialized BSc route.
+- Current dataset: 61 unit/detail records, 107 calendar events, 10 circular/official-announcement records, 11 reviewed notices and 44 source records.
 - Full official circular/portal dates are available for DU, RU, JU, JnU, KUET and BUTEX. Official CoU press releases now confirm its revised application window and unit-wise test schedule.
 - Authority-announced schedules have also been added for BUET, CU, Khulna University, SUST, RUET, GST, the Agricultural Cluster, MBBS and BDS. MIST details are recorded from a full archived copy of its 2026–27 notice and remain labelled authority-announced pending direct portal extraction.
 - CUET's 23 January 2027 date is explicitly tentative because CUET's own page describes it as a probable date.
-- IUT and AFMC remain awaiting a verifiable 2026–27 undergraduate circular in the sources checked.
+- IUT remains awaiting a verifiable 2026–27 undergraduate circular in the sources checked. AFMC's official 26 November circular has since been verified and is documented below.
 - PUST and BAU are listed as cluster participants; their shared test dates are shown under the respective GST/Agricultural Cluster routes to avoid duplicate calendar events.
 - A schedule-conflict notice flags the 5 February 2027 overlap reported for CU B Unit, Khulna University C Unit and CoU A Unit. No assumed rescheduling has been made.
 - DU's special notice extended the application deadline to 28 November 2026 at 00:00. Earlier deadlines are superseded.
@@ -24,7 +24,7 @@ Canonical structured dataset: `admission-records.json`.
 - SUST's 1 November press release moves the test to 17–18 January 2027; unit-wise allocation/application window remains unknown.
 - BUET application opens 1 December, closes 7 January; fee payment through 8 January; test 1 February 2027. The dates are marked authority-announced based on BUET's reported circular.
 - RUET's Steering Committee announced 28 January 2027; application window remains unannounced.
-- Agricultural Cluster: application 25 November–15 December 2026, fee BDT 1,600, test 2 January 2027, 11:00–12:00. Conflicting published seat totals were omitted.
+- Agricultural Cluster: official 19 November circular confirms application 25 November–15 December 2026, fee BDT 1,500 excluding transaction charge, 3,775 seats across nine universities, SSC/HSC eligibility, and test 2 January 2027, 11:00–12:00.
 - Medical and dental tests are planned for 18 December 2026 after the Appellate Division's 23 November order; the DGME circular was still expected and application dates were not inferred.
 - MIST archived 2026–27 circular: application 5–21 January 2027; Unit C 5 February; Units A/B 6 February.
 - GST test schedule: Unit B 19 March, Unit C and D 20 March, Unit A 27 March 2027. Unit D time is 15:00–16:00; other units are 11:00–12:00. Application details remain pending.
@@ -48,3 +48,21 @@ node scripts/build.cjs
 ```
 
 The build validates the JSON, generates the shell's university/event/detail/circular/notice/source collections through `scripts/integrate-admission-data.cjs`, and copies the canonical JSON to `dist/data/admission-records.json`. The dashboard, calendar, university directory/detail, admission-information and notices pages consume the generated records. The offline service worker deliberately does not cache the admission dataset.
+
+
+## Latest audit — 29 November 2026
+
+- Jagannath University’s official 2026–27 admission portal identifies the application opening as 22 November 2026 at 10:00; the earlier 25 November value has been corrected. The 10 December closing date and published unit-wise exam dates are unchanged.
+- DGME’s official 25 November MBBS/BDS instructions now confirm applications 25 November–3 December, fee payment through 4 December, admit-card download 14–17 December, and the common test on 18 December 10:00–11:15. Application fee is BDT 1,000. Eligibility and official notice links are recorded separately for MBBS and BDS.
+- AFMC’s official 26 November circular covers AFMC, five Army Medical Colleges and one Navy Medical College. Applications run 29 November 2026–4 January 2027; the test is 15 January 2027, 10:00–11:15; application fee BDT 1,000. AFMC-specific physical criteria are distinguished from common academic eligibility.
+- BUP’s official 17 November 2026 circular was added as a public-university undergraduate route. Only Bachelor’s programmes are included; postgraduate programmes are excluded. Application dates are 1 December 2026–5 January 2027, eligible-candidate list 10 January, admit-card download from 11 January, and faculty-wise tests 16–23 January. FST/FET/FMS share one application fee when applying to all three faculties.
+- BUP’s circular does not publish a final-result or admission/waitlist schedule; no such dates have been inferred.
+
+- Agricultural Cluster fee and seat count were corrected from the archived secondary circular copy to the direct official circular: BDT 1,500 excluding transaction charge and 3,775 total seats (not the previously reported BDT 1,600 / conflicting seat count).
+
+- Aviation and Aerospace University, Bangladesh (AAUB) has been added as a specialized public-institution route. Its official portal lists four BSc programmes, but the current live page says the BSc test date and application dates are Not Declared. An earlier indexed version displayed 30 January 2027 and venues; that date remains tentative until the detailed notice is published.
+
+- CUET was rechecked against its current official Admission page: it now says no undergraduate admission test is currently scheduled, while the 19 September academic-information notice had only called 23 January 2027 probable. The 23 January date remains tentative; no application dates were inferred.
+- IUT's official notice portal was rechecked on 29 November: it still shows the 2025–26 cycle closed and no 2026–27 undergraduate notice. IUT remains awaiting an official 2026–27 notice.
+
+- AAUB's current live portal was rechecked and conflicts with an earlier indexed version: the current page says BSc application dates and test date are Not Declared, and the detailed notice is forthcoming. The earlier 30 January 2027 date is now explicitly tentative, not confirmed; its earlier venue details were removed.

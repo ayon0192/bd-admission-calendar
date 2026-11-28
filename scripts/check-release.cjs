@@ -44,7 +44,7 @@ function check(root = path.resolve(__dirname, "..")) {
   appScripts.forEach(x => require(/\bdefer\b/i.test(x.attrs), "Application JavaScript must be deferred."));
   require(/const ADMISSION_EVENTS=\[\{/.test(app), "Official admission events were not integrated.");
   require(/const UNIVERSITIES=\[\{/.test(app), "Official university directory was not integrated.");
-  require(dataset.universities.length === 22 && dataset.events.length >= 40, "The official admission dataset is incomplete.");
+  require(dataset.universities.length === 24 && dataset.events.length >= 40, "The official admission dataset is incomplete.");
   require(app.includes("function dataStateEmpty(title)"), "A stable empty-state renderer is required.");
   require(app.includes("function applyTheme()") && app.includes("localStorage.setItem(V2_KEY"), "Theme and preferences must persist locally.");
   require(app.includes('navigator.serviceWorker.register("sw.js"'), "Offline app-shell registration is missing.");
