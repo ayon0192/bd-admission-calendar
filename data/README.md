@@ -4,8 +4,8 @@ Canonical structured dataset: `admission-records.json`.
 
 ## Coverage at this revision — checked 23 November 2026
 
-- 23 route/institution records and 23 admission-cycle records are retained, including BUP's newly verified 2026–27 undergraduate cycle.
-- Current dataset: 60 unit/detail records, 106 calendar events, 10 circular/official-announcement records, 10 reviewed notices and 41 source records.
+- 24 route/institution records and 24 admission-cycle records are retained, including BUP's newly verified 2026–27 undergraduate cycle.
+- Current dataset: 61 unit/detail records, 107 calendar events, 10 circular/official-announcement records, 11 reviewed notices and 42 source records.
 - Full official circular/portal dates are available for DU, RU, JU, JnU, KUET and BUTEX. Official CoU press releases now confirm its revised application window and unit-wise test schedule.
 - Authority-announced schedules have also been added for BUET, CU, Khulna University, SUST, RUET, GST, the Agricultural Cluster, MBBS and BDS. MIST details are recorded from a full archived copy of its 2026–27 notice and remain labelled authority-announced pending direct portal extraction.
 - CUET's 23 January 2027 date is explicitly tentative because CUET's own page describes it as a probable date.
@@ -59,3 +59,5 @@ The build validates the JSON, generates the shell's university/event/detail/circ
 - BUP’s circular does not publish a final-result or admission/waitlist schedule; no such dates have been inferred.
 
 - Agricultural Cluster fee and seat count were corrected from the archived secondary circular copy to the direct official circular: BDT 1,500 excluding transaction charge and 3,775 total seats (not the previously reported BDT 1,600 / conflicting seat count).
+
+- Aviation and Aerospace University, Bangladesh (AAUB) has been added as a specialized public-institution route. Its official portal lists four BSc programmes and the test date as 30 January 2027 at the Lalmonirhat campus and BAF Shaheen College Dhaka. BSc application dates, fee and detailed circular remain unpublished; these have not been inferred.
