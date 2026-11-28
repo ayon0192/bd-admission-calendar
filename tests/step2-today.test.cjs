@@ -5,10 +5,19 @@ const path = require("node:path");
 const vm = require("node:vm");
 const js = fs.readFileSync(path.join(__dirname, "../assets/js/main-shell.js"), "utf8");
 const block = js.slice(js.indexOf("/* ==== TODAY-LOGIC-START"), js.indexOf("/* ==== TODAY-LOGIC-END ==== */"));
-const L = vm.runInNewContext(block + ";({countdownInfo,pickTop3,evTimeKnown,evEndMs,dayDiff,appKey,stepsFor,statusView})", { Intl, Date });
+const L = vm.runInNewContext(block + ";({countdownInfo,pickTop3,evTimeKnown,evEndMs,dayDiff,appKey,stepsFor,statusView,timeLabel})", { Intl, Date });
 const at = iso => Date.parse(iso);            // a fixed "now"
 const ev = (id, date, time, extra = {}) => ({ id, university: "ঢাকা", cycleId: "C1", unitId: "", type: "application_deadline", date, time, verified: true, conflict: false, status: "officially_confirmed", ...extra });
 
+test("time labels use the required Bengali 12-hour Asia/Dhaka periods", () => {
+  assert.equal(L.timeLabel("00:00"), "রাত ১২:০০");
+  assert.equal(L.timeLabel("04:00"), "ভোর ৪:০০");
+  assert.equal(L.timeLabel("06:00"), "সকাল ৬:০০");
+  assert.equal(L.timeLabel("12:00"), "দুপুর ১২:০০");
+  assert.equal(L.timeLabel("15:00"), "বিকাল ৩:০০");
+  assert.equal(L.timeLabel("17:00"), "সন্ধ্যা ৫:০০");
+  assert.equal(L.timeLabel("19:00"), "রাত ৭:০০");
+});
 test("countdown: far / soon / near use day counts with Dhaka dates", () => {
   const now = at("2026-11-26T10:00:00+06:00");
   assert.deepEqual([L.countdownInfo(ev("a", "2026-12-20", "17:00"), now).urgency, L.countdownInfo(ev("a", "2026-12-20", "17:00"), now).text], ["far", "আর ২৪ দিন"]);
