@@ -26,7 +26,7 @@ test("desktop sidebar and four mobile tabs navigate to the requested pages",()=>
 
 test("theme has exactly one icon-only toggle, no theme select, and persists local preference",()=>{
  assert.match(html,/<button[^>]*id="themeToggle"[^>]*>[\s\S]*?<svg[\s\S]*?<\/button>/);
- assert.match(html,/<button[^>]*id="themeToggleSide"/);
+ assert.doesNotMatch(html,/themeToggleSide/);
  assert.doesNotMatch(html,/themeSelect|themeProfile|paletteProfile/);
  assert.match(app,/function applyTheme\(\)/);
  assert.match(app,/button\.innerHTML=\(dark\?[\s\S]*?circle cx="12" cy="12"/);
