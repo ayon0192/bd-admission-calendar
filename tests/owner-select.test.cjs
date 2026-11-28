@@ -53,7 +53,7 @@ test("outer and inner traversal, browser-first explanation, optional AI and brow
   assert.ok(js.includes('else if (action === "ai") explainWithAI();'));
   assert.match(js, /buildChatGptPrompt/);
   assert.match(js, /ayon0192\/bd-admission-calendar/);
-  assert.match(js, /Base branch: main/);
+  assert.match(js, /বেস শাখা: main/);
   assert.match(js, /কাজের আগে main-এর সর্বশেষ অবস্থা নিয়ে সেখান থেকে নতুন আলাদা feature branch তৈরি করবে/);
   assert.match(js, /data\/admission-records\.json/);
   assert.match(js, /Pull Request/);
