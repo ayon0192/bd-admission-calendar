@@ -60,7 +60,9 @@ The build validates the JSON, generates the shell's university/event/detail/circ
 
 - Agricultural Cluster fee and seat count were corrected from the archived secondary circular copy to the direct official circular: BDT 1,500 excluding transaction charge and 3,775 total seats (not the previously reported BDT 1,600 / conflicting seat count).
 
-- Aviation and Aerospace University, Bangladesh (AAUB) has been added as a specialized public-institution route. Its official portal lists four BSc programmes and the test date as 30 January 2027 at the Lalmonirhat campus and BAF Shaheen College Dhaka. BSc application dates, fee and detailed circular remain unpublished; these have not been inferred.
+- Aviation and Aerospace University, Bangladesh (AAUB) has been added as a specialized public-institution route. Its official portal lists four BSc programmes, but the current live page says the BSc test date and application dates are Not Declared. An earlier indexed version displayed 30 January 2027 and venues; that date remains tentative until the detailed notice is published.
 
 - CUET was rechecked against its current official Admission page: it now says no undergraduate admission test is currently scheduled, while the 19 September academic-information notice had only called 23 January 2027 probable. The 23 January date remains tentative; no application dates were inferred.
 - IUT's official notice portal was rechecked on 29 November: it still shows the 2025–26 cycle closed and no 2026–27 undergraduate notice. IUT remains awaiting an official 2026–27 notice.
+
+- AAUB's current live portal was rechecked and conflicts with an earlier indexed version: the current page says BSc application dates and test date are Not Declared, and the detailed notice is forthcoming. The earlier 30 January 2027 date is now explicitly tentative, not confirmed; its earlier venue details were removed.
