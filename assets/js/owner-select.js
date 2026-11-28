@@ -86,18 +86,36 @@
     return string.replace(/([^a-zA-Z0-9_-])/g, "\\$1");
   }
 
+  const OWNER_SELECT_CLASS_PREFIX = "bdac-owner-select";
+  const OWNER_SELECT_CLASSES = new Set(["owner-select-trigger"]);
+
+  function isOwnerSelectClass(name) {
+    return name === "bdac-owner-select-active" ||
+      name.startsWith(OWNER_SELECT_CLASS_PREFIX) ||
+      OWNER_SELECT_CLASSES.has(name);
+  }
+
+  function publicElementClasses(element) {
+    return Array.from(element.classList || []).filter((name) =>
+      name !== HIGHLIGHT_CLASS && !isOwnerSelectClass(name)
+    );
+  }
+
   function selectorPath(element) {
     const parts = [];
     let current = element;
     while (current && current.nodeType === 1 && current !== document) {
+      if (isOwnerUiTarget(current)) break;
       const tag = current.tagName.toLowerCase();
       let part = tag;
       if (current.id) part += "#" + escapeCss(current.id);
-      const classes = Array.from(current.classList || []).filter((name) => name !== HIGHLIGHT_CLASS);
+      const classes = publicElementClasses(current);
       if (classes.length) part += "." + classes.map(escapeCss).join(".");
       const parent = current.parentElement;
       if (parent) {
-        const siblings = Array.from(parent.children).filter((node) => node.tagName === current.tagName);
+        const siblings = Array.from(parent.children).filter((node) =>
+          node.tagName === current.tagName && !isOwnerUiTarget(node)
+        );
         if (siblings.length > 1) part += ":nth-of-type(" + (siblings.indexOf(current) + 1) + ")";
       }
       parts.unshift(part);
@@ -127,24 +145,51 @@
   function collectElementInfo(element) {
     const rect = element.getBoundingClientRect();
     const computed = window.getComputedStyle(element);
+    const screenWidth = window.screen ? window.screen.width : window.innerWidth;
+    const screenHeight = window.screen ? window.screen.height : window.innerHeight;
     return {
       tag: element.tagName.toLowerCase(),
       id: element.id || "",
-      classes: Array.from(element.classList || []).filter((name) => name !== HIGHLIGHT_CLASS),
+      classes: publicElementClasses(element),
       selector: selectorPath(element),
       text: visibleTextWithoutPrivateFields(element),
       dimensions: {
         width: Math.round(rect.width * 100) / 100,
         height: Math.round(rect.height * 100) / 100
       },
+      position: {
+        x: Math.round(rect.x * 100) / 100,
+        y: Math.round(rect.y * 100) / 100,
+        top: Math.round(rect.top * 100) / 100,
+        right: Math.round(rect.right * 100) / 100,
+        bottom: Math.round(rect.bottom * 100) / 100,
+        left: Math.round(rect.left * 100) / 100
+      },
       styles: {
         color: computed.color,
         background: computed.backgroundColor,
         fontSize: computed.fontSize,
+        fontWeight: computed.fontWeight,
+        lineHeight: computed.lineHeight,
+        display: computed.display,
+        position: computed.position,
+        width: computed.width,
+        height: computed.height,
         padding: computed.padding,
         margin: computed.margin,
         border: computed.border,
-        borderRadius: computed.borderRadius
+        borderRadius: computed.borderRadius,
+        gap: computed.gap,
+        opacity: computed.opacity,
+        zIndex: computed.zIndex,
+        overflow: computed.overflow
+      },
+      environment: {
+        screenWidth,
+        screenHeight,
+        viewportWidth: window.innerWidth,
+        viewportHeight: window.innerHeight,
+        theme: document.documentElement.dataset.theme === "dark" ? "dark" : "light"
       },
       source: sourceHint(element)
     };
@@ -230,37 +275,51 @@
 
   function buildChatGptPrompt(info, intent) {
     const files = probableFiles(info);
+    const environment = info.environment || {};
+    const themeLabel = environment.theme === "dark" ? "গাঢ়" : "হালকা";
     return [
       "BDAC UI পরিবর্তনের কাজের নির্দেশ",
       "",
-      "Repository: ayon0192/bd-admission-calendar",
-      "Base branch: main",
-      "Suggested working branch: owner-select/<short-change-slug> (প্রয়োজনে সংঘর্ষ এড়িয়ে নতুন নাম দেবে)।",
-      "কাজের আগে main-এর সর্বশেষ অবস্থা নাও এবং নতুন আলাদা feature branch তৈরি করো।",
+      "১) প্রকল্পের প্রসঙ্গ",
+      "রিপোজিটরি: ayon0192/bd-admission-calendar",
+      "বেস শাখা: main",
+      "কাজের আগে main-এর সর্বশেষ অবস্থা নিয়ে সেখান থেকে নতুন আলাদা feature branch তৈরি করবে।",
       "",
-      "নির্বাচিত উপাদান",
-      "Tag: " + info.tag,
-      "ID: " + (info.id || "(নেই)"),
-      "Class: " + (info.classes.join(" ") || "(নেই)"),
-      "পূর্ণ CSS selector path: " + info.selector,
+      "২) মালিকের ইচ্ছা",
+      intent,
+      "",
+      "৩) নির্বাচিত উপাদান",
+      "ট্যাগ: " + info.tag,
+      "আইডি: " + (info.id || "(নেই)"),
+      "ক্লাস: " + (info.classes.join(" ") || "(নেই)"),
+      "CSS selector path: " + info.selector,
       "দৃশ্যমান লেখা: " + (info.text || "(নেই; private field ও notes বাদ)"),
-      "Dimensions: " + JSON.stringify(info.dimensions),
-      "Current computed styles: " + JSON.stringify(info.styles),
-      "data-source: " + (info.source || "(চিহ্ন নেই)"),
-      "সম্ভাব্য ফাইল: " + files.join(", "),
       "",
-      "মালিকের ইচ্ছা",
-      intent.trim(),
+      "৪) বর্তমান স্টাইল",
+      "কম্পিউটেড স্টাইল: " + JSON.stringify(info.styles),
+      "মাপ: " + JSON.stringify(info.dimensions),
+      "অবস্থান: " + JSON.stringify(info.position || {}),
+      "নির্বাচনের সময় স্ক্রিন: " + (environment.screenWidth || 0) + " × " + (environment.screenHeight || 0) +
+        " px; viewport: " + (environment.viewportWidth || 0) + " × " + (environment.viewportHeight || 0) +
+        " px; থিম: " + themeLabel,
       "",
-      "অপরিবর্তনীয় নিয়ম",
+      "৫) সম্ভাব্য ফাইল",
+      files.join(", ") || "(নির্ধারণ করা যায়নি)",
+      "",
+      "৬) সেকশন চিহ্ন",
+      "ফাইলের data-source / কোড মার্কার: " + (info.source || "(চিহ্ন নেই)"),
+      "",
+      "৭) পরিবর্তনের নিয়ম",
       "- data/admission-records.json বা কোনো ভর্তি-সংক্রান্ত ডেটা, তারিখ, উৎস, যাচাই-অবস্থা বা রেকর্ড বদলাবে না।",
-      "- শুধু প্রয়োজনীয় UI/code পরিবর্তন করবে; অপ্রয়োজনীয় redesign বা refactor নয়।",
-      "- main-এ সরাসরি commit করবে না; আলাদা branch-এ কাজ করবে।",
-      "- কাজ শেষে Pull Request তৈরি করবে; মালিকের অনুমতি ছাড়া merge বা production deploy করবে না।",
-      "- node --test, node scripts/validate-admission-data.cjs এবং node scripts/build.cjs চালিয়ে ফলাফল যাচাই করবে।",
-      "- diff পরীক্ষা করবে এবং কোনো test/build ব্যর্থ হলে সেটি ঠিক না করে সফল বলবে না।",
+      "- শুধু প্রয়োজনীয় পরিবর্তন করবে; অপ্রয়োজনীয় redesign বা refactor নয়।",
+      "- বিদ্যমান ডিজাইন ও কার্যকারিতা অক্ষত রাখবে।",
+      "- main-এ সরাসরি commit করবে না; আলাদা feature branch-এ কাজ করবে।",
+      "- কাজ শেষে Pull Request তৈরি করবে। মালিকের অনুমতি ছাড়া merge বা production deploy করবে না।",
+      "- node --test, node scripts/validate-admission-data.cjs এবং node scripts/build.cjs চালিয়ে ফল যাচাই করবে।",
+      "- কোনো পরীক্ষা বা build ব্যর্থ হলে সফল বলবে না।",
       "",
-      "উপাদানের তথ্যটি কেবল নির্বাচনের সময়কার পর্যবেক্ষণ; DOM বদলে থাকতে পারে, তাই বর্তমান কোড যাচাই করে তারপর পরিবর্তন করবে।"
+      "৮) বাস্তবায়নের নির্দেশ",
+      "সম্ভাব্য ফাইলগুলো বর্তমান কোডে যাচাই করে বাস্তব পরিবর্তন করবে; শুধু পরামর্শ দেবে না। নির্বাচিত উপাদানের তথ্য কেবল নির্বাচনের সময়কার পর্যবেক্ষণ—DOM বদলে থাকতে পারে, তাই বর্তমান DOM ও কোড পুনরায় যাচাই করে তারপর কাজ করবে।"
     ].join("\n");
   }
 
@@ -378,8 +437,8 @@
       output.hidden = true;
       intentInput.focus();
     } else if (action === "make-prompt" && selectedInfo) {
-      const intent = intentInput.value.trim();
-      if (!intent) {
+      const intent = intentInput.value;
+      if (!intent.trim()) {
         status.textContent = "আগে কী পরিবর্তন করতে চাও, সেটি লিখো।";
         intentInput.focus();
         return;
