@@ -24,7 +24,7 @@ Canonical structured dataset: `admission-records.json`.
 - SUST's 1 November press release moves the test to 17–18 January 2027; unit-wise allocation/application window remains unknown.
 - BUET application opens 1 December, closes 7 January; fee payment through 8 January; test 1 February 2027. The dates are marked authority-announced based on BUET's reported circular.
 - RUET's Steering Committee announced 28 January 2027; application window remains unannounced.
-- Agricultural Cluster: application 25 November–15 December 2026, fee BDT 1,600, test 2 January 2027, 11:00–12:00. Conflicting published seat totals were omitted.
+- Agricultural Cluster: official 19 November circular confirms application 25 November–15 December 2026, fee BDT 1,500 excluding transaction charge, 3,775 seats across nine universities, SSC/HSC eligibility, and test 2 January 2027, 11:00–12:00.
 - Medical and dental tests are planned for 18 December 2026 after the Appellate Division's 23 November order; the DGME circular was still expected and application dates were not inferred.
 - MIST archived 2026–27 circular: application 5–21 January 2027; Unit C 5 February; Units A/B 6 February.
 - GST test schedule: Unit B 19 March, Unit C and D 20 March, Unit A 27 March 2027. Unit D time is 15:00–16:00; other units are 11:00–12:00. Application details remain pending.
@@ -57,3 +57,5 @@ The build validates the JSON, generates the shell's university/event/detail/circ
 - AFMC’s official 26 November circular covers AFMC, five Army Medical Colleges and one Navy Medical College. Applications run 29 November 2026–4 January 2027; the test is 15 January 2027, 10:00–11:15; application fee BDT 1,000. AFMC-specific physical criteria are distinguished from common academic eligibility.
 - BUP’s official 17 November 2026 circular was added as a public-university undergraduate route. Only Bachelor’s programmes are included; postgraduate programmes are excluded. Application dates are 1 December 2026–5 January 2027, eligible-candidate list 10 January, admit-card download from 11 January, and faculty-wise tests 16–23 January. FST/FET/FMS share one application fee when applying to all three faculties.
 - BUP’s circular does not publish a final-result or admission/waitlist schedule; no such dates have been inferred.
+
+- Agricultural Cluster fee and seat count were corrected from the archived secondary circular copy to the direct official circular: BDT 1,500 excluding transaction charge and 3,775 total seats (not the previously reported BDT 1,600 / conflicting seat count).
