@@ -60,6 +60,18 @@ test("official admission dataset is integrated without demo records",()=>{
  assert.doesNotMatch(app,/Sample University|DEMO_EVENTS|ev-buet-exam/);
 });
 
+test("application bootstrap globals are declared before route initialization",()=>{
+ const names=["TYPE_LABEL","TYPE_ORDER","todayKey","state","PAGE_TITLES","ROUTES","PAGE_HASH","INFO_TO_UNI_TAB","VALID_UNI_TABS"];
+ const routeStart=app.indexOf("function hashParts()");
+ assert.ok(routeStart>0,"route initialization entry point must exist");
+ for(const name of names){
+  const declaration=new RegExp("^const "+name+"\\s*=","m");
+  const index=app.search(declaration);
+  assert.ok(index>=0,name+" must be declared in the application bundle");
+  assert.ok(index<routeStart,name+" must be initialized before route parsing and app startup");
+ }
+});
+
 test("calendar retains list and month, search and event filters while empty",()=>{
  assert.match(app,/state\.view==="month"/);
  assert.match(app,/state\.view==="month"/); assert.match(app,/state\.view==="list"/);
@@ -84,8 +96,8 @@ test("no inline scripts or styles; CSP remains self-hosted",()=>{
 test("offline shell uses redesigned assets without an unavailable realtime backend",()=>{
  assert.match(app,/navigator\.serviceWorker\.register\("sw\.js"/);
  assert.doesNotMatch(app,/WebSocket|connectRealtime|scheduleRealtimeReconnect|\/api\/updates\/socket/);
- assert.match(sw,/assets\/css\/main-shell\.css\?v=20261129-data-sync-1/);
- assert.match(sw,/assets\/js\/main-shell\.js\?v=20261129-data-sync-1/);
+ assert.match(sw,/assets\/css\/main-shell\.css\?v=20261129-bootstrap-repair-1/);
+ assert.match(sw,/assets\/js\/main-shell\.js\?v=20261129-bootstrap-repair-1/);
  assert.match(sw,/assets\/js\/release-updates\.js\?v=20261128-polling-1/);
  assert.match(sw,/addEventListener\("push"/);
  assert.match(sw,/addEventListener\("notificationclick"/);

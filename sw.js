@@ -1,10 +1,10 @@
 "use strict";
-const CACHE_NAME = "admission-calendar-v29-data-sync-1";
+const CACHE_NAME = "admission-calendar-v30-bootstrap-repair-1";
 const DATA_CACHE = "admission-data-v1";
 const APP_SHELL = [
   "./", "./index.html",
-  "./assets/css/main-shell.css?v=20261129-data-sync-1",
-  "./assets/js/main-shell.js?v=20261129-data-sync-1",
+  "./assets/css/main-shell.css?v=20261129-bootstrap-repair-1",
+  "./assets/js/main-shell.js?v=20261129-bootstrap-repair-1",
   "./assets/css/ai-assistant.css?v=20261128-ai-2",
   "./assets/js/ai-assistant.js?v=20261128-ai-2",
   "./assets/css/owner-select.css?v=20261128-owner-1",
