@@ -133,3 +133,20 @@ test("multi-select filter matching combines categories and preserves cycle-wide 
  assert.match(matcher,/types\.length&&!types\.includes/);
  assert.match(matcher,/event\.appliesToAllUnits===true/);
 });
+
+test("Bengali numerals use a clean Noto Sans Bengali-first font stack",()=>{
+ const tokens=fs.readFileSync(path.join(root,"assets/css/tokens.css"),"utf8");
+ assert.match(tokens,/--font-sans:\s*"Noto Sans Bengali",\s*"Noto Sans"/);
+});
+
+test("calendar filter control lives in the title bar with an accessible selection icon",()=>{
+ const topbar=html.match(/<header class="topbar"[\\s\\S]*?<\\/header>/);
+ assert.ok(topbar,"topbar should exist");
+ assert.match(topbar[0],/id="topFilterToggle"/);
+ assert.match(topbar[0],/aria-label="উপাদান নির্বাচন"/);
+ assert.match(topbar[0],/<svg[\\s\\S]*?<\\/svg>/);
+ assert.match(topbar[0],/id="topFilterCount"/);
+ assert.doesNotMatch(app,/id="calFilterOpenBtn"/);
+ assert.match(app,/topFilterToggle/);
+ assert.match(app,/data-filter-count/);
+});
