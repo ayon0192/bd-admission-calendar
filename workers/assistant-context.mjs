@@ -99,6 +99,14 @@ function normalize(value) {
 function editDistanceAtMostOne(left, right) {
   if (left === right) return true;
   if (Math.abs(left.length - right.length) > 1) return false;
+  if (left.length === right.length) {
+    const mismatches = [];
+    for (let k = 0; k < left.length; k++) if (left[k] !== right[k]) mismatches.push(k);
+    if (mismatches.length === 2) {
+      const [a, b] = mismatches;
+      if (b === a + 1 && left[a] === right[b] && left[b] === right[a]) return true;
+    }
+  }
   let i = 0, j = 0, edits = 0;
   while (i < left.length && j < right.length) {
     if (left[i] === right[j]) { i++; j++; continue; }
@@ -106,11 +114,6 @@ function editDistanceAtMostOne(left, right) {
     if (left.length > right.length) i++;
     else if (right.length > left.length) j++;
     else { i++; j++; }
-  }
-  if (left.length === right.length && edits === 0) {
-    for (let k = 0; k < left.length - 1; k++) {
-      if (left[k] !== right[k] && left[k] === right[k + 1] && left[k + 1] === right[k] && left.slice(k + 2) === right.slice(k + 2)) return true;
-    }
   }
   return edits + (i < left.length || j < right.length ? 1 : 0) <= 1;
 }
