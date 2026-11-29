@@ -139,16 +139,20 @@ test("Bengali numerals use a clean Noto Sans Bengali-first font stack",()=>{
  assert.match(tokens,/--font-sans:\s*"Noto Sans Bengali",\s*"Noto Sans"/);
 });
 
-test("calendar filter control lives in the title bar with an accessible selection icon",()=>{
+test("calendar selection is a pencil button beside the theme toggle",()=>{
  const start=html.indexOf('<header class="topbar"');
  const end=html.indexOf("</header>",start);
  assert.ok(start>=0&&end>start,"topbar should exist");
  const topbar=html.slice(start,end);
- assert.match(topbar,/id="topFilterToggle"/);
- assert.match(topbar,/aria-label="উপাদান নির্বাচন"/);
- assert.match(topbar,/<svg/);
- assert.match(topbar,/id="topFilterCount"/);
+ const theme=topbar.indexOf('id="themeToggle"');
+ const selection=topbar.indexOf('id="calendarSelectionToggle"');
+ assert.ok(theme>=0&&selection>theme,"selection button must sit beside and after theme toggle");
+ assert.match(topbar,/aria-label="নির্বাচন"/);
+ assert.match(topbar,/title="নির্বাচন"/);
+ assert.match(topbar,/id="selectionFilterCount"/);
+ assert.match(topbar,/M12 19h9/);
+ assert.doesNotMatch(topbar,/উপাদান নির্বাচন/);
  assert.doesNotMatch(app,/id="calFilterOpenBtn"/);
- assert.match(app,/topFilterToggle/);
- assert.match(app,/topFilterCount/);
+ assert.match(app,/calendarSelectionToggle/);
+ assert.match(app,/selectionFilterCount/);
 });
