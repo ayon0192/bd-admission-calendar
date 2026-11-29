@@ -96,8 +96,8 @@ test("no inline scripts or styles; CSP remains self-hosted",()=>{
 test("offline shell uses redesigned assets without an unavailable realtime backend",()=>{
  assert.match(app,/navigator\.serviceWorker\.register\("sw\.js"/);
  assert.doesNotMatch(app,/WebSocket|connectRealtime|scheduleRealtimeReconnect|\/api\/updates\/socket/);
- assert.match(sw,/assets\/css\/main-shell\.css\?v=20261129-bootstrap-repair-1/);
- assert.match(sw,/assets\/js\/main-shell\.js\?v=20261129-bootstrap-repair-1/);
+ assert.match(sw,/assets\/css\/main-shell\.css\?v=20261129-bn-font-filter-1/);
+ assert.match(sw,/assets\/js\/main-shell\.js\?v=20261129-bn-font-filter-1/);
  assert.match(sw,/assets\/js\/release-updates\.js\?v=20261128-polling-1/);
  assert.match(sw,/addEventListener\("push"/);
  assert.match(sw,/addEventListener\("notificationclick"/);
