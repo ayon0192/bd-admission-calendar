@@ -140,12 +140,14 @@ test("Bengali numerals use a clean Noto Sans Bengali-first font stack",()=>{
 });
 
 test("calendar filter control lives in the title bar with an accessible selection icon",()=>{
- const topbar=html.match(/<header class="topbar"[\\s\\S]*?<\\/header>/);
- assert.ok(topbar,"topbar should exist");
- assert.match(topbar[0],/id="topFilterToggle"/);
- assert.match(topbar[0],/aria-label="উপাদান নির্বাচন"/);
- assert.match(topbar[0],/<svg[\\s\\S]*?<\\/svg>/);
- assert.match(topbar[0],/id="topFilterCount"/);
+ const start=html.indexOf('<header class="topbar"');
+ const end=html.indexOf("</header>",start);
+ assert.ok(start>=0&&end>start,"topbar should exist");
+ const topbar=html.slice(start,end);
+ assert.match(topbar,/id="topFilterToggle"/);
+ assert.match(topbar,/aria-label="উপাদান নির্বাচন"/);
+ assert.match(topbar,/<svg/);
+ assert.match(topbar,/id="topFilterCount"/);
  assert.doesNotMatch(app,/id="calFilterOpenBtn"/);
  assert.match(app,/topFilterToggle/);
  assert.match(app,/topFilterCount/);
