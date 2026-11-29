@@ -44,6 +44,7 @@ const ALIASES = Object.freeze({
   "exm": ["exam", "পরীক্ষা", "admission_test", "ভর্তি পরীক্ষা"],
   "এক্সএম": ["exam", "পরীক্ষা", "admission_test", "ভর্তি পরীক্ষা"],
   "পরীক্ষা": ["exam", "admission_test", "ভর্তি পরীক্ষা"],
+  "পরিক্ষা": ["exam", "পরীক্ষা", "admission_test", "ভর্তি পরীক্ষা"],
   "ভর্তি পরীক্ষা": ["exam", "admission_test"],
   "admission test": ["exam", "পরীক্ষা", "admission_test"],
   "kobe": ["কবে", "date", "tarikh"],
