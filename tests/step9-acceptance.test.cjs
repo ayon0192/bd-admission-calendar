@@ -26,8 +26,8 @@ test("final stylesheet keeps token-only rules and uses approved 44px touch targe
 });
 
 test("asset versions match across html, sw, build, and release checks", () => {
- assert.match(html, /main-shell\.css\?v=20261128-ui-v2/);
- assert.match(html, /main-shell\.js\?v=20261128-ui-v2/);
- assert.match(sw, /main-shell\.css\?v=20261128-ui-v2/);
- assert.match(sw, /main-shell\.js\?v=20261128-ui-v2/);
+ assert.match(html, /main-shell\.css\?v=20261129-data-sync-1/);
+ assert.match(html, /main-shell\.js\?v=20261129-data-sync-1/);
+ assert.match(sw, /main-shell\.css\?v=20261129-data-sync-1/);
+ assert.match(sw, /main-shell\.js\?v=20261129-data-sync-1/);
 });
