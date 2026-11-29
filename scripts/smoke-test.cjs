@@ -65,14 +65,15 @@ function smokeTest() {
   if (!app.includes("function renderNotices()") || !app.includes("universities/notices") || !app.includes("উৎস ও বিজ্ঞপ্তি")) throw new Error("Embedded university notices route or tab is missing.");
   if (!app.includes("cal-day-num") || !css.includes(".day{height:56px;min-height:56px")) throw new Error("Compact calendar day-number layout is missing.");
   if (css.includes("grid-template-columns:repeat(5,minmax(0,1fr))")) throw new Error("Five-tab mobile navigation remains.");
-  if (html.includes("নির্বাচন মোড চালু করতে ৭ বার ট্যাপ করুন")) throw new Error("The owner selection trigger remains in the top bar.");
+  if (!html.includes('id="ownerSelectToggle"') || !html.includes("data-owner-select-trigger")) throw new Error("The owner selection trigger must remain available in the top bar.");
+  if (ai.includes("data-owner-select-trigger") || ai.includes("bdac-ai__select")) throw new Error("The AI panel must not contain the Owner Select trigger.");
   if (/<script\b(?![^>]*\bsrc=)/i.test(html) || /<style\b/i.test(html) || /\sstyle\s*=/i.test(html)) throw new Error("Inline script/style markup is not allowed by the production CSP.");
   if (!app.includes('navigator.serviceWorker.register("sw.js"')) throw new Error("Offline app-shell registration is missing.");
   if (/WebSocket|connectRealtime|scheduleRealtimeReconnect|\/api\/updates\/socket/.test(app)) throw new Error("An unavailable realtime backend must not be referenced by the application shell.");
   if (!sw.includes('addEventListener("push"') || !sw.includes('addEventListener("notificationclick"')) throw new Error("Service worker push/notification-click handling is missing.");
   if (!sw.includes("admission-records.json") || !sw.includes("DATA_CACHE")) throw new Error("Service worker must support network-first caching for admission-records.json.");
-  if (!sw.includes("assets/css/ai-assistant.css?v=20261128-ai-2") || !sw.includes("assets/js/ai-assistant.js?v=20261128-ai-2")) throw new Error("Service worker must precache the assistant assets.");
-  if (!sw.includes("assets/css/owner-select.css?v=20261128-owner-1") || !sw.includes("assets/js/owner-select.js?v=20261128-owner-1")) throw new Error("Service worker must precache the owner-select assets.");
+  if (!sw.includes("assets/css/ai-assistant.css?v=20261129-ai-no-select-1") || !sw.includes("assets/js/ai-assistant.js?v=20261129-ai-no-select-1")) throw new Error("Service worker must precache the assistant assets.");
+  if (!sw.includes("assets/css/owner-select.css?v=20261128-owner-1") || !sw.includes("assets/js/owner-select.js?v=20261129-owner-arrows-1")) throw new Error("Service worker must precache the owner-select assets.");
   if (!sw.includes("assets/css/release-updates.css?v=20261128-polling-1") || !sw.includes("assets/js/release-updates.js?v=20261128-polling-1")) throw new Error("Service worker must precache the release update assets.");
   if (!css.includes(".sidebar{display:none}") || !css.includes(".mobile-nav")) throw new Error("Responsive navigation styles are missing.");
   const ids = Array.from(html.matchAll(/\bid=["']([^"']+)["']/g), match => match[1]);

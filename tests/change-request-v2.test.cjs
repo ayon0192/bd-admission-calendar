@@ -16,9 +16,16 @@ test("mobile navigation has exactly four destinations and notices are nested und
   assert.match(js, /parts\[1\]==="notices"/);
 });
 
-test("owner element selection is launched from the AI panel, not the top bar", () => {
-  assert.doesNotMatch(html, /owner-select-trigger/);
-  assert.match(ai, /data-owner-select-trigger/);
+test("owner element selection is launched from the top-bar icon and removed from the AI panel", () => {
+  const topbarStart = html.indexOf('<header class="topbar"');
+  const topbarEnd = html.indexOf("</header>", topbarStart);
+  assert.ok(topbarStart >= 0 && topbarEnd > topbarStart);
+  const topbar = html.slice(topbarStart, topbarEnd);
+  assert.match(topbar, /id="ownerSelectToggle"[^>]*data-owner-select-trigger/);
+  assert.match(topbar, /id="calendarSelectionToggle"/);
+  assert.doesNotMatch(topbar, /<span>নির্বাচন<\/span>/);
+  assert.match(topbar, /selectionFilterCount/);
+  assert.doesNotMatch(ai, /data-owner-select-trigger|bdac-ai__select|উপাদান নির্বাচন/);
 });
 
 test("today deadline cards avoid repeated dates and keep checkboxes as inline chips", () => {

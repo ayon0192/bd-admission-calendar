@@ -30,5 +30,4 @@
 .bdac-ai__launcher span{display:none}
 .bdac-ai__launcher svg{width:22px;height:22px}
 .bdac-ai__panel{bottom:calc(var(--bottom-nav-h,60px) + env(safe-area-inset-bottom,0px) + 66px)}
-.bdac-ai__select{min-height:44px;padding:6px 10px;border:1px solid var(--border);border-radius:10px;background:var(--card);color:var(--text);font:600 13px/1.2 var(--font-sans);white-space:nowrap}
 @media(min-width:701px){.bdac-ai__launcher{bottom:20px}.bdac-ai__panel{bottom:82px}}

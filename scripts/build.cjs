@@ -44,7 +44,7 @@ function buildSite() {
   }
   fs.writeFileSync(htmlPath, htmlWithReleaseClient, "utf8");
 
-  const assetVersion = "20261129-pencil-selection-1";
+  const assetVersion = "20261129-owner-arrows-1";
   const updatedHtml = fs.readFileSync(htmlPath, "utf8")
     .replace(/assets\/js\/main-shell\.js\?v=[^"]+/g, "assets/js/main-shell.js?v=" + assetVersion)
     .replace(/assets\/css\/main-shell\.css\?v=[^"]+/g, "assets/css/main-shell.css?v=" + assetVersion);
@@ -52,7 +52,7 @@ function buildSite() {
   const workerPath = path.join(DIST, "sw.js");
   if (fs.existsSync(workerPath)) {
     const worker = fs.readFileSync(workerPath, "utf8")
-      .replace(/CACHE_NAME\s*=\s*["\'][^"\']+["\']/, 'CACHE_NAME = "admission-calendar-v32-pencil-selection-1"')
+      .replace(/CACHE_NAME\s*=\s*["\'][^"\']+["\']/, 'CACHE_NAME = "admission-calendar-v33-owner-arrows-1"')
       .replace(/assets\/js\/main-shell\.js\?v=[^"\']+/g, "assets/js/main-shell.js?v=" + assetVersion)
       .replace(/assets\/css\/main-shell\.css\?v=[^"\']+/g, "assets/css/main-shell.css?v=" + assetVersion);
     fs.writeFileSync(workerPath, worker, "utf8");

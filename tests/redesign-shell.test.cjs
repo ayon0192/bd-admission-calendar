@@ -96,8 +96,8 @@ test("no inline scripts or styles; CSP remains self-hosted",()=>{
 test("offline shell uses redesigned assets without an unavailable realtime backend",()=>{
  assert.match(app,/navigator\.serviceWorker\.register\("sw\.js"/);
  assert.doesNotMatch(app,/WebSocket|connectRealtime|scheduleRealtimeReconnect|\/api\/updates\/socket/);
- assert.match(sw,/assets\/css\/main-shell\.css\?v=20261129-pencil-selection-1/);
- assert.match(sw,/assets\/js\/main-shell\.js\?v=20261129-pencil-selection-1/);
+ assert.match(sw,/assets\/css\/main-shell\.css\?v=20261129-owner-arrows-1/);
+ assert.match(sw,/assets\/js\/main-shell\.js\?v=20261129-owner-arrows-1/);
  assert.match(sw,/assets\/js\/release-updates\.js\?v=20261128-polling-1/);
  assert.match(sw,/addEventListener\("push"/);
  assert.match(sw,/addEventListener\("notificationclick"/);
@@ -139,17 +139,19 @@ test("Bengali numerals use a clean Noto Sans Bengali-first font stack",()=>{
  assert.match(tokens,/--font-sans:\s*"Noto Sans Bengali",\s*"Noto Sans"/);
 });
 
-test("calendar selection is a pencil button beside the theme toggle",()=>{
+test("owner selection and calendar filters have separate icon-only top-bar controls",()=>{
  const start=html.indexOf('<header class="topbar"');
  const end=html.indexOf("</header>",start);
  assert.ok(start>=0&&end>start,"topbar should exist");
  const topbar=html.slice(start,end);
  const theme=topbar.indexOf('id="themeToggle"');
- const selection=topbar.indexOf('id="calendarSelectionToggle"');
- assert.ok(theme>=0&&selection>theme,"selection button must sit beside and after theme toggle");
- assert.match(topbar,/aria-label="নির্বাচন"/);
- assert.match(topbar,/title="নির্বাচন"/);
+ const owner=topbar.indexOf('id="ownerSelectToggle"');
+ const filters=topbar.indexOf('id="calendarSelectionToggle"');
+ assert.ok(theme>=0&&owner>theme&&filters>owner,"owner selector and calendar filters should follow the theme toggle");
+ assert.match(topbar,/aria-label="নির্বাচন মোড চালু করতে ৭ বার চাপুন"/);
+ assert.match(topbar,/aria-label="ক্যালেন্ডার ফিল্টার খোলো"/);
  assert.match(topbar,/id="selectionFilterCount"/);
+ assert.match(topbar,/M5 3l14 10/);
  assert.match(topbar,/M12 19h9/);
  assert.doesNotMatch(topbar,/উপাদান নির্বাচন/);
  assert.doesNotMatch(app,/id="calFilterOpenBtn"/);
