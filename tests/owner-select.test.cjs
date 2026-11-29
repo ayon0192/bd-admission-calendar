@@ -6,17 +6,20 @@ const path = require("node:path");
 const ROOT = path.resolve(__dirname, "..");
 function read(relative) { return fs.readFileSync(path.join(ROOT, relative), "utf8"); }
 
-test("owner mode is launched from the AI panel and excludes its own toolbar from selection", () => {
+test("owner mode is launched from the top-bar pencil trigger, not the AI panel", () => {
   const js = read("assets/js/owner-select.js");
   const html = read("index.html");
   const ai = read("assets/js/ai-assistant.js");
-  assert.match(ai, /data-owner-select-trigger/);
-  assert.doesNotMatch(html, /data-owner-select-trigger/);
+  assert.doesNotMatch(ai, /bdac-ai__select|data-owner-select-trigger|উপাদান নির্বাচন/);
   const topbarStart = html.indexOf('<header class="topbar"');
   const topbarEnd = html.indexOf("</header>", topbarStart);
   assert.ok(topbarStart >= 0 && topbarEnd > topbarStart, "topbar must exist");
   const topbar = html.slice(topbarStart, topbarEnd);
-  assert.doesNotMatch(topbar, /data-owner-select-trigger/);
+  assert.match(topbar, /id="ownerSelectToggle"[^>]*data-owner-select-trigger/);
+  assert.match(topbar, /data-owner-select-ui/);
+  assert.match(topbar, /id="calendarSelectionToggle"/);
+  assert.doesNotMatch(topbar, /<span>নির্বাচন<\/span>/);
+  assert.match(topbar, /id="selectionFilterCount"/);
   assert.ok(js.includes('document.querySelectorAll("[data-owner-select-trigger]")'));
   assert.ok(js.includes("triggers.forEach((trigger) => {"));
   assert.match(js, /ACTIVATION_TAPS\s*=\s*7/);
@@ -27,7 +30,6 @@ test("owner mode is launched from the AI panel and excludes its own toolbar from
   assert.match(js, /stopImmediatePropagation\(\)/);
   assert.match(js, /bdac-owner-select-active/);
 });
-
 test("selected elements expose safe DOM and computed-style metadata without reading private input or notes", () => {
   const js = read("assets/js/owner-select.js");
   for (const field of ["tag", "id", "classes", "selector", "text", "dimensions", "color", "background", "fontSize", "padding", "margin", "border", "borderRadius", "source"]) {
@@ -61,6 +63,23 @@ test("outer and inner traversal, browser-first explanation, optional AI and brow
   assert.match(js, /node --test/);
   assert.match(js, /navigator\.clipboard\.writeText/);
   assert.doesNotMatch(js, /fetch\([^)]*prompt/i);
+});
+
+test("selection mode supports four arrow keys and matching toolbar controls", () => {
+  const js = read("assets/js/owner-select.js");
+  for (const pattern of [
+    /ArrowLeft:\s*goPreviousSibling/,
+    /ArrowUp:\s*goOuter/,
+    /ArrowDown:\s*goInner/,
+    /ArrowRight:\s*goNextSibling/
+  ]) assert.match(js, pattern);
+  assert.match(js, /function goPreviousSibling\(\)/);
+  assert.match(js, /function goNextSibling\(\)/);
+  assert.match(js, /document\.addEventListener\(["']keydown["'],\s*handleSelectionArrowKeys,\s*true\)/);
+  for (const action of ["previous", "outer", "inner", "next"]) {
+    assert.match(js, new RegExp('data-action="' + action + '"'));
+  }
+  assert.match(js, /আগে পৃষ্ঠার কোনো উপাদানে ট্যাপ করে নির্বাচন করো/);
 });
 
 test("browser explanations and prompts normalize whitespace and contain real line breaks", () => {
@@ -136,8 +155,8 @@ test("owner mode assets are included in build output and offline cache with a ne
   const sw = read("sw.js");
   assert.match(builder, /assets\/css\/owner-select\.css/);
   assert.match(builder, /assets\/js\/owner-select\.js/);
-  assert.match(build, /admission-calendar-v32-pencil-selection-1/);
-  assert.match(sw, /admission-calendar-v32-pencil-selection-1/);
+  assert.match(build, /admission-calendar-v33-owner-arrows-1/);
+  assert.match(sw, /admission-calendar-v33-owner-arrows-1/);
   assert.match(sw, /owner-select\.css/);
   assert.match(sw, /owner-select\.js/);
 });

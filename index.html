@@ -11,12 +11,12 @@
 
 <script src="assets/js/theme-init.js"></script>
 <link rel="preload" href="assets/fonts/hind-siliguri-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/main-shell.css?v=20261129-pencil-selection-1">
-<link rel="stylesheet" href="assets/css/ai-assistant.css?v=20261128-ai-2">
+<link rel="stylesheet" href="assets/css/main-shell.css?v=20261129-owner-arrows-1">
+<link rel="stylesheet" href="assets/css/ai-assistant.css?v=20261129-ai-no-select-1">
 <link rel="stylesheet" href="assets/css/owner-select.css?v=20261128-owner-1">
-<script src="assets/js/main-shell.js?v=20261129-pencil-selection-1" defer></script>
-<script src="assets/js/ai-assistant.js?v=20261128-ai-2" defer></script>
-<script src="assets/js/owner-select.js?v=20261128-owner-1" defer></script>
+<script src="assets/js/main-shell.js?v=20261129-owner-arrows-1" defer></script>
+<script src="assets/js/ai-assistant.js?v=20261129-ai-no-select-1" defer></script>
+<script src="assets/js/owner-select.js?v=20261129-owner-arrows-1" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#mainContent">মূল কনটেন্টে যাও</a>
@@ -44,9 +44,11 @@
         <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="গাঢ় মোডে যাও" title="গাঢ় মোডে যাও">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"/></svg>
         </button>
-        <button class="icon-btn calendar-selection-toggle" id="calendarSelectionToggle" type="button" aria-label="নির্বাচন" title="নির্বাচন" aria-expanded="false" aria-controls="calFilterHost" hidden>
+        <button class="icon-btn owner-select-trigger" id="ownerSelectToggle" type="button" data-owner-select-trigger data-owner-select-ui aria-label="নির্বাচন মোড চালু করতে ৭ বার চাপুন" title="নির্বাচন মোড চালু করতে ৭ বার চাপুন">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L8 18l-4 1 1-4Z"/></svg>
-          <span>নির্বাচন</span>
+        </button>
+        <button class="icon-btn calendar-selection-toggle" id="calendarSelectionToggle" type="button" aria-label="ক্যালেন্ডার ফিল্টার খোলো" title="ক্যালেন্ডার ফিল্টার খোলো" aria-expanded="false" aria-controls="calFilterHost" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4 2v-8L3 5Z"/></svg>
           <span class="badge" data-tone="info" id="selectionFilterCount" hidden>০</span>
         </button>
       </div>

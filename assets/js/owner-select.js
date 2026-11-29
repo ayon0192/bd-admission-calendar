@@ -37,8 +37,10 @@
         <small>পৃষ্ঠার কোনো উপাদানে ট্যাপ করো</small>
       </div>
       <div class="bdac-owner-select__actions">
-        <button type="button" data-action="outer">বাইরের স্তরে যাও</button>
-        <button type="button" data-action="inner">ভেতরের স্তরে যাও</button>
+        <button type="button" data-action="previous" aria-label="আগের পাশের উপাদান" title="আগের পাশের উপাদান (←)" aria-keyshortcuts="ArrowLeft" disabled>←</button>
+        <button type="button" data-action="outer" aria-label="বাইরের স্তরে যাও" title="বাইরের স্তরে যাও (↑)" aria-keyshortcuts="ArrowUp" disabled>↑ বাইরের স্তরে যাও</button>
+        <button type="button" data-action="inner" aria-label="ভেতরের স্তরে যাও" title="ভেতরের স্তরে যাও (↓)" aria-keyshortcuts="ArrowDown" disabled>↓ ভেতরের স্তরে যাও</button>
+        <button type="button" data-action="next" aria-label="পরের পাশের উপাদান" title="পরের পাশের উপাদান (→)" aria-keyshortcuts="ArrowRight" disabled>→</button>
         <button type="button" data-action="explain">এটা কী?</button>
         <button type="button" data-action="ai">AI দিয়ে ব্যাখ্যা</button>
         <button type="button" data-action="change">বদলাতে চাই</button>
@@ -65,8 +67,10 @@
   const intentInput = root.querySelector('[data-role="intent"]');
   const promptOutput = root.querySelector('[data-role="prompt-output"]');
   const copyButton = root.querySelector('[data-action="copy"]');
+  const previousButton = root.querySelector('[data-action="previous"]');
   const outerButton = root.querySelector('[data-action="outer"]');
   const innerButton = root.querySelector('[data-action="inner"]');
+  const nextButton = root.querySelector('[data-action="next"]');
   const triggers = document.querySelectorAll("[data-owner-select-trigger]");
 
   let enabled = false;
@@ -204,9 +208,26 @@
     if (selectedElement) selectedElement.classList.remove(HIGHLIGHT_CLASS);
     selectedElement = null;
     selectedInfo = null;
+    previousButton.disabled = true;
     outerButton.disabled = true;
     innerButton.disabled = true;
+    nextButton.disabled = true;
     status.textContent = "এখনো কোনো উপাদান নির্বাচন করা হয়নি।";
+  }
+
+  function isVisibleElement(element) {
+    if (!element || element.nodeType !== 1 || element.hidden || isOwnerUiTarget(element) || element.closest("[hidden], [inert]")) return false;
+    const computed = window.getComputedStyle(element);
+    if (computed.display === "none" || computed.visibility === "hidden" || computed.visibility === "collapse" || Number(computed.opacity) === 0) return false;
+    const rect = element.getBoundingClientRect();
+    return rect.width > 0 && rect.height > 0;
+  }
+
+  function visibleSiblingElements(element) {
+    if (!element || !element.parentElement) return element ? [element] : [];
+    return Array.from(element.parentElement.children).filter((sibling) =>
+      sibling === element || isVisibleElement(sibling)
+    );
   }
 
   function selectElement(element) {
@@ -216,8 +237,12 @@
     selectedElement.classList.add(HIGHLIGHT_CLASS);
     selectedInfo = collectElementInfo(element);
     status.textContent = "<" + selectedInfo.tag + "> " + (selectedInfo.id ? "#" + selectedInfo.id : selectedInfo.classes.slice(0, 2).join(" ")) + " · " + selectedInfo.dimensions.width + " × " + selectedInfo.dimensions.height;
+    const siblings = visibleSiblingElements(element);
+    const siblingIndex = siblings.indexOf(element);
+    previousButton.disabled = siblingIndex <= 0;
     outerButton.disabled = !element.parentElement || element.parentElement === document.body || element.parentElement === document.documentElement;
-    innerButton.disabled = !Array.from(element.children).some((child) => !isOwnerUiTarget(child));
+    innerButton.disabled = !Array.from(element.children).some(isVisibleElement);
+    nextButton.disabled = siblingIndex < 0 || siblingIndex >= siblings.length - 1;
     output.hidden = true;
     promptPanel.hidden = true;
   }
@@ -330,8 +355,42 @@
 
   function goInner() {
     if (!selectedElement) return;
-    const child = Array.from(selectedElement.children).find((node) => !isOwnerUiTarget(node));
+    const child = Array.from(selectedElement.children).find(isVisibleElement);
     if (child) selectElement(child);
+  }
+
+  function goPreviousSibling() {
+    if (!selectedElement) return;
+    const siblings = visibleSiblingElements(selectedElement);
+    const index = siblings.indexOf(selectedElement);
+    if (index > 0) selectElement(siblings[index - 1]);
+  }
+
+  function goNextSibling() {
+    if (!selectedElement) return;
+    const siblings = visibleSiblingElements(selectedElement);
+    const index = siblings.indexOf(selectedElement);
+    if (index >= 0 && index < siblings.length - 1) selectElement(siblings[index + 1]);
+  }
+
+  function handleSelectionArrowKeys(event) {
+    if (!enabled || (event.target instanceof Element && event.target.closest("#bdacOwnerSelect")) || event.altKey || event.ctrlKey || event.metaKey || event.defaultPrevented) return;
+    if (event.target instanceof Element && event.target.closest("input, textarea, select, [contenteditable]")) return;
+    const actions = {
+      ArrowLeft: goPreviousSibling,
+      ArrowUp: goOuter,
+      ArrowDown: goInner,
+      ArrowRight: goNextSibling
+    };
+    const action = actions[event.key];
+    if (!action) return;
+    event.preventDefault();
+    event.stopPropagation();
+    if (!selectedElement) {
+      status.textContent = "আগে পৃষ্ঠার কোনো উপাদানে ট্যাপ করে নির্বাচন করো; তারপর তীরচিহ্ন ব্যবহার করো।";
+      return;
+    }
+    action();
   }
 
   function enable() {
@@ -340,7 +399,7 @@
     root.hidden = false;
     document.body.classList.add("bdac-owner-select-active");
     clearSelection();
-    setOutput("নির্বাচন মোড চালু। এখন কোনো বোতাম বা লিংকে ট্যাপ করলে সেটি কাজ না করে শুধু নির্বাচিত হবে।");
+    setOutput("নির্বাচন মোড চালু। উপাদান বেছে নাও; ←/→ পাশের উপাদান, ↑ বাইরের স্তর, ↓ ভেতরের স্তর।");
   }
 
   function disable() {
@@ -428,8 +487,10 @@
     const button = event.target.closest("button[data-action]");
     if (!button) return;
     const action = button.dataset.action;
-    if (action === "outer") goOuter();
+    if (action === "previous") goPreviousSibling();
+    else if (action === "outer") goOuter();
     else if (action === "inner") goInner();
+    else if (action === "next") goNextSibling();
     else if (action === "explain" && selectedInfo) setOutput(explainLocally(selectedInfo));
     else if (action === "ai") explainWithAI();
     else if (action === "change" && selectedInfo) {
@@ -460,6 +521,7 @@
     });
   });
 
+  document.addEventListener("keydown", handleSelectionArrowKeys, true);
   document.addEventListener("click", captureSelectionClick, true);
   document.addEventListener("submit", captureSelectionSubmit, true);
 })();

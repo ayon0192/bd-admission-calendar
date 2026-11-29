@@ -57,9 +57,6 @@ button:disabled{cursor:not-allowed;opacity:1}
 .select-control{min-height:48px;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--surface);color:var(--ink);font-size:14px;max-width:150px}
 .icon-btn{width:48px;height:48px;display:grid;place-items:center;border:1px solid var(--line-strong);border-radius:12px;background:var(--surface);color:var(--ink)}
 .icon-btn svg{width:19px;height:19px}
-.owner-select-trigger{width:auto;min-width:48px;padding:0 10px;display:flex;align-items:center;justify-content:center;gap:6px;font-size:12px;font-weight:600;white-space:nowrap}
-.owner-select-trigger svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-@media(min-width:701px){.owner-select-trigger{display:none}}
 .mobile-brand{display:none}
 .main{width:min(100%,1250px);margin:auto;padding:28px clamp(16px,3vw,38px) 64px}
 .page-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:22px}
@@ -667,7 +664,9 @@ a.btn-main:hover{text-decoration:none}
 @media(min-width:1100px){.day{height:auto;min-height:56px;grid-template-rows:32px auto}.day-dots{display:flex}}
 
 /* Compact calendar selection control in the sticky title bar. */
-.calendar-selection-toggle{position:relative;display:none;align-items:center;justify-content:center;gap:7px;min-width:92px;height:44px;padding:0 13px;border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--text);font:inherit;font-size:14px;font-weight:600}
-.calendar-selection-toggle svg{width:19px;height:19px;flex:0 0 19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.calendar-selection-toggle{position:relative;display:none;align-items:center;justify-content:center;width:44px;min-width:44px;height:44px;padding:0;border:1px solid var(--border);border-radius:10px;background:var(--card);color:var(--text);font:inherit;font-size:14px;font-weight:600}
+.calendar-selection-toggle svg{width:20px;height:20px;flex:0 0 20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.icon-btn.owner-select-trigger{width:44px;height:44px;min-width:44px;min-height:44px;flex:0 0 44px;padding:0;border-radius:10px}
+.icon-btn.owner-select-trigger svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .calendar-selection-toggle .badge{position:absolute;top:-6px;right:-6px;min-width:19px;height:19px;padding:1px 4px;font-size:11px;line-height:17px;border:2px solid var(--card);border-radius:999px}
 @media(max-width:1099px){.calendar-selection-toggle:not([hidden]){display:flex}}
