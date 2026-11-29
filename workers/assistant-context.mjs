@@ -293,7 +293,7 @@ function findUniversityForQuestion(data, question) {
     const id = normalize(university.id || "");
     const shortName = normalize(university.shortName || "");
     const name = normalize(university.name || "");
-    const exact = canonical.some((token) => token === id || (shortName && shortName.split(/\\s+/u).includes(token))) ||
+    const exact = canonical.some((token) => token === id || (shortName && shortName.split(/\s+/u).includes(token))) ||
       Boolean(name && normalized.includes(name));
     const alias = terms.some((term) => term === id || (shortName && shortName.includes(term)) ||
       (name && name.includes(term)));
@@ -419,7 +419,10 @@ export function resolveDeterministicCalendarAnswer(data, question, history = [])
     const id = normalize(university.id);
     const shortTokens = normalize(university.shortName || "").split(/[^\p{L}\p{M}\p{N}]+/u);
     const name = normalize(university.name || "");
-    const fullNameMatch = Boolean(name && normalize(effectiveQuestion).includes(name));
+    const normalizedQuestion = normalize(effectiveQuestion);
+    const nameParts = name.split(/\s+/u).filter((part) => part.length >= 4);
+    const fullNameMatch = Boolean(name && normalizedQuestion.includes(name)) ||
+      nameParts.filter((part) => normalizedQuestion.includes(part) || normalizedQuestion.includes(part.slice(0, -1))).length >= 2;
     const exactCode = fullNameMatch || exactCodes.includes(id) || canonicalTokens.some((token) =>
       token.length <= 5 && (id === token || shortTokens.includes(token))
     );
