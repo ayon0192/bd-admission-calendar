@@ -124,7 +124,7 @@ function canonicalAlias(term) {
 
 function termsFor(question) {
   const normalizedQuestion = normalize(question);
-  const raw = normalizedQuestion.match(/[\\p{L}\\p{M}\\p{N}]+/gu) || [];
+  const raw = normalizedQuestion.match(/[\p{L}\p{M}\p{N}]+/gu) || [];
   const terms = new Set();
   for (const rawTerm of raw) {
     if (rawTerm.length < 2) continue;
@@ -283,7 +283,7 @@ function questionWithHistory(question, history) {
 function findUniversityForQuestion(data, question) {
   const universities = Array.isArray(data?.universities) ? data.universities : [];
   const normalized = normalize(question);
-  const tokens = normalized.match(/[\\p{L}\\p{M}\\p{N}]+/gu) || [];
+  const tokens = normalized.match(/[\p{L}\p{M}\p{N}]+/gu) || [];
   const canonical = tokens.map(canonicalAlias);
   const terms = termsFor(question);
   const matches = universities.map((university) => {
