@@ -820,6 +820,7 @@ function renderCalendar(){
  const root=$("page-calendar");if(!root)return;
  const events=filteredCalendarEvents(),desktop=isDesktopCal(),openSheet=!desktop&&state.filterSheetOpen;
  const chipCount=activeCalendarChips().length;
+ const topFilter=$("topFilterToggle"),topCount=$("topFilterCount");if(topFilter){topFilter.setAttribute("aria-expanded",String(openSheet));topFilter.hidden=state.page!=="calendar"||desktop;}if(topCount){topCount.textContent=chipCount.toLocaleString("bn-BD");topCount.hidden=!chipCount;}
  const periodTitle=state.view==="month"?monthLabel(state.month,state.year):"";
  const periodNav=state.view==="month"?'<div class="cal-period-bar"><h2>'+esc(periodTitle)+'</h2><div class="row"><button class="btn" type="button" data-action="prev-month" aria-label="আগের মাস">←</button><button class="btn" type="button" data-action="next-month" aria-label="পরের মাস">→</button></div></div>':"";
  const hostAttrs=desktop?'aria-label="ক্যালেন্ডার ফিল্টার"':'role="dialog" aria-modal="true" aria-labelledby="filterSheetTitle"'+(openSheet?"":' hidden inert');
@@ -828,7 +829,7 @@ function renderCalendar(){
   '<aside id="calFilterHost" class="cal-filter-host'+(desktop?" is-rail":" is-sheet")+(openSheet?" open":"")+'" '+hostAttrs+'><div class="cal-filter-card">'+renderFilterPanelMarkup(events.length)+'</div></aside>'+
   '<div class="cal-main">'+
   '<div class="cal-topbar"><div class="cal-search-wrap"><label class="sr-only" for="calendarSearch">বিশ্ববিদ্যালয় বা ইভেন্ট খোঁজো</label><input class="input" id="calendarSearch" type="search" placeholder="বিশ্ববিদ্যালয় বা ইভেন্ট খোঁজো" value="'+esc(state.search)+'" autocomplete="off"></div></div>'+
-  '<div class="cal-switch-row">
+  '<div class="cal-switch-row">'+
   '<div class="pill-tabs" role="group" aria-label="ক্যালেন্ডার ভিউ">'+
   '<button type="button" class="tab'+(state.view==="list"?" active":"")+'" data-view="list" aria-pressed="'+String(state.view==="list")+'">তালিকা</button>'+
   '<button type="button" class="tab'+(state.view==="month"?" active":"")+'" data-view="month" aria-pressed="'+String(state.view==="month")+'">মাস</button>'+
@@ -1143,6 +1144,7 @@ function renderAll(){if(state.page!=="dashboard")stopTodayTimer();
   if(inNav){if(on)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current");}
  });
  $("topTitle").textContent=PAGE_TITLES[state.page];
+ const topFilter=$("topFilterToggle");if(topFilter)topFilter.hidden=state.page!=="calendar"||isDesktopCal();
  renderDashboard();renderCalendar();renderUniversities();renderInfo();renderNotices();renderProfile();
 }
 function focusPage(){
