@@ -665,3 +665,9 @@ a.btn-main:hover{text-decoration:none}
 .day-dot-item .cal-dot{flex:none;min-width:7px;width:7px;height:9px;font-size:7px;line-height:9px}
 .day-dot-item>span{min-width:0;overflow:hidden;text-overflow:ellipsis}
 @media(min-width:1100px){.day{height:auto;min-height:56px;grid-template-rows:32px auto}.day-dots{display:flex}}
+
+/* Compact calendar selection control in the sticky title bar. */
+.topbar-filter-toggle{position:relative;display:none;align-items:center;justify-content:center;gap:5px;flex:0 0 48px;width:48px;height:48px;padding:0;border-radius:50%}
+.topbar-filter-toggle svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.topbar-filter-toggle .badge{position:absolute;top:-4px;right:-4px;min-width:19px;height:19px;padding:1px 4px;font-size:11px;line-height:17px;border:2px solid var(--card);border-radius:999px}
+@media(max-width:1099px){.topbar-filter-toggle:not([hidden]){display:flex}}
