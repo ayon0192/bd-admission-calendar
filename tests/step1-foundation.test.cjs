@@ -34,12 +34,12 @@ test("typography: base hierarchy and approved compact 44px touch targets", () =>
   assert.match(shell, /\.btn\{min-height:48px/); assert.match(shell, /\.icon-btn\{width:48px;height:48px/);
   assert.match(shell, /--tap:44px/); assert.match(shell, /calendar-add-btn/);
 });
-test("fonts: self-hosted Hind Siliguri, two weights, swap, small files", () => {
+test("fonts: self-hosted fallback Hind Siliguri and Noto Sans Bengali-first stack", () => {
   const css = read("assets/css/fonts.css");
   assert.equal((css.match(/@font-face/g) || []).length, 2);
   assert.match(css, /font-display:\s*swap/);
   for (const f of ["hind-siliguri-400.woff2", "hind-siliguri-600.woff2"]) assert.ok(fs.statSync(path.join(root, "assets/fonts", f)).size < 70 * 1024, f);
-  assert.match(tokens, /--font-sans:\s*"Hind Siliguri"/);
+  assert.match(tokens, /--font-sans:\s*"Noto Sans Bengali",\s*"Noto Sans"/);
 });
 test("theme: light by default, manual dark only, accessible toggle", () => {
   assert.doesNotMatch(js, /prefers-color-scheme/);

@@ -16,7 +16,7 @@ test("owner mode is launched from the AI panel and excludes its own toolbar from
   const topbarEnd = html.indexOf("</header>", topbarStart);
   assert.ok(topbarStart >= 0 && topbarEnd > topbarStart, "topbar must exist");
   const topbar = html.slice(topbarStart, topbarEnd);
-  assert.doesNotMatch(topbar, /data-owner-select-trigger|নির্বাচন/);
+  assert.doesNotMatch(topbar, /data-owner-select-trigger/);
   assert.ok(js.includes('document.querySelectorAll("[data-owner-select-trigger]")'));
   assert.ok(js.includes("triggers.forEach((trigger) => {"));
   assert.match(js, /ACTIVATION_TAPS\s*=\s*7/);
@@ -136,8 +136,8 @@ test("owner mode assets are included in build output and offline cache with a ne
   const sw = read("sw.js");
   assert.match(builder, /assets\/css\/owner-select\.css/);
   assert.match(builder, /assets\/js\/owner-select\.js/);
-  assert.match(build, /admission-calendar-v30-bootstrap-repair-1/);
-  assert.match(sw, /admission-calendar-v30-bootstrap-repair-1/);
+  assert.match(build, /admission-calendar-v31-bn-font-filter-1/);
+  assert.match(sw, /admission-calendar-v31-bn-font-filter-1/);
   assert.match(sw, /owner-select\.css/);
   assert.match(sw, /owner-select\.js/);
 });

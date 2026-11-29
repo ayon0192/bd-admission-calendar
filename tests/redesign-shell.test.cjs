@@ -96,8 +96,8 @@ test("no inline scripts or styles; CSP remains self-hosted",()=>{
 test("offline shell uses redesigned assets without an unavailable realtime backend",()=>{
  assert.match(app,/navigator\.serviceWorker\.register\("sw\.js"/);
  assert.doesNotMatch(app,/WebSocket|connectRealtime|scheduleRealtimeReconnect|\/api\/updates\/socket/);
- assert.match(sw,/assets\/css\/main-shell\.css\?v=20261129-bootstrap-repair-1/);
- assert.match(sw,/assets\/js\/main-shell\.js\?v=20261129-bootstrap-repair-1/);
+ assert.match(sw,/assets\/css\/main-shell\.css\?v=20261129-bn-font-filter-1/);
+ assert.match(sw,/assets\/js\/main-shell\.js\?v=20261129-bn-font-filter-1/);
  assert.match(sw,/assets\/js\/release-updates\.js\?v=20261128-polling-1/);
  assert.match(sw,/addEventListener\("push"/);
  assert.match(sw,/addEventListener\("notificationclick"/);
@@ -132,4 +132,23 @@ test("multi-select filter matching combines categories and preserves cycle-wide 
  assert.match(matcher,/units\.length/);
  assert.match(matcher,/types\.length&&!types\.includes/);
  assert.match(matcher,/event\.appliesToAllUnits===true/);
+});
+
+test("Bengali numerals use a clean Noto Sans Bengali-first font stack",()=>{
+ const tokens=fs.readFileSync(path.join(root,"assets/css/tokens.css"),"utf8");
+ assert.match(tokens,/--font-sans:\s*"Noto Sans Bengali",\s*"Noto Sans"/);
+});
+
+test("calendar filter control lives in the title bar with an accessible selection icon",()=>{
+ const start=html.indexOf('<header class="topbar"');
+ const end=html.indexOf("</header>",start);
+ assert.ok(start>=0&&end>start,"topbar should exist");
+ const topbar=html.slice(start,end);
+ assert.match(topbar,/id="topFilterToggle"/);
+ assert.match(topbar,/aria-label="উপাদান নির্বাচন"/);
+ assert.match(topbar,/<svg/);
+ assert.match(topbar,/id="topFilterCount"/);
+ assert.doesNotMatch(app,/id="calFilterOpenBtn"/);
+ assert.match(app,/topFilterToggle/);
+ assert.match(app,/topFilterCount/);
 });
