@@ -65,7 +65,8 @@ function smokeTest() {
   if (!app.includes("function renderNotices()") || !app.includes("universities/notices") || !app.includes("উৎস ও বিজ্ঞপ্তি")) throw new Error("Embedded university notices route or tab is missing.");
   if (!app.includes("cal-day-num") || !css.includes(".day{height:56px;min-height:56px")) throw new Error("Compact calendar day-number layout is missing.");
   if (css.includes("grid-template-columns:repeat(5,minmax(0,1fr))")) throw new Error("Five-tab mobile navigation remains.");
-  if (html.includes("নির্বাচন মোড চালু করতে ৭ বার ট্যাপ করুন")) throw new Error("The owner selection trigger remains in the top bar.");
+  if (!html.includes('id="ownerSelectToggle"') || !html.includes("data-owner-select-trigger")) throw new Error("The owner selection trigger must remain available in the top bar.");
+  if (ai.includes("data-owner-select-trigger") || ai.includes("bdac-ai__select")) throw new Error("The AI panel must not contain the Owner Select trigger.");
   if (/<script\b(?![^>]*\bsrc=)/i.test(html) || /<style\b/i.test(html) || /\sstyle\s*=/i.test(html)) throw new Error("Inline script/style markup is not allowed by the production CSP.");
   if (!app.includes('navigator.serviceWorker.register("sw.js"')) throw new Error("Offline app-shell registration is missing.");
   if (/WebSocket|connectRealtime|scheduleRealtimeReconnect|\/api\/updates\/socket/.test(app)) throw new Error("An unavailable realtime backend must not be referenced by the application shell.");

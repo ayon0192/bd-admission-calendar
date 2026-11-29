@@ -151,8 +151,8 @@ test("owner selection and calendar filters have separate icon-only top-bar contr
  assert.match(topbar,/aria-label="নির্বাচন মোড চালু করতে ৭ বার চাপুন"/);
  assert.match(topbar,/aria-label="ক্যালেন্ডার ফিল্টার খোলো"/);
  assert.match(topbar,/id="selectionFilterCount"/);
+ assert.match(topbar,/M5 3l14 10/);
  assert.match(topbar,/M12 19h9/);
- assert.match(topbar,/M3 5h18/);
  assert.doesNotMatch(topbar,/উপাদান নির্বাচন/);
  assert.doesNotMatch(app,/id="calFilterOpenBtn"/);
  assert.match(app,/calendarSelectionToggle/);
