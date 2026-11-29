@@ -11,10 +11,10 @@
 
 <script src="assets/js/theme-init.js"></script>
 <link rel="preload" href="assets/fonts/hind-siliguri-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/main-shell.css?v=20261129-bootstrap-repair-1">
+<link rel="stylesheet" href="assets/css/main-shell.css?v=20261129-bn-font-filter-1">
 <link rel="stylesheet" href="assets/css/ai-assistant.css?v=20261128-ai-2">
 <link rel="stylesheet" href="assets/css/owner-select.css?v=20261128-owner-1">
-<script src="assets/js/main-shell.js?v=20261129-bootstrap-repair-1" defer></script>
+<script src="assets/js/main-shell.js?v=20261129-bn-font-filter-1" defer></script>
 <script src="assets/js/ai-assistant.js?v=20261128-ai-2" defer></script>
 <script src="assets/js/owner-select.js?v=20261128-owner-1" defer></script>
 </head>
@@ -41,6 +41,10 @@
     <header class="topbar" data-source="index.html#topbar; assets/css/main-shell.css#topbar">
       <div id="topTitle" class="topbar-title">আজ</div>
       <div class="topbar-actions">
+        <button class="icon-btn topbar-filter-toggle" id="topFilterToggle" type="button" aria-label="উপাদান নির্বাচন" title="উপাদান নির্বাচন" aria-expanded="false" aria-controls="calFilterHost" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/><path d="M6 4v4M18 10v4M12 16v4"/></svg>
+          <span class="badge" data-tone="info" id="topFilterCount" hidden>০</span>
+        </button>
         <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="গাঢ় মোডে যাও" title="গাঢ় মোডে যাও">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"/></svg>
         </button>
