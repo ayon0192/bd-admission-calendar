@@ -106,6 +106,11 @@ function editDistanceAtMostOne(left, right) {
     else if (right.length > left.length) j++;
     else { i++; j++; }
   }
+  if (left.length === right.length && edits === 0) {
+    for (let k = 0; k < left.length - 1; k++) {
+      if (left[k] !== right[k] && left[k] === right[k + 1] && left[k + 1] === right[k] && left.slice(k + 2) === right.slice(k + 2)) return true;
+    }
+  }
   return edits + (i < left.length || j < right.length ? 1 : 0) <= 1;
 }
 
