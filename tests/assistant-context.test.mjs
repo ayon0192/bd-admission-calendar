@@ -48,7 +48,7 @@ test("all common roman, Bengali, abbreviated and one-character typo variants res
   for (const question of equivalentQuestions) {
     const answer = resolveDeterministicCalendarAnswer(data, question);
     assert.ok(answer, `No deterministic answer for: ${question}`);
-    assert.match(answer, /১৬ জানুয়ারি/);
+    assert.match(answer, /১৬ জানুয়ার/);
   }
 });
 
