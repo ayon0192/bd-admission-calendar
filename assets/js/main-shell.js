@@ -828,7 +828,7 @@ function renderCalendar(){
   '<aside id="calFilterHost" class="cal-filter-host'+(desktop?" is-rail":" is-sheet")+(openSheet?" open":"")+'" '+hostAttrs+'><div class="cal-filter-card">'+renderFilterPanelMarkup(events.length)+'</div></aside>'+
   '<div class="cal-main">'+
   '<div class="cal-topbar"><div class="cal-search-wrap"><label class="sr-only" for="calendarSearch">বিশ্ববিদ্যালয় বা ইভেন্ট খোঁজো</label><input class="input" id="calendarSearch" type="search" placeholder="বিশ্ববিদ্যালয় বা ইভেন্ট খোঁজো" value="'+esc(state.search)+'" autocomplete="off"></div></div>'+
-  '<div class="cal-switch-row"><button type="button" class="btn cal-filter-btn" id="calFilterOpenBtn" aria-expanded="'+String(openSheet)+'" aria-controls="calFilterHost">ফিল্টার <span class="badge" data-tone="info" id="calFilterCount"'+(chipCount?"":' hidden')+'>'+chipCount.toLocaleString("bn-BD")+'</span></button>'+
+  '<div class="cal-switch-row">
   '<div class="pill-tabs" role="group" aria-label="ক্যালেন্ডার ভিউ">'+
   '<button type="button" class="tab'+(state.view==="list"?" active":"")+'" data-view="list" aria-pressed="'+String(state.view==="list")+'">তালিকা</button>'+
   '<button type="button" class="tab'+(state.view==="month"?" active":"")+'" data-view="month" aria-pressed="'+String(state.view==="month")+'">মাস</button>'+
@@ -1210,7 +1210,7 @@ function bindGlobal(){
  });
  $("closeSource").addEventListener("click",closeModals);
  document.querySelectorAll(".modal-backdrop").forEach(m=>m.addEventListener("click",e=>{if(e.target===m)closeModals();}));
- function closeFilterSheet(){if(!state.filterSheetOpen)return;state.filterSheetOpen=false;renderCalendar();const btn=$("calFilterOpenBtn");if(btn)btn.focus();}
+ function closeFilterSheet(){if(!state.filterSheetOpen)return;state.filterSheetOpen=false;renderCalendar();const btn=$("topFilterToggle");if(btn&&!btn.hidden)btn.focus();}
 document.addEventListener("keydown",e=>{
  if(e.key==="Escape"){closeModals();if(state.filterSheetOpen)closeFilterSheet();return;}
  if(e.key==="Tab"&&state.filterSheetOpen&&!isDesktopCal()){
@@ -1222,7 +1222,7 @@ document.addEventListener("keydown",e=>{
  }
 });
  document.addEventListener("click",e=>{
- if(e.target.closest&&e.target.closest("#calFilterOpenBtn")){state.filterSheetOpen=true;renderCalendar();const closeBtn=$("calFilterCloseBtn")||$("filterSheetTitle");if(closeBtn)closeBtn.focus();return;}
+ if(e.target.closest&&e.target.closest("#topFilterToggle")){state.filterSheetOpen=true;renderCalendar();const closeBtn=$("calFilterCloseBtn")||$("filterSheetTitle");if(closeBtn)closeBtn.focus();return;}
  if(e.target.closest&&e.target.closest("#calFilterCloseBtn,#calFilterDoneBtn")){closeFilterSheet();return;}
  if(state.filterSheetOpen&&e.target.id==="calFilterHost"){closeFilterSheet();return;}
  const rm=e.target.closest&&e.target.closest("[data-remove-cal-filter]");
