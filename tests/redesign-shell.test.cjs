@@ -60,6 +60,18 @@ test("official admission dataset is integrated without demo records",()=>{
  assert.doesNotMatch(app,/Sample University|DEMO_EVENTS|ev-buet-exam/);
 });
 
+test("application bootstrap globals are declared before route initialization",()=>{
+ const names=["TYPE_LABEL","TYPE_ORDER","todayKey","state","PAGE_TITLES","ROUTES","PAGE_HASH","INFO_TO_UNI_TAB","VALID_UNI_TABS"];
+ const routeStart=app.indexOf("function hashParts()");
+ assert.ok(routeStart>0,"route initialization entry point must exist");
+ for(const name of names){
+  const declaration=new RegExp("^const "+name+"\\s*=","m");
+  const index=app.search(declaration);
+  assert.ok(index>=0,name+" must be declared in the application bundle");
+  assert.ok(index<routeStart,name+" must be initialized before route parsing and app startup");
+ }
+});
+
 test("calendar retains list and month, search and event filters while empty",()=>{
  assert.match(app,/state\.view==="month"/);
  assert.match(app,/state\.view==="month"/); assert.match(app,/state\.view==="list"/);
