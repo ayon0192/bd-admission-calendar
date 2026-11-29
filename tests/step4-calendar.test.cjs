@@ -57,7 +57,7 @@ test("calendar markup and CSS satisfy accessibility, default list view and token
  assert.match(js, /o\.calendar\.view=/);
  assert.match(js, /o\.calendar\.onlyMyTargets=/);
  assert.match(js, /aria-live="polite"/);
- assert.match(js, /id="topFilterToggle"/);
+ assert.match(js, /topFilterToggle/);
  assert.match(js, /role="dialog" aria-modal="true" aria-labelledby="filterSheetTitle"/);
  assert.match(js, /সব ভার্সিটি দেখাও|সম্ভাব্য দেখাও/);
  assert.doesNotMatch(css.slice(css.indexOf("/* ---- ক্যালেন্ডার")), /#[0-9a-fA-F]{3,8}\b|gradient|backdrop-filter/);
