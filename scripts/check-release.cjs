@@ -59,7 +59,7 @@ function check(root = path.resolve(__dirname, "..")) {
   require(ownerSelect.includes("function buildChatGptPrompt") && ownerSelect.includes("function explainLocally") && ownerSelectCss.includes(".bdac-owner-select-highlight"), "Owner select must use local prompt generation, local explanations and a self-hosted stylesheet.");
   require(headers.includes("X-Content-Type-Options") && headers.includes("X-Frame-Options") && headers.includes("Referrer-Policy") && headers.includes("Content-Security-Policy"), "Required security response headers are incomplete.");
   require(sw.includes('addEventListener("push"') && sw.includes('addEventListener("notificationclick"'), "Push event handling must be preserved in the service worker.");
-  require(sw.includes("assets/css/main-shell.css?v=20261129-data-sync-1") && sw.includes("assets/js/main-shell.js?v=20261129-data-sync-1"), "Service-worker cache must use the redesigned assets.");
+  require(sw.includes("assets/css/main-shell.css?v=20261129-bootstrap-repair-1") && sw.includes("assets/js/main-shell.js?v=20261129-bootstrap-repair-1"), "Service-worker cache must use the redesigned assets.");
   require(sw.includes("assets/css/ai-assistant.css?v=20261128-ai-2") && sw.includes("assets/js/ai-assistant.js?v=20261128-ai-2"), "Service worker must cache the assistant UI assets.");
   require(sw.includes("assets/css/owner-select.css?v=20261128-owner-1") && sw.includes("assets/js/owner-select.js?v=20261128-owner-1"), "Service worker must cache owner-select assets.");
   require(sw.includes("assets/css/release-updates.css?v=20261128-polling-1") && sw.includes("assets/js/release-updates.js?v=20261128-polling-1"), "Service worker must cache the release update assets.");
