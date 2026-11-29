@@ -148,5 +148,5 @@ test("calendar filter control lives in the title bar with an accessible selectio
  assert.match(topbar[0],/id="topFilterCount"/);
  assert.doesNotMatch(app,/id="calFilterOpenBtn"/);
  assert.match(app,/topFilterToggle/);
- assert.match(app,/data-filter-count/);
+ assert.match(app,/topFilterCount/);
 });
