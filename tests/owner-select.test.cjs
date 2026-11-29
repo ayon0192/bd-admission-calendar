@@ -136,8 +136,8 @@ test("owner mode assets are included in build output and offline cache with a ne
   const sw = read("sw.js");
   assert.match(builder, /assets\/css\/owner-select\.css/);
   assert.match(builder, /assets\/js\/owner-select\.js/);
-  assert.match(build, /admission-calendar-v31-bn-font-filter-1/);
-  assert.match(sw, /admission-calendar-v31-bn-font-filter-1/);
+  assert.match(build, /admission-calendar-v32-pencil-selection-1/);
+  assert.match(sw, /admission-calendar-v32-pencil-selection-1/);
   assert.match(sw, /owner-select\.css/);
   assert.match(sw, /owner-select\.js/);
 });

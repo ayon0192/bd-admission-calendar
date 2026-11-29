@@ -820,7 +820,7 @@ function renderCalendar(){
  const root=$("page-calendar");if(!root)return;
  const events=filteredCalendarEvents(),desktop=isDesktopCal(),openSheet=!desktop&&state.filterSheetOpen;
  const chipCount=activeCalendarChips().length;
- const topFilter=$("topFilterToggle"),topCount=$("topFilterCount");if(topFilter){topFilter.setAttribute("aria-expanded",String(openSheet));topFilter.hidden=state.page!=="calendar"||desktop;}if(topCount){topCount.textContent=chipCount.toLocaleString("bn-BD");topCount.hidden=!chipCount;}
+ const topFilter=$("calendarSelectionToggle"),topCount=$("selectionFilterCount");if(topFilter){topFilter.setAttribute("aria-expanded",String(openSheet));topFilter.hidden=state.page!=="calendar"||desktop;}if(topCount){topCount.textContent=chipCount.toLocaleString("bn-BD");topCount.hidden=!chipCount;}
  const periodTitle=state.view==="month"?monthLabel(state.month,state.year):"";
  const periodNav=state.view==="month"?'<div class="cal-period-bar"><h2>'+esc(periodTitle)+'</h2><div class="row"><button class="btn" type="button" data-action="prev-month" aria-label="আগের মাস">←</button><button class="btn" type="button" data-action="next-month" aria-label="পরের মাস">→</button></div></div>':"";
  const hostAttrs=desktop?'aria-label="ক্যালেন্ডার ফিল্টার"':'role="dialog" aria-modal="true" aria-labelledby="filterSheetTitle"'+(openSheet?"":' hidden inert');
@@ -1144,7 +1144,7 @@ function renderAll(){if(state.page!=="dashboard")stopTodayTimer();
   if(inNav){if(on)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current");}
  });
  $("topTitle").textContent=PAGE_TITLES[state.page];
- const topFilter=$("topFilterToggle");if(topFilter)topFilter.hidden=state.page!=="calendar"||isDesktopCal();
+ const topFilter=$("calendarSelectionToggle");if(topFilter)topFilter.hidden=state.page!=="calendar"||isDesktopCal();
  renderDashboard();renderCalendar();renderUniversities();renderInfo();renderNotices();renderProfile();
 }
 function focusPage(){
@@ -1212,7 +1212,7 @@ function bindGlobal(){
  });
  $("closeSource").addEventListener("click",closeModals);
  document.querySelectorAll(".modal-backdrop").forEach(m=>m.addEventListener("click",e=>{if(e.target===m)closeModals();}));
- function closeFilterSheet(){if(!state.filterSheetOpen)return;state.filterSheetOpen=false;renderCalendar();const btn=$("topFilterToggle");if(btn&&!btn.hidden)btn.focus();}
+ function closeFilterSheet(){if(!state.filterSheetOpen)return;state.filterSheetOpen=false;renderCalendar();const btn=$("calendarSelectionToggle");if(btn&&!btn.hidden)btn.focus();}
 document.addEventListener("keydown",e=>{
  if(e.key==="Escape"){closeModals();if(state.filterSheetOpen)closeFilterSheet();return;}
  if(e.key==="Tab"&&state.filterSheetOpen&&!isDesktopCal()){
@@ -1224,7 +1224,7 @@ document.addEventListener("keydown",e=>{
  }
 });
  document.addEventListener("click",e=>{
- if(e.target.closest&&e.target.closest("#topFilterToggle")){state.filterSheetOpen=true;renderCalendar();const closeBtn=$("calFilterCloseBtn")||$("filterSheetTitle");if(closeBtn)closeBtn.focus();return;}
+ if(e.target.closest&&e.target.closest("#calendarSelectionToggle")){state.filterSheetOpen=true;renderCalendar();const closeBtn=$("calFilterCloseBtn")||$("filterSheetTitle");if(closeBtn)closeBtn.focus();return;}
  if(e.target.closest&&e.target.closest("#calFilterCloseBtn,#calFilterDoneBtn")){closeFilterSheet();return;}
  if(state.filterSheetOpen&&e.target.id==="calFilterHost"){closeFilterSheet();return;}
  const rm=e.target.closest&&e.target.closest("[data-remove-cal-filter]");
