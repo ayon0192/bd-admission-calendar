@@ -64,7 +64,7 @@
 
 /* Shape, spacing and type tokens */
 :root {
-  --font-sans: "Hind Siliguri", "Noto Sans Bengali", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-sans: "Noto Sans Bengali", "Noto Sans", system-ui, -apple-system, "Segoe UI", "Hind Siliguri", sans-serif;
   --r-card: 16px; --r-btn: 12px; --r-pill: 999px;
   --tap: 48px; --gutter: 16px;
   --topbar-h: 56px; --bottom-nav-h: 64px; --sidebar-w: 240px;
