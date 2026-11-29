@@ -71,8 +71,8 @@ function smokeTest() {
   if (/WebSocket|connectRealtime|scheduleRealtimeReconnect|\/api\/updates\/socket/.test(app)) throw new Error("An unavailable realtime backend must not be referenced by the application shell.");
   if (!sw.includes('addEventListener("push"') || !sw.includes('addEventListener("notificationclick"')) throw new Error("Service worker push/notification-click handling is missing.");
   if (!sw.includes("admission-records.json") || !sw.includes("DATA_CACHE")) throw new Error("Service worker must support network-first caching for admission-records.json.");
-  if (!sw.includes("assets/css/ai-assistant.css?v=20261128-ai-2") || !sw.includes("assets/js/ai-assistant.js?v=20261128-ai-2")) throw new Error("Service worker must precache the assistant assets.");
-  if (!sw.includes("assets/css/owner-select.css?v=20261128-owner-1") || !sw.includes("assets/js/owner-select.js?v=20261128-owner-1")) throw new Error("Service worker must precache the owner-select assets.");
+  if (!sw.includes("assets/css/ai-assistant.css?v=20261129-ai-no-select-1") || !sw.includes("assets/js/ai-assistant.js?v=20261129-ai-no-select-1")) throw new Error("Service worker must precache the assistant assets.");
+  if (!sw.includes("assets/css/owner-select.css?v=20261128-owner-1") || !sw.includes("assets/js/owner-select.js?v=20261129-owner-arrows-1")) throw new Error("Service worker must precache the owner-select assets.");
   if (!sw.includes("assets/css/release-updates.css?v=20261128-polling-1") || !sw.includes("assets/js/release-updates.js?v=20261128-polling-1")) throw new Error("Service worker must precache the release update assets.");
   if (!css.includes(".sidebar{display:none}") || !css.includes(".mobile-nav")) throw new Error("Responsive navigation styles are missing.");
   const ids = Array.from(html.matchAll(/\bid=["']([^"']+)["']/g), match => match[1]);
