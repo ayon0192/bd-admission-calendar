@@ -74,8 +74,10 @@ function smokeTest() {
   if (!sw.includes('addEventListener("push"') || !sw.includes('addEventListener("notificationclick"')) throw new Error("Service worker push/notification-click handling is missing.");
   if (!sw.includes("admission-records.json") || !sw.includes("DATA_CACHE")) throw new Error("Service worker must support network-first caching for admission-records.json.");
   const assetVersion = (file) => {
-    const pattern = file.replaceAll(".", "\\.") + "\\?v=([^\\"']+)";
-    return html.match(new RegExp(pattern))?.[1] || "";
+    const marker = file + "?v=";
+    const index = html.indexOf(marker);
+    if (index < 0) return "";
+    return html.slice(index + marker.length).split(/[\\"']/)[0];
   };
   for (const file of ["assets/css/main-shell.css","assets/js/main-shell.js","assets/css/ai-assistant.css","assets/js/ai-assistant.js","assets/css/owner-select.css","assets/js/owner-select.js","assets/css/release-updates.css","assets/js/release-updates.js"]) {
     const version = assetVersion(file);
