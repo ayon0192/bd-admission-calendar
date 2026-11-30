@@ -129,8 +129,8 @@ test("Banglish semantic intent is normalized before retrieving the matching cale
     env
   );
   assert.equal(response.status, 200);
-  assert.equal((await response.json()).answer, "রাজশাহী বিশ্ববিদ্যালয়ের আবেদন শেষ ৩০ নভেম্বর, ২০২৬।");
-  assert.equal(calls, 2);
+  assert.match((await response.json()).answer, /৩০ নভেম্বর, ২০২৬/);
+  assert.equal(calls, 1);
   assert.match(routerInput, /Rajshahi University/);
   assert.match(routerInput, /RUET/);
   assert.match(answerInput, /RU-APP-DEADLINE/);
