@@ -3,6 +3,8 @@ const test=require("node:test");
 const assert=require("node:assert/strict");
 const fs=require("node:fs");
 const path=require("node:path");
+const os=require("node:os");
+const {integrate}=require("../scripts/integrate-admission-data.cjs");
 const root=path.resolve(__dirname,"..");
 const html=fs.readFileSync(path.join(root,"index.html"),"utf8");
 const app=fs.readFileSync(path.join(root,"assets/js/main-shell.js"),"utf8");
@@ -64,6 +66,22 @@ test("official admission dataset is integrated without demo records",()=>{
  assert.doesNotMatch(app,/Sample University|DEMO_EVENTS|ev-buet-exam/);
 });
 
+
+test("canonical admission data synchronizer reproduces the checked-in app bundle",()=>{
+ const temp=fs.mkdtempSync(path.join(os.tmpdir(),"bdac-admission-sync-"));
+ try{
+  fs.mkdirSync(path.join(temp,"assets","js"),{recursive:true});
+  fs.mkdirSync(path.join(temp,"data"),{recursive:true});
+  for(const file of ["assets/js/admission-core.js","assets/js/main-shell.js","data/admission-records.json"]){
+   const target=path.join(temp,file);
+   fs.copyFileSync(path.join(root,file),target);
+  }
+  integrate(temp);
+  assert.equal(fs.readFileSync(path.join(temp,"assets","js","main-shell.js"),"utf8"),app);
+ }finally{
+  fs.rmSync(temp,{recursive:true,force:true});
+ }
+});
 
 test("every admission route exposes official institutional and admission portal links",()=>{
  const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
