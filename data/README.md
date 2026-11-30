@@ -4,8 +4,8 @@ Canonical structured dataset: `admission-records.json`.
 
 ## Coverage at this revision — checked 30 November 2026
 
-- 25 route/institution records and 25 admission-cycle records are retained, including BUP's undergraduate cycle, AAUB's specialized BSc route and Bangladesh Maritime University (BMU).
-- Current dataset: 65 unit/detail records, 121 calendar events, 12 circular/official-announcement records, 16 reviewed notices, 5 Pending Review notices and 52 source records.
+- 29 admission-route records and 29 admission-cycle records are retained, including BUP, AAUB, BMU and four separately tracked Army-operated private universities: BAUST Saidpur, BAUET, BAIUST and BAUST Khulna.
+- Current dataset: 69 unit/detail records, 127 calendar events, 12 circular/official-announcement records, 22 reviewed notices, and 64 source records.
 - `exam.admitCard.availableFromOn` and `availableUntilOn` are optional date-only fields for official admit-card windows that publish dates but no daily opening/closing time; timed windows continue using the existing timestamp fields.
 - Full official circular/portal dates are available for DU, RU, JU, JnU, KUET, BUTEX and BMU. Official CoU press releases now confirm its revised application window and unit-wise test schedule.
 - Authority-announced schedules have also been added for BUET, CU, Khulna University, SUST, RUET, GST, the Agricultural Cluster, MBBS and BDS. MIST's archived 2026–27 schedule is now Pending Review: the official portal currently exposes a 2026 programme page rather than a directly verifiable 2026–27 circular.
@@ -90,6 +90,15 @@ The build validates the JSON, generates the shell's university/event/detail/circ
 
 ## Coverage baseline — 30 November 2026
 
-The current dataset contains 25 admission-route records, not a verified directory of all public universities. A cluster route may serve multiple universities, while MBBS/BDS are national admission routes rather than university records. Do not interpret the route count as institution coverage.
+The current dataset contains 29 admission-route records, including the four separately tracked Army-operated private universities; it is not a verified directory of all 59 UGC-listed public universities. A cluster route may serve multiple universities, while MBBS/BDS are national admission routes rather than university records. Do not interpret the route count as full institution coverage.
 
-The UGC homepage currently reports **59 public universities** ([UGC](https://ugc.gov.bd/)). A recent BSS report describes **61 public universities and their affiliated educational institutions** ([BSS](https://www.bssnews.net/special-stories/440883)); these appear to use different counting scopes. Until UGC's institution-level directory is reconciled with the four army-administered universities in the project scope, full 61+4 coverage must remain unclaimed. Each institution should be tracked separately from its shared admission route.
+The UGC homepage currently reports **59 public universities** ([UGC](https://ugc.gov.bd/)). A recent BSS report describes **61 public universities and their affiliated educational institutions** ([BSS](https://www.bssnews.net/special-stories/440883)); these appear to use different counting scopes. The four Army-operated private universities are now separate route records. Full UGC-listed public-university coverage is still pending: UGC reports 59 public universities, while BSS has used a 61-count with a different scope. Each institution must be tracked separately from its shared admission route.
+
+## Army-operated private universities — added 1 December 2026
+
+- BAUST Saidpur: the official page lists the Winter 2027 intake and a 26 November 2026 application deadline. The date has passed; opening date, fee and test schedule were not reliably exposed in the page reviewed.
+- BAUET: the official Winter-2026 circular confirms the application deadline (6 January 2027), 10 January 2027 test from 11:00–12:00, 12 January result, BDT 700 application fee plus bKash charge, 435 intake seats and program-wise eligibility/seat data. Opening date remains unannounced.
+- BAIUST: the official notice register lists a Spring 2027 admission notice dated 12 November 2026; application and test dates remain to be transcribed from the signed notice.
+- BAUST Khulna: the official January 2027 notice lists Bachelor programs and its admission portal shows a BDT 1,000 application form fee. Exact application/test dates remain pending full notice transcription.
+
+The project now tracks these four separately, but the 59-public-university institution directory is not yet complete. Do not claim 61+4 coverage until the official UGC institution list is reconciled and each public university is represented individually.
