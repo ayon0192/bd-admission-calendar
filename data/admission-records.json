@@ -372,13 +372,14 @@
       "shortName": "Bangladesh Agricultural University",
       "institutionGroup": "specialized_public_institution",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-30T12:54:15+06:00",
         "sources": [
           {
             "sourceId": "src-agri-bau-circular",
             "supports": [
-              "official BAU notice board lists the nine-university cluster circular"
+              "official BAU notice board lists the nine-university cluster circular",
+              "BAU official notice board lists the 2026–27 agricultural cluster circular"
             ]
           },
           {
@@ -386,9 +387,15 @@
             "supports": [
               "cluster circular application/test information"
             ]
+          },
+          {
+            "sourceId": "src-agri-official-circular",
+            "supports": [
+              "official ACAS circular confirms BAU participation and BAU-specific seats"
+            ]
           }
         ],
-        "changeNote": "BAU is one of the nine institutions covered by the Agricultural Cluster circular; shared dates are shown under AGRI to avoid duplicate calendar events."
+        "changeNote": "BAU-এর কৃষি গুচ্ছে অংশগ্রহণ ও ১,০৬৬ আসন সরাসরি ACAS-এর স্বাক্ষরিত নির্দেশিকা এবং BAU-এর অফিসিয়াল নোটিশ বোর্ডে যাচাই করা হয়েছে; যৌথ ভর্তি-ইভেন্ট AGRI রুটে একবারই দেখানো হয়।"
       }
     },
     {
@@ -959,13 +966,14 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-30T12:54:15+06:00",
         "sources": [
           {
             "sourceId": "src-agri-bau-circular",
             "supports": [
-              "official BAU notice board lists the nine-university cluster circular"
+              "official BAU notice board lists the nine-university cluster circular",
+              "BAU official notice board lists the 2026–27 agricultural cluster circular"
             ]
           },
           {
@@ -973,9 +981,15 @@
             "supports": [
               "cluster circular application/test information"
             ]
+          },
+          {
+            "sourceId": "src-agri-official-circular",
+            "supports": [
+              "official ACAS circular confirms BAU participation and BAU-specific seats"
+            ]
           }
         ],
-        "changeNote": "BAU is one of the nine institutions covered by the Agricultural Cluster circular; shared dates are shown under AGRI to avoid duplicate calendar events."
+        "changeNote": "BAU-এর কৃষি গুচ্ছে অংশগ্রহণ ও ১,০৬৬ আসন সরাসরি ACAS-এর স্বাক্ষরিত নির্দেশিকা এবং BAU-এর অফিসিয়াল নোটিশ বোর্ডে যাচাই করা হয়েছে; যৌথ ভর্তি-ইভেন্ট AGRI রুটে একবারই দেখানো হয়।"
       }
     },
     {
@@ -2042,7 +2056,8 @@
         "admitCard": {
           "url": "https://admission.kuet.ac.bd/",
           "note": "যোগ্য প্রার্থীর তালিকা প্রকাশের পর Applicant Dashboard থেকে প্রবেশপত্র সংগ্রহ করতে হবে; prospectus-এ পৃথক নির্দিষ্ট download date দেওয়া হয়নি।"
-        }
+        },
+        "instructions": "প্রতিটি ভুল উত্তরের জন্য সংশ্লিষ্ট প্রশ্নের বরাদ্দ নম্বরের ২৫% কাটা হবে; OMR-এ কালো কালির বলপয়েন্ট কলম ব্যবহার করতে হবে। অনুমোদিত মডেলের একটি ক্যালকুলেটর নেওয়া যাবে।"
       },
       "circularIds": [
         "KUET-CIRCULAR-2026-27"
@@ -2087,7 +2102,8 @@
           "HSC/সমমানের গণিত, পদার্থবিজ্ঞান, রসায়ন ও ইংরেজি—প্রতিটি বিষয়ে ন্যূনতম GP 3.00 প্রয়োজন।",
           "Biomedical Engineering-এ আগ্রহী HSC প্রার্থীর Biology-তে ন্যূনতম GP 4.00 প্রয়োজন।",
           "GCE O-Level-এ অন্তত পাঁচ বিষয়ে B এবং A-Level-এ Physics, Chemistry ও Mathematics-এ B প্রয়োজন; Biomedical Engineering-এর জন্য A-Level Biology-তেও B প্রয়োজন।",
-          "বিদেশি বোর্ডের ক্ষেত্রে prospectus-এ বর্ণিত সমমানের শর্ত প্রযোজ্য।"
+          "বিদেশি বোর্ডের ক্ষেত্রে prospectus-এ বর্ণিত সমমানের শর্ত প্রযোজ্য।",
+          "A-Level certificate November 2025 or later is accepted under the prospectus; foreign-board applicants must satisfy the stated equivalence and 12-year schooling/70% conditions."
         ]
       },
       "seats": 1105,

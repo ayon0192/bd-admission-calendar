@@ -26,13 +26,14 @@ Canonical structured dataset: `admission-records.json`.
 - RUET's Steering Committee announced 28 January 2027; application window remains unannounced.
 - Agricultural Cluster: the direct ACAS-hosted signed 19 November guideline confirms application 25 November–15 December 2026, fee BDT 1,600 excluding transaction charge, 3,795 seats across nine universities, SSC/HSC eligibility and test 2 January 2027, 11:00–12:00. It also specifies merit/waiting lists, preference submission, up to three auto-migrations, waiting-list calls and two-stage final admission. ACAS currently shows result publication on 7 January. Admit-card date remains Pending Review because the signed guideline says 21 December while the live homepage step shows 27 December; the signed guideline separately sets seat-plan publication for 27 December.
 - DGME's official MBBS/BDS schedule is verified: applications 25 November 18:30–3 December 23:59, fee payment through 4 December 23:59, admit cards 14–17 December, and tests 18 December 10:00–11:15; application fee BDT 1,000.
-- MIST archived 2026–27 circular: application 5–21 January 2027; Unit C 5 February; Units A/B 6 February.
+- MIST's third-party archived 2026–27 copy reports application 5–21 January 2027 and tests on 5–6 February, but these dates are Pending Review because the live official portal currently exposes a 2026 programme page rather than a directly verifiable 2026–27 notice.
 - GST test schedule: Unit B 19 March, Unit C and D 20 March, Unit A 27 March 2027. Unit D time is 15:00–16:00; other units are 11:00–12:00. Application details remain pending.
 
 ## Source policy
 
 - Primary sources include university-issued circulars/press releases, official admission portals, government bodies and official cluster sites.
-- Trusted national reporting (Prothom Alo, The Daily Star, bdnews24, BSS, The Daily Observer, and similar established outlets) may support an authority-announced schedule where the university decision/official notice is described by named university officials.
+- Tier 2 includes UGC, Ministry of Education, DGHS, relevant official cluster committees and government gazettes/releases. BSS/PID is Tier 2 only for an official government announcement or press release; ordinary newsroom reporting is Tier 3.
+- Tier 3 reporting (Prothom Alo, The Daily Star, bdnews24, ordinary BSS newsroom reports, The Daily Observer and similar outlets) is used as a lead. A report directly attributing a decision to a named responsible official may support `authority_announced`, but it does not by itself make the record `officially_confirmed`.
 - An archive/mirror of a signed university circular is not described as a directly fetched university page. When the issuing portal cannot independently confirm the current-cycle details, the affected records remain `pending_review`; named-authority reporting may remain `authority_announced` but is never presented as `officially_confirmed`.
 - `officially_confirmed`, `authority_announced` and `tentative` are distinct states. A published but tentative date is never upgraded to final.
 - Dates, times and fees are stored only where a source supports them. Unknown fields are omitted; prior-cycle information is not reused.
