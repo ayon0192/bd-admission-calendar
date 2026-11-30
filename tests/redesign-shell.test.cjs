@@ -141,6 +141,27 @@ test("source reliability, official lifecycle notices and unresolved conflicts ar
  assert.equal(notice("BAUET-ADMIT-CARD-PROCESS-2026-27").reviewStatus,"reviewed");
  assert.equal(notice("BAUET-POST-RESULT-ADMISSION-2026-27").reviewStatus,"needs_review");
 });
+test("source reliability, official lifecycle notices and unresolved conflicts are preserved",()=>{
+ const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
+ const event=id=>data.events.find(x=>x.id===id);
+ const notice=id=>data.notices.find(x=>x.id===id);
+ assert.equal(data.admissionCycles.find(x=>x.id==="BUET-2026-27").verification.status,"pending_review");
+ assert.equal(event("BUET-APP-OPEN").startsAt,undefined);
+ assert.equal(event("BUET-APP-OPEN").verification.status,"pending_review");
+ assert.equal(data.admissionCycles.find(x=>x.id==="SUST-2026-27").verification.status,"pending_review");
+ assert.ok(data.events.filter(x=>x.cycleId==="SUST-2026-27").every(x=>x.verification.status==="pending_review"));
+ assert.equal(notice("JU-REVISED-CIRCULAR-2026-27").reviewStatus,"reviewed");
+ assert.equal(data.admissionDetails.filter(x=>x.cycleId==="JU-2026-27").reduce((n,x)=>n+(x.seats||0),0),1848);
+ assert.equal(notice("JnU-APPLICATION-LAUNCH-NEWS-2026-27").reviewStatus,"needs_review");
+ assert.equal(event("JnU-APP-OPEN").verification.status,"pending_review");
+ const ru=data.admissionDetails.filter(x=>x.cycleId==="RU-2026-27").sort((a,b)=>a.id.localeCompare(b.id));
+ assert.deepEqual(ru.map(x=>x.application.feeBDT),[1320,1100,1320]);
+ assert.deepEqual(ru.map(x=>x.seats),[1876,544,1536]);
+ assert.equal(notice("RU-ADMIT-CARD-TO-BE-ANNOUNCED-2026-27").reviewStatus,"reviewed");
+ assert.equal(notice("RU-POST-TEST-STAGES-2026-27").reviewStatus,"needs_review");
+ assert.equal(notice("BAUET-ADMIT-CARD-PROCESS-2026-27").reviewStatus,"reviewed");
+ assert.equal(notice("BAUET-POST-RESULT-ADMISSION-2026-27").reviewStatus,"needs_review");
+});
 test("programme lists render both string names and structured name/seat records without undefined labels",()=>{
  assert.match(app,/d\.programmes\.map\(p=>typeof p==="string"\?/);
  assert.match(app,/esc\(p&&p\.name\|\|"বিভাগের নাম প্রকাশিত নয়"\)/);
