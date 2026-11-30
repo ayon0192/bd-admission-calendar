@@ -715,22 +715,25 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:05:11+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
-              "published dates and admission process"
+              "published dates and admission process",
+              "signed circular contains HSC-year and opening-date discrepancy"
             ]
           },
           {
             "sourceId": "src-jnu-admission-portal",
             "supports": [
-              "official admission portal confirms application portal opening date"
+              "official admission portal confirms application portal opening date",
+              "official portal last checked 29 Nov reports 22 Nov opening, conflicting with signed circular"
             ]
           }
-        ]
+        ],
+        "changeNote": "The signed 11 Nov circular is internally inconsistent: its English section says HSC/Equivalent 2026, while its Bengali section says 2025. It also gives application opening as 25 Nov 2026 at 12:00, while the official admission portal last reported 22 Nov at 10:00. Keep the portal date as the displayed opening but mark the opening/eligibility fields Pending Review until JnU clarifies. The circular permits 2026 HSC supplementary candidates who failed in at most two subjects to apply subject to SSC and unit criteria; no admit-card, result, waiting-list or subsequent admission dates are specified there."
       }
     },
     {
@@ -1875,21 +1878,38 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:05:11+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
-              "published dates and admission process"
+              "published dates and admission process",
+              "signed circular: SSC 2023/2024, English HSC 2026 / Bengali HSC 2025 discrepancy, supplementary candidate provision"
             ]
           },
           {
             "sourceId": "src-jnu-admission-portal",
             "supports": [
-              "official admission portal confirms application portal opening date"
+              "official admission portal confirms application portal opening date",
+              "official portal last checked 29 Nov: application opened 22 Nov 2026 at 10:00, conflicting with circular's 25 Nov 12:00"
             ]
           }
+        ],
+        "changeNote": "The signed 11 Nov circular is internally inconsistent: its English section says HSC/Equivalent 2026, while its Bengali section says 2025. It also gives application opening as 25 Nov 2026 at 12:00, while the official admission portal last reported 22 Nov at 10:00. Keep the portal date as the displayed opening but mark the opening/eligibility fields Pending Review until JnU clarifies. The circular permits 2026 HSC supplementary candidates who failed in at most two subjects to apply subject to SSC and unit criteria; no admit-card, result, waiting-list or subsequent admission dates are specified there."
+      },
+      "eligibility": {
+        "eligibleSscYears": [
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2026
+        ],
+        "notes": [
+          "২০২৬ সালের HSC/সমমান উত্তীর্ণদের কথা ইংরেজি বিজ্ঞপ্তিতে বলা হয়েছে; বাংলা অংশে HSC পাসের বছর ২০২৫ লেখা—কর্তৃপক্ষের স্পষ্টীকরণ প্রয়োজন।",
+          "HSC/সমমান সম্পূরক পরীক্ষা ২০২৬-এ সর্বোচ্চ ২ বিষয়ে অনুত্তীর্ণ প্রার্থীরা SSC ও সংশ্লিষ্ট ইউনিটের শর্ত সাপেক্ষে আবেদন করতে পারে; সম্পূরক ফলের পর ইউনিটের যোগ্যতা পূরণ না করলে আবেদন বাতিল হবে।",
+          "ইউনিটভিত্তিক GPA/বিষয়-শর্ত ভর্তি পোর্টালের নির্দেশিকা অনুযায়ী; এই সার্কুলারে বিস্তারিত GPA সীমা দেওয়া নেই।"
         ]
       }
     },
@@ -1913,21 +1933,38 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:05:11+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
-              "published dates and admission process"
+              "published dates and admission process",
+              "signed circular: SSC 2023/2024, English HSC 2026 / Bengali HSC 2025 discrepancy, supplementary candidate provision"
             ]
           },
           {
             "sourceId": "src-jnu-admission-portal",
             "supports": [
-              "official admission portal confirms application portal opening date"
+              "official admission portal confirms application portal opening date",
+              "official portal last checked 29 Nov: application opened 22 Nov 2026 at 10:00, conflicting with circular's 25 Nov 12:00"
             ]
           }
+        ],
+        "changeNote": "The signed 11 Nov circular is internally inconsistent: its English section says HSC/Equivalent 2026, while its Bengali section says 2025. It also gives application opening as 25 Nov 2026 at 12:00, while the official admission portal last reported 22 Nov at 10:00. Keep the portal date as the displayed opening but mark the opening/eligibility fields Pending Review until JnU clarifies. The circular permits 2026 HSC supplementary candidates who failed in at most two subjects to apply subject to SSC and unit criteria; no admit-card, result, waiting-list or subsequent admission dates are specified there."
+      },
+      "eligibility": {
+        "eligibleSscYears": [
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2026
+        ],
+        "notes": [
+          "২০২৬ সালের HSC/সমমান উত্তীর্ণদের কথা ইংরেজি বিজ্ঞপ্তিতে বলা হয়েছে; বাংলা অংশে HSC পাসের বছর ২০২৫ লেখা—কর্তৃপক্ষের স্পষ্টীকরণ প্রয়োজন।",
+          "HSC/সমমান সম্পূরক পরীক্ষা ২০২৬-এ সর্বোচ্চ ২ বিষয়ে অনুত্তীর্ণ প্রার্থীরা SSC ও সংশ্লিষ্ট ইউনিটের শর্ত সাপেক্ষে আবেদন করতে পারে; সম্পূরক ফলের পর ইউনিটের যোগ্যতা পূরণ না করলে আবেদন বাতিল হবে।",
+          "ইউনিটভিত্তিক GPA/বিষয়-শর্ত ভর্তি পোর্টালের নির্দেশিকা অনুযায়ী; এই সার্কুলারে বিস্তারিত GPA সীমা দেওয়া নেই।"
         ]
       }
     },
@@ -1951,21 +1988,38 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:05:11+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
-              "published dates and admission process"
+              "published dates and admission process",
+              "signed circular: SSC 2023/2024, English HSC 2026 / Bengali HSC 2025 discrepancy, supplementary candidate provision"
             ]
           },
           {
             "sourceId": "src-jnu-admission-portal",
             "supports": [
-              "official admission portal confirms application portal opening date"
+              "official admission portal confirms application portal opening date",
+              "official portal last checked 29 Nov: application opened 22 Nov 2026 at 10:00, conflicting with circular's 25 Nov 12:00"
             ]
           }
+        ],
+        "changeNote": "The signed 11 Nov circular is internally inconsistent: its English section says HSC/Equivalent 2026, while its Bengali section says 2025. It also gives application opening as 25 Nov 2026 at 12:00, while the official admission portal last reported 22 Nov at 10:00. Keep the portal date as the displayed opening but mark the opening/eligibility fields Pending Review until JnU clarifies. The circular permits 2026 HSC supplementary candidates who failed in at most two subjects to apply subject to SSC and unit criteria; no admit-card, result, waiting-list or subsequent admission dates are specified there."
+      },
+      "eligibility": {
+        "eligibleSscYears": [
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2026
+        ],
+        "notes": [
+          "২০২৬ সালের HSC/সমমান উত্তীর্ণদের কথা ইংরেজি বিজ্ঞপ্তিতে বলা হয়েছে; বাংলা অংশে HSC পাসের বছর ২০২৫ লেখা—কর্তৃপক্ষের স্পষ্টীকরণ প্রয়োজন।",
+          "HSC/সমমান সম্পূরক পরীক্ষা ২০২৬-এ সর্বোচ্চ ২ বিষয়ে অনুত্তীর্ণ প্রার্থীরা SSC ও সংশ্লিষ্ট ইউনিটের শর্ত সাপেক্ষে আবেদন করতে পারে; সম্পূরক ফলের পর ইউনিটের যোগ্যতা পূরণ না করলে আবেদন বাতিল হবে।",
+          "ইউনিটভিত্তিক GPA/বিষয়-শর্ত ভর্তি পোর্টালের নির্দেশিকা অনুযায়ী; এই সার্কুলারে বিস্তারিত GPA সীমা দেওয়া নেই।"
         ]
       }
     },
@@ -1989,21 +2043,38 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:05:11+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
-              "published dates and admission process"
+              "published dates and admission process",
+              "signed circular: SSC 2023/2024, English HSC 2026 / Bengali HSC 2025 discrepancy, supplementary candidate provision"
             ]
           },
           {
             "sourceId": "src-jnu-admission-portal",
             "supports": [
-              "official admission portal confirms application portal opening date"
+              "official admission portal confirms application portal opening date",
+              "official portal last checked 29 Nov: application opened 22 Nov 2026 at 10:00, conflicting with circular's 25 Nov 12:00"
             ]
           }
+        ],
+        "changeNote": "The signed 11 Nov circular is internally inconsistent: its English section says HSC/Equivalent 2026, while its Bengali section says 2025. It also gives application opening as 25 Nov 2026 at 12:00, while the official admission portal last reported 22 Nov at 10:00. Keep the portal date as the displayed opening but mark the opening/eligibility fields Pending Review until JnU clarifies. The circular permits 2026 HSC supplementary candidates who failed in at most two subjects to apply subject to SSC and unit criteria; no admit-card, result, waiting-list or subsequent admission dates are specified there."
+      },
+      "eligibility": {
+        "eligibleSscYears": [
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2026
+        ],
+        "notes": [
+          "২০২৬ সালের HSC/সমমান উত্তীর্ণদের কথা ইংরেজি বিজ্ঞপ্তিতে বলা হয়েছে; বাংলা অংশে HSC পাসের বছর ২০২৫ লেখা—কর্তৃপক্ষের স্পষ্টীকরণ প্রয়োজন।",
+          "HSC/সমমান সম্পূরক পরীক্ষা ২০২৬-এ সর্বোচ্চ ২ বিষয়ে অনুত্তীর্ণ প্রার্থীরা SSC ও সংশ্লিষ্ট ইউনিটের শর্ত সাপেক্ষে আবেদন করতে পারে; সম্পূরক ফলের পর ইউনিটের যোগ্যতা পূরণ না করলে আবেদন বাতিল হবে।",
+          "ইউনিটভিত্তিক GPA/বিষয়-শর্ত ভর্তি পোর্টালের নির্দেশিকা অনুযায়ী; এই সার্কুলারে বিস্তারিত GPA সীমা দেওয়া নেই।"
         ]
       }
     },
@@ -2027,21 +2098,38 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:05:11+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
-              "published dates and admission process"
+              "published dates and admission process",
+              "signed circular: SSC 2023/2024, English HSC 2026 / Bengali HSC 2025 discrepancy, supplementary candidate provision"
             ]
           },
           {
             "sourceId": "src-jnu-admission-portal",
             "supports": [
-              "official admission portal confirms application portal opening date"
+              "official admission portal confirms application portal opening date",
+              "official portal last checked 29 Nov: application opened 22 Nov 2026 at 10:00, conflicting with circular's 25 Nov 12:00"
             ]
           }
+        ],
+        "changeNote": "The signed 11 Nov circular is internally inconsistent: its English section says HSC/Equivalent 2026, while its Bengali section says 2025. It also gives application opening as 25 Nov 2026 at 12:00, while the official admission portal last reported 22 Nov at 10:00. Keep the portal date as the displayed opening but mark the opening/eligibility fields Pending Review until JnU clarifies. The circular permits 2026 HSC supplementary candidates who failed in at most two subjects to apply subject to SSC and unit criteria; no admit-card, result, waiting-list or subsequent admission dates are specified there."
+      },
+      "eligibility": {
+        "eligibleSscYears": [
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2026
+        ],
+        "notes": [
+          "২০২৬ সালের HSC/সমমান উত্তীর্ণদের কথা ইংরেজি বিজ্ঞপ্তিতে বলা হয়েছে; বাংলা অংশে HSC পাসের বছর ২০২৫ লেখা—কর্তৃপক্ষের স্পষ্টীকরণ প্রয়োজন।",
+          "HSC/সমমান সম্পূরক পরীক্ষা ২০২৬-এ সর্বোচ্চ ২ বিষয়ে অনুত্তীর্ণ প্রার্থীরা SSC ও সংশ্লিষ্ট ইউনিটের শর্ত সাপেক্ষে আবেদন করতে পারে; সম্পূরক ফলের পর ইউনিটের যোগ্যতা পূরণ না করলে আবেদন বাতিল হবে।",
+          "ইউনিটভিত্তিক GPA/বিষয়-শর্ত ভর্তি পোর্টালের নির্দেশিকা অনুযায়ী; এই সার্কুলারে বিস্তারিত GPA সীমা দেওয়া নেই।"
         ]
       }
     },
@@ -3443,7 +3531,7 @@
         "opensOn": "2026-12-01",
         "closesOn": "2027-01-05",
         "feeBDT": 1200,
-        "feeNote": "প্রতি Faculty/প্রোগ্রামের আবেদন ফি ১,২০০ টাকা; প্রযোজ্য service charge অতিরিক্ত।"
+        "feeNote": "প্রতি অনুষদের আবেদন ফি ১,২০০ টাকা; সার্ভিস চার্জ প্রযোজ্য।"
       },
       "eligibility": {
         "groupSpecificRequirements": [
@@ -3465,21 +3553,28 @@
         "endsAt": "2027-01-16T11:30:00+06:00",
         "durationMinutes": 60,
         "format": "MCQ",
-        "venue": "Dhaka City"
+        "venue": "Dhaka City",
+        "admitCard": {
+          "availableFrom": "2027-01-11T00:00:00+06:00",
+          "url": "https://admission.bup.edu.bd/"
+        },
+        "note": "প্রতি ভুল উত্তরে ০.৫০ নম্বর কর্তন হবে। এই ইউনিটে ক্যালকুলেটর ব্যবহার নিষিদ্ধ। পরীক্ষা ঢাকা শহরে; নির্দিষ্ট কেন্দ্র প্রবেশপত্রে উল্লেখ থাকবে।"
       },
       "circularIds": [
         "BUP-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:05:11+06:00",
         "sources": [
           {
             "sourceId": "src-bup-circular",
             "supports": [
               "faculty/programme eligibility",
               "application schedule and fee",
-              "faculty-wise admission test date, time and venue"
+              "faculty-wise admission test date, time and venue",
+              "official BUP circular: admit-card download starts 11 January 2027",
+              "official circular: negative marking, calculator rules and fee-sharing across FST/FET/FMS"
             ]
           }
         ]
@@ -3500,7 +3595,7 @@
         "opensOn": "2026-12-01",
         "closesOn": "2027-01-05",
         "feeBDT": 1200,
-        "feeNote": "প্রতি Faculty/প্রোগ্রামের আবেদন ফি ১,২০০ টাকা; প্রযোজ্য service charge অতিরিক্ত।"
+        "feeNote": "প্রতি অনুষদের আবেদন ফি ১,২০০ টাকা; সার্ভিস চার্জ প্রযোজ্য।"
       },
       "eligibility": {
         "groupSpecificRequirements": [
@@ -3519,21 +3614,28 @@
         "endsAt": "2027-01-23T11:30:00+06:00",
         "durationMinutes": 60,
         "format": "MCQ",
-        "venue": "Dhaka City"
+        "venue": "Dhaka City",
+        "admitCard": {
+          "availableFrom": "2027-01-11T00:00:00+06:00",
+          "url": "https://admission.bup.edu.bd/"
+        },
+        "note": "প্রতি ভুল উত্তরে ০.৫০ নম্বর কর্তন হবে। এই ইউনিটে ক্যালকুলেটর ব্যবহার নিষিদ্ধ। পরীক্ষা ঢাকা শহরে; নির্দিষ্ট কেন্দ্র প্রবেশপত্রে উল্লেখ থাকবে।"
       },
       "circularIds": [
         "BUP-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:05:11+06:00",
         "sources": [
           {
             "sourceId": "src-bup-circular",
             "supports": [
               "faculty/programme eligibility",
               "application schedule and fee",
-              "faculty-wise admission test date, time and venue"
+              "faculty-wise admission test date, time and venue",
+              "official BUP circular: admit-card download starts 11 January 2027",
+              "official circular: negative marking, calculator rules and fee-sharing across FST/FET/FMS"
             ]
           }
         ]
@@ -3551,7 +3653,7 @@
         "opensOn": "2026-12-01",
         "closesOn": "2027-01-05",
         "feeBDT": 1200,
-        "feeNote": "প্রতি Faculty/প্রোগ্রামের আবেদন ফি ১,২০০ টাকা; প্রযোজ্য service charge অতিরিক্ত।"
+        "feeNote": "প্রতি অনুষদের আবেদন ফি ১,২০০ টাকা; সার্ভিস চার্জ প্রযোজ্য।"
       },
       "eligibility": {
         "groupSpecificRequirements": [
@@ -3570,21 +3672,28 @@
         "endsAt": "2027-01-23T16:30:00+06:00",
         "durationMinutes": 60,
         "format": "MCQ",
-        "venue": "Dhaka City"
+        "venue": "Dhaka City",
+        "admitCard": {
+          "availableFrom": "2027-01-11T00:00:00+06:00",
+          "url": "https://admission.bup.edu.bd/"
+        },
+        "note": "প্রতি ভুল উত্তরে ০.৫০ নম্বর কর্তন হবে। এই ইউনিটে ক্যালকুলেটর ব্যবহার নিষিদ্ধ। পরীক্ষা ঢাকা শহরে; নির্দিষ্ট কেন্দ্র প্রবেশপত্রে উল্লেখ থাকবে।"
       },
       "circularIds": [
         "BUP-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:05:11+06:00",
         "sources": [
           {
             "sourceId": "src-bup-circular",
             "supports": [
               "faculty/programme eligibility",
               "application schedule and fee",
-              "faculty-wise admission test date, time and venue"
+              "faculty-wise admission test date, time and venue",
+              "official BUP circular: admit-card download starts 11 January 2027",
+              "official circular: negative marking, calculator rules and fee-sharing across FST/FET/FMS"
             ]
           }
         ]
@@ -3605,7 +3714,7 @@
         "opensOn": "2026-12-01",
         "closesOn": "2027-01-05",
         "feeBDT": 1200,
-        "feeNote": "প্রতি Faculty/প্রোগ্রামের আবেদন ফি ১,২০০ টাকা; প্রযোজ্য service charge অতিরিক্ত।"
+        "feeNote": "প্রতি অনুষদের আবেদন ফি ১,২০০ টাকা; সার্ভিস চার্জ প্রযোজ্য।"
       },
       "eligibility": {
         "groupSpecificRequirements": [
@@ -3624,21 +3733,28 @@
         "endsAt": "2027-01-22T16:30:00+06:00",
         "durationMinutes": 60,
         "format": "MCQ",
-        "venue": "Dhaka City"
+        "venue": "Dhaka City",
+        "admitCard": {
+          "availableFrom": "2027-01-11T00:00:00+06:00",
+          "url": "https://admission.bup.edu.bd/"
+        },
+        "note": "প্রতি ভুল উত্তরে ০.৫০ নম্বর কর্তন হবে। এই ইউনিটে ক্যালকুলেটর ব্যবহার নিষিদ্ধ। পরীক্ষা ঢাকা শহরে; নির্দিষ্ট কেন্দ্র প্রবেশপত্রে উল্লেখ থাকবে।"
       },
       "circularIds": [
         "BUP-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:05:11+06:00",
         "sources": [
           {
             "sourceId": "src-bup-circular",
             "supports": [
               "faculty/programme eligibility",
               "application schedule and fee",
-              "faculty-wise admission test date, time and venue"
+              "faculty-wise admission test date, time and venue",
+              "official BUP circular: admit-card download starts 11 January 2027",
+              "official circular: negative marking, calculator rules and fee-sharing across FST/FET/FMS"
             ]
           }
         ]
@@ -3656,7 +3772,7 @@
         "opensOn": "2026-12-01",
         "closesOn": "2027-01-05",
         "feeBDT": 1200,
-        "feeNote": "একটি আবেদন ফি দিয়ে FST, FET ও FMS—তিনটি Faculty-তে আবেদন করা যায়।"
+        "feeNote": "FST/FET/FMS তিনটি অনুষদে একসঙ্গে আবেদন করলে একটি ১,২০০ টাকার ফি-ই যথেষ্ট; সার্ভিস চার্জ প্রযোজ্য।"
       },
       "eligibility": {
         "minimumCombinedGpa": 9,
@@ -3683,21 +3799,28 @@
         "endsAt": "2027-01-22T11:30:00+06:00",
         "durationMinutes": 60,
         "format": "MCQ",
-        "venue": "Dhaka City"
+        "venue": "Dhaka City",
+        "admitCard": {
+          "availableFrom": "2027-01-11T00:00:00+06:00",
+          "url": "https://admission.bup.edu.bd/"
+        },
+        "note": "প্রতি ভুল উত্তরে ০.৫০ নম্বর কর্তন হবে। এই ইউনিটে বিজ্ঞপ্তিতে অনুমোদিত মডেলের ক্যালকুলেটর ব্যবহার করা যাবে। পরীক্ষা ঢাকা শহরে; নির্দিষ্ট কেন্দ্র প্রবেশপত্রে উল্লেখ থাকবে।"
       },
       "circularIds": [
         "BUP-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:05:11+06:00",
         "sources": [
           {
             "sourceId": "src-bup-circular",
             "supports": [
               "faculty/programme eligibility",
               "application schedule and fee",
-              "faculty-wise admission test date, time and venue"
+              "faculty-wise admission test date, time and venue",
+              "official BUP circular: admit-card download starts 11 January 2027",
+              "official circular: negative marking, calculator rules and fee-sharing across FST/FET/FMS"
             ]
           }
         ]
@@ -3718,7 +3841,7 @@
         "opensOn": "2026-12-01",
         "closesOn": "2027-01-05",
         "feeBDT": 1200,
-        "feeNote": "একটি আবেদন ফি দিয়ে FST, FET ও FMS—তিনটি Faculty-তে আবেদন করা যায়।"
+        "feeNote": "FST/FET/FMS তিনটি অনুষদে একসঙ্গে আবেদন করলে একটি ১,২০০ টাকার ফি-ই যথেষ্ট; সার্ভিস চার্জ প্রযোজ্য।"
       },
       "eligibility": {
         "minimumCombinedGpa": 9,
@@ -3745,21 +3868,28 @@
         "endsAt": "2027-01-22T11:30:00+06:00",
         "durationMinutes": 60,
         "format": "MCQ",
-        "venue": "Dhaka City"
+        "venue": "Dhaka City",
+        "admitCard": {
+          "availableFrom": "2027-01-11T00:00:00+06:00",
+          "url": "https://admission.bup.edu.bd/"
+        },
+        "note": "প্রতি ভুল উত্তরে ০.৫০ নম্বর কর্তন হবে। এই ইউনিটে বিজ্ঞপ্তিতে অনুমোদিত মডেলের ক্যালকুলেটর ব্যবহার করা যাবে। পরীক্ষা ঢাকা শহরে; নির্দিষ্ট কেন্দ্র প্রবেশপত্রে উল্লেখ থাকবে।"
       },
       "circularIds": [
         "BUP-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:05:11+06:00",
         "sources": [
           {
             "sourceId": "src-bup-circular",
             "supports": [
               "faculty/programme eligibility",
               "application schedule and fee",
-              "faculty-wise admission test date, time and venue"
+              "faculty-wise admission test date, time and venue",
+              "official BUP circular: admit-card download starts 11 January 2027",
+              "official circular: negative marking, calculator rules and fee-sharing across FST/FET/FMS"
             ]
           }
         ]
@@ -3777,7 +3907,7 @@
         "opensOn": "2026-12-01",
         "closesOn": "2027-01-05",
         "feeBDT": 1200,
-        "feeNote": "একটি আবেদন ফি দিয়ে FST, FET ও FMS—তিনটি Faculty-তে আবেদন করা যায়।"
+        "feeNote": "FST/FET/FMS তিনটি অনুষদে একসঙ্গে আবেদন করলে একটি ১,২০০ টাকার ফি-ই যথেষ্ট; সার্ভিস চার্জ প্রযোজ্য।"
       },
       "eligibility": {
         "minimumCombinedGpa": 9,
@@ -3804,21 +3934,28 @@
         "endsAt": "2027-01-22T11:30:00+06:00",
         "durationMinutes": 60,
         "format": "MCQ",
-        "venue": "Dhaka City"
+        "venue": "Dhaka City",
+        "admitCard": {
+          "availableFrom": "2027-01-11T00:00:00+06:00",
+          "url": "https://admission.bup.edu.bd/"
+        },
+        "note": "প্রতি ভুল উত্তরে ০.৫০ নম্বর কর্তন হবে। এই ইউনিটে বিজ্ঞপ্তিতে অনুমোদিত মডেলের ক্যালকুলেটর ব্যবহার করা যাবে। পরীক্ষা ঢাকা শহরে; নির্দিষ্ট কেন্দ্র প্রবেশপত্রে উল্লেখ থাকবে।"
       },
       "circularIds": [
         "BUP-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:05:11+06:00",
         "sources": [
           {
             "sourceId": "src-bup-circular",
             "supports": [
               "faculty/programme eligibility",
               "application schedule and fee",
-              "faculty-wise admission test date, time and venue"
+              "faculty-wise admission test date, time and venue",
+              "official BUP circular: admit-card download starts 11 January 2027",
+              "official circular: negative marking, calculator rules and fee-sharing across FST/FET/FMS"
             ]
           }
         ]
@@ -4501,23 +4638,26 @@
       "startsAt": "2026-11-22T10:00:00+06:00",
       "dateOnly": "2026-11-22",
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T13:05:11+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
-              "published dates and admission process"
+              "published dates and admission process",
+              "signed circular: opening 25 Nov 12:00"
             ]
           },
           {
             "sourceId": "src-jnu-admission-portal",
             "supports": [
-              "official admission portal confirms application portal opening date"
+              "official admission portal confirms application portal opening date",
+              "official portal: opening 22 Nov 10:00"
             ]
           }
-        ]
+        ],
+        "changeNote": "Official portal last checked 29 Nov reports 22 Nov 10:00, while the signed circular states 25 Nov 12:00. Retain Pending Review until the issuing authority clarifies."
       }
     },
     {
@@ -7037,8 +7177,8 @@
       "cycleId": "BUP-2026-27",
       "sourceId": "src-bup-circular",
       "title": "BUP ২০২৬–২৭ স্নাতক ভর্তি বিজ্ঞপ্তি",
-      "summary": "১৭ নভেম্বর ২০২৬-এর BUP বিজ্ঞপ্তিতে স্নাতক প্রোগ্রামের আবেদন ১ ডিসেম্বর–৫ জানুয়ারি, প্রবেশপত্র ১১ জানুয়ারি থেকে এবং Faculty-wise পরীক্ষা ১৬–২৩ জানুয়ারি নির্ধারিত হয়েছে।",
-      "publishedAt": null,
+      "summary": "১৭ নভেম্বর ২০২৬-এর BUP বিজ্ঞপ্তিতে আবেদন ১ ডিসেম্বর–৫ জানুয়ারি, যোগ্য প্রার্থীর তালিকা ১০ জানুয়ারি, প্রবেশপত্র ১১ জানুয়ারি থেকে এবং Faculty-wise পরীক্ষা ১৬–২৩ জানুয়ারি নির্ধারিত হয়েছে। প্রতি ভুল উত্তরে ০.৫০ নম্বর কর্তন; ক্যালকুলেটর কেবল FST/FET/FMS ইউনিটে অনুমোদিত এবং এই তিন অনুষদে একসঙ্গে আবেদন করলে একটি ১,২০০ টাকার ফি-ই যথেষ্ট। ফলাফল/মেধাতালিকা, অপেক্ষমান তালিকা, চূড়ান্ত ভর্তি ও পরবর্তী ধাপের নির্দিষ্ট তারিখ এই বিজ্ঞপ্তিতে প্রকাশিত হয়নি; অন্যান্য কার্যক্রমের সময়সূচি পরে জানানো হবে।",
+      "publishedAt": "2026-11-17T00:00:00+06:00",
       "reviewStatus": "reviewed"
     },
     {
@@ -7085,6 +7225,15 @@
       "summary": "Official prospectus confirms SSC 2023/2024 and HSC 2026 eligibility, GPA/subject conditions, 1,105 seats, application 10 November 10:00–10 December 17:00, fee BDT 1,500 at Khulna or BDT 1,800 at Dhaka/Rajshahi excluding service charge, eligible list 20 December, test 8 January 09:30–12:30 and merit/department-choice/admission instructions on 21 January. Admit-card download follows publication of the eligible list; no separate date is specified. Department choice, admission, document verification and auto-migration follow the merit list; exact subsequent dates are not yet published. Prospectus test instructions: 25% of the question's allocated mark is deducted for each wrong answer; use a black ballpoint pen on the OMR and only one calculator from the approved-model list.",
       "publishedAt": "2026-11-11T00:00:00+06:00",
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "JnU-ADMISSION-CIRCULAR-REVIEW-2026-27",
+      "cycleId": "JnU-2026-27",
+      "sourceId": "src-jnu-circular",
+      "title": "JnU ২০২৬–২৭ ভর্তি বিজ্ঞপ্তি: আবেদন শুরুর তারিখ ও HSC পাসের বছর যাচাইাধীন",
+      "summary": "১১ নভেম্বরের স্বাক্ষরিত বিজ্ঞপ্তির ইংরেজি অংশে HSC/সমমান ২০২৬ এবং বাংলা অংশে ২০২৫ লেখা হয়েছে। একই বিজ্ঞপ্তিতে আবেদন শুরুর তারিখ ২৫ নভেম্বর দুপুর ১২টা; অফিসিয়াল ভর্তি পোর্টালে ২২ নভেম্বর সকাল ১০টা দেখানো হয়েছে। SSC ২০২৩/২০২৪, ২০২৬ সালের সর্বোচ্চ দুই বিষয়ে অনুত্তীর্ণ HSC supplementary প্রার্থীদের শর্তসাপেক্ষে আবেদনের বিধান, ইউনিটভিত্তিক ফি ও পরীক্ষার সময়সূচি বিজ্ঞপ্তিতে আছে। GPA/বিষয়ভিত্তিক বিস্তারিত শর্ত, প্রবেশপত্র, ফলাফল, অপেক্ষমান তালিকা ও পরবর্তী ভর্তি ধাপের তারিখ আলাদা নোটিশে না আসা পর্যন্ত প্রকাশিত নয়।",
+      "publishedAt": "2026-11-11T00:00:00+06:00",
+      "reviewStatus": "needs_review"
     }
   ],
   "sources": [
@@ -7117,8 +7266,8 @@
       "label": "Jagannath University official 2026–27 admission circular",
       "sourceType": "official_university_notice",
       "url": "https://jnu.ac.bd/assets/notice/9ea6d52bc7a947d600093ba06052e3cc.pdf",
-      "retrievedAt": "2026-11-23T19:45:00+06:00",
-      "documentReference": "Signed admission circular dated 11 November 2026; application dates, fees and unit-wise test schedule."
+      "retrievedAt": "2026-11-30T13:05:11+06:00",
+      "documentReference": "Signed 11 Nov circular: English section says SSC 2023/24 and HSC 2026, Bengali section says HSC 2025; circular says opening 25 Nov 12:00 while portal reports 22 Nov 10:00; unit fees and test schedule."
     },
     {
       "id": "src-kuet-portal",
@@ -7406,15 +7555,15 @@
       "sourceType": "official_admission_portal",
       "url": "https://admission.jnu.ac.bd/",
       "retrievedAt": "2026-11-29T00:53:00+06:00",
-      "documentReference": "Official admission portal states the application portal opened 22 November 2026 at 10:00 AM."
+      "documentReference": "Official admission portal last checked 29 Nov: application portal reports opening 22 Nov 2026 at 10:00 AM; conflicts with signed circular's 25 Nov 2026 at 12:00 PM. Live fetch on 30 Nov timed out."
     },
     {
       "id": "src-bup-circular",
       "label": "Bangladesh University of Professionals official 2026–27 Bachelor’s and Master’s admission circular (17 November 2026)",
       "sourceType": "official_university_notice",
       "url": "https://www.bup.edu.bd/public/upload/news/20261118_1794972706.pdf",
-      "retrievedAt": "2026-11-29T00:53:00+06:00",
-      "documentReference": "Official circular for Bachelor’s and Master’s programmes; this dataset records only undergraduate programmes."
+      "retrievedAt": "2026-11-30T13:05:11+06:00",
+      "documentReference": "Official 17 Nov circular: eligible list 10 Jan; admit card from 11 Jan; tests 16, 22 and 23 Jan; 0.50 negative marking; calculators only for FST/FET/FMS; merit and later admission schedule to be announced separately."
     },
     {
       "id": "src-aaub-admission-portal",

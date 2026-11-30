@@ -50,6 +50,11 @@ if ([1500,1200,1200,1400,1200].some((fee,i)=>data.admissionDetails.find(x=>x.id=
 if (["MBBS-ALL-2026-27","BDS-ALL-2026-27"].some(id=>data.admissionDetails.find(x=>x.id===id)?.exam?.admitCard?.availableFrom!=="2026-12-14T00:00:00+06:00")) throw new Error("MBBS/BDS admit-card window is missing from detail records.");
 if (data.admissionDetails.find(x=>x.id==="AFMC-ALL-2026-27")?.exam?.admitCard?.availableFrom!=="2027-01-12T00:00:00+06:00") throw new Error("AFMC admit-card window is missing from detail record.");
 
+if (data.admissionDetails.filter(x => x.cycleId === "BUP-2026-27").some(x => x.exam?.admitCard?.availableFrom !== "2027-01-11T00:00:00+06:00" || !x.exam?.note || !x.application?.feeNote)) throw new Error("BUP admit-card, fee or exam instruction details are incomplete.");
+if (data.admissionCycles.find(x => x.id === "JnU-2026-27")?.verification?.status !== "pending_review" || event("JnU-APP-OPEN")?.verification?.status !== "pending_review") throw new Error("JnU official-source conflicts must remain Pending Review.");
+if (data.notices.find(x => x.id === "JnU-ADMISSION-CIRCULAR-REVIEW-2026-27")?.reviewStatus !== "needs_review") throw new Error("JnU circular conflict notice must remain in review.");
+
+
 if (data.universities.find(x => x.id === "MIST")?.verification?.status !== "pending_review" || data.admissionCycles.find(x => x.id === "MIST-2026-27")?.verification?.status !== "pending_review") throw new Error("MIST archived-only 2026–27 data must remain Pending Review.");
 if (data.admissionDetails.filter(x => x.cycleId === "MIST-2026-27").some(x => x.verification?.status !== "pending_review") || data.events.filter(x => x.cycleId === "MIST-2026-27").some(x => x.verification?.status !== "pending_review")) throw new Error("All MIST archived-only 2026–27 details and events must remain Pending Review.");
 if (data.universities.find(x => x.id === "BAU")?.verification?.status !== "officially_confirmed") throw new Error("BAU cluster participation must be supported by the direct ACAS circular.");

@@ -94,6 +94,16 @@ test("official DU fees, BUTEX admit-card period and medical admit-card dates are
  assert.ok(data.admissionDetails.find(x=>x.id==="AFMC-ALL-2026-27").exam.admitCard.availableFrom);
 });
 
+
+test("BUP admit-card, fee and exam instructions plus JnU conflicting eligibility data are rendered",()=>{
+ const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
+ assert.ok(data.admissionDetails.filter(x=>x.cycleId==="BUP-2026-27").every(x=>x.exam.admitCard.availableFrom==="2027-01-11T00:00:00+06:00" && x.exam.note && x.application.feeNote));
+ assert.ok(data.admissionDetails.filter(x=>x.cycleId==="BUP-2026-27").some(x=>x.eligibility.groupSpecificRequirements?.length));
+ assert.ok(data.admissionDetails.filter(x=>x.cycleId==="JnU-2026-27").every(x=>x.verification.status==="pending_review"));
+ assert.equal(data.events.find(x=>x.id==="JnU-APP-OPEN").verification.status,"pending_review");
+ assert.match(app,/g\.groupSpecificRequirements/);
+});
+
 test("application bootstrap globals are declared before route initialization",()=>{
  const names=["TYPE_LABEL","TYPE_ORDER","todayKey","state","PAGE_TITLES","ROUTES","PAGE_HASH","INFO_TO_UNI_TAB","VALID_UNI_TABS"];
  const routeStart=app.indexOf("function hashParts()");
