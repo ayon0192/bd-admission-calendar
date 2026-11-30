@@ -42,7 +42,8 @@ test("theme has exactly one icon-only toggle, no theme select, and persists loca
 
 test("official admission dataset is integrated without demo records",()=>{
  const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
- assert.ok(data.universities.length>0);\n assert.ok(data.universities.every(u=>data.admissionCycles.some(c=>c.universityId===u.id)));
+ assert.ok(data.universities.length>0);
+ assert.ok(data.universities.every(u=>data.admissionCycles.some(c=>c.universityId===u.id)));
  const embeddedEvents=JSON.parse(app.match(/const ADMISSION_EVENTS=(\[[\s\S]*?\]);\nconst UNIVERSITIES=/)[1]);
  const embeddedUniversities=JSON.parse(app.match(/const UNIVERSITIES=(\[[\s\S]*?\]);\nconst ADMISSION_CYCLES=/)[1]);
  const embeddedDetails=JSON.parse(app.match(/const ADMISSION_DETAILS=(\[[\s\S]*?\]);\nconst ADMISSION_CIRCULARS=/)[1]);
