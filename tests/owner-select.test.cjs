@@ -155,7 +155,7 @@ test("owner mode assets are included in build output and offline cache with a ne
   const sw = read("sw.js");
   assert.match(builder, /assets\/css\/owner-select\.css/);
   assert.match(builder, /assets\/js\/owner-select\.js/);
-  const cacheVersion = build.match(/admission-calendar-v\\d+-[a-z0-9-]+/);
+  const cacheVersion = build.match(/admission-calendar-v[0-9]+-[a-z0-9-]+/);
   assert.ok(cacheVersion, "build must declare a versioned offline shell cache");
   assert.ok(sw.includes(cacheVersion[0]), "service worker and production build must use the same cache version");
   assert.match(sw, /owner-select\.css/);
