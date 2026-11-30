@@ -94,7 +94,7 @@ function normalize(value) {
   return String(value ?? "").normalize("NFKC").toLocaleLowerCase("bn-BD")
     .replace(/[০-৯]/g, (digit) => String("০১২৩৪৫৬৭৮৯".indexOf(digit)))
     .replace(/[_-]+/g, " ")
-    .replace(/(য়ের|ে|এর|র|কে|টি|টা|গুলো|গুলোর|সমূহ)$/u, "");
+    .replace(/(য়ের|ে\u09B0|এর|র|কে|টি|টা|গুলো|গুলোর|সমূহ)$/u, "");
 }
 
 function editDistanceAtMostOne(left, right) {
@@ -369,7 +369,11 @@ function requestedUnitForQuestion(question) {
 
 function recordMatchesRequestedUnit(record, related, requestedUnit) {
   if (!requestedUnit) return true;
-  const records = [record, ...(Array.isArray(related) ? related : [])].filter(Boolean);
+  const records = [record];
+  if (record?.admissionDetailId && Array.isArray(related)) {
+    const linkedDetail = related.find((item) => item?.id === record.admissionDetailId);
+    if (linkedDetail) records.push(linkedDetail);
+  }
   const labelText = records.flatMap((item) => [
     item.unitGroup, item.unitName, item.unit, item.title, item.name
   ]).filter((value) => typeof value === "string").join(" ");
