@@ -16,6 +16,7 @@ const GENERIC = new Set([
   "কবে", "কী", "কি", "কেন", "কোথায়", "কোথায়", "কিভাবে", "কীভাবে", "বল", "বলো", "জানাও", "জানতে", "দাও", "আছে", "হবে", "হয়", "হয়", "আমার", "এই", "সেই", "কোন", "কোনটি", "কোনটা", "এর", "ও", "আর", "তে", "র", "জন্য", "ভর্তি", "পরীক্ষা", "পরীক্ষার", "ইউনিট", "unit", "বিশ্ববিদ্যালয়", "বিশ্ববিদ্যাল", "তথ্য", "please", "what", "when", "where", "which", "how", "is", "the", "for", "about", "tell", "me"
 ]);
 const ALIASES = Object.freeze({
+  "buet": ["বুয়েট", "বুয়েট", "বাংলাদেশ", "প্রকৌশল", "বিশ্ববিদ্যালয়"],
   "du": ["ঢাকা", "বিশ্ববিদ্যালয়", "ঢাবি"],
   "ru": ["রাজশাহী", "বিশ্ববিদ্যালয়", "রাবি"],
   "cu": ["চট্টগ্রাম", "বিশ্ববিদ্যালয়", "চবি"],
@@ -38,7 +39,16 @@ const ALIASES = Object.freeze({
   "abedon": ["আবেদন", "application"],
   "apply": ["আবেদন", "application"],
   "porikkha": ["পরীক্ষা", "exam"],
-  "exam": ["পরীক্ষা", "admission_test"],
+  "exam": ["পরীক্ষা", "admission_test", "ভর্তি পরীক্ষা"],
+  "xm": ["exam", "পরীক্ষা", "admission_test", "ভর্তি পরীক্ষা"],
+  "exm": ["exam", "পরীক্ষা", "admission_test", "ভর্তি পরীক্ষা"],
+  "এক্সএম": ["exam", "পরীক্ষা", "admission_test", "ভর্তি পরীক্ষা"],
+  "পরীক্ষা": ["exam", "admission_test", "ভর্তি পরীক্ষা"],
+  "পরিক্ষা": ["exam", "পরীক্ষা", "admission_test", "ভর্তি পরীক্ষা"],
+  "ভর্তি পরীক্ষা": ["exam", "admission_test"],
+  "admission test": ["exam", "পরীক্ষা", "admission_test"],
+  "kobe": ["কবে", "date", "tarikh"],
+  "kobey": ["কবে", "date", "tarikh"],
   "joggota": ["যোগ্যতা", "eligibility"],
   "fee": ["ফি", "applicationFee"],
   "seat": ["আসন", "seats"],
@@ -86,20 +96,58 @@ function normalize(value) {
     .replace(/(য়ের|ে|এর|র|কে|টি|টা|গুলো|গুলোর|সমূহ)$/u, "");
 }
 
+function editDistanceAtMostOne(left, right) {
+  if (left === right) return true;
+  if (Math.abs(left.length - right.length) > 1) return false;
+  if (left.length === right.length) {
+    const mismatches = [];
+    for (let k = 0; k < left.length; k++) if (left[k] !== right[k]) mismatches.push(k);
+    if (mismatches.length === 2) {
+      const [a, b] = mismatches;
+      if (b === a + 1 && left[a] === right[b] && left[b] === right[a]) return true;
+    }
+  }
+  let i = 0, j = 0, edits = 0;
+  while (i < left.length && j < right.length) {
+    if (left[i] === right[j]) { i++; j++; continue; }
+    if (++edits > 1) return false;
+    if (left.length > right.length) i++;
+    else if (right.length > left.length) j++;
+    else { i++; j++; }
+  }
+  return edits + (i < left.length || j < right.length ? 1 : 0) <= 1;
+}
+
+function canonicalAlias(term) {
+  if (ALIASES[term]) return term;
+  if (term.length < 3 || term.length > 8) return term;
+  const candidates = Object.keys(ALIASES).filter((key) => /^[a-z]+$/i.test(key) && key.length >= 3);
+  return candidates.find((key) => editDistanceAtMostOne(term, key)) || term;
+}
+
 function termsFor(question) {
   const normalizedQuestion = normalize(question);
   const raw = normalizedQuestion.match(/[\p{L}\p{M}\p{N}]+/gu) || [];
   const terms = new Set();
-  for (const term of raw) {
-    if (term.length < 2 || GENERIC.has(term)) continue;
-    terms.add(term);
-    for (const alias of ALIASES[term] || []) {
+  for (const rawTerm of raw) {
+    if (rawTerm.length < 2) continue;
+    const term = canonicalAlias(rawTerm);
+    if (!GENERIC.has(rawTerm) && !GENERIC.has(term)) terms.add(term);
+    for (const alias of ALIASES[term] || ALIASES[rawTerm] || []) {
       const normalized = normalize(alias);
       if (normalized.length > 1 && !GENERIC.has(normalized)) terms.add(normalized);
     }
   }
+  for (const phrase of ["ভর্তি পরীক্ষা", "admission test"]) {
+    if (normalizedQuestion.includes(phrase)) {
+      for (const alias of ALIASES[phrase] || []) {
+        const normalized = normalize(alias);
+        if (normalized.length > 1 && !GENERIC.has(normalized)) terms.add(normalized);
+      }
+    }
+  }
   for (const letter of ["a", "b", "c", "d"]) {
-    if (new RegExp(`(?:unit|ইউনিট)\\s*${letter}\\b`, "i").test(normalizedQuestion)) terms.add(`unit ${letter}`);
+    if (new RegExp(`(?:unit|ইউনিট)\\\\s*${letter}\\\\b`, "i").test(normalizedQuestion)) terms.add(`unit ${letter}`);
   }
   return [...terms].slice(0, 24);
 }
@@ -204,11 +252,11 @@ function addWithRelations(selected, record, data, terms) {
   if (!record || typeof record !== "object") return;
   const queue = [record, ...relatedRecords(record, data, terms)];
   for (const item of queue) {
-    if (!item || typeof item !== "object" || !item.id || selected.has(item.id) || selected.size >= 8) continue;
+    if (!item || typeof item !== "object" || !item.id || selected.has(item.id) || selected.size >= 16) continue;
     selected.set(item.id, item);
     if (item.universityId) {
       const university = (data.universities || []).find((entry) => entry.id === item.universityId);
-      if (university && !selected.has(university.id) && selected.size < 8) selected.set(university.id, university);
+      if (university && !selected.has(university.id) && selected.size < 16) selected.set(university.id, university);
     }
   }
 }
@@ -233,6 +281,36 @@ function latestTopicQuestion(history) {
 function questionWithHistory(question, history) {
   const previous = latestTopicQuestion(history);
   return previous && FOLLOW_UP_PATTERN.test(question) ? `${previous} ${question}` : question;
+}
+
+function findUniversityForQuestion(data, question) {
+  const universities = Array.isArray(data?.universities) ? data.universities : [];
+  const normalized = normalize(question);
+  const tokens = normalized.match(/[\p{L}\p{M}\p{N}]+/gu) || [];
+  const canonical = tokens.map(canonicalAlias);
+  const terms = termsFor(question);
+  const matches = universities.map((university) => {
+    const id = normalize(university.id || "");
+    const shortName = normalize(university.shortName || "");
+    const name = normalize(university.name || "");
+    const exact = canonical.some((token) => token === id || (shortName && shortName.split(/\s+/u).includes(token))) ||
+      Boolean(name && normalized.includes(name));
+    const alias = terms.some((term) => term === id || (shortName && shortName.includes(term)) ||
+      (name && name.includes(term)));
+    return { university, score: exact ? 100 : alias ? 10 : 0 };
+  }).filter((item) => item.score > 0).sort((a, b) => b.score - a.score);
+  if (!matches.length || (matches.length > 1 && matches[0].score === matches[1].score &&
+      matches[0].university.id !== matches[1].university.id)) return null;
+  return matches[0].university;
+}
+
+export function resolveNoContextAnswer(data, question, history = []) {
+  if (!data || typeof question !== "string") return "প্রশ্নটি বুঝতে পারিনি। বিশ্ববিদ্যালয়ের নাম ও কী জানতে চাও তা লিখে আবার প্রশ্ন করো।";
+  const effectiveQuestion = questionWithHistory(question, history);
+  if (findUniversityForQuestion(data, effectiveQuestion)) {
+    return "এই বিশ্ববিদ্যালয়ের জন্য প্রশ্ন-সংশ্লিষ্ট তথ্য ভর্তি ডেটায় নেই।";
+  }
+  return "প্রশ্নটি বুঝতে পারিনি। বিশ্ববিদ্যালয়ের নাম ও কী জানতে চাও তা লিখে আবার প্রশ্ন করো।";
 }
 
 function matchingRecords(data, question) {
@@ -326,7 +404,7 @@ export function resolveDeterministicCalendarAnswer(data, question, history = [])
   if (!data || typeof data !== "object" || typeof question !== "string") return null;
   const effectiveQuestion = questionWithHistory(question, history);
   const asksDeadline = /(last\s*date|deadline|abedon|application|আবেদন|শেষ\s*সময়|শেষ\s*তারিখ|জমার\s*শেষ)/iu.test(effectiveQuestion);
-  const asksDate = asksDeadline || /\bdate\b|tarikh|তারিখ|কবে|schedule|routine/iu.test(effectiveQuestion);
+  const asksDate = asksDeadline || /\bdate\b|tarikh|তারিখ|কবে|\bkob(?:e|ey)\b|schedule|routine|\b(?:xm|exm|exam|xam)\b|এক্সএম|ভর্তি\s*পরীক্ষা|পরিক্ষা|পরীক্ষা/iu.test(effectiveQuestion);
   if (!asksDate) return null;
 
   const universities = Array.isArray(data.universities) ? data.universities : [];
@@ -334,14 +412,18 @@ export function resolveDeterministicCalendarAnswer(data, question, history = [])
   const events = Array.isArray(data.events) ? data.events : [];
   const rawTokens = normalize(effectiveQuestion).match(/[\p{L}\p{M}\p{N}]+/gu) || [];
   const terms = termsFor(effectiveQuestion);
+  const canonicalTokens = rawTokens.map(canonicalAlias);
   const exactCodes = rawTokens.filter((token) => token.length <= 5 &&
     universities.some((university) => normalize(university.id) === token));
   let candidates = universities.map((university) => {
     const id = normalize(university.id);
     const shortTokens = normalize(university.shortName || "").split(/[^\p{L}\p{M}\p{N}]+/u);
     const name = normalize(university.name || "");
-    const fullNameMatch = Boolean(name && normalize(effectiveQuestion).includes(name));
-    const exactCode = fullNameMatch || exactCodes.includes(id) || rawTokens.some((token) =>
+    const normalizedQuestion = normalize(effectiveQuestion);
+    const nameParts = name.split(/\s+/u).filter((part) => part.length >= 4);
+    const fullNameMatch = Boolean(name && normalizedQuestion.includes(name)) ||
+      nameParts.filter((part) => normalizedQuestion.includes(part) || normalizedQuestion.includes(part.slice(0, -1))).length >= 2;
+    const exactCode = fullNameMatch || exactCodes.includes(id) || canonicalTokens.some((token) =>
       token.length <= 5 && (id === token || shortTokens.includes(token))
     );
     const matchedTerms = terms.filter((term) => {
@@ -393,17 +475,26 @@ export function buildRelevantContext(data, question, page = "", history = []) {
   question = questionWithHistory(question, history);
   const terms = termsFor(question);
   const scored = [];
+  const university = findUniversityForQuestion(data, question);
   for (const collection of COLLECTIONS) {
     const records = Array.isArray(data[collection]) ? data[collection] : [];
     for (const record of records) {
       const related = relatedRecords(record, data, terms);
       const score = scoreRecord(record, terms, related);
-      if (score >= 4) scored.push({ record, score, related });
+      const recordUniversityId = record.universityId || related.find((item) => item?.universityId)?.universityId;
+      const belongsToQuestionUniversity = Boolean(university && (
+        record.id === university.id ||
+        recordUniversityId === university.id ||
+        related.some((item) => item?.id === university.id || item?.universityId === university.id)
+      ));
+      if (university ? belongsToQuestionUniversity : score >= 2) {
+        scored.push({ record, score: score + (belongsToQuestionUniversity ? 20 : 0), related });
+      }
     }
   }
   scored.sort((a, b) => b.score - a.score);
   const selected = new Map();
-  for (const item of scored.slice(0, 4)) addWithRelations(selected, item.record, data, terms);
+  for (const item of scored.slice(0, university ? 12 : 8)) addWithRelations(selected, item.record, data, terms);
 
   const pageDescription = PAGE_GUIDES[page];
   const asksAboutPage = /পেজ|পাতা|বাটন|অংশ|এখানে|ক্যালেন্ডার|ফিল্টার|নোটিশ|ভার্সিটি|আমি পেজ/u.test(question);
@@ -416,7 +507,7 @@ export function buildRelevantContext(data, question, page = "", history = []) {
       if (compact) lines.push(JSON.stringify(compact));
     }
   }
-  return lines.join("\n").slice(0, 3800);
+  return lines.join("\n").slice(0, 6000);
 }
 
 export const ASSISTANT_PAGE_GUIDES = PAGE_GUIDES;
