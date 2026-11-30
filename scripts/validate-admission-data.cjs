@@ -43,6 +43,13 @@ const bauDetail = data.admissionDetails.find(x => x.id === "BAU-AGRI-2026-27");
 if (agriDetail?.application?.feeBDT !== 1600 || agriDetail?.seats !== 3795 || bauDetail?.application?.feeBDT !== 1600 || bauDetail?.seats !== 1066) throw new Error("Agricultural Cluster fee or seat totals are incorrect.");
 if (event("AGRI-ADMIT-OPEN")?.dateOnly !== "2026-12-21" || event("AGRI-ADMIT-OPEN")?.verification?.status !== "pending_review") throw new Error("Agricultural Cluster admit-card date conflict must remain Pending Review.");
 if (event("AGRI-SEAT-PLAN")?.dateOnly !== "2026-12-27" || event("AGRI-RESULT")?.dateOnly !== "2027-01-07") throw new Error("Agricultural Cluster seat-plan or result milestone is missing.");
+
+if (event("BUTEX-ADMIT-PERIOD")?.dateRange?.startsOn !== "2027-01-17" || event("BUTEX-ADMIT-PERIOD")?.dateRange?.endsOn !== "2027-01-24") throw new Error("BUTEX official admit-card window is missing.");
+if (event("BUTEX-SHORTLIST")?.verification?.status !== "officially_confirmed" || event("BUTEX-RESULT")?.verification?.status !== "tentative") throw new Error("BUTEX shortlist/result publication statuses are incorrect.");
+if ([1500,1200,1200,1400,1200].some((fee,i)=>data.admissionDetails.find(x=>x.id===["DU-IBA-2026-27","DU-SCI-2026-27","DU-ALSS-2026-27","DU-FINE-2026-27","DU-BUS-2026-27"][i])?.application?.feeBDT!==fee)) throw new Error("DU unit-wise application fees are incomplete.");
+if (["MBBS-ALL-2026-27","BDS-ALL-2026-27"].some(id=>data.admissionDetails.find(x=>x.id===id)?.exam?.admitCard?.availableFrom!=="2026-12-14T00:00:00+06:00")) throw new Error("MBBS/BDS admit-card window is missing from detail records.");
+if (data.admissionDetails.find(x=>x.id==="AFMC-ALL-2026-27")?.exam?.admitCard?.availableFrom!=="2027-01-12T00:00:00+06:00") throw new Error("AFMC admit-card window is missing from detail record.");
+
 if (data.universities.find(x => x.id === "MIST")?.verification?.status !== "pending_review" || data.admissionCycles.find(x => x.id === "MIST-2026-27")?.verification?.status !== "pending_review") throw new Error("MIST archived-only 2026–27 data must remain Pending Review.");
 if (data.admissionDetails.filter(x => x.cycleId === "MIST-2026-27").some(x => x.verification?.status !== "pending_review") || data.events.filter(x => x.cycleId === "MIST-2026-27").some(x => x.verification?.status !== "pending_review")) throw new Error("All MIST archived-only 2026–27 details and events must remain Pending Review.");
 if (data.universities.find(x => x.id === "BAU")?.verification?.status !== "officially_confirmed") throw new Error("BAU cluster participation must be supported by the direct ACAS circular.");

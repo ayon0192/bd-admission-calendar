@@ -1200,7 +1200,8 @@
       "application": {
         "applicationUrl": "https://admission.eis.du.ac.bd",
         "opensAt": "2026-11-11T12:00:00+06:00",
-        "closesAt": "2026-11-28T00:00:00+06:00"
+        "closesAt": "2026-11-28T00:00:00+06:00",
+        "feeBDT": 1500
       },
       "exam": {
         "startsAt": "2026-12-05T10:00:00+06:00",
@@ -1215,13 +1216,14 @@
       "circularIds": [],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
             "supports": [
               "2026–27 admission information",
-              "published dates and admission process"
+              "published dates and admission process",
+              "official DU portal: unit-wise application fee and admit-card download window"
             ]
           }
         ]
@@ -1234,7 +1236,8 @@
       "application": {
         "applicationUrl": "https://admission.eis.du.ac.bd",
         "opensAt": "2026-11-11T12:00:00+06:00",
-        "closesAt": "2026-11-28T00:00:00+06:00"
+        "closesAt": "2026-11-28T00:00:00+06:00",
+        "feeBDT": 1200
       },
       "exam": {
         "startsAt": "2026-12-12T11:00:00+06:00",
@@ -1249,13 +1252,14 @@
       "circularIds": [],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
             "supports": [
               "2026–27 admission information",
-              "published dates and admission process"
+              "published dates and admission process",
+              "official DU portal: unit-wise application fee and admit-card download window"
             ]
           }
         ]
@@ -1268,7 +1272,8 @@
       "application": {
         "applicationUrl": "https://admission.eis.du.ac.bd",
         "opensAt": "2026-11-11T12:00:00+06:00",
-        "closesAt": "2026-11-28T00:00:00+06:00"
+        "closesAt": "2026-11-28T00:00:00+06:00",
+        "feeBDT": 1200
       },
       "exam": {
         "startsAt": "2026-12-19T11:00:00+06:00",
@@ -1283,13 +1288,14 @@
       "circularIds": [],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
             "supports": [
               "2026–27 admission information",
-              "published dates and admission process"
+              "published dates and admission process",
+              "official DU portal: unit-wise application fee and admit-card download window"
             ]
           }
         ]
@@ -1302,7 +1308,8 @@
       "application": {
         "applicationUrl": "https://admission.eis.du.ac.bd",
         "opensAt": "2026-11-11T12:00:00+06:00",
-        "closesAt": "2026-11-28T00:00:00+06:00"
+        "closesAt": "2026-11-28T00:00:00+06:00",
+        "feeBDT": 1400
       },
       "exam": {
         "startsAt": "2026-12-22T11:00:00+06:00",
@@ -1317,13 +1324,14 @@
       "circularIds": [],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
             "supports": [
               "2026–27 admission information",
-              "published dates and admission process"
+              "published dates and admission process",
+              "official DU portal: unit-wise application fee and admit-card download window"
             ]
           }
         ]
@@ -1336,7 +1344,8 @@
       "application": {
         "applicationUrl": "https://admission.eis.du.ac.bd",
         "opensAt": "2026-11-11T12:00:00+06:00",
-        "closesAt": "2026-11-28T00:00:00+06:00"
+        "closesAt": "2026-11-28T00:00:00+06:00",
+        "feeBDT": 1200
       },
       "exam": {
         "startsAt": "2026-12-26T11:00:00+06:00",
@@ -1351,13 +1360,14 @@
       "circularIds": [],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
             "supports": [
               "2026–27 admission information",
-              "published dates and admission process"
+              "published dates and admission process",
+              "official DU portal: unit-wise application fee and admit-card download window"
             ]
           }
         ]
@@ -2183,22 +2193,28 @@
         "durationMinutes": 120,
         "examFeeBDT": 1200,
         "shortlistExpectedOn": "2027-01-15",
-        "shortlistDateTentative": true,
+        "shortlistDateTentative": false,
         "resultExpectedOn": "2027-02-15",
-        "resultDateTentative": true
+        "resultDateTentative": true,
+        "admitCard": {
+          "availableFrom": "2027-01-17T10:00:00+06:00",
+          "availableUntil": "2027-01-24T23:59:00+06:00",
+          "url": "http://but.teletalk.com.bd"
+        }
       },
       "circularIds": [
         "BUTEX-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
             "supports": [
               "2026–27 admission circular",
-              "published application/exam dates and relevant admission details"
+              "published application/exam dates and relevant admission details",
+              "official circular: eligible list 15 Jan and admit-card download 17–24 Jan"
             ]
           }
         ],
@@ -2941,14 +2957,19 @@
         "startsAt": "2026-12-18T10:00:00+06:00",
         "endsAt": "2026-12-18T11:15:00+06:00",
         "durationMinutes": 75,
-        "format": "MCQ"
+        "format": "MCQ",
+        "admitCard": {
+          "availableFrom": "2026-12-14T00:00:00+06:00",
+          "availableUntil": "2026-12-17T23:59:00+06:00",
+          "url": "https://dgme.teletalk.com.bd"
+        }
       },
       "circularIds": [
         "MBBS-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
         "sources": [
           {
             "sourceId": "src-medical-dgme",
@@ -2957,7 +2978,8 @@
               "fee payment deadline",
               "admit card download window",
               "exam date and time",
-              "eligibility requirements"
+              "eligibility requirements",
+              "official DGME circular: admit-card download 14–17 December 2026"
             ]
           }
         ]
@@ -2996,14 +3018,19 @@
         "startsAt": "2026-12-18T10:00:00+06:00",
         "endsAt": "2026-12-18T11:15:00+06:00",
         "durationMinutes": 75,
-        "format": "MCQ"
+        "format": "MCQ",
+        "admitCard": {
+          "availableFrom": "2026-12-14T00:00:00+06:00",
+          "availableUntil": "2026-12-17T23:59:00+06:00",
+          "url": "https://dgme.teletalk.com.bd"
+        }
       },
       "circularIds": [
         "BDS-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
         "sources": [
           {
             "sourceId": "src-medical-dgme",
@@ -3012,7 +3039,8 @@
               "fee payment deadline",
               "admit card download window",
               "exam date and time",
-              "eligibility requirements"
+              "eligibility requirements",
+              "official DGME circular: admit-card download 14–17 December 2026"
             ]
           }
         ]
@@ -3371,14 +3399,18 @@
         "endsAt": "2027-01-15T11:15:00+06:00",
         "durationMinutes": 75,
         "format": "MCQ",
-        "venue": "পরীক্ষাকেন্দ্রের তথ্য বিজ্ঞপ্তি/প্রবেশপত্র অনুযায়ী"
+        "venue": "পরীক্ষাকেন্দ্রের তথ্য বিজ্ঞপ্তি/প্রবেশপত্র অনুযায়ী",
+        "admitCard": {
+          "availableFrom": "2027-01-12T00:00:00+06:00",
+          "url": "http://afmc.teletalk.com.bd"
+        }
       },
       "circularIds": [
         "AFMC-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
         "sources": [
           {
             "sourceId": "src-afmc-circular",
@@ -3386,7 +3418,8 @@
               "application window and fee",
               "admit card dates",
               "exam date and time",
-              "academic eligibility"
+              "academic eligibility",
+              "official AFMC circular: admit-card download starts 12 January 2027; event period runs through 15 January"
             ]
           }
         ]
@@ -4755,13 +4788,14 @@
       "dateOnly": "2026-12-01",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T20:25:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
             "supports": [
               "2026–27 admission circular",
-              "published application/exam dates and relevant admission details"
+              "published application/exam dates and relevant admission details",
+              "official circular: application, eligible list and examination schedule"
             ]
           }
         ]
@@ -4777,13 +4811,14 @@
       "dateOnly": "2027-01-10",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T20:25:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
             "supports": [
               "2026–27 admission circular",
-              "published application/exam dates and relevant admission details"
+              "published application/exam dates and relevant admission details",
+              "official circular: application, eligible list and examination schedule"
             ]
           }
         ]
@@ -4793,21 +4828,23 @@
       "id": "BUTEX-SHORTLIST",
       "cycleId": "BUTEX-2026-27",
       "type": "other",
-      "title": "BUTEX লিখিত পরীক্ষার যোগ্য প্রার্থীর তালিকা প্রকাশের সম্ভাব্য তারিখ",
+      "title": "BUTEX লিখিত পরীক্ষার যোগ্য প্রার্থীর তালিকা প্রকাশ",
       "admissionDetailId": "BUTEX-ALL-2026-27",
       "dateOnly": "2027-01-15",
       "verification": {
-        "status": "tentative",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
             "supports": [
               "2026–27 admission circular",
-              "published application/exam dates and relevant admission details"
+              "published application/exam dates and relevant admission details",
+              "official circular explicitly specifies 15 January 2027 eligible-candidate list publication"
             ]
           }
-        ]
+        ],
+        "changeNote": "The official 19 November circular specifies 15 January 2027 as the eligible-candidate list publication date; only the 15 February result date is marked probable."
       }
     },
     {
@@ -4821,13 +4858,14 @@
       "dateOnly": "2027-01-29",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
             "supports": [
               "2026–27 admission circular",
-              "published application/exam dates and relevant admission details"
+              "published application/exam dates and relevant admission details",
+              "official circular: application, eligible list and examination schedule"
             ]
           }
         ]
@@ -4842,13 +4880,14 @@
       "dateOnly": "2027-02-15",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
             "supports": [
               "2026–27 admission circular",
-              "published application/exam dates and relevant admission details"
+              "published application/exam dates and relevant admission details",
+              "official circular labels 15 February 2027 result date as probable"
             ]
           }
         ]
@@ -6655,6 +6694,31 @@
           }
         ]
       }
+    },
+    {
+      "id": "BUTEX-ADMIT-PERIOD",
+      "cycleId": "BUTEX-2026-27",
+      "type": "admit_card_open",
+      "title": "BUTEX প্রবেশপত্র ডাউনলোডের সময়",
+      "admissionDetailId": "BUTEX-ALL-2026-27",
+      "dateOnly": "2027-01-17",
+      "dateRange": {
+        "startsOn": "2027-01-17",
+        "endsOn": "2027-01-24"
+      },
+      "description": "প্রবেশপত্র ১৭ জানুয়ারি ২০২৭ সকাল ১০:০০টা থেকে ২৪ জানুয়ারি রাত ১১:৫৯টা পর্যন্ত ডাউনলোড করা যাবে।",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
+        "sources": [
+          {
+            "sourceId": "src-butex-circular",
+            "supports": [
+              "official circular: admit-card download 17 January 10:00 through 24 January 23:59"
+            ]
+          }
+        ]
+      }
     }
   ],
   "examCenters": [],
@@ -7029,8 +7093,8 @@
       "label": "University of Dhaka official admission portal — 2026–27 important dates and special notice",
       "sourceType": "official_admission_portal",
       "url": "https://admission.eis.du.ac.bd/en/408b7c8ad06e4d9954fa2d948a01f508/1025155142_1",
-      "retrievedAt": "2026-11-23T19:45:00+06:00",
-      "documentReference": "2026–27 Important Dates; special notice extends application deadline to 28 November 2026."
+      "retrievedAt": "2026-11-30T13:00:51+06:00",
+      "documentReference": "DU portal: unit fees—IBA BDT 1,500; Science/ALSS/Business BDT 1,200; Fine Arts BDT 1,400. Admit cards: IBA/Science from 2 Dec; other units from 7 Dec, until one hour before each test."
     },
     {
       "id": "src-ru-portal",
@@ -7133,8 +7197,8 @@
       "label": "BUTEX official 2026–27 undergraduate admission circular (19 November 2026)",
       "sourceType": "official_university_notice",
       "url": "https://www.butex.edu.bd/wp-content/uploads/2026/11/20261119_%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BF.pdf",
-      "retrievedAt": "2026-11-30T08:56:00+06:00",
-      "documentReference": "Official 19 November 2026 undergraduate circular: application 1 December 2026–10 January 2027; shortlist expected 15 January 2027 (probable); written test 29 January 2027; result expected 15 February 2027 (probable)."
+      "retrievedAt": "2026-11-30T13:00:51+06:00",
+      "documentReference": "Official 19 Nov 2026 circular: applications 1 Dec–10 Jan; eligible list 15 Jan; admit card 17 Jan 10:00–24 Jan 23:59; test 29 Jan 10:00–12:00; result 15 Feb is probable."
     },
     {
       "id": "src-cou-home",
@@ -7277,7 +7341,7 @@
       "label": "Directorate General of Medical Education official MBBS and BDS admission instructions, 2026–27 (25 November 2026)",
       "sourceType": "official_authority_announcement",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2026/10/f898eda3-f7e1-44c0-8db9-bd4484f8941d.pdf",
-      "retrievedAt": "2026-11-29T00:53:00+06:00",
+      "retrievedAt": "2026-11-30T13:00:51+06:00",
       "documentReference": "DGME memorandum dated 25 November 2026: application 25 Nov–3 Dec, fee payment through 4 Dec, admit-card download 14–17 Dec, exam 18 Dec 10:00–11:15; application fee BDT 1,000; eligibility and seat details."
     },
     {
@@ -7333,7 +7397,7 @@
       "label": "AFMC official 2026–27 MBBS admission circular (published 26 November 2026)",
       "sourceType": "official_university_notice",
       "url": "https://afmc.edu.bd/upload/FileUpload/1795701753.pdf",
-      "retrievedAt": "2026-11-29T00:53:00+06:00",
+      "retrievedAt": "2026-11-30T13:00:51+06:00",
       "documentReference": "Official circular for AFMC, five Army Medical Colleges and one Navy Medical College; application 29 November 2026–4 January 2027; test 15 January 2027."
     },
     {

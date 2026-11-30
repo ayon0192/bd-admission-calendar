@@ -5,19 +5,19 @@ Canonical structured dataset: `admission-records.json`.
 ## Coverage at this revision — checked 30 November 2026
 
 - 24 route/institution records and 24 admission-cycle records are retained, including BUP's undergraduate cycle and AAUB's specialized BSc route.
-- Current dataset: 61 unit/detail records, 112 calendar events, 11 circular/official-announcement records, 12 reviewed notices, 3 Pending Review notices and 49 source records.
+- Current dataset: 61 unit/detail records, 113 calendar events, 11 circular/official-announcement records, 12 reviewed notices, 3 Pending Review notices and 49 source records.
 - Full official circular/portal dates are available for DU, RU, JU, JnU, KUET and BUTEX. Official CoU press releases now confirm its revised application window and unit-wise test schedule.
 - Authority-announced schedules have also been added for BUET, CU, Khulna University, SUST, RUET, GST, the Agricultural Cluster, MBBS and BDS. MIST's archived 2026–27 schedule is now Pending Review: the official portal currently exposes a 2026 programme page rather than a directly verifiable 2026–27 circular.
 - CUET's 23 January 2027 date is explicitly tentative because CUET's own page describes it as a probable date.
 - IUT remains awaiting a verifiable 2026–27 undergraduate circular in the sources checked. AFMC's official 26 November circular has since been verified and is documented below.
 - PUST and BAU are listed as cluster participants; their shared test dates are shown under the respective GST/Agricultural Cluster routes to avoid duplicate calendar events.
 - A schedule-conflict notice flags the 5 February 2027 overlap reported for CU B Unit, Khulna University C Unit and CoU A Unit. No assumed rescheduling has been made.
-- DU's special notice extended the application deadline to 28 November 2026 at 00:00. Earlier deadlines are superseded.
+- DU's official portal lists unit fees: IBA BDT 1,500; Science/ALSS/Business BDT 1,200; Fine Arts BDT 1,400. Admit-card downloads begin 2 December for IBA/Science and 7 December for other units, ending one hour before each test. The special notice extended the application deadline to 28 November 2026 at 00:00; earlier deadlines are superseded.
 - RU official portal dates: Unit B 12 February, Unit C 13 February, Unit A 20 February 2027.
 - JU's 10–21 January exam period remains tentative; its official circular identifies a probable window rather than final unit dates.
 - JnU's signed 11 November circular gives unit-wise exams on 1, 8, 15, 22 and 23 January 2027.
 - KUET's official prospectus confirms application opening 10 November at 10:00, deadline 10 December at 17:00, center-wise fees (Khulna BDT 1,500; Dhaka/Rajshahi BDT 1,800, service charge extra), 1,105 seats, eligible list 20 December, test 8 January 09:30–12:30 and merit/department-choice/admission instructions on 21 January. Admit-card download follows the eligible list; later department allocation and migration dates are not specified.
-- BUTEX's official 19 November circular gives application dates 1 December 2026–10 January 2027 and a written test on 29 January 2027, 10:00–12:00. Its probable shortlist/result dates remain tentative.
+- BUTEX's official 19 November circular gives application dates 1 December 2026–10 January 2027, eligible-candidate list on 15 January (confirmed), admit-card download 17 January 10:00–24 January 23:59, and written test on 29 January 10:00–12:00. The 15 February result date is probable.
 - CoU official releases: application 10–31 December 2026; Unit A 5 February 11:00, Unit B 6 February 15:00, Unit C 7 February 11:00.
 - CU revised application period: 10 December 2026–10 January 2027; fee payment deadline 12 January. Tests: C 29 January, A 30 January, B1 3 February, B2 4 February, B 5 February, D 6 February and D1 8 February.
 - Khulna University test dates: A/B on 4 February and C/D on 5 February. Its application window remained unpublished in the official portal when checked.
@@ -75,4 +75,4 @@ The build validates the JSON, generates the shell's university/event/detail/circ
 
 - JU's revised official 29 November circular was rechecked: SSC 2023 onward and HSC 2025/2026 are eligible; unit-wise GPA and subject-grade requirements are now recorded. Application, fee, service charge, admit-card start and tentative test window are unchanged. The headline claims 1,984 seats, but the detailed unit table totals 1,848; this discrepancy remains Pending Review.
 
-- Revisited the remaining tentative schedules: CUET's 19 September official announcement still calls 23 January 2027 probable, while its current Admission page says no undergraduate test is presently scheduled; IUT's official portal still has no 2026–27 undergraduate notice; BUTEX's 15 January shortlist and 15 February result are expressly probable dates in its official circular. These remain tentative/awaiting notice, not confirmed events.
+- Revisited the remaining tentative schedules: CUET's 19 September official announcement still calls 23 January 2027 probable, while its current Admission page says no undergraduate test is presently scheduled; IUT's official portal still has no 2026–27 undergraduate notice; BUTEX's 15 January eligible-candidate list is explicitly scheduled in the official circular and is confirmed; only the 15 February result date is probable.

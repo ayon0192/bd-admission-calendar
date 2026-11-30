@@ -82,6 +82,18 @@ test("latest official admission lifecycle updates are embedded in the production
  assert.equal(embeddedDetails.find(x=>x.id==="MIST-A-2026-27").status,"pending_review");
 });
 
+
+test("official DU fees, BUTEX admit-card period and medical admit-card dates are represented",()=>{
+ const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
+ const butex=data.events.find(x=>x.id==="BUTEX-ADMIT-PERIOD");
+ assert.deepEqual(butex.dateRange,{startsOn:"2027-01-17",endsOn:"2027-01-24"});
+ assert.equal(data.events.find(x=>x.id==="BUTEX-SHORTLIST").verification.status,"officially_confirmed");
+ assert.deepEqual(["DU-IBA-2026-27","DU-SCI-2026-27","DU-ALSS-2026-27","DU-FINE-2026-27","DU-BUS-2026-27"].map(id=>data.admissionDetails.find(x=>x.id===id).application.feeBDT),[1500,1200,1200,1400,1200]);
+ assert.ok(data.admissionDetails.find(x=>x.id==="MBBS-ALL-2026-27").exam.admitCard.availableFrom);
+ assert.ok(data.admissionDetails.find(x=>x.id==="BDS-ALL-2026-27").exam.admitCard.availableFrom);
+ assert.ok(data.admissionDetails.find(x=>x.id==="AFMC-ALL-2026-27").exam.admitCard.availableFrom);
+});
+
 test("application bootstrap globals are declared before route initialization",()=>{
  const names=["TYPE_LABEL","TYPE_ORDER","todayKey","state","PAGE_TITLES","ROUTES","PAGE_HASH","INFO_TO_UNI_TAB","VALID_UNI_TABS"];
  const routeStart=app.indexOf("function hashParts()");
