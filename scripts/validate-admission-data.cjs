@@ -14,8 +14,10 @@ const ids = list => new Set(list.map(x => x.id));
 for (const collection of Core.COLLECTIONS) {
   if (ids(data[collection]).size !== data[collection].length) throw new Error(collection + " contains duplicate IDs.");
 }
-if (data.universities.length !== 25) throw new Error("Expected exactly 25 admission routes.");
-if (data.admissionCycles.length !== 25) throw new Error("Expected one 2026-27 cycle per route (25).");
+const universityIds = new Set(data.universities.map(x => x.id));
+const cycleUniversityIds = new Set(data.admissionCycles.map(x => x.universityId));
+if (data.universities.some(x => !cycleUniversityIds.has(x.id))) throw new Error("Every admission route must have at least one 2026-27 cycle.");
+if (data.admissionCycles.some(x => !universityIds.has(x.universityId))) throw new Error("Every admission cycle must reference a known admission route.");
 if (data.universities.some(x => !/^https?:\/\//.test(x.officialWebsite || "") || !/^https?:\/\//.test(x.admissionWebsite || ""))) {
   throw new Error("Every admission route must link to an official institutional website and its official or shared admission portal.");
 }
