@@ -94,6 +94,13 @@ test("every admission route exposes official institutional and admission portal 
  assert.ok(embedded.every(x=>/^https?:\/\//.test(x.officialWebsite||"")&&/^https?:\/\//.test(x.admissionWebsite||"")));
 });
 
+test("unpublished application windows are explicitly marked independently of exam status",()=>{
+ const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
+ const ids=["KU-A-2026-27","KU-B-2026-27","KU-C-2026-27","KU-D-2026-27","SUST-ALL-2026-27","RUET-ALL-2026-27","CUET-ALL-2026-27","GST-B-2026-27","GST-C-2026-27","GST-D-2026-27","GST-A-2026-27","PUST-GST-2026-27","AAUB-BSC-2026-27"];
+ for(const id of ids)assert.equal(data.admissionDetails.find(x=>x.id===id).application.status,"awaiting_official_notice");
+ assert.match(app,/missingFieldLabel\(a\.status\|\|d\.status,"applicable"\)/);
+});
+
 test("programme lists render both string names and structured name/seat records without undefined labels",()=>{
  assert.match(app,/d\.programmes\.map\(p=>typeof p==="string"\?/);
  assert.match(app,/esc\(p&&p\.name\|\|"বিভাগের নাম প্রকাশিত নয়"\)/);
