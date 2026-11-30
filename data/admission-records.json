@@ -5377,18 +5377,18 @@
         "lastVerifiedAt": "2026-12-01T00:54:00+06:00",
         "sources": [
           {
+            "sourceId": "src-butex-application-postponement",
+            "supports": [
+              "official notice dated 30 November 2026 postpones 2026–27 application start from 1 December to 10 December",
+              "revised opening date; notice does not publish a time"
+            ]
+          },
+          {
             "sourceId": "src-butex-circular",
             "supports": [
               "2026–27 admission circular",
               "published application/exam dates and relevant admission details",
               "official circular: application, eligible list and examination schedule"
-            ]
-          },
-          {
-            "sourceId": "src-butex-application-postponement",
-            "supports": [
-              "official notice dated 30 November 2026 postpones 2026–27 application start from 1 December to 10 December",
-              "revised opening date; notice does not publish a time"
             ]
           }
         ],
