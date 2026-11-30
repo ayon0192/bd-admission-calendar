@@ -86,3 +86,9 @@ The build validates the JSON, generates the shell's university/event/detail/circ
 
 - The canonical admission data lives in `data/admission-records.json`. After changing it, run `node scripts/integrate-admission-data.cjs` to regenerate all seven embedded data arrays in `assets/js/main-shell.js`; do not hand-edit only one copy. The integration regression test checks that the committed bundle matches the canonical dataset.
 - Every route record must expose both an official institutional website and an official or shared admission portal. Cluster participants may point to their shared cluster portal; do not invent a separate university portal where none exists.
+
+## Coverage baseline — 30 November 2026
+
+The current dataset contains 25 admission-route records, not a verified directory of all public universities. A cluster route may serve multiple universities, while MBBS/BDS are national admission routes rather than university records. Do not interpret the route count as institution coverage.
+
+The UGC homepage currently reports **59 public universities** ([UGC](https://ugc.gov.bd/)). A recent BSS report describes **61 public universities and their affiliated educational institutions** ([BSS](https://www.bssnews.net/special-stories/440883)); these appear to use different counting scopes. Until UGC's institution-level directory is reconciled with the four army-administered universities in the project scope, full 61+4 coverage must remain unclaimed. Each institution should be tracked separately from its shared admission route.
