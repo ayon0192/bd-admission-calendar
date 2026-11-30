@@ -88,7 +88,7 @@ test("latest official admission lifecycle updates are embedded in the production
  assert.ok(embeddedEvents.some(x=>x.id==="KUET-ELIGIBLE-LIST"));
  assert.ok(embeddedEvents.some(x=>x.id==="AGRI-RESULT"));
  assert.equal(kuet.application.feeNote,data.admissionDetails.find(x=>x.id==="KUET-ALL-2026-27").application.feeNote);
- assert.equal(agri.application.feeBDT,1600);
+ assert.equal(agri.application.feeBDT,1500);
  assert.equal(embeddedDetails.find(x=>x.id==="MIST-A-2026-27").status,"pending_review");
 });
 
