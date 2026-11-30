@@ -140,6 +140,20 @@ test("invalid date-only event dates are rejected",()=>{
   assert.ok(core.validateDataset(data).some(x=>x.includes("requires a timezone-qualified startsAt or a valid dateOnly")));
 });
 
+test("date-only admit-card windows validate without invented timestamps",()=>{
+  const data=JSON.parse(JSON.stringify(fixture));
+  const admit=data.admissionDetails[0].exam.admitCard={
+    availableFromOn:"2027-01-12",availableUntilOn:"2027-01-28",url:"https://example.edu/admission"
+  };
+  assert.deepEqual(core.validateDataset(data),[]);
+  admit.availableUntilOn="2027-01-11";
+  assert.ok(core.validateDataset(data).some(x=>x.includes("date-only window ends before it starts")));
+  admit.availableUntilOn="2027-02-30";
+  assert.ok(core.validateDataset(data).some(x=>x.includes("availableUntilOn must be a valid YYYY-MM-DD date")));
+  admit.availableUntilOn="2027-01-28";
+  admit.availableFrom="2027-01-12T00:00:00+06:00";
+  assert.ok(core.validateDataset(data).some(x=>x.includes("cannot mix timed and date-only bounds")));
+});
 test("date-only application and exam dates validate without placeholder timestamps",()=>{
   const data=JSON.parse(JSON.stringify(fixture));
   const detail=data.admissionDetails[0];
