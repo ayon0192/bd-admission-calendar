@@ -696,6 +696,114 @@
           }
         ]
       }
+    },
+    {
+      "id": "BAUST",
+      "name": "বাংলাদেশ আর্মি ইউনিভার্সিটি অব সায়েন্স অ্যান্ড টেকনোলজি (সৈয়দপুর)",
+      "shortName": "Bangladesh Army University of Science & Technology, Saidpur",
+      "institutionGroup": "army_administered_private_university",
+      "officialWebsite": "https://baust.edu.bd/",
+      "admissionWebsite": "https://admission.baust.edu.bd/",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-army-engineering-universities",
+            "supports": [
+              "Bangladesh Army's official Army Engineering University directory and/or Army-operated university context"
+            ]
+          },
+          {
+            "sourceId": "src-baust-saidpur-winter-2027",
+            "supports": [
+              "official institution website, admission notice or admission portal"
+            ]
+          }
+        ],
+        "changeNote": "Army-operated private university in Saidpur; official site announces Winter 2027 intake and an application deadline of 26 November 2026."
+      }
+    },
+    {
+      "id": "BAUET",
+      "name": "বাংলাদেশ আর্মি ইউনিভার্সিটি অব ইঞ্জিনিয়ারিং অ্যান্ড টেকনোলজি",
+      "shortName": "Bangladesh Army University of Engineering & Technology",
+      "institutionGroup": "army_administered_private_university",
+      "officialWebsite": "https://bauet.ac.bd/",
+      "admissionWebsite": "https://admission.bauet.ac.bd/",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-army-engineering-universities",
+            "supports": [
+              "Bangladesh Army's official Army Engineering University directory and/or Army-operated university context"
+            ]
+          },
+          {
+            "sourceId": "src-bauet-winter-2026",
+            "supports": [
+              "official institution website, admission notice or admission portal"
+            ]
+          }
+        ],
+        "changeNote": "Army-operated private university in Qadirabad Cantonment; official Winter-2026 admission circular publishes the application deadline, test and result dates."
+      }
+    },
+    {
+      "id": "BAIUST",
+      "name": "বাংলাদেশ আর্মি ইন্টারন্যাশনাল ইউনিভার্সিটি অব সায়েন্স অ্যান্ড টেকনোলজি",
+      "shortName": "Bangladesh Army International University of Science & Technology",
+      "institutionGroup": "army_administered_private_university",
+      "officialWebsite": "https://baiust.ac.bd/",
+      "admissionWebsite": "https://admission.baiust.ac.bd/",
+      "verification": {
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-army-engineering-universities",
+            "supports": [
+              "Bangladesh Army's official Army Engineering University directory and/or Army-operated university context"
+            ]
+          },
+          {
+            "sourceId": "src-baiust-spring-2027",
+            "supports": [
+              "official institution website, admission notice or admission portal"
+            ]
+          }
+        ],
+        "changeNote": "Bangladesh Army's official engineering-university directory lists BAIUST; its official notice register lists a Spring 2027 admission notice, while exact dates need transcription."
+      }
+    },
+    {
+      "id": "BAUST-KHULNA",
+      "name": "বাংলাদেশ আর্মি ইউনিভার্সিটি অব সায়েন্স অ্যান্ড টেকনোলজি (খুলনা)",
+      "shortName": "Bangladesh Army University of Science & Technology, Khulna",
+      "institutionGroup": "army_administered_private_university",
+      "officialWebsite": "https://baustkhulna.ac.bd/",
+      "admissionWebsite": "https://admission.baustkhulna.ac.bd/",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-army-engineering-universities",
+            "supports": [
+              "Bangladesh Army's official Army Engineering University directory and/or Army-operated university context"
+            ]
+          },
+          {
+            "sourceId": "src-baust-khulna-january-2027",
+            "supports": [
+              "official institution website, admission notice or admission portal"
+            ]
+          }
+        ],
+        "changeNote": "BAUST Khulna's official website describes it as a private university operated by the Bangladesh Army and publishes a January 2027 undergraduate admission notice."
+      }
     }
   ],
   "admissionCycles": [
@@ -1317,6 +1425,79 @@
             "sourceId": "src-bmu-original-date-notice",
             "supports": [
               "earlier December schedule, explicitly superseded by the revised schedule"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BAUST-2026-27",
+      "universityId": "BAUST",
+      "session": "2026-27",
+      "cycleLabel": "Winter 2027",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-baust-saidpur-winter-2027",
+            "supports": [
+              "Official BAUST admission page identifies the Winter 2027 intake and 26 November 2026 application deadline."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BAUET-2026-27",
+      "universityId": "BAUET",
+      "session": "2026-27",
+      "cycleLabel": "Winter 2026",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bauet-winter-2026",
+            "supports": [
+              "Official BAUET Winter-2026 circular publishes the January 2027 application deadline, admission test and result schedule."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BAIUST-2026-27",
+      "universityId": "BAIUST",
+      "session": "2026-27",
+      "cycleLabel": "Spring 2027",
+      "verification": {
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-baiust-spring-2027",
+            "supports": [
+              "Official BAIUST notice register lists a Spring 2027 admission notice dated 12 November 2026; exact application and test dates were not transcribed."
+            ]
+          }
+        ],
+        "changeNote": "Official BAIUST notice register lists a Spring 2027 admission notice dated 12 November 2026; exact application and test dates were not transcribed."
+      }
+    },
+    {
+      "id": "BAUST-KHULNA-2026-27",
+      "universityId": "BAUST-KHULNA",
+      "session": "2026-27",
+      "cycleLabel": "January 2027",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-baust-khulna-january-2027",
+            "supports": [
+              "Official BAUST Khulna January-2027 undergraduate admission notice lists Bachelor programs; detailed dates remain unverified in extracted text."
             ]
           }
         ]
@@ -4457,6 +4638,173 @@
           }
         ]
       }
+    },
+    {
+      "id": "BAUST-ALL-2026-27",
+      "cycleId": "BAUST-2026-27",
+      "unitGroup": "Undergraduate programs — Winter 2027",
+      "application": {
+        "applicationUrl": "https://admission.baust.edu.bd/",
+        "closesOn": "2026-11-26",
+        "status": "awaiting_official_notice"
+      },
+      "exam": {
+        "note": "Official BAUST site labels this intake Winter 2027. An exam date/time was not verifiable in the reviewed official page; do not infer one."
+      },
+      "programmes": [],
+      "circularIds": [],
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-baust-saidpur-winter-2027",
+            "supports": [
+              "official BAUST page identifies Winter 2027 and application deadline 26 November 2026"
+            ]
+          }
+        ],
+        "changeNote": "Official page confirms the Winter 2027 application deadline. Opening date, application fee, exam date and test format were not reliably exposed on the reviewed official page."
+      }
+    },
+    {
+      "id": "BAUET-ALL-2026-27",
+      "cycleId": "BAUET-2026-27",
+      "unitGroup": "Undergraduate programs — Winter 2026",
+      "application": {
+        "applicationUrl": "https://admission.bauet.ac.bd/",
+        "closesOn": "2027-01-06",
+        "feeBDT": 700,
+        "feeNote": "অফিসিয়াল বিজ্ঞপ্তিতে আবেদন ফি ৭০০ টাকা; bKash charge অতিরিক্ত।",
+        "status": "awaiting_official_notice"
+      },
+      "exam": {
+        "dateOnly": "2027-01-10",
+        "startsAt": "2027-01-10T11:00:00+06:00",
+        "endsAt": "2027-01-10T12:00:00+06:00",
+        "venue": "BAUET Campus, Qadirabad Cantonment, Natore",
+        "format": "MCQ",
+        "durationMinutes": 60,
+        "note": "অফিসিয়াল Winter-2026 বিজ্ঞপ্তি অনুযায়ী ফল ১২ জানুয়ারি ২০২৭ প্রকাশের কথা; আবেদন শুরুর তারিখ বিজ্ঞপ্তিতে উল্লেখ নেই।"
+      },
+      "seats": 435,
+      "programmes": [
+        {
+          "name": "Civil Engineering",
+          "seats": 50
+        },
+        {
+          "name": "Computer Science and Engineering",
+          "seats": 60
+        },
+        {
+          "name": "Electrical and Electronic Engineering",
+          "seats": 50
+        },
+        {
+          "name": "Information and Communication Engineering",
+          "seats": 50
+        },
+        {
+          "name": "Mechanical Engineering",
+          "seats": 40
+        },
+        {
+          "name": "English Language and Literature",
+          "seats": 50
+        },
+        {
+          "name": "Business Administration",
+          "seats": 60
+        },
+        {
+          "name": "Law and Justice",
+          "seats": 75
+        }
+      ],
+      "eligibility": {
+        "notes": [
+          "Engineering (CE/CSE/EEE/ICE/ME): SSC/HSC Science with Mathematics, Physics and Chemistry; minimum GPA 3.00 in each required subject and combined SSC+HSC GPA 6.00.",
+          "BBA, English and LLB: minimum GPA 2.50 in both SSC and HSC; if one is 2.00, combined GPA must be at least 6.00."
+        ]
+      },
+      "circularIds": [],
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bauet-winter-2026",
+            "supports": [
+              "official Winter-2026 circular: application deadline, test date/time, venue, fee, seat counts, programs and eligibility"
+            ]
+          }
+        ],
+        "changeNote": "Winter-2026 notice is the university's published intake for January 2027. Application opening date was not stated; only the deadline, test and result dates are transcribed."
+      }
+    },
+    {
+      "id": "BAIUST-ALL-2026-27",
+      "cycleId": "BAIUST-2026-27",
+      "unitGroup": "Undergraduate programs — Spring 2027",
+      "application": {
+        "applicationUrl": "https://admission.baiust.ac.bd/",
+        "status": "awaiting_official_notice"
+      },
+      "exam": {
+        "note": "Official BAIUST notice register lists a Spring 2027 admission notice (12 November 2026); its accessible official portal did not expose the date schedule in the text reviewed."
+      },
+      "programmes": [],
+      "circularIds": [],
+      "verification": {
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-baiust-spring-2027",
+            "supports": [
+              "official BAIUST notice register and live admission portal show a Spring 2027 admission notice"
+            ]
+          }
+        ],
+        "changeNote": "Spring 2027 intake is officially listed, but exact application opening/closing, fees and admission test dates still need transcription from the signed notice."
+      }
+    },
+    {
+      "id": "BAUST-KHULNA-ALL-2026-27",
+      "cycleId": "BAUST-KHULNA-2026-27",
+      "unitGroup": "Undergraduate programs — January 2027",
+      "application": {
+        "applicationUrl": "https://admission.baustkhulna.ac.bd/",
+        "feeBDT": 1000,
+        "feeNote": "অফিসিয়াল Admission Portal-এ form fee ১,০০০ টাকা দেখানো হয়েছে।",
+        "status": "awaiting_official_notice"
+      },
+      "exam": {
+        "note": "Official January-2027 admission notice lists four-year Bachelor programs. Exact application dates, test date/time and admission schedule were not reliably extracted from the accessible notice text."
+      },
+      "programmes": [
+        "Civil Engineering",
+        "Computer Science and Engineering",
+        "Electrical and Electronic Engineering",
+        "Mechanical Engineering",
+        "Business Administration",
+        "English"
+      ],
+      "circularIds": [],
+      "verification": {
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-baust-khulna-january-2027",
+            "supports": [
+              "official January-2027 admission notice lists Bachelor programs and official portal lists BDT 1,000 form fee"
+            ]
+          }
+        ],
+        "changeNote": "Official notice and application portal exist; detailed application/test dates must be transcribed from the complete four-page notice before being added."
+      }
     }
   ],
   "events": [
@@ -7572,6 +7920,88 @@
         ],
         "changeNote": "আবেদন শুরুর তারিখ RUET Steering Committee-এর সিদ্ধান্ত হিসেবে BSS-এ প্রকাশিত; পূর্ণ অফিসিয়াল সার্কুলার প্রকাশিত হলে পুনরায় যাচাই করতে হবে।"
       }
+    },
+    {
+      "id": "BAUST-APP-DEADLINE",
+      "cycleId": "BAUST-2026-27",
+      "type": "application_deadline",
+      "title": "BAUST Saidpur Winter 2027 আবেদনের শেষ দিন",
+      "appliesToAllUnits": true,
+      "dateOnly": "2026-11-26",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-baust-saidpur-winter-2027",
+            "supports": [
+              "official BAUST admission page: Winter 2027 application deadline 26 November 2026"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BAUET-APP-DEADLINE",
+      "cycleId": "BAUET-2026-27",
+      "type": "application_deadline",
+      "title": "BAUET Winter-2026 অনলাইন আবেদনের শেষ দিন",
+      "appliesToAllUnits": true,
+      "dateOnly": "2027-01-06",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bauet-winter-2026",
+            "supports": [
+              "official circular: last application date 6 January 2027"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BAUET-EXAM",
+      "cycleId": "BAUET-2026-27",
+      "type": "admission_test",
+      "title": "BAUET Winter-2026 ভর্তি পরীক্ষা",
+      "admissionDetailId": "BAUET-ALL-2026-27",
+      "dateOnly": "2027-01-10",
+      "startsAt": "2027-01-10T11:00:00+06:00",
+      "endsAt": "2027-01-10T12:00:00+06:00",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bauet-winter-2026",
+            "supports": [
+              "official circular: admission test 10 January 2027, 11:00–12:00"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BAUET-RESULT",
+      "cycleId": "BAUET-2026-27",
+      "type": "result_publication",
+      "title": "BAUET Winter-2026 ভর্তি পরীক্ষার ফল প্রকাশ",
+      "appliesToAllUnits": true,
+      "dateOnly": "2027-01-12",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-bauet-winter-2026",
+            "supports": [
+              "official circular: admission result publication 12 January 2027"
+            ]
+          }
+        ]
+      }
     }
   ],
   "examCenters": [],
@@ -8502,6 +8932,46 @@
       "url": "https://www.butex.edu.bd/%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%B8%E0%A6%BF-%E0%A6%87%E0%A6%A8-%E0%A6%9F%E0%A7%87%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%9F%E0%A6%BE%E0%A6%87%E0%A6%B2-%E0%A6%87%E0%A6%9E%E0%A7%8D%E0%A6%9C-3/",
       "retrievedAt": "2026-12-01T00:54:00+06:00",
       "documentReference": "Official BUTEX notice dated 30 November 2026: the 2026–27 Level-1 Term-1 application start moves from 1 December 2026 to 10 December 2026 for unavoidable reasons. The notice does not state a new start time; the 1 December opening is superseded."
+    },
+    {
+      "id": "src-army-engineering-universities",
+      "label": "Bangladesh Army — List of Army Engineering Universities",
+      "sourceType": "official_university_notice",
+      "url": "https://www.army.mil.bd/University",
+      "retrievedAt": "2026-12-01T01:00:00+06:00",
+      "documentReference": "Bangladesh Army official university directory names BAIUST, BAUET and BAUST under Army Engineering University; BAUST Khulna separately identifies itself as an Army-operated private university on its own official site."
+    },
+    {
+      "id": "src-baust-saidpur-winter-2027",
+      "label": "BAUST Saidpur official Winter 2027 admission circular and application portal",
+      "sourceType": "official_admission_portal",
+      "url": "https://baust.edu.bd/admission/apply-online-instruction/",
+      "retrievedAt": "2026-12-01T01:00:00+06:00",
+      "documentReference": "Official BAUST admission page labels the current intake Winter 2027 and states an application deadline of 26 November 2026; application portal: https://admission.baust.edu.bd/."
+    },
+    {
+      "id": "src-bauet-winter-2026",
+      "label": "BAUET official Winter 2026 undergraduate admission notice",
+      "sourceType": "official_university_notice",
+      "url": "https://bauet.ac.bd/wp-content/uploads/2026/08/Admission-Circular-Winter-2026-updated-pdf.pdf",
+      "retrievedAt": "2026-12-01T01:00:00+06:00",
+      "documentReference": "Official BAUET circular: application deadline 6 January 2027; admission test 10 January 2027, 11:00–12:00 at BAUET campus; result 12 January 2027; application fee BDT 700 plus bKash charge; 8 undergraduate programs and 435 intake seats."
+    },
+    {
+      "id": "src-baiust-spring-2027",
+      "label": "BAIUST official notice register — Spring 2027 undergraduate admission notice",
+      "sourceType": "official_notice_board",
+      "url": "https://baiust.ac.bd/notices/",
+      "retrievedAt": "2026-12-01T01:00:00+06:00",
+      "documentReference": "BAIUST official notices search result lists an 'ADMISSION NOTICE: SPRING 2027' dated 12 November 2026. The live portal shows a Spring-2027 admission notice and an Apply Online link, but exact application/test dates were not accessible in the notice text reviewed."
+    },
+    {
+      "id": "src-baust-khulna-january-2027",
+      "label": "BAUST Khulna official January 2027 undergraduate admission notice",
+      "sourceType": "official_university_notice",
+      "url": "https://baustkhulna.ac.bd/wp-content/uploads/2026/11/Admission-Notice_January_2027_Fine-View.pdf",
+      "retrievedAt": "2026-12-01T01:00:00+06:00",
+      "documentReference": "Official January-2027 admission notice for four-year Bachelor programs lists Civil Engineering, CSE, EEE, Mechanical Engineering, BBA and English; the official application portal lists a BDT 1,000 form fee. Exact opening/deadline/test dates were not reliably extracted from the accessible notice copy."
     }
   ]
 }
