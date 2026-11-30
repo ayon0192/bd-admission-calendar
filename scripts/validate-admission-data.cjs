@@ -84,4 +84,12 @@ if (data.circulars.find(x=>x.id==="BMU-CIRCULAR-2026-27")?.documentUrl !== "http
 if (data.notices.find(x=>x.id==="BMU-ORIGINAL-TEST-SCHEDULE-SUPERSEDED-2026-27")?.reviewStatus !== "reviewed" || data.notices.find(x=>x.id==="BMU-POST-TEST-STAGES-2026-27")?.reviewStatus !== "reviewed") throw new Error("BMU superseded schedule and unpublished post-test stages must be documented.");
 if (data.events.some(x=>x.cycleId==="BMU-2026-27" && ["2026-12-29","2026-12-30"].includes(x.dateOnly))) throw new Error("BMU's superseded December 2026 test dates must not remain as current events.");
 
+if (bmuDetails.some(x => x.exam?.format !== "MCQ; 100 marks; 0.25 deducted per wrong answer." || !x.exam?.note?.includes("12–28 January 2027"))) throw new Error("BMU exam method, negative marking or admit-card window is missing.");
+if (!bmuDetails.find(x=>x.id==="BMU-FEOS-2026-27")?.eligibility?.notes?.some(x=>x.includes("O-Level pass in at least 5 subjects including Mathematics, Physics, Chemistry and Biology"))) throw new Error("BMU FEOS GCE eligibility is incomplete.");
+if (!bmuDetails.find(x=>x.id==="BMU-FET-2026-27")?.eligibility?.notes?.some(x=>x.includes("A-Level pass in Mathematics, Chemistry and Physics"))) throw new Error("BMU FET GCE eligibility is incomplete.");
+if (data.notices.find(x=>x.id==="BMU-APPLICATION-AND-EXAM-INSTRUCTIONS-2026-27")?.reviewStatus !== "reviewed") throw new Error("BMU application/test instructions must be documented.");
+if (data.notices.find(x=>x.id==="BMU-MERIT-WEIGHT-CONFLICT-2026-27")?.reviewStatus !== "needs_review") throw new Error("BMU's 110% merit-weight discrepancy must remain Pending Review.");
+if (!data.notices.find(x=>x.id==="BMU-POST-TEST-STAGES-2026-27")?.summary?.includes("May 2027")) throw new Error("BMU's expected May 2027 class start must be documented without an invented day.");
+
+
 process.stdout.write("Admission data valid: " + data.universities.length + " routes, " + data.admissionDetails.length + " unit records, " + data.events.length + " events.\n");
