@@ -134,7 +134,7 @@ function parseQuestionIntent(result, data) {
   if (!searchQuery || searchQuery.length > 240 || /https?:\/\/|<|>/i.test(searchQuery)) return null;
   const allowedIds = new Set((data.universities || []).map((university) => university.id));
   const universityIds = Array.isArray(parsed.universityIds)
-    ? [...new Set(parsed.universityIds.filter((id) => typeof id === "string" && allowedIds.has(id))].slice(0, 8))
+    ? [...new Set(parsed.universityIds.filter((id) => typeof id === "string" && allowedIds.has(id)))].slice(0, 8)
     : [];
   return { kind: "calendar", searchQuery, universityIds };
 }
