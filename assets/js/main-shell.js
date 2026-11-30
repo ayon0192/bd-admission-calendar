@@ -960,8 +960,8 @@ function renderUniTabPanel(u,records,events){
  if(tab==="eligibility"){
   const gpaParts=[g.minimumSscGpa!=null?"SSC ন্যূনতম GPA: "+g.minimumSscGpa.toLocaleString("bn-BD"):"",g.minimumHscGpa!=null?"HSC ন্যূনতম GPA: "+g.minimumHscGpa.toLocaleString("bn-BD"):"",g.minimumCombinedGpa!=null?"মোট GPA: "+g.minimumCombinedGpa.toLocaleString("bn-BD"):"",g.minimumSubjectGradePointsTotal!=null?"নির্ধারিত বিষয়ে মোট গ্রেড পয়েন্ট: "+g.minimumSubjectGradePointsTotal.toLocaleString("bn-BD"):"",Array.isArray(g.requiredHscSubjects)&&g.requiredHscSubjects.length?"বাধ্যতামূলক বিষয়: "+g.requiredHscSubjects.join(", "):""].filter(Boolean);
   const eligText=gpaParts.length?gpaParts.join(" · "):missingFieldLabel(d.status,"applicable");
-  const openText=(a.opensAt||a.opensOn)?formatIsoDhaka(a.opensAt,a.opensOn,d.status):missingFieldLabel(d.status,"applicable");
-  const closeText=(a.closesAt||a.closesOn)?formatIsoDhaka(a.closesAt,a.closesOn,d.status):missingFieldLabel(d.status,"applicable");
+  const openText=(a.opensAt||a.opensOn)?formatIsoDhaka(a.opensAt,a.opensOn,d.status):missingFieldLabel(a.status||d.status,"applicable");
+  const closeText=(a.closesAt||a.closesOn)?formatIsoDhaka(a.closesAt,a.closesOn,d.status):missingFieldLabel(a.status||d.status,"applicable");
   const feeText=a.feeBDT!=null?a.feeBDT.toLocaleString("bn-BD")+" টাকা":(a.feeNote||missingFieldLabel(d.status,"applicable"));
   const feeNoteHtml=a.feeBDT!=null&&a.feeNote?'<p class="micro">'+esc(a.feeNote)+'</p>':"";
   const eligibilityNotes=[...(Array.isArray(g.groupSpecificRequirements)?g.groupSpecificRequirements:[]),...(Array.isArray(g.notes)?g.notes:[])];
