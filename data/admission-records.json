@@ -80,7 +80,7 @@
       "admissionWebsite": "https://admission.juniv.edu",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -88,8 +88,18 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
-        ]
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
       }
     },
     {
@@ -661,7 +671,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -669,8 +679,18 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
-        ]
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
       }
     },
     {
@@ -1414,7 +1434,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -1422,7 +1442,33 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+      },
+      "seats": 424,
+      "seatNote": "Official revised circular unit-table value. The circular headline states 1,984 total seats, while the detailed unit table sums to 1,848; the difference remains unresolved.",
+      "eligibility": {
+        "earliestSscYear": 2023,
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumCombinedGpa": 7.5,
+        "minimumSscGpa": 3.5,
+        "minimumHscGpa": 3.5,
+        "notes": [
+          "A Unit: SSC+HSC combined GPA at least 7.50; each exam at least 3.50. Department subject grades: Mathematics—Math B; Statistics—Math or Statistics A-; Chemistry—Chemistry and Math B; Physics—Math and Physics B; Geological Sciences—Physics, Chemistry and Math B; CSE and IIT—Math and Physics A-; Environmental Sciences—Math, Chemistry, Physics and Biology B.",
+          "GCE: O-Level at least five subjects from 2021 onward and A-Level at least two subjects in 2025 or 2026; across the seven subjects, at least four B grades and three C grades, plus the unit-specific subject-grade rules in the circular."
         ]
       }
     },
@@ -1446,7 +1492,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -1454,7 +1500,33 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+      },
+      "seats": 396,
+      "seatNote": "Official revised circular unit-table value. The circular headline states 1,984 total seats, while the detailed unit table sums to 1,848; the difference remains unresolved.",
+      "eligibility": {
+        "earliestSscYear": 2023,
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumCombinedGpa": 7.5,
+        "minimumSscGpa": 3,
+        "minimumHscGpa": 3,
+        "notes": [
+          "B Unit: Science group combined GPA at least 7.50 with each exam at least 3.50; Humanities/Business/other groups combined GPA at least 6.50 with each at least 3.00. Subject grades: Economics—English and one of Math/Statistics/Economics/Accounting B; Government & Politics, Anthropology and Law—Bangla and English B; Urban & Regional Planning—Math and English B; Public Administration—English B; Geography & Environment has no additional subject grade listed.",
+          "GCE: O-Level at least five subjects from 2021 onward and A-Level at least two subjects in 2025 or 2026; across the seven subjects, at least four B grades and three C grades, plus the unit-specific subject-grade rules in the circular."
         ]
       }
     },
@@ -1478,7 +1550,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -1486,7 +1558,33 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+      },
+      "seats": 402,
+      "seatNote": "Official revised circular unit-table value. The circular headline states 1,984 total seats, while the detailed unit table sums to 1,848; the difference remains unresolved.",
+      "eligibility": {
+        "earliestSscYear": 2023,
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumCombinedGpa": 7.5,
+        "minimumSscGpa": 3,
+        "minimumHscGpa": 3,
+        "notes": [
+          "C Unit: Science/Business/other groups combined GPA at least 7.50 with each at least 3.50; Humanities group combined GPA at least 6.50 with each at least 3.00. Bangla department requires Bangla A- and 50% in Bangla MCQ; English department requires English A- and 50% in English MCQ; other listed departments require Bangla or English B.",
+          "GCE: O-Level at least five subjects from 2021 onward and A-Level at least two subjects in 2025 or 2026; across the seven subjects, at least four B grades and three C grades, plus the unit-specific subject-grade rules in the circular."
         ]
       }
     },
@@ -1510,7 +1608,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -1518,7 +1616,33 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+      },
+      "seats": 316,
+      "seatNote": "Official revised circular unit-table value. The circular headline states 1,984 total seats, while the detailed unit table sums to 1,848; the difference remains unresolved.",
+      "eligibility": {
+        "earliestSscYear": 2023,
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumCombinedGpa": 8,
+        "minimumSscGpa": 3.5,
+        "minimumHscGpa": 3.5,
+        "notes": [
+          "D Unit: combined GPA at least 8.00 with each exam at least 3.50. Botany/Zoology require Biology A-; Pharmacy requires Chemistry and Biology A- plus Physics and Math B; Biochemistry requires Chemistry and Biology A-; Microbiology requires Chemistry, Biology and Math A-; Biotechnology requires Chemistry, Physics, Biology and Math A-; Public Health requires Chemistry, Biology and Math A- plus English B. Additional subject-wise MCQ thresholds are stated in the circular.",
+          "GCE: O-Level at least five subjects from 2021 onward and A-Level at least two subjects in 2025 or 2026; across the seven subjects, at least four B grades and three C grades, plus the unit-specific subject-grade rules in the circular."
         ]
       }
     },
@@ -1542,7 +1666,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -1550,7 +1674,33 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+      },
+      "seats": 176,
+      "seatNote": "Official revised circular unit-table value. The circular headline states 1,984 total seats, while the detailed unit table sums to 1,848; the difference remains unresolved.",
+      "eligibility": {
+        "earliestSscYear": 2023,
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumCombinedGpa": 7.5,
+        "minimumSscGpa": 3,
+        "minimumHscGpa": 3,
+        "notes": [
+          "E Unit: Science group combined GPA at least 7.50 with each exam at least 3.50; Business/Humanities/other groups combined GPA at least 6.50 with each at least 3.00. Business/Humanities/other groups require English and one of Accounting/Math/Economics/Business Policy B; Science requires English and Math A-.",
+          "GCE: O-Level at least five subjects from 2021 onward and A-Level at least two subjects in 2025 or 2026; across the seven subjects, at least four B grades and three C grades, plus the unit-specific subject-grade rules in the circular."
         ]
       }
     },
@@ -1574,7 +1724,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -1582,7 +1732,33 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+      },
+      "seats": 64,
+      "seatNote": "Official revised circular unit-table value. The circular headline states 1,984 total seats, while the detailed unit table sums to 1,848; the difference remains unresolved.",
+      "eligibility": {
+        "earliestSscYear": 2023,
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumCombinedGpa": 6.5,
+        "minimumSscGpa": 3,
+        "minimumHscGpa": 3,
+        "notes": [
+          "C1 Unit: combined GPA at least 6.50 with each exam at least 3.00. Candidates must separately pass MCQ and practical tests; practical test minimum is 40% of 20 marks.",
+          "GCE: O-Level at least five subjects from 2021 onward and A-Level at least two subjects in 2025 or 2026; across the seven subjects, at least four B grades and three C grades, plus the unit-specific subject-grade rules in the circular."
         ]
       }
     },
@@ -1606,7 +1782,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -1614,7 +1790,33 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+      },
+      "seats": 70,
+      "seatNote": "Official revised circular unit-table value. The circular headline states 1,984 total seats, while the detailed unit table sums to 1,848; the difference remains unresolved.",
+      "eligibility": {
+        "earliestSscYear": 2023,
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumCombinedGpa": 7.5,
+        "minimumSscGpa": 3,
+        "minimumHscGpa": 3,
+        "notes": [
+          "IBA-JU: Science group combined GPA at least 7.50 with each exam at least 3.50; Humanities/Business/other groups combined GPA at least 6.50 with each at least 3.00. Science requires English and Higher Math/Statistics B; Humanities/Business/other groups require English and one of Accounting/Economics/Math/Business Organization/Finance-related subjects B.",
+          "GCE: O-Level at least five subjects from 2021 onward and A-Level at least two subjects in 2025 or 2026; across the seven subjects, at least four B grades and three C grades, plus the unit-specific subject-grade rules in the circular."
         ]
       }
     },
@@ -4015,7 +4217,7 @@
       "dateOnly": "2026-11-22",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -4023,8 +4225,18 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
-        ]
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
       }
     },
     {
@@ -4037,7 +4249,7 @@
       "dateOnly": "2026-12-15",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -4045,8 +4257,18 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
-        ]
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
       }
     },
     {
@@ -4058,7 +4280,7 @@
       "dateOnly": "2026-12-25",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -4066,8 +4288,18 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
-        ]
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
       }
     },
     {
@@ -4083,7 +4315,7 @@
       },
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -4091,8 +4323,18 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
-        ]
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
       }
     },
     {
@@ -6149,17 +6391,26 @@
     {
       "id": "JU-CIRCULAR-2026-27",
       "cycleId": "JU-2026-27",
-      "title": "Jahangirnagar University 2026–27 undergraduate admission circular",
-      "documentUrl": "https://juniv.edu.bd/discussion/18670/file/18081",
-      "publishedAt": null,
+      "title": "Jahangirnagar University revised 2026–27 undergraduate admission circular (29 November 2026)",
+      "documentUrl": "https://juniv.edu/discussion/18679/file/18084",
+      "publishedAt": "2026-11-29T00:00:00+06:00",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T20:55:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
             "supports": [
               "official 2026–27 circular/notice document"
+            ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
             ]
           }
         ]
@@ -6444,6 +6695,15 @@
       "title": "AAUB 2026–27 undergraduate and postgraduate admission test date notice",
       "summary": "The signed Registrar notice dated 17 September 2026 lists the BSc admission test on 5 December 2026 at BAF Shaheen College Dhaka and AAUB Lalmonirhat Campus. This conflicts with the current official Admission Information page (30 January 2027) and live portal (Not Declared); do not treat the date as the current confirmed schedule pending clarification.",
       "publishedAt": "2026-09-17T00:00:00+06:00",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "JU-REVISED-CIRCULAR-2026-27",
+      "cycleId": "JU-2026-27",
+      "sourceId": "src-ju-revised-circular-2026-11-29",
+      "title": "JU 2026–27 revised undergraduate admission circular — 29 November 2026",
+      "summary": "The revised circular confirms SSC 2023 onward and HSC 2025/2026 eligibility, unit-wise GPA and subject-grade requirements, unchanged application/admit-card/tentative exam dates, and revised unit seat figures. Its headline claims 1,984 seats, while the detailed unit table sums to 1,848; total seats remain Pending Review.",
+      "publishedAt": "2026-11-29T00:00:00+06:00",
       "reviewStatus": "needs_review"
     }
   ],
@@ -6815,6 +7075,14 @@
       "url": "https://www.aaub.edu.bd/content/admission-info",
       "retrievedAt": "2026-11-30T08:56:00+06:00",
       "documentReference": "Current official Admission Information page lists the BSc admission test on 30 January 2027, Saturday, at BAF Shaheen College Dhaka and AAUB Lalmonirhat Campus; it links the BSc eligibility criteria."
+    },
+    {
+      "id": "src-ju-revised-circular-2026-11-29",
+      "label": "Jahangirnagar University revised 2026–27 undergraduate admission circular (29 November 2026)",
+      "sourceType": "official_university_notice",
+      "url": "https://juniv.edu/discussion/18679/file/18084",
+      "retrievedAt": "2026-11-30T08:56:00+06:00",
+      "documentReference": "Revised official circular dated 29 November 2026. Confirms application 22 Nov–15 Dec 2026, fee by unit with 1.2% service charge, admit card from 25 Dec, tentative test window 10–21 Jan 2027, updated eligibility (SSC 2023 onward; HSC 2025/2026), unit subject-grade requirements, and revised seat table. Headline states 1,984 seats but detailed unit totals add to 1,848; the discrepancy is unresolved."
     }
   ]
 }
