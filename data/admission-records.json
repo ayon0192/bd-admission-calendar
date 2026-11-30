@@ -556,7 +556,7 @@
       "admissionWebsite": "https://admission.aaub.edu.bd",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-aaub-admission-portal",
@@ -571,9 +571,21 @@
             "supports": [
               "current live official portal says BSc exam date is not declared"
             ]
+          },
+          {
+            "sourceId": "src-aaub-bsc-date-notice",
+            "supports": [
+              "signed Registrar notice dated 17 September 2026 lists BSc test date 5 December 2026 and two venues"
+            ]
+          },
+          {
+            "sourceId": "src-aaub-admission-info-current",
+            "supports": [
+              "current official Admission Information page lists BSc test date 30 January 2027 and two venues"
+            ]
           }
         ],
-        "changeNote": "An earlier indexed version of the official portal displayed 30 January 2027, but the current live portal explicitly says the BSc admission exam date is Not Declared and the detailed notice will be published soon. Keep 30 January tentative only; do not treat it or the earlier venues as confirmed."
+        "changeNote": "Official primary sources conflict: the signed Registrar notice dated 17 September 2026 lists the BSc test on 5 December 2026; the current official Admission Information page lists 30 January 2027; and the live admission portal currently displays the BSc exam date as Not Declared with a detailed notice forthcoming. Keep 30 January tentative, do not add 5 December as a confirmed event, and retain Pending Review until AAUB reconciles the schedule in a current detailed notice."
       }
     }
   ],
@@ -1099,7 +1111,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-aaub-admission-portal",
@@ -1112,9 +1124,21 @@
             "supports": [
               "current live official portal says BSc exam date is not declared"
             ]
+          },
+          {
+            "sourceId": "src-aaub-bsc-date-notice",
+            "supports": [
+              "signed Registrar notice dated 17 September 2026 lists BSc test date 5 December 2026 and two venues"
+            ]
+          },
+          {
+            "sourceId": "src-aaub-admission-info-current",
+            "supports": [
+              "current official Admission Information page lists BSc test date 30 January 2027 and two venues"
+            ]
           }
         ],
-        "changeNote": "An earlier indexed version of the official portal displayed 30 January 2027, but the current live portal explicitly says the BSc admission exam date is Not Declared and the detailed notice will be published soon. Keep 30 January tentative only; do not treat it or the earlier venues as confirmed."
+        "changeNote": "Official primary sources conflict: the signed Registrar notice dated 17 September 2026 lists the BSc test on 5 December 2026; the current official Admission Information page lists 30 January 2027; and the live admission portal currently displays the BSc exam date as Not Declared with a detailed notice forthcoming. Keep 30 January tentative, do not add 5 December as a confirmed event, and retain Pending Review until AAUB reconciles the schedule in a current detailed notice."
       }
     }
   ],
@@ -3461,7 +3485,7 @@
       },
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-aaub-admission-portal",
@@ -3476,9 +3500,21 @@
             "supports": [
               "current live official portal says BSc exam date is not declared"
             ]
+          },
+          {
+            "sourceId": "src-aaub-bsc-date-notice",
+            "supports": [
+              "signed Registrar notice dated 17 September 2026 lists BSc test date 5 December 2026 and two venues"
+            ]
+          },
+          {
+            "sourceId": "src-aaub-admission-info-current",
+            "supports": [
+              "current official Admission Information page lists BSc test date 30 January 2027 and two venues"
+            ]
           }
         ],
-        "changeNote": "An earlier indexed version of the official portal displayed 30 January 2027, but the current live portal explicitly says the BSc admission exam date is Not Declared and the detailed notice will be published soon. Keep 30 January tentative only; do not treat it or the earlier venues as confirmed."
+        "changeNote": "Official primary sources conflict: the signed Registrar notice dated 17 September 2026 lists the BSc test on 5 December 2026; the current official Admission Information page lists 30 January 2027; and the live admission portal currently displays the BSc exam date as Not Declared with a detailed notice forthcoming. Keep 30 January tentative, do not add 5 December as a confirmed event, and retain Pending Review until AAUB reconciles the schedule in a current detailed notice."
       }
     }
   ],
@@ -6077,7 +6113,7 @@
       "dateOnly": "2027-01-30",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-aaub-admission-portal",
@@ -6090,9 +6126,21 @@
             "supports": [
               "current live official portal says BSc exam date is not declared"
             ]
+          },
+          {
+            "sourceId": "src-aaub-bsc-date-notice",
+            "supports": [
+              "signed Registrar notice dated 17 September 2026 lists BSc test date 5 December 2026 and two venues"
+            ]
+          },
+          {
+            "sourceId": "src-aaub-admission-info-current",
+            "supports": [
+              "current official Admission Information page lists BSc test date 30 January 2027 and two venues"
+            ]
           }
         ],
-        "changeNote": "An earlier indexed version of the official portal displayed 30 January 2027, but the current live portal explicitly says the BSc admission exam date is Not Declared and the detailed notice will be published soon. Keep 30 January tentative only; do not treat it or the earlier venues as confirmed."
+        "changeNote": "Official primary sources conflict: the signed Registrar notice dated 17 September 2026 lists the BSc test on 5 December 2026; the current official Admission Information page lists 30 January 2027; and the live admission portal currently displays the BSc exam date as Not Declared with a detailed notice forthcoming. Keep 30 January tentative, do not add 5 December as a confirmed event, and retain Pending Review until AAUB reconciles the schedule in a current detailed notice."
       }
     }
   ],
@@ -6385,8 +6433,17 @@
       "cycleId": "AAUB-2026-27",
       "sourceId": "src-aaub-admission-portal",
       "title": "AAUB ২০২৬–২৭ BSc ভর্তি পরীক্ষার তারিখ প্রকাশ",
-      "summary": "আগের indexed portal-এ ৩০ জানুয়ারি ২০২৭ তারিখ দেখা গেলেও বর্তমান live portal-এ BSc পরীক্ষার তারিখ Not Declared দেখাচ্ছে। বিস্তারিত বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত ৩০ জানুয়ারির তারিখ tentative থাকবে।",
+      "summary": "The AAUB sources conflict: the signed 17 September Registrar notice lists 5 December 2026, the current official Admission Information page lists 30 January 2027, and the live admission portal says the BSc exam date is Not Declared. The 30 January date remains tentative pending a current detailed notice.",
       "publishedAt": null,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "AAUB-BSC-DATE-NOTICE-2026-09-17",
+      "cycleId": "AAUB-2026-27",
+      "sourceId": "src-aaub-bsc-date-notice",
+      "title": "AAUB 2026–27 undergraduate and postgraduate admission test date notice",
+      "summary": "The signed Registrar notice dated 17 September 2026 lists the BSc admission test on 5 December 2026 at BAF Shaheen College Dhaka and AAUB Lalmonirhat Campus. This conflicts with the current official Admission Information page (30 January 2027) and live portal (Not Declared); do not treat the date as the current confirmed schedule pending clarification.",
+      "publishedAt": "2026-09-17T00:00:00+06:00",
       "reviewStatus": "reviewed"
     }
   ],
@@ -6740,8 +6797,24 @@
       "label": "AAUB current official 2026–27 BSc admission portal — test date not declared",
       "sourceType": "official_admission_portal",
       "url": "https://admission.aaub.edu.bd/",
-      "retrievedAt": "2026-11-29T00:53:00+06:00",
-      "documentReference": "Current live portal explicitly says BSc application start date, end date and admission exam date are Not Declared; the detailed admission test notice will be published soon."
+      "retrievedAt": "2026-11-30T08:56:00+06:00",
+      "documentReference": "Current live official admission portal explicitly displays BSc application start/end dates and admission exam date as Not Declared and says the detailed admission test notice will be published soon."
+    },
+    {
+      "id": "src-aaub-bsc-date-notice",
+      "label": "AAUB Registrar's official 2026–27 undergraduate and postgraduate admission test date notice (17 September 2026)",
+      "sourceType": "official_university_notice",
+      "url": "https://aaub.edu.bd/public/storage/upload/notice-file/260917070850-6478Admission%20%20Date%20Notice.pdf",
+      "retrievedAt": "2026-11-30T08:56:00+06:00",
+      "documentReference": "Signed Registrar notice dated 17 September 2026 lists the BSc admission test on 5 December 2026 at BAF Shaheen College Dhaka and AAUB Lalmonirhat Campus."
+    },
+    {
+      "id": "src-aaub-admission-info-current",
+      "label": "AAUB official Admission Information page — 2026–27 BSc schedule",
+      "sourceType": "official_admission_portal",
+      "url": "https://www.aaub.edu.bd/content/admission-info",
+      "retrievedAt": "2026-11-30T08:56:00+06:00",
+      "documentReference": "Current official Admission Information page lists the BSc admission test on 30 January 2027, Saturday, at BAF Shaheen College Dhaka and AAUB Lalmonirhat Campus; it links the BSc eligibility criteria."
     }
   ]
 }
