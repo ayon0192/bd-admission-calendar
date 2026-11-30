@@ -471,7 +471,7 @@ test("static build, CSP, Wrangler identity and offline shell include assistant a
   assert.match(sw, /ai-assistant\.js/);
   assert.match(sw, /owner-select\.css/);
   assert.match(sw, /owner-select\.js/);
-  assert.match(sw, /const CACHE_NAME = "admission-calendar-v\\d+-[a-z0-9-]+";/);
+  assert.match(sw, /const CACHE_NAME = "admission-calendar-v[0-9]+-[a-z0-9-]+";/);
   assert.match(wrangler, /main\s*=\s*"\.\/workers\/assistant\.mjs"/);
   assert.match(wrangler, /name\s*=\s*"bdac"/);
   assert.match(wrangler, /binding\s*=\s*"AI"/);
