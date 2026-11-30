@@ -482,8 +482,14 @@ export function buildRelevantContext(data, question, page = "", history = []) {
       const related = relatedRecords(record, data, terms);
       const score = scoreRecord(record, terms, related);
       const recordUniversityId = record.universityId || related.find((item) => item?.universityId)?.universityId;
-      const belongsToQuestionUniversity = Boolean(university && recordUniversityId === university.id);
-      if (score >= 2 || belongsToQuestionUniversity) scored.push({ record, score: score + (belongsToQuestionUniversity ? 20 : 0), related });
+      const belongsToQuestionUniversity = Boolean(university && (
+        record.id === university.id ||
+        recordUniversityId === university.id ||
+        related.some((item) => item?.id === university.id || item?.universityId === university.id)
+      ));
+      if (university ? belongsToQuestionUniversity : score >= 2) {
+        scored.push({ record, score: score + (belongsToQuestionUniversity ? 20 : 0), related });
+      }
     }
   }
   scored.sort((a, b) => b.score - a.score);
