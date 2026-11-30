@@ -5,7 +5,7 @@ Canonical structured dataset: `admission-records.json`.
 ## Coverage at this revision — checked 29 November 2026
 
 - 24 route/institution records and 24 admission-cycle records are retained, including BUP's undergraduate cycle and AAUB's specialized BSc route.
-- Current dataset: 61 unit/detail records, 107 calendar events, 10 circular/official-announcement records, 12 reviewed notices and 46 source records.
+- Current dataset: 61 unit/detail records, 107 calendar events, 11 circular/official-announcement records, 13 reviewed notices and 47 source records.
 - Full official circular/portal dates are available for DU, RU, JU, JnU, KUET and BUTEX. Official CoU press releases now confirm its revised application window and unit-wise test schedule.
 - Authority-announced schedules have also been added for BUET, CU, Khulna University, SUST, RUET, GST, the Agricultural Cluster, MBBS and BDS. MIST details are recorded from a full archived copy of its 2026–27 notice and remain labelled authority-announced pending direct portal extraction.
 - CUET's 23 January 2027 date is explicitly tentative because CUET's own page describes it as a probable date.
@@ -71,3 +71,5 @@ The build validates the JSON, generates the shell's university/event/detail/circ
 ## Latest audit — 30 November 2026
 
 - AAUB's BSc admission schedule has conflicting official primary sources: the signed Registrar notice dated 17 September lists 5 December 2026; the current official Admission Information page lists 30 January 2027; and the live admission portal says the BSc exam date is Not Declared and a detailed notice will be published soon. The 30 January event remains tentative, the 5 December date is recorded as a conflicting official notice rather than a confirmed event, and the schedule remains pending AAUB clarification. No application dates, fee, or additional eligibility details were inferred.
+
+- JU's revised official 29 November circular was rechecked: SSC 2023 onward and HSC 2025/2026 are eligible; unit-wise GPA and subject-grade requirements are now recorded. Application, fee, service charge, admit-card start and tentative test window are unchanged. The headline claims 1,984 seats, but the detailed unit table totals 1,848; this discrepancy remains Pending Review.
