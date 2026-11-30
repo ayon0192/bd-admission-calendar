@@ -120,6 +120,15 @@ test("latest official admission lifecycle updates are embedded in the production
  const embeddedDetails=JSON.parse(app.match(/const ADMISSION_DETAILS=(\[[\s\S]*?\]);\nconst ADMISSION_CIRCULARS=/)[1]);
  const kuet=embeddedDetails.find(x=>x.id==="KUET-ALL-2026-27");
  const agri=embeddedDetails.find(x=>x.id==="AGRI-ALL-2026-27");
+ const ruet=data.admissionDetails.find(x=>x.id==="RUET-ALL-2026-27");
+ const ruetOpen=embeddedEvents.find(x=>x.id==="RUET-APP-OPEN");
+ const ruetClose=embeddedEvents.find(x=>x.id==="RUET-APP-DEADLINE");
+ assert.equal(ruet.application.opensOn,"2026-12-12");
+ assert.equal(ruet.application.closesOn,"2027-01-07");
+ assert.equal(ruetOpen.date,"2026-12-12");
+ assert.equal(ruetClose.date,"2027-01-07");
+ assert.equal(ruetOpen.status,"authority_announced");
+ assert.equal(ruetClose.status,"authority_announced");
  assert.ok(embeddedEvents.some(x=>x.id==="KUET-APP-OPEN"));
  assert.ok(embeddedEvents.some(x=>x.id==="KUET-ELIGIBLE-LIST"));
  assert.ok(embeddedEvents.some(x=>x.id==="AGRI-RESULT"));
