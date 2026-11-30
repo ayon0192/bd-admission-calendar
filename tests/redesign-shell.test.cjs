@@ -3,8 +3,11 @@ const test=require("node:test");
 const assert=require("node:assert/strict");
 const fs=require("node:fs");
 const path=require("node:path");
+const os=require("node:os");
+const {integrate,extractArray}=require("../scripts/integrate-admission-data.cjs");
 const root=path.resolve(__dirname,"..");
 const html=fs.readFileSync(path.join(root,"index.html"),"utf8");
+const build=fs.readFileSync(path.join(root,"scripts/build.cjs"),"utf8");
 const app=fs.readFileSync(path.join(root,"assets/js/main-shell.js"),"utf8");
 const css=fs.readFileSync(path.join(root,"assets/css/main-shell.css"),"utf8");
 const sw=fs.readFileSync(path.join(root,"sw.js"),"utf8");
@@ -40,7 +43,8 @@ test("theme has exactly one icon-only toggle, no theme select, and persists loca
 
 test("official admission dataset is integrated without demo records",()=>{
  const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
- assert.equal(data.universities.length,25);
+ assert.ok(data.universities.length>0);
+ assert.ok(data.universities.every(u=>data.admissionCycles.some(c=>c.universityId===u.id)));
  const embeddedEvents=JSON.parse(app.match(/const ADMISSION_EVENTS=(\[[\s\S]*?\]);\nconst UNIVERSITIES=/)[1]);
  const embeddedUniversities=JSON.parse(app.match(/const UNIVERSITIES=(\[[\s\S]*?\]);\nconst ADMISSION_CYCLES=/)[1]);
  const embeddedDetails=JSON.parse(app.match(/const ADMISSION_DETAILS=(\[[\s\S]*?\]);\nconst ADMISSION_CIRCULARS=/)[1]);
@@ -65,6 +69,63 @@ test("official admission dataset is integrated without demo records",()=>{
 });
 
 
+test("canonical admission data synchronizer reproduces the checked-in app bundle",()=>{
+ const temp=fs.mkdtempSync(path.join(os.tmpdir(),"bdac-admission-sync-"));
+ try{
+  fs.mkdirSync(path.join(temp,"assets","js"),{recursive:true});
+  fs.mkdirSync(path.join(temp,"data"),{recursive:true});
+  for(const file of ["assets/js/admission-core.js","assets/js/main-shell.js","data/admission-records.json"]){
+   const target=path.join(temp,file);
+   fs.copyFileSync(path.join(root,file),target);
+  }
+  integrate(temp);
+  const generated=fs.readFileSync(path.join(temp,"assets","js","main-shell.js"),"utf8");
+  for(const name of ["ADMISSION_EVENTS","UNIVERSITIES","ADMISSION_CYCLES","ADMISSION_DETAILS","ADMISSION_CIRCULARS","ADMISSION_NOTICES","ADMISSION_SOURCES"]){
+   assert.deepEqual(extractArray(generated,name),extractArray(app,name),name+" must match canonical JSON");
+  }
+ }finally{
+  fs.rmSync(temp,{recursive:true,force:true});
+ }
+});
+
+test("every admission route exposes official institutional and admission portal links",()=>{
+ const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
+ const embedded=JSON.parse(app.match(/const UNIVERSITIES=(\[[\s\S]*?\]);\nconst ADMISSION_CYCLES=/)[1]);
+ assert.ok(data.universities.every(x=>/^https?:\/\//.test(x.officialWebsite||"")&&/^https?:\/\//.test(x.admissionWebsite||"")));
+ assert.ok(embedded.every(x=>/^https?:\/\//.test(x.officialWebsite||"")&&/^https?:\/\//.test(x.admissionWebsite||"")));
+});
+
+test("unpublished application windows are explicitly marked independently of exam status",()=>{
+ const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
+ const ids=["KU-A-2026-27","KU-B-2026-27","KU-C-2026-27","KU-D-2026-27","SUST-ALL-2026-27","CUET-ALL-2026-27","GST-B-2026-27","GST-C-2026-27","GST-D-2026-27","GST-A-2026-27","PUST-GST-2026-27","AAUB-BSC-2026-27"];
+ for(const id of ids)assert.equal(data.admissionDetails.find(x=>x.id===id).application.status,"awaiting_official_notice");
+ assert.match(app,/missingFieldLabel\(a\.status\|\|d\.status,"applicable"\)/);
+});
+
+test("four Army-operated private universities have separate official 2026–27 routes",()=>{
+ const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
+ const ids=["BAUST","BAUET","BAIUST","BAUST-KHULNA"];
+ for(const id of ids){
+  const university=data.universities.find(x=>x.id===id);
+  assert.equal(university.institutionGroup,"army_administered_private_university");
+  assert.ok(/^https?:\/\//.test(university.officialWebsite));
+  assert.ok(/^https?:\/\//.test(university.admissionWebsite));
+  assert.ok(data.admissionCycles.some(x=>x.universityId===id));
+  assert.ok(data.admissionDetails.some(x=>x.cycleId===data.admissionCycles.find(y=>y.universityId===id).id));
+ }
+ assert.equal(data.events.find(x=>x.id==="BAUST-APP-DEADLINE").dateOnly,"2026-11-26");
+ assert.equal(data.events.find(x=>x.id==="BAUET-EXAM").dateOnly,"2027-01-10");
+ assert.equal(data.events.find(x=>x.id==="BAUET-RESULT").dateOnly,"2027-01-12");
+ assert.equal(data.admissionDetails.find(x=>x.id==="BAIUST-ALL-2026-27").application.status,"awaiting_official_notice");
+ assert.equal(data.admissionDetails.find(x=>x.id==="BAUST-KHULNA-ALL-2026-27").application.status,"awaiting_official_notice");
+});
+
+test("programme lists render both string names and structured name/seat records without undefined labels",()=>{
+ assert.match(app,/d\.programmes\.map\(p=>typeof p==="string"\?/);
+ assert.match(app,/esc\(p&&p\.name\|\|"বিভাগের নাম প্রকাশিত নয়"\)/);
+ assert.doesNotMatch(app,/d\.programmes\.map\(p=>'<li>'\+esc\(p\.name\)/);
+});
+
 test("admission details display center-specific fees, eligibility notes, seat notes and exam logistics",()=>{
  assert.match(app,/a\.feeNote/);
  assert.match(app,/g\.notes/);
@@ -78,14 +139,36 @@ test("latest official admission lifecycle updates are embedded in the production
  const embeddedDetails=JSON.parse(app.match(/const ADMISSION_DETAILS=(\[[\s\S]*?\]);\nconst ADMISSION_CIRCULARS=/)[1]);
  const kuet=embeddedDetails.find(x=>x.id==="KUET-ALL-2026-27");
  const agri=embeddedDetails.find(x=>x.id==="AGRI-ALL-2026-27");
+ const ruet=data.admissionDetails.find(x=>x.id==="RUET-ALL-2026-27");
+ const ruetOpen=embeddedEvents.find(x=>x.id==="RUET-APP-OPEN");
+ const ruetClose=embeddedEvents.find(x=>x.id==="RUET-APP-DEADLINE");
+ assert.equal(ruet.application.opensOn,"2026-12-12");
+ assert.equal(ruet.application.closesOn,"2027-01-07");
+ assert.equal(ruetOpen.date,"2026-12-12");
+ assert.equal(ruetClose.date,"2027-01-07");
+ assert.equal(ruetOpen.status,"authority_announced");
+ assert.equal(ruetClose.status,"authority_announced");
  assert.ok(embeddedEvents.some(x=>x.id==="KUET-APP-OPEN"));
  assert.ok(embeddedEvents.some(x=>x.id==="KUET-ELIGIBLE-LIST"));
  assert.ok(embeddedEvents.some(x=>x.id==="AGRI-RESULT"));
  assert.equal(kuet.application.feeNote,data.admissionDetails.find(x=>x.id==="KUET-ALL-2026-27").application.feeNote);
- assert.equal(agri.application.feeBDT,1600);
+ assert.equal(agri.application.feeBDT,1500);
  assert.equal(embeddedDetails.find(x=>x.id==="MIST-A-2026-27").status,"pending_review");
 });
 
+
+test("BUTEX application opening date follows the official 30 November postponement notice",()=>{
+ const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
+ const detail=data.admissionDetails.find(x=>x.id==="BUTEX-ALL-2026-27");
+ const event=data.events.find(x=>x.id==="BUTEX-APP-OPEN");
+ const notice=data.notices.find(x=>x.id==="BUTEX-APPLICATION-START-POSTPONED-2026-27");
+ assert.equal(detail.application.opensOn,"2026-12-10");
+ assert.equal(detail.application.opensAt,undefined);
+ assert.equal(event.dateOnly,"2026-12-10");
+ assert.equal(event.startsAt,undefined);
+ assert.equal(notice.reviewStatus,"reviewed");
+ assert.equal(notice.sourceId,"src-butex-application-postponement");
+});
 
 test("official DU fees, BUTEX admit-card period and medical admit-card dates are represented",()=>{
  const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
@@ -144,8 +227,10 @@ test("no inline scripts or styles; CSP remains self-hosted",()=>{
 test("offline shell uses redesigned assets without an unavailable realtime backend",()=>{
  assert.match(app,/navigator\.serviceWorker\.register\("sw\.js"/);
  assert.doesNotMatch(app,/WebSocket|connectRealtime|scheduleRealtimeReconnect|\/api\/updates\/socket/);
- assert.match(sw,/assets\/css\/main-shell\.css\?v=20261129-owner-arrows-1/);
- assert.match(sw,/assets\/js\/main-shell\.js\?v=20261129-owner-arrows-1/);
+ const assetVersion=build.match(/const assetVersion = "([^"]+)"/)?.[1];
+ assert.ok(assetVersion);
+ assert.ok(sw.includes("main-shell.css?v="+assetVersion));
+ assert.ok(sw.includes("main-shell.js?v="+assetVersion));
  assert.match(sw,/assets\/js\/release-updates\.js\?v=20261128-polling-1/);
  assert.match(sw,/addEventListener\("push"/);
  assert.match(sw,/addEventListener\("notificationclick"/);

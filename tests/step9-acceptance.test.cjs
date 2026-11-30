@@ -8,6 +8,7 @@ const js = fs.readFileSync(path.join(root, "assets/js/main-shell.js"), "utf8");
 const css = fs.readFileSync(path.join(root, "assets/css/main-shell.css"), "utf8");
 const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
 const sw = fs.readFileSync(path.join(root, "sw.js"), "utf8");
+const build = fs.readFileSync(path.join(root, "scripts/build.cjs"), "utf8");
 
 test("README matches the redesigned 4-destination production codebase", () => {
  assert.doesNotMatch(readme, /empty university|redesign-source\.tar\.gz/i);
@@ -26,8 +27,10 @@ test("final stylesheet keeps token-only rules and uses approved 44px touch targe
 });
 
 test("asset versions match across html, sw, build, and release checks", () => {
- assert.match(html, /main-shell\.css\?v=20261129-owner-arrows-1/);
- assert.match(html, /main-shell\.js\?v=20261129-owner-arrows-1/);
- assert.match(sw, /main-shell\.css\?v=20261129-owner-arrows-1/);
- assert.match(sw, /main-shell\.js\?v=20261129-owner-arrows-1/);
+ const assetVersion = build.match(/const assetVersion = "([^"]+)"/)?.[1];
+ assert.ok(assetVersion, "production builder must declare the main-shell asset version");
+ assert.ok(html.includes("main-shell.css?v="+assetVersion));
+ assert.ok(html.includes("main-shell.js?v="+assetVersion));
+ assert.ok(sw.includes("main-shell.css?v="+assetVersion));
+ assert.ok(sw.includes("main-shell.js?v="+assetVersion));
 });

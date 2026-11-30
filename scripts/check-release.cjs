@@ -44,7 +44,8 @@ function check(root = path.resolve(__dirname, "..")) {
   appScripts.forEach(x => require(/\bdefer\b/i.test(x.attrs), "Application JavaScript must be deferred."));
   require(/const ADMISSION_EVENTS=\[\{/.test(app), "Official admission events were not integrated.");
   require(/const UNIVERSITIES=\[\{/.test(app), "Official university directory was not integrated.");
-  require(dataset.universities.length === 25 && dataset.events.length >= 40, "The official admission dataset is incomplete.");
+  const cycleUniversityIds = new Set(dataset.admissionCycles.map(cycle => cycle.universityId));
+  require(dataset.universities.length > 0 && dataset.events.length >= 40 && dataset.universities.every(university => cycleUniversityIds.has(university.id)), "The official admission dataset is incomplete or has a route without a cycle.");
   const embeddedEvents = JSON.parse(app.match(/const ADMISSION_EVENTS=(\[[\s\S]*?\]);\nconst UNIVERSITIES=/)[1]);
   const embeddedUniversities = JSON.parse(app.match(/const UNIVERSITIES=(\[[\s\S]*?\]);\nconst ADMISSION_CYCLES=/)[1]);
   require(embeddedUniversities.length === dataset.universities.length && embeddedEvents.length === dataset.events.length, "The production app bundle is out of sync with the canonical admission dataset.");
@@ -59,9 +60,13 @@ function check(root = path.resolve(__dirname, "..")) {
   require(ownerSelect.includes("function buildChatGptPrompt") && ownerSelect.includes("function explainLocally") && ownerSelectCss.includes(".bdac-owner-select-highlight"), "Owner select must use local prompt generation, local explanations and a self-hosted stylesheet.");
   require(headers.includes("X-Content-Type-Options") && headers.includes("X-Frame-Options") && headers.includes("Referrer-Policy") && headers.includes("Content-Security-Policy"), "Required security response headers are incomplete.");
   require(sw.includes('addEventListener("push"') && sw.includes('addEventListener("notificationclick"'), "Push event handling must be preserved in the service worker.");
-  require(sw.includes("assets/css/main-shell.css?v=20261129-owner-arrows-1") && sw.includes("assets/js/main-shell.js?v=20261129-owner-arrows-1"), "Service-worker cache must use the redesigned assets.");
+  const mainCssVersion = html.match(/main-shell\.css\?v=([^"']+)/)?.[1];
+  const mainJsVersion = html.match(/main-shell\.js\?v=([^"']+)/)?.[1];
+  require(Boolean(mainCssVersion && mainJsVersion && sw.includes("main-shell.css?v="+mainCssVersion) && sw.includes("main-shell.js?v="+mainJsVersion)), "Service-worker cache must use the same current redesigned assets as HTML.");
   require(sw.includes("assets/css/ai-assistant.css?v=20261129-ai-no-select-1") && sw.includes("assets/js/ai-assistant.js?v=20261129-ai-no-select-1"), "Service worker must cache the assistant UI assets.");
-  require(sw.includes("assets/css/owner-select.css?v=20261128-owner-1") && sw.includes("assets/js/owner-select.js?v=20261129-owner-arrows-1"), "Service worker must cache owner-select assets.");
+  const ownerCssVersion = html.match(/owner-select\.css\?v=([^"']+)/)?.[1];
+  const ownerJsVersion = html.match(/owner-select\.js\?v=([^"']+)/)?.[1];
+  require(Boolean(ownerCssVersion && ownerJsVersion && sw.includes("owner-select.css?v="+ownerCssVersion) && sw.includes("owner-select.js?v="+ownerJsVersion)), "Service worker must cache the current owner-select assets.");
   require(sw.includes("assets/css/release-updates.css?v=20261128-polling-1") && sw.includes("assets/js/release-updates.js?v=20261128-polling-1"), "Service worker must cache the release update assets.");
   require(!/connect-src[^\n]*wss:/i.test(headers), "CSP must not allow an unused WebSocket backend.");
   require(sw.includes("admission-records.json") && sw.includes("DATA_CACHE"), "Service worker must cache admission dataset network-first.");

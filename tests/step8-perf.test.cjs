@@ -7,6 +7,7 @@ const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
 const js = fs.readFileSync(path.join(root, "assets/js/main-shell.js"), "utf8");
 const css = fs.readFileSync(path.join(root, "assets/css/main-shell.css"), "utf8");
 const sw = fs.readFileSync(path.join(root, "sw.js"), "utf8");
+const build = fs.readFileSync(path.join(root, "scripts/build.cjs"), "utf8");
 
 test("index.html preloads only 400 font, provides skeleton and noscript fallback, and marks hidden pages inert", () => {
  assert.match(html, /<link rel="preload" href="assets\/fonts\/hind-siliguri-400\.woff2"/);
@@ -25,7 +26,9 @@ test("service worker caches the redesigned shell, AI, owner-select and release a
  assert.match(sw, /release-updates\.js\?v=20261128-polling-1/);
  assert.match(sw, /ai-assistant\.css\?v=20261129-ai-no-select-1/);
  assert.match(sw, /ai-assistant\.js\?v=20261129-ai-no-select-1/);
- assert.match(sw, /admission-calendar-v33-owner-arrows-1/);
+ const cacheVersion=build.match(/admission-calendar-v[0-9]+-[a-z0-9-]+/)?.[0];
+ assert.ok(cacheVersion);
+ assert.ok(sw.includes(cacheVersion));
   assert.match(sw, /owner-select\.css/);
   assert.match(sw, /owner-select\.js/);
 });

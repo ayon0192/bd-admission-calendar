@@ -14,14 +14,40 @@ const ids = list => new Set(list.map(x => x.id));
 for (const collection of Core.COLLECTIONS) {
   if (ids(data[collection]).size !== data[collection].length) throw new Error(collection + " contains duplicate IDs.");
 }
-if (data.universities.length !== 25) throw new Error("Expected exactly 25 admission routes.");
-if (data.admissionCycles.length !== 25) throw new Error("Expected one 2026-27 cycle per route (25).");
+const universityIds = new Set(data.universities.map(x => x.id));
+const cycleUniversityIds = new Set(data.admissionCycles.map(x => x.universityId));
+if (data.universities.some(x => !cycleUniversityIds.has(x.id))) throw new Error("Every admission route must have at least one 2026-27 cycle.");
+if (data.admissionCycles.some(x => !universityIds.has(x.universityId))) throw new Error("Every admission cycle must reference a known admission route.");
+if (data.universities.some(x => !/^https?:\/\//.test(x.officialWebsite || "") || !/^https?:\/\//.test(x.admissionWebsite || ""))) {
+  throw new Error("Every admission route must link to an official institutional website and its official or shared admission portal.");
+}
+for (const detail of data.admissionDetails) {
+  const app = detail.application || {};
+  if ((!app.opensAt && !app.opensOn || !app.closesAt && !app.closesOn) && !app.status) {
+    throw new Error("Application window must have an explicit status when an opening or closing date is missing: " + detail.id);
+  }
+  if (!Array.isArray(detail.programmes)) continue;
+  for (const [index, programme] of detail.programmes.entries()) {
+    if (typeof programme === "string" && programme.trim()) continue;
+    if (!programme || typeof programme !== "object" || typeof programme.name !== "string" || !programme.name.trim() || (programme.seats != null && (!Number.isInteger(programme.seats) || programme.seats < 0))) {
+      throw new Error("Invalid programme entry at " + detail.id + ".programmes[" + index + "].");
+    }
+  }
+}
 const event = id => data.events.find(x => x.id === id);
 if (!event("DU-APP-DEADLINE") || event("DU-APP-DEADLINE").startsAt !== "2026-11-28T00:00:00+06:00") throw new Error("DU extended deadline is missing or incorrect.");
 if (event("RU-A-EXAM")?.dateOnly !== "2027-02-20" || event("RU-B-EXAM")?.dateOnly !== "2027-02-12" || event("RU-C-EXAM")?.dateOnly !== "2027-02-13") throw new Error("RU official unit exam dates are missing or incorrect.");
 if (["RU-A-EXAM","RU-B-EXAM","RU-C-EXAM"].some(id => event(id)?.startsAt || event(id)?.endsAt)) throw new Error("RU exam times remain unannounced.");
 if (event("JU-EXAM-WINDOW")?.verification?.status !== "tentative") throw new Error("JU's tentative exam window must remain visibly tentative.");
 if (!event("BUTEX-EXAM") || event("BUTEX-EXAM").startsAt !== "2027-01-29T10:00:00+06:00") throw new Error("BUTEX official exam date/time is missing.");
+const butexDetail = data.admissionDetails.find(x => x.id === "BUTEX-ALL-2026-27");
+if (butexDetail?.application?.opensOn !== "2026-12-10" || butexDetail?.application?.opensAt ||
+    event("BUTEX-APP-OPEN")?.dateOnly !== "2026-12-10" || event("BUTEX-APP-OPEN")?.startsAt) {
+  throw new Error("BUTEX's 30 November revised application opening date must supersede 1 December without inventing a new opening time.");
+}
+if (!data.notices.find(x => x.id === "BUTEX-APPLICATION-START-POSTPONED-2026-27" && x.reviewStatus === "reviewed")) {
+  throw new Error("BUTEX's official application postponement notice must be recorded.");
+}
 if (event("COU-APP-OPEN")?.dateOnly !== "2026-12-10" || event("COU-APP-OPEN")?.verification?.status !== "officially_confirmed") throw new Error("Comilla University official application-start announcement is missing or mislabelled.");
 if (event("COU-APP-DEADLINE")?.dateOnly !== "2026-12-31" || event("COU-A-EXAM")?.dateOnly !== "2027-02-05" || event("COU-B-EXAM")?.dateOnly !== "2027-02-06" || event("COU-C-EXAM")?.dateOnly !== "2027-02-07") throw new Error("CoU official application or unit exam dates are missing.");
 if (event("BUET-EXAM")?.dateOnly !== "2027-02-01" || event("BUET-APP-OPEN")?.dateOnly !== "2026-12-01") throw new Error("BUET 2026–27 dates are missing.");
@@ -29,6 +55,11 @@ if (event("CU-APP-OPEN")?.dateOnly !== "2026-12-10" || event("CU-B-EXAM")?.dateO
 if (event("KU-A-EXAM")?.dateOnly !== "2027-02-04" || event("KU-D-EXAM")?.dateOnly !== "2027-02-05") throw new Error("Khulna University revised dates are missing.");
 if (event("SUST-EXAM-DAY-1")?.dateOnly !== "2027-01-17" || event("SUST-EXAM-DAY-2")?.dateOnly !== "2027-01-18") throw new Error("SUST revised exam dates are missing.");
 if (event("RUET-EXAM")?.dateOnly !== "2027-01-28" || event("AGRI-EXAM")?.dateOnly !== "2027-01-02") throw new Error("RUET or Agricultural Cluster test dates are missing.");
+const ruetDetail = data.admissionDetails.find(x => x.id === "RUET-ALL-2026-27");
+if (ruetDetail?.application?.opensOn !== "2026-12-12" || ruetDetail?.application?.closesOn !== "2027-01-07" ||
+    event("RUET-APP-OPEN")?.dateOnly !== "2026-12-12" || event("RUET-APP-DEADLINE")?.dateOnly !== "2027-01-07") {
+  throw new Error("RUET announced application window is missing or incorrect.");
+}
 if (event("MBBS-EXAM")?.dateOnly !== "2026-12-18" || event("BDS-EXAM")?.dateOnly !== "2026-12-18") throw new Error("Medical/dental test date announcement is missing.");
 if (event("GST-B-EXAM")?.dateOnly !== "2027-03-19" || event("GST-A-EXAM")?.dateOnly !== "2027-03-27") throw new Error("GST unit-wise test dates are missing.");
 if (event("CUET-EXAM-TENTATIVE")?.verification?.status !== "tentative") throw new Error("CUET probable date must remain tentative.");
@@ -40,7 +71,7 @@ const kuetDetail = data.admissionDetails.find(x => x.id === "KUET-ALL-2026-27");
 if (!kuetDetail?.application?.feeNote?.includes("১,৫০০") || !kuetDetail?.application?.feeNote?.includes("১,৮০০") || kuetDetail?.seats !== 1105 || !kuetDetail?.eligibility) throw new Error("KUET center-wise fees, seats or eligibility are incomplete.");
 const agriDetail = data.admissionDetails.find(x => x.id === "AGRI-ALL-2026-27");
 const bauDetail = data.admissionDetails.find(x => x.id === "BAU-AGRI-2026-27");
-if (agriDetail?.application?.feeBDT !== 1600 || agriDetail?.seats !== 3795 || bauDetail?.application?.feeBDT !== 1600 || bauDetail?.seats !== 1066) throw new Error("Agricultural Cluster fee or seat totals are incorrect.");
+if (agriDetail?.application?.feeBDT !== 1500 || agriDetail?.seats !== 3765 || bauDetail?.application?.feeBDT !== 1500 || bauDetail?.seats !== 1066) throw new Error("Agricultural Cluster fee or seat totals are incorrect.");
 if (event("AGRI-ADMIT-OPEN")?.dateOnly !== "2026-12-21" || event("AGRI-ADMIT-OPEN")?.verification?.status !== "pending_review") throw new Error("Agricultural Cluster admit-card date conflict must remain Pending Review.");
 if (event("AGRI-SEAT-PLAN")?.dateOnly !== "2026-12-27" || event("AGRI-RESULT")?.dateOnly !== "2027-01-07") throw new Error("Agricultural Cluster seat-plan or result milestone is missing.");
 
@@ -92,4 +123,23 @@ if (data.notices.find(x=>x.id==="BMU-MERIT-WEIGHT-CONFLICT-2026-27")?.reviewStat
 if (!data.notices.find(x=>x.id==="BMU-POST-TEST-STAGES-2026-27")?.summary?.includes("May 2027")) throw new Error("BMU's expected May 2027 class start must be documented without an invented day.");
 
 
+const armyUniversityIds = ["BAUST","BAUET","BAIUST","BAUST-KHULNA"];
+for (const id of armyUniversityIds) {
+  const university = data.universities.find(x => x.id === id);
+  const cycle = data.admissionCycles.find(x => x.universityId === id);
+  const detail = data.admissionDetails.find(x => x.cycleId === cycle?.id);
+  if (!university || university.institutionGroup !== "army_administered_private_university" || !university.officialWebsite || !university.admissionWebsite || !cycle || !detail) {
+    throw new Error("Army-operated university route is incomplete: " + id);
+  }
+}
+const bauetDetail = data.admissionDetails.find(x => x.id === "BAUET-ALL-2026-27");
+if (bauetDetail?.application?.closesOn !== "2027-01-06" || bauetDetail?.exam?.dateOnly !== "2027-01-10" ||
+    event("BAUET-EXAM")?.startsAt !== "2027-01-10T11:00:00+06:00" || event("BAUET-RESULT")?.dateOnly !== "2027-01-12") {
+  throw new Error("BAUET official Winter-2026 admission schedule is missing or incorrect.");
+}
+if (event("BAUST-APP-DEADLINE")?.dateOnly !== "2026-11-26") throw new Error("BAUST Saidpur Winter 2027 application deadline is missing.");
+if (data.admissionDetails.find(x => x.id === "BAIUST-ALL-2026-27")?.application?.status !== "awaiting_official_notice" ||
+    data.admissionDetails.find(x => x.id === "BAUST-KHULNA-ALL-2026-27")?.application?.status !== "awaiting_official_notice") {
+  throw new Error("Untranscribed BAIUST and BAUST Khulna application windows must remain explicitly pending.");
+}
 process.stdout.write("Admission data valid: " + data.universities.length + " routes, " + data.admissionDetails.length + " unit records, " + data.events.length + " events.\n");
