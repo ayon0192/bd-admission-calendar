@@ -4114,14 +4114,16 @@
       "exam": {
         "venue": "প্রার্থীর নির্বাচিত কেন্দ্র—ঢাকা, চট্টগ্রাম, খুলনা, রংপুর বা রাজশাহী।",
         "admitCard": {
-          "url": "https://applyonline.bmu.edu.bd"
+          "url": "https://applyonline.bmu.edu.bd",
+          "availableFromOn": "2027-01-12",
+          "availableUntilOn": "2027-01-28"
         },
         "dateOnly": "2027-01-29",
         "startsAt": "2027-01-29T10:00:00+06:00",
         "endsAt": "2027-01-29T11:30:00+06:00",
         "durationMinutes": 90,
         "format": "MCQ; 100 marks; 0.25 deducted per wrong answer.",
-        "note": "Admit-card window: 12–28 January 2027 (daily hours not stated). Subjects: Mathematics 25, Physics 25, Chemistry 25 and Biology 25. Merit ranking is subject-wise, with a pass required in each subject."
+        "note": "Subjects: Mathematics 25, Physics 25, Chemistry 25 and Biology 25. Merit ranking is subject-wise, with a pass required in each subject."
       },
       "circularIds": [
         "BMU-CIRCULAR-2026-27"
@@ -4180,14 +4182,16 @@
       "exam": {
         "venue": "প্রার্থীর নির্বাচিত কেন্দ্র—ঢাকা, চট্টগ্রাম, খুলনা, রংপুর বা রাজশাহী।",
         "admitCard": {
-          "url": "https://applyonline.bmu.edu.bd"
+          "url": "https://applyonline.bmu.edu.bd",
+          "availableFromOn": "2027-01-12",
+          "availableUntilOn": "2027-01-28"
         },
         "dateOnly": "2027-01-29",
         "startsAt": "2027-01-29T15:00:00+06:00",
         "endsAt": "2027-01-29T16:30:00+06:00",
         "durationMinutes": 90,
         "format": "MCQ; 100 marks; 0.25 deducted per wrong answer.",
-        "note": "Admit-card window: 12–28 January 2027 (daily hours not stated). Subjects: English 25, Mathematics 25, Physics 25 and Chemistry 25. Merit ranking is subject-wise, with a pass required in each subject."
+        "note": "Subjects: English 25, Mathematics 25, Physics 25 and Chemistry 25. Merit ranking is subject-wise, with a pass required in each subject."
       },
       "circularIds": [
         "BMU-CIRCULAR-2026-27"
@@ -4245,14 +4249,16 @@
       "exam": {
         "venue": "প্রার্থীর নির্বাচিত কেন্দ্র—ঢাকা, চট্টগ্রাম, খুলনা, রংপুর বা রাজশাহী।",
         "admitCard": {
-          "url": "https://applyonline.bmu.edu.bd"
+          "url": "https://applyonline.bmu.edu.bd",
+          "availableFromOn": "2027-01-12",
+          "availableUntilOn": "2027-01-28"
         },
         "dateOnly": "2027-01-30",
         "startsAt": "2027-01-30T10:00:00+06:00",
         "endsAt": "2027-01-30T11:30:00+06:00",
         "durationMinutes": 90,
         "format": "MCQ; 100 marks; 0.25 deducted per wrong answer.",
-        "note": "Admit-card window: 12–28 January 2027 (daily hours not stated). Subjects: English 25, Bangla 25, General Knowledge 25, Analytical Ability and Critical Reasoning 25. Merit ranking is subject-wise, with a pass required in each subject."
+        "note": "Subjects: English 25, Bangla 25, General Knowledge 25, Analytical Ability and Critical Reasoning 25. Merit ranking is subject-wise, with a pass required in each subject."
       },
       "circularIds": [
         "BMU-CIRCULAR-2026-27"
@@ -4310,14 +4316,16 @@
       "exam": {
         "venue": "প্রার্থীর নির্বাচিত কেন্দ্র—ঢাকা, চট্টগ্রাম, খুলনা, রংপুর বা রাজশাহী।",
         "admitCard": {
-          "url": "https://applyonline.bmu.edu.bd"
+          "url": "https://applyonline.bmu.edu.bd",
+          "availableFromOn": "2027-01-12",
+          "availableUntilOn": "2027-01-28"
         },
         "dateOnly": "2027-01-30",
         "startsAt": "2027-01-30T15:00:00+06:00",
         "endsAt": "2027-01-30T16:30:00+06:00",
         "durationMinutes": 90,
         "format": "MCQ; 100 marks; 0.25 deducted per wrong answer.",
-        "note": "Admit-card window: 12–28 January 2027 (daily hours not stated). Subjects: English 25, Mathematics (SSC syllabus) 25, General Knowledge 25, Analytical Ability and Critical Reasoning 25. Merit ranking is subject-wise, with a pass required in each subject."
+        "note": "Subjects: English 25, Mathematics (SSC syllabus) 25, General Knowledge 25, Analytical Ability and Critical Reasoning 25. Merit ranking is subject-wise, with a pass required in each subject."
       },
       "circularIds": [
         "BMU-CIRCULAR-2026-27"
