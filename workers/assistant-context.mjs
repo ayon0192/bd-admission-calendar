@@ -120,10 +120,12 @@ function editDistanceAtMostOne(left, right) {
 }
 
 function canonicalAlias(term) {
+  const stemmed = String(term ?? "").replace(/(য়ের|ে\u09B0|এর|র|কে|টি|টা|গুলো|গুলোর|সমূহ)$/u, "");
+  if (ALIASES[stemmed]) return stemmed;
   if (ALIASES[term]) return term;
-  if (term.length < 3 || term.length > 8) return term;
+  if (stemmed.length < 3 || stemmed.length > 8) return stemmed;
   const candidates = Object.keys(ALIASES).filter((key) => /^[a-z]+$/i.test(key) && key.length >= 3);
-  return candidates.find((key) => editDistanceAtMostOne(term, key)) || term;
+  return candidates.find((key) => editDistanceAtMostOne(stemmed, key)) || stemmed;
 }
 
 function termsFor(question) {
@@ -450,7 +452,7 @@ export function resolveDeterministicCalendarAnswer(data, question, history = [])
   const rawTokens = normalize(effectiveQuestion).match(/[\p{L}\p{M}\p{N}]+/gu) || [];
   const terms = termsFor(effectiveQuestion);
   const canonicalTokens = rawTokens.map(canonicalAlias);
-  const exactCodes = rawTokens.filter((token) => token.length <= 5 &&
+  const exactCodes = [...new Set([...rawTokens, ...terms])].filter((token) => token.length <= 5 &&
     universities.some((university) => normalize(university.id) === token));
   let candidates = universities.map((university) => {
     const id = normalize(university.id);
