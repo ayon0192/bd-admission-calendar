@@ -75,7 +75,7 @@ function buildEmbeddedData(data) {
   const details = data.admissionDetails.map(detail => {
     const cycle=cyclesById.get(detail.cycleId);
     return {id:detail.id,cycleId:detail.cycleId,universityId:cycle?cycle.universityId:"",unit:detail.unitGroup,
-      seats:detail.seats??null,programmes:detail.programmes||[],eligibility:detail.eligibility||{},
+      seats:detail.seats??null,...(detail.seatNote?{seatNote:detail.seatNote}:{}),programmes:detail.programmes||[],eligibility:detail.eligibility||{},
       application:detail.application||{},exam:detail.exam||{},circularIds:detail.circularIds||[],
       status:detail.verification.status,statusLabel:statusLabel(detail.verification.status),
       sources:sourceUrls(detail,sourcesById)};
