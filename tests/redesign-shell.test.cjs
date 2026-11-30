@@ -60,6 +60,28 @@ test("official admission dataset is integrated without demo records",()=>{
  assert.doesNotMatch(app,/Sample University|DEMO_EVENTS|ev-buet-exam/);
 });
 
+
+test("admission details display center-specific fees, eligibility notes, seat notes and exam logistics",()=>{
+ assert.match(app,/a\.feeNote/);
+ assert.match(app,/g\.notes/);
+ assert.match(app,/d\.seatNote/);
+ assert.match(app,/e\.venue/);
+ assert.match(app,/e\.format/);
+});
+test("latest official admission lifecycle updates are embedded in the production bundle",()=>{
+ const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
+ const embeddedEvents=JSON.parse(app.match(/const ADMISSION_EVENTS=(\[[\s\S]*?\]);\nconst UNIVERSITIES=/)[1]);
+ const embeddedDetails=JSON.parse(app.match(/const ADMISSION_DETAILS=(\[[\s\S]*?\]);\nconst ADMISSION_CIRCULARS=/)[1]);
+ const kuet=embeddedDetails.find(x=>x.id==="KUET-ALL-2026-27");
+ const agri=embeddedDetails.find(x=>x.id==="AGRI-ALL-2026-27");
+ assert.ok(embeddedEvents.some(x=>x.id==="KUET-APP-OPEN"));
+ assert.ok(embeddedEvents.some(x=>x.id==="KUET-ELIGIBLE-LIST"));
+ assert.ok(embeddedEvents.some(x=>x.id==="AGRI-RESULT"));
+ assert.equal(kuet.application.feeNote,data.admissionDetails.find(x=>x.id==="KUET-ALL-2026-27").application.feeNote);
+ assert.equal(agri.application.feeBDT,1600);
+ assert.equal(embeddedDetails.find(x=>x.id==="MIST-A-2026-27").status,"pending_review");
+});
+
 test("application bootstrap globals are declared before route initialization",()=>{
  const names=["TYPE_LABEL","TYPE_ORDER","todayKey","state","PAGE_TITLES","ROUTES","PAGE_HASH","INFO_TO_UNI_TAB","VALID_UNI_TABS"];
  const routeStart=app.indexOf("function hashParts()");
