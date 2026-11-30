@@ -52,6 +52,7 @@ if (data.admissionDetails.find(x=>x.id==="AFMC-ALL-2026-27")?.exam?.admitCard?.a
 
 if (data.admissionDetails.filter(x => x.cycleId === "BUP-2026-27").some(x => x.exam?.admitCard?.availableFrom !== "2027-01-11T00:00:00+06:00" || !x.exam?.note || !x.application?.feeNote)) throw new Error("BUP admit-card, fee or exam instruction details are incomplete.");
 if (data.admissionCycles.find(x => x.id === "JnU-2026-27")?.verification?.status !== "pending_review" || event("JnU-APP-OPEN")?.verification?.status !== "pending_review") throw new Error("JnU official-source conflicts must remain Pending Review.");
+if (data.admissionDetails.filter(x => x.cycleId === "JnU-2026-27").some(x => x.verification?.status !== "pending_review")) throw new Error("All JnU details affected by official-source conflicts must remain Pending Review.");
 if (data.notices.find(x => x.id === "JnU-ADMISSION-CIRCULAR-REVIEW-2026-27")?.reviewStatus !== "needs_review") throw new Error("JnU circular conflict notice must remain in review.");
 
 
