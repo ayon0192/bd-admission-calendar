@@ -2056,8 +2056,7 @@
         "admitCard": {
           "url": "https://admission.kuet.ac.bd/",
           "note": "যোগ্য প্রার্থীর তালিকা প্রকাশের পর Applicant Dashboard থেকে প্রবেশপত্র সংগ্রহ করতে হবে; prospectus-এ পৃথক নির্দিষ্ট download date দেওয়া হয়নি।"
-        },
-        "instructions": "প্রতিটি ভুল উত্তরের জন্য সংশ্লিষ্ট প্রশ্নের বরাদ্দ নম্বরের ২৫% কাটা হবে; OMR-এ কালো কালির বলপয়েন্ট কলম ব্যবহার করতে হবে। অনুমোদিত মডেলের একটি ক্যালকুলেটর নেওয়া যাবে।"
+        }
       },
       "circularIds": [
         "KUET-CIRCULAR-2026-27"
@@ -7020,7 +7019,7 @@
       "cycleId": "KUET-2026-27",
       "sourceId": "src-kuet-guidelines-2026-27",
       "title": "KUET 2026–27 prospectus: eligibility, center-wise fee and admission stages",
-      "summary": "Official prospectus confirms SSC 2023/2024 and HSC 2026 eligibility, GPA/subject conditions, 1,105 seats, application 10 November 10:00–10 December 17:00, fee BDT 1,500 at Khulna or BDT 1,800 at Dhaka/Rajshahi excluding service charge, eligible list 20 December, test 8 January 09:30–12:30 and merit/department-choice/admission instructions on 21 January. Admit-card download follows publication of the eligible list; no separate date is specified. Department choice, admission, document verification and auto-migration follow the merit list; exact subsequent dates are not yet published.",
+      "summary": "Official prospectus confirms SSC 2023/2024 and HSC 2026 eligibility, GPA/subject conditions, 1,105 seats, application 10 November 10:00–10 December 17:00, fee BDT 1,500 at Khulna or BDT 1,800 at Dhaka/Rajshahi excluding service charge, eligible list 20 December, test 8 January 09:30–12:30 and merit/department-choice/admission instructions on 21 January. Admit-card download follows publication of the eligible list; no separate date is specified. Department choice, admission, document verification and auto-migration follow the merit list; exact subsequent dates are not yet published. Prospectus test instructions: 25% of the question's allocated mark is deducted for each wrong answer; use a black ballpoint pen on the OMR and only one calculator from the approved-model list.",
       "publishedAt": "2026-11-11T00:00:00+06:00",
       "reviewStatus": "reviewed"
     }

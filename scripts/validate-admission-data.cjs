@@ -44,6 +44,8 @@ if (agriDetail?.application?.feeBDT !== 1600 || agriDetail?.seats !== 3795 || ba
 if (event("AGRI-ADMIT-OPEN")?.dateOnly !== "2026-12-21" || event("AGRI-ADMIT-OPEN")?.verification?.status !== "pending_review") throw new Error("Agricultural Cluster admit-card date conflict must remain Pending Review.");
 if (event("AGRI-SEAT-PLAN")?.dateOnly !== "2026-12-27" || event("AGRI-RESULT")?.dateOnly !== "2027-01-07") throw new Error("Agricultural Cluster seat-plan or result milestone is missing.");
 if (data.universities.find(x => x.id === "MIST")?.verification?.status !== "pending_review" || data.admissionCycles.find(x => x.id === "MIST-2026-27")?.verification?.status !== "pending_review") throw new Error("MIST archived-only 2026–27 data must remain Pending Review.");
+if (data.admissionDetails.filter(x => x.cycleId === "MIST-2026-27").some(x => x.verification?.status !== "pending_review") || data.events.filter(x => x.cycleId === "MIST-2026-27").some(x => x.verification?.status !== "pending_review")) throw new Error("All MIST archived-only 2026–27 details and events must remain Pending Review.");
+if (data.universities.find(x => x.id === "BAU")?.verification?.status !== "officially_confirmed") throw new Error("BAU cluster participation must be supported by the direct ACAS circular.");
 
 
 process.stdout.write("Admission data valid: " + data.universities.length + " routes, " + data.admissionDetails.length + " unit records, " + data.events.length + " events.\n");
