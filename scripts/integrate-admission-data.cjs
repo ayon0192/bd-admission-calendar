@@ -28,7 +28,7 @@ function findArrayEnd(text, openIndex) {
     const ch = text[i];
     if (inString) {
       if (escaped) escaped = false;
-      else if (ch === "\\\\") escaped = true;
+      else if (ch === "\\") escaped = true;
       else if (ch === '"') inString = false;
       continue;
     }
@@ -124,7 +124,7 @@ if (require.main === module) {
     const names = integrate();
     process.stdout.write("Synchronized canonical admission data into main-shell.js (" + names.length + " arrays).\\n");
   } catch (error) {
-    process.stderr.write("Admission data integration failed: " + error.message + "\\n");
+    process.stderr.write("Admission data integration failed: " + error.message + "\n");
     process.exitCode = 1;
   }
 }
