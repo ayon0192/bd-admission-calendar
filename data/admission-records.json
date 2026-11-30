@@ -833,7 +833,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
@@ -841,8 +841,39 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ru-application-guideline",
+            "supports": [
+              "Official application instructions, including 12:01 PM opening time and online application steps."
+            ]
+          },
+          {
+            "sourceId": "src-ru-admission-notice",
+            "supports": [
+              "Official admission notice: unit dates/shifts, test format, negative marking, centres and broad eligibility."
+            ]
+          },
+          {
+            "sourceId": "src-ru-unit-conditions",
+            "supports": [
+              "Official unit/department/institute subject-specific conditions document."
+            ]
+          },
+          {
+            "sourceId": "src-ru-department-seats",
+            "supports": [
+              "Official department seat table and unit totals."
+            ]
+          },
+          {
+            "sourceId": "src-ru-notices",
+            "supports": [
+              "Official notice register checked for admit-card and post-test announcements."
+            ]
           }
-        ]
+        ],
+        "changeNote": "Official portal and notices are now accessible. Unit fees/service charges, broad GPA eligibility, seat totals, test format/shifts/centres and admit-card 'To Be Announced' status are recorded. The home page says 12:00 PM while the guideline says 12:01 PM, so the opening event is date-only. Full department-specific subject conditions and post-test dates remain Pending Review."
       }
     },
     {
@@ -890,14 +921,11 @@
           {
             "sourceId": "src-ju-revised-circular-2026-11-29",
             "supports": [
-              "revised 29 November 2026 official circular",
-              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
-              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
-              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous."
             ]
           }
         ],
-        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+        "changeNote": "Revised official circular and detailed unit/group table both confirm 1,848 seats; no seat-total discrepancy remains."
       }
     },
     {
@@ -907,7 +935,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-11-30T13:05:11+06:00",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -923,9 +951,15 @@
               "official admission portal confirms application portal opening date",
               "official portal last checked 29 Nov reports 22 Nov opening, conflicting with signed circular"
             ]
+          },
+          {
+            "sourceId": "src-jnu-launch-news",
+            "supports": [
+              "Official 29 Nov news reports the online admission process was inaugurated on 25 Nov; it does not resolve the portal's 22 Nov timestamp or HSC-year conflict."
+            ]
           }
         ],
-        "changeNote": "The signed 11 Nov circular is internally inconsistent: its English section says HSC/Equivalent 2026, while its Bengali section says 2025. It also gives application opening as 25 Nov 2026 at 12:00, while the official admission portal last reported 22 Nov at 10:00. Keep the portal date as the displayed opening but mark the opening/eligibility fields Pending Review until JnU clarifies. The circular permits 2026 HSC supplementary candidates who failed in at most two subjects to apply subject to SSC and unit criteria; no admit-card, result, waiting-list or subsequent admission dates are specified there."
+        "changeNote": "The signed circular's English/Bangla eligibility years conflict, and its 25 Nov 12:00 opening date conflicts with the portal's 22 Nov 10:00 timestamp. Official news on 29 Nov reports the process inauguration on 25 Nov, but does not explain the earlier portal timestamp; all affected details remain Pending Review."
       }
     },
     {
@@ -960,23 +994,25 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-sust-reschedule",
             "supports": [
-              "SUST press release dated 1 November 2026"
+              "SUST press release dated 1 November 2026",
+              "Third-party mirror of a press-release copy; not a directly fetched official notice."
             ]
           },
           {
             "sourceId": "src-sust-official",
             "supports": [
-              "issuing university"
+              "issuing university",
+              "Official SUST website returned 403; no current-cycle schedule could be independently checked."
             ]
           }
         ],
-        "changeNote": "Only the revised 17–18 January exam dates are announced in the retrieved SUST press release; unit-wise allocation and application dates remain unknown."
+        "changeNote": "The 17–18 Jan schedule is visible only in a third-party copy of a SUST press-release; the official SUST site returned 403 in the 1 Dec audit. Retain the dates as Pending Review until a direct official notice is accessible."
       }
     },
     {
@@ -1035,23 +1071,25 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-buet-admission-portal",
             "supports": [
-              "official admission portal"
+              "official admission portal",
+              "Official portal was checked on 1 Dec but no readable 2026–27 schedule was exposed."
             ]
           },
           {
             "sourceId": "src-buet-admission-bdnews24",
             "supports": [
-              "application/test dates and seats"
+              "application/test dates and seats",
+              "Tier 3 report only; no named responsible official or direct official circular link."
             ]
           }
         ],
-        "changeNote": "BUET's 2026–27 circular was reported published; application 1 December–7 January and test 1 February are source-confirmed. The separate payment deadline is 8 January."
+        "changeNote": "BUET dates are present only in a 23 Nov bdnews24 report; it does not name a responsible official or link the official circular. The official portal is JavaScript-only and yielded no readable schedule in the 1 Dec audit. Keep all reported dates Pending Review."
       }
     },
     {
@@ -1437,12 +1475,30 @@
       "cycleLabel": "Winter 2027",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-baust-saidpur-winter-2027",
             "supports": [
               "Official BAUST admission page identifies the Winter 2027 intake and 26 November 2026 application deadline."
+            ]
+          },
+          {
+            "sourceId": "src-baust-saidpur-result",
+            "supports": [
+              "Official BAUST notice archive lists the Winter 2027 admission-test result notice dated 29 Nov 2026; attachment content is not text-accessible."
+            ]
+          },
+          {
+            "sourceId": "src-baust-saidpur-limited-seats",
+            "supports": [
+              "Official BAUST notice archive lists the Winter 2027 limited-seats second-phase notice dated 30 Nov 2026; attachment content is not text-accessible."
+            ]
+          },
+          {
+            "sourceId": "src-baust-saidpur-homepage",
+            "supports": [
+              "Current official homepage displays Admissions Open for the limited-seats Winter 2027 second phase; no closing date is visible."
             ]
           }
         ]
@@ -1473,12 +1529,13 @@
       "cycleLabel": "Spring 2027",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-baiust-spring-2027",
             "supports": [
-              "Official BAIUST notice register lists a Spring 2027 admission notice dated 12 November 2026; exact application and test dates were not transcribed."
+              "Official BAIUST notice register lists a Spring 2027 admission notice dated 12 November 2026; exact application and test dates were not transcribed.",
+              "Official notice register lists ADMISSION NOTICE: SPRING 2027 dated 12 Nov 2026; content is not readable."
             ]
           }
         ],
@@ -1492,12 +1549,19 @@
       "cycleLabel": "January 2027",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-baust-khulna-january-2027",
             "supports": [
-              "Official BAUST Khulna January-2027 undergraduate admission notice lists Bachelor programs; detailed dates remain unverified in extracted text."
+              "Official BAUST Khulna January-2027 undergraduate admission notice lists Bachelor programs; detailed dates remain unverified in extracted text.",
+              "Official January-2027 notice confirms the intake and last admission date 21 Jan 2027."
+            ]
+          },
+          {
+            "sourceId": "src-baust-khulna-portal",
+            "supports": [
+              "Live portal fee conflicts with the official PDF."
             ]
           }
         ]
@@ -1701,16 +1765,24 @@
       "unitGroup": "Unit A",
       "application": {
         "applicationUrl": "https://admission.ru.ac.bd",
-        "opensAt": "2026-11-15T12:00:00+06:00",
-        "closesAt": "2026-11-30T23:59:00+06:00"
+        "closesAt": "2026-11-30T23:59:00+06:00",
+        "opensOn": "2026-11-15",
+        "feeBDT": 1320,
+        "feeNote": "মোট ১,৩২০ টাকা (মূল ফি ১,২০০ + ১০% সার্ভিস চার্জ ১২০ টাকা)।"
       },
       "exam": {
-        "dateOnly": "2027-02-20"
+        "dateOnly": "2027-02-20",
+        "durationMinutes": 60,
+        "format": "MCQ; 80 questions; 100 marks; 0.25 negative mark per wrong answer; pass mark 40.",
+        "venue": "Rajshahi, Dhaka, Chattogram, Khulna, Rangpur, Sylhet, Mymensingh and Barishal regional centres.",
+        "note": "Unit A test: 20 Feb 2027, two shifts 11:00–12:00 and 14:00–15:00. Choose one exam zone during application; selected zone cannot be changed. Department-specific subject conditions remain in the official PDF."
       },
-      "circularIds": [],
+      "circularIds": [
+        "RU-CIRCULAR-2026-27"
+      ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-11-30T13:08:00+06:00",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
@@ -1719,9 +1791,52 @@
               "published dates and admission process",
               "official portal lists unit conditions and department seats; direct 30 Nov retrieval failed with 502"
             ]
+          },
+          {
+            "sourceId": "src-ru-application-guideline",
+            "supports": [
+              "Official application instructions, including 12:01 PM opening time and online application steps."
+            ]
+          },
+          {
+            "sourceId": "src-ru-admission-notice",
+            "supports": [
+              "Official admission notice: unit dates/shifts, test format, negative marking, centres and broad eligibility."
+            ]
+          },
+          {
+            "sourceId": "src-ru-unit-conditions",
+            "supports": [
+              "Official unit/department/institute subject-specific conditions document."
+            ]
+          },
+          {
+            "sourceId": "src-ru-department-seats",
+            "supports": [
+              "Official department seat table and unit totals."
+            ]
+          },
+          {
+            "sourceId": "src-ru-notices",
+            "supports": [
+              "Official notice register checked for admit-card and post-test announcements."
+            ]
           }
         ],
-        "changeNote": "The official RU admission portal lists separate 'Conditions for Units/Departments/Institutes' and department-seat information, but the live portal returned HTTP 502 during the 30 Nov audit. Unit-specific eligibility, fee and seat breakdowns have not been extracted; do not treat missing fields as unpublished or infer values. Keep the detail Pending Review until the official content can be retrieved."
+        "changeNote": "Published general GPA/year eligibility, unit fees including 10% service charge, unit seat totals and test format/shifts/centres are transcribed from official sources. Detailed department-level subject requirements are not fully transcribed, so the unit record remains Pending Review."
+      },
+      "seats": 1876,
+      "seatNote": "Arts 921 + Law 160 + Social Science 620 + Fine Arts 125 + IER 50 = 1,876; all units total 3,956.",
+      "eligibility": {
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "notes": [
+          "HSC/সমমান ২০২৫ বা ২০২৬। মানবিক ও ব্যবসায় শিক্ষা: SSC ও HSC-তে পৃথকভাবে GPA 3.00 এবং মোট GPA 6.50; বিজ্ঞান: প্রতিটিতে GPA 3.50 এবং মোট GPA 7.50 (চতুর্থ বিষয়সহ)।",
+          "GCE: O-Level-এ ৫টি বিষয় ও A-Level-এ অন্তত ২টি বিষয়; ৭ বিষয়ের মধ্যে কমপক্ষে ৪টি B এবং ৩টি C গ্রেড, কোনো E নয়। Diploma-in-Engineering, HSC Vocational, BFA preliminary ও সমমানের জন্য সংশ্লিষ্ট শর্ত প্রযোজ্য.",
+          "Unit A: Arts, Law, Social Science, Fine Arts ও IER; বিভাগভেদে বিষয়ভিত্তিক গ্রেড/ব্যবহারিক বা লিখিত পরীক্ষার শর্ত রয়েছে—official unit-conditions PDF দেখুন."
+        ]
       }
     },
     {
@@ -1730,16 +1845,24 @@
       "unitGroup": "Unit B",
       "application": {
         "applicationUrl": "https://admission.ru.ac.bd",
-        "opensAt": "2026-11-15T12:00:00+06:00",
-        "closesAt": "2026-11-30T23:59:00+06:00"
+        "closesAt": "2026-11-30T23:59:00+06:00",
+        "opensOn": "2026-11-15",
+        "feeBDT": 1100,
+        "feeNote": "মোট ১,১০০ টাকা (মূল ফি ১,০০০ + ১০% সার্ভিস চার্জ ১০০ টাকা)।"
       },
       "exam": {
-        "dateOnly": "2027-02-12"
+        "dateOnly": "2027-02-12",
+        "durationMinutes": 60,
+        "format": "MCQ; 80 questions; 100 marks; 0.25 negative mark per wrong answer; pass mark 40.",
+        "venue": "Rajshahi, Dhaka, Chattogram, Khulna, Rangpur, Sylhet, Mymensingh and Barishal regional centres.",
+        "note": "Unit B test: 12 Feb 2027, two shifts 11:00–12:00 and 15:00–16:00. Choose one exam zone during application; selected zone cannot be changed. IBA has an additional written stage for the shortlisted 500."
       },
-      "circularIds": [],
+      "circularIds": [
+        "RU-CIRCULAR-2026-27"
+      ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-11-30T13:08:00+06:00",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
@@ -1748,9 +1871,52 @@
               "published dates and admission process",
               "official portal lists unit conditions and department seats; direct 30 Nov retrieval failed with 502"
             ]
+          },
+          {
+            "sourceId": "src-ru-application-guideline",
+            "supports": [
+              "Official application instructions, including 12:01 PM opening time and online application steps."
+            ]
+          },
+          {
+            "sourceId": "src-ru-admission-notice",
+            "supports": [
+              "Official admission notice: unit dates/shifts, test format, negative marking, centres and broad eligibility."
+            ]
+          },
+          {
+            "sourceId": "src-ru-unit-conditions",
+            "supports": [
+              "Official unit/department/institute subject-specific conditions document."
+            ]
+          },
+          {
+            "sourceId": "src-ru-department-seats",
+            "supports": [
+              "Official department seat table and unit totals."
+            ]
+          },
+          {
+            "sourceId": "src-ru-notices",
+            "supports": [
+              "Official notice register checked for admit-card and post-test announcements."
+            ]
           }
         ],
-        "changeNote": "The official RU admission portal lists separate 'Conditions for Units/Departments/Institutes' and department-seat information, but the live portal returned HTTP 502 during the 30 Nov audit. Unit-specific eligibility, fee and seat breakdowns have not been extracted; do not treat missing fields as unpublished or infer values. Keep the detail Pending Review until the official content can be retrieved."
+        "changeNote": "Published general GPA/year eligibility, unit fees including 10% service charge, unit seat totals and test format/shifts/centres are transcribed from official sources. Detailed department-level subject requirements are not fully transcribed, so the unit record remains Pending Review."
+      },
+      "seats": 544,
+      "seatNote": "Business Studies 500 + IBA 44 = 544; all units total 3,956.",
+      "eligibility": {
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "notes": [
+          "HSC/সমমান ২০২৫ বা ২০২৬। মানবিক ও ব্যবসায় শিক্ষা: SSC ও HSC-তে পৃথকভাবে GPA 3.00 এবং মোট GPA 6.50; বিজ্ঞান: প্রতিটিতে GPA 3.50 এবং মোট GPA 7.50 (চতুর্থ বিষয়সহ)।",
+          "GCE: O-Level-এ ৫টি বিষয় ও A-Level-এ অন্তত ২টি বিষয়; ৭ বিষয়ের মধ্যে কমপক্ষে ৪টি B এবং ৩টি C গ্রেড, কোনো E নয়। Diploma-in-Engineering, HSC Vocational, BFA preliminary ও সমমানের জন্য সংশ্লিষ্ট শর্ত প্রযোজ্য.",
+          "Unit B: Business Studies ও IBA; Business এবং non-business প্রার্থীর বিষয়বিন্যাস আলাদা। IBA-তে English MCQ-তে অন্তত 10/25 পেতে হবে; শীর্ষ 500 জন লিখিত পরীক্ষায় যায়."
+        ]
       }
     },
     {
@@ -1759,16 +1925,24 @@
       "unitGroup": "Unit C",
       "application": {
         "applicationUrl": "https://admission.ru.ac.bd",
-        "opensAt": "2026-11-15T12:00:00+06:00",
-        "closesAt": "2026-11-30T23:59:00+06:00"
+        "closesAt": "2026-11-30T23:59:00+06:00",
+        "opensOn": "2026-11-15",
+        "feeBDT": 1320,
+        "feeNote": "মোট ১,৩২০ টাকা (মূল ফি ১,২০০ + ১০% সার্ভিস চার্জ ১২০ টাকা)।"
       },
       "exam": {
-        "dateOnly": "2027-02-13"
+        "dateOnly": "2027-02-13",
+        "durationMinutes": 60,
+        "format": "MCQ; 80 questions; 100 marks; 0.25 negative mark per wrong answer; pass mark 40.",
+        "venue": "Rajshahi, Dhaka, Chattogram, Khulna, Rangpur, Sylhet, Mymensingh and Barishal regional centres.",
+        "note": "Unit C test: 13 Feb 2027, two shifts 11:00–12:00 and 14:00–15:00. Choose one exam zone during application; selected zone cannot be changed. Department-specific subject conditions remain in the official PDF."
       },
-      "circularIds": [],
+      "circularIds": [
+        "RU-CIRCULAR-2026-27"
+      ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-11-30T13:08:00+06:00",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
@@ -1777,9 +1951,52 @@
               "published dates and admission process",
               "official portal lists unit conditions and department seats; direct 30 Nov retrieval failed with 502"
             ]
+          },
+          {
+            "sourceId": "src-ru-application-guideline",
+            "supports": [
+              "Official application instructions, including 12:01 PM opening time and online application steps."
+            ]
+          },
+          {
+            "sourceId": "src-ru-admission-notice",
+            "supports": [
+              "Official admission notice: unit dates/shifts, test format, negative marking, centres and broad eligibility."
+            ]
+          },
+          {
+            "sourceId": "src-ru-unit-conditions",
+            "supports": [
+              "Official unit/department/institute subject-specific conditions document."
+            ]
+          },
+          {
+            "sourceId": "src-ru-department-seats",
+            "supports": [
+              "Official department seat table and unit totals."
+            ]
+          },
+          {
+            "sourceId": "src-ru-notices",
+            "supports": [
+              "Official notice register checked for admit-card and post-test announcements."
+            ]
           }
         ],
-        "changeNote": "The official RU admission portal lists separate 'Conditions for Units/Departments/Institutes' and department-seat information, but the live portal returned HTTP 502 during the 30 Nov audit. Unit-specific eligibility, fee and seat breakdowns have not been extracted; do not treat missing fields as unpublished or infer values. Keep the detail Pending Review until the official content can be retrieved."
+        "changeNote": "Published general GPA/year eligibility, unit fees including 10% service charge, unit seat totals and test format/shifts/centres are transcribed from official sources. Detailed department-level subject requirements are not fully transcribed, so the unit record remains Pending Review."
+      },
+      "seats": 1536,
+      "seatNote": "Science 625 + Agriculture 120 + Engineering 256 + Life Sciences 295 + Geosciences 135 + Fisheries 50 + Veterinary 55 = 1,536; all units total 3,956.",
+      "eligibility": {
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "notes": [
+          "HSC/সমমান ২০২৫ বা ২০২৬। মানবিক ও ব্যবসায় শিক্ষা: SSC ও HSC-তে পৃথকভাবে GPA 3.00 এবং মোট GPA 6.50; বিজ্ঞান: প্রতিটিতে GPA 3.50 এবং মোট GPA 7.50 (চতুর্থ বিষয়সহ)।",
+          "GCE: O-Level-এ ৫টি বিষয় ও A-Level-এ অন্তত ২টি বিষয়; ৭ বিষয়ের মধ্যে কমপক্ষে ৪টি B এবং ৩টি C গ্রেড, কোনো E নয়। Diploma-in-Engineering, HSC Vocational, BFA preliminary ও সমমানের জন্য সংশ্লিষ্ট শর্ত প্রযোজ্য.",
+          "Unit C: Science, Biological Sciences, Agriculture, Engineering, Geosciences, Fisheries ও Veterinary; বিভাগভেদে বিষয়-প্রাক্‌শর্ত official unit-conditions PDF-এ নির্ধারিত."
+        ]
       }
     },
     {
@@ -1815,17 +2032,14 @@
           {
             "sourceId": "src-ju-revised-circular-2026-11-29",
             "supports": [
-              "revised 29 November 2026 official circular",
-              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
-              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
-              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous."
             ]
           }
         ],
-        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+        "changeNote": "Revised official circular and detailed unit/group table both confirm 1,848 seats; no seat-total discrepancy remains."
       },
       "seats": 424,
-      "seatNote": "Official revised circular unit-table value. The circular headline states 1,984 total seats, while the detailed unit table sums to 1,848; the difference remains unresolved.",
+      "seatNote": "Official revised circular unit/group value; all seven unit/group totals sum to 1,848 overall.",
       "eligibility": {
         "earliestSscYear": 2023,
         "eligibleHscYears": [
@@ -1874,17 +2088,14 @@
           {
             "sourceId": "src-ju-revised-circular-2026-11-29",
             "supports": [
-              "revised 29 November 2026 official circular",
-              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
-              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
-              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous."
             ]
           }
         ],
-        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+        "changeNote": "Revised official circular and detailed unit/group table both confirm 1,848 seats; no seat-total discrepancy remains."
       },
       "seats": 396,
-      "seatNote": "Official revised circular unit-table value. The circular headline states 1,984 total seats, while the detailed unit table sums to 1,848; the difference remains unresolved.",
+      "seatNote": "Official revised circular unit/group value; all seven unit/group totals sum to 1,848 overall.",
       "eligibility": {
         "earliestSscYear": 2023,
         "eligibleHscYears": [
@@ -1930,17 +2141,14 @@
           {
             "sourceId": "src-ju-revised-circular-2026-11-29",
             "supports": [
-              "revised 29 November 2026 official circular",
-              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
-              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
-              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous."
             ]
           }
         ],
-        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+        "changeNote": "Revised official circular and detailed unit/group table both confirm 1,848 seats; no seat-total discrepancy remains."
       },
       "seats": 402,
-      "seatNote": "Official revised circular unit-table value. The circular headline states 1,984 total seats, while the detailed unit table sums to 1,848; the difference remains unresolved.",
+      "seatNote": "Official revised circular unit/group value; all seven unit/group totals sum to 1,848 overall.",
       "eligibility": {
         "earliestSscYear": 2023,
         "eligibleHscYears": [
@@ -1986,17 +2194,14 @@
           {
             "sourceId": "src-ju-revised-circular-2026-11-29",
             "supports": [
-              "revised 29 November 2026 official circular",
-              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
-              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
-              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous."
             ]
           }
         ],
-        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+        "changeNote": "Revised official circular and detailed unit/group table both confirm 1,848 seats; no seat-total discrepancy remains."
       },
       "seats": 316,
-      "seatNote": "Official revised circular unit-table value. The circular headline states 1,984 total seats, while the detailed unit table sums to 1,848; the difference remains unresolved.",
+      "seatNote": "Official revised circular unit/group value; all seven unit/group totals sum to 1,848 overall.",
       "eligibility": {
         "earliestSscYear": 2023,
         "eligibleHscYears": [
@@ -2045,17 +2250,14 @@
           {
             "sourceId": "src-ju-revised-circular-2026-11-29",
             "supports": [
-              "revised 29 November 2026 official circular",
-              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
-              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
-              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous."
             ]
           }
         ],
-        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+        "changeNote": "Revised official circular and detailed unit/group table both confirm 1,848 seats; no seat-total discrepancy remains."
       },
       "seats": 176,
-      "seatNote": "Official revised circular unit-table value. The circular headline states 1,984 total seats, while the detailed unit table sums to 1,848; the difference remains unresolved.",
+      "seatNote": "Official revised circular unit/group value; all seven unit/group totals sum to 1,848 overall.",
       "eligibility": {
         "earliestSscYear": 2023,
         "eligibleHscYears": [
@@ -2101,17 +2303,14 @@
           {
             "sourceId": "src-ju-revised-circular-2026-11-29",
             "supports": [
-              "revised 29 November 2026 official circular",
-              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
-              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
-              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous."
             ]
           }
         ],
-        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+        "changeNote": "Revised official circular and detailed unit/group table both confirm 1,848 seats; no seat-total discrepancy remains."
       },
       "seats": 64,
-      "seatNote": "Official revised circular unit-table value. The circular headline states 1,984 total seats, while the detailed unit table sums to 1,848; the difference remains unresolved.",
+      "seatNote": "Official revised circular unit/group value; all seven unit/group totals sum to 1,848 overall.",
       "eligibility": {
         "earliestSscYear": 2023,
         "eligibleHscYears": [
@@ -2160,17 +2359,14 @@
           {
             "sourceId": "src-ju-revised-circular-2026-11-29",
             "supports": [
-              "revised 29 November 2026 official circular",
-              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
-              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
-              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous."
             ]
           }
         ],
-        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+        "changeNote": "Revised official circular and detailed unit/group table both confirm 1,848 seats; no seat-total discrepancy remains."
       },
       "seats": 70,
-      "seatNote": "Official revised circular unit-table value. The circular headline states 1,984 total seats, while the detailed unit table sums to 1,848; the difference remains unresolved.",
+      "seatNote": "Official revised circular unit/group value; all seven unit/group totals sum to 1,848 overall.",
       "eligibility": {
         "earliestSscYear": 2023,
         "eligibleHscYears": [
@@ -2203,7 +2399,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-11-30T13:05:11+06:00",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -2219,9 +2415,15 @@
               "official admission portal confirms application portal opening date",
               "official portal last checked 29 Nov: application opened 22 Nov 2026 at 10:00, conflicting with circular's 25 Nov 12:00"
             ]
+          },
+          {
+            "sourceId": "src-jnu-launch-news",
+            "supports": [
+              "Official 29 Nov news reports the online admission process was inaugurated on 25 Nov; it does not resolve the portal's 22 Nov timestamp or HSC-year conflict."
+            ]
           }
         ],
-        "changeNote": "The signed 11 Nov circular is internally inconsistent: its English section says HSC/Equivalent 2026, while its Bengali section says 2025. It also gives application opening as 25 Nov 2026 at 12:00, while the official admission portal last reported 22 Nov at 10:00. Keep the portal date as the displayed opening but mark the opening/eligibility fields Pending Review until JnU clarifies. The circular permits 2026 HSC supplementary candidates who failed in at most two subjects to apply subject to SSC and unit criteria; no admit-card, result, waiting-list or subsequent admission dates are specified there."
+        "changeNote": "The signed circular's English/Bangla eligibility years conflict, and its 25 Nov 12:00 opening date conflicts with the portal's 22 Nov 10:00 timestamp. Official news on 29 Nov reports the process inauguration on 25 Nov, but does not explain the earlier portal timestamp; all affected details remain Pending Review."
       },
       "eligibility": {
         "eligibleSscYears": [
@@ -2258,7 +2460,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-11-30T13:05:11+06:00",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -2274,9 +2476,15 @@
               "official admission portal confirms application portal opening date",
               "official portal last checked 29 Nov: application opened 22 Nov 2026 at 10:00, conflicting with circular's 25 Nov 12:00"
             ]
+          },
+          {
+            "sourceId": "src-jnu-launch-news",
+            "supports": [
+              "Official 29 Nov news reports the online admission process was inaugurated on 25 Nov; it does not resolve the portal's 22 Nov timestamp or HSC-year conflict."
+            ]
           }
         ],
-        "changeNote": "The signed 11 Nov circular is internally inconsistent: its English section says HSC/Equivalent 2026, while its Bengali section says 2025. It also gives application opening as 25 Nov 2026 at 12:00, while the official admission portal last reported 22 Nov at 10:00. Keep the portal date as the displayed opening but mark the opening/eligibility fields Pending Review until JnU clarifies. The circular permits 2026 HSC supplementary candidates who failed in at most two subjects to apply subject to SSC and unit criteria; no admit-card, result, waiting-list or subsequent admission dates are specified there."
+        "changeNote": "The signed circular's English/Bangla eligibility years conflict, and its 25 Nov 12:00 opening date conflicts with the portal's 22 Nov 10:00 timestamp. Official news on 29 Nov reports the process inauguration on 25 Nov, but does not explain the earlier portal timestamp; all affected details remain Pending Review."
       },
       "eligibility": {
         "eligibleSscYears": [
@@ -2313,7 +2521,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-11-30T13:05:11+06:00",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -2329,9 +2537,15 @@
               "official admission portal confirms application portal opening date",
               "official portal last checked 29 Nov: application opened 22 Nov 2026 at 10:00, conflicting with circular's 25 Nov 12:00"
             ]
+          },
+          {
+            "sourceId": "src-jnu-launch-news",
+            "supports": [
+              "Official 29 Nov news reports the online admission process was inaugurated on 25 Nov; it does not resolve the portal's 22 Nov timestamp or HSC-year conflict."
+            ]
           }
         ],
-        "changeNote": "The signed 11 Nov circular is internally inconsistent: its English section says HSC/Equivalent 2026, while its Bengali section says 2025. It also gives application opening as 25 Nov 2026 at 12:00, while the official admission portal last reported 22 Nov at 10:00. Keep the portal date as the displayed opening but mark the opening/eligibility fields Pending Review until JnU clarifies. The circular permits 2026 HSC supplementary candidates who failed in at most two subjects to apply subject to SSC and unit criteria; no admit-card, result, waiting-list or subsequent admission dates are specified there."
+        "changeNote": "The signed circular's English/Bangla eligibility years conflict, and its 25 Nov 12:00 opening date conflicts with the portal's 22 Nov 10:00 timestamp. Official news on 29 Nov reports the process inauguration on 25 Nov, but does not explain the earlier portal timestamp; all affected details remain Pending Review."
       },
       "eligibility": {
         "eligibleSscYears": [
@@ -2368,7 +2582,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-11-30T13:05:11+06:00",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -2384,9 +2598,15 @@
               "official admission portal confirms application portal opening date",
               "official portal last checked 29 Nov: application opened 22 Nov 2026 at 10:00, conflicting with circular's 25 Nov 12:00"
             ]
+          },
+          {
+            "sourceId": "src-jnu-launch-news",
+            "supports": [
+              "Official 29 Nov news reports the online admission process was inaugurated on 25 Nov; it does not resolve the portal's 22 Nov timestamp or HSC-year conflict."
+            ]
           }
         ],
-        "changeNote": "The signed 11 Nov circular is internally inconsistent: its English section says HSC/Equivalent 2026, while its Bengali section says 2025. It also gives application opening as 25 Nov 2026 at 12:00, while the official admission portal last reported 22 Nov at 10:00. Keep the portal date as the displayed opening but mark the opening/eligibility fields Pending Review until JnU clarifies. The circular permits 2026 HSC supplementary candidates who failed in at most two subjects to apply subject to SSC and unit criteria; no admit-card, result, waiting-list or subsequent admission dates are specified there."
+        "changeNote": "The signed circular's English/Bangla eligibility years conflict, and its 25 Nov 12:00 opening date conflicts with the portal's 22 Nov 10:00 timestamp. Official news on 29 Nov reports the process inauguration on 25 Nov, but does not explain the earlier portal timestamp; all affected details remain Pending Review."
       },
       "eligibility": {
         "eligibleSscYears": [
@@ -2423,7 +2643,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-11-30T13:05:11+06:00",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -2439,9 +2659,15 @@
               "official admission portal confirms application portal opening date",
               "official portal last checked 29 Nov: application opened 22 Nov 2026 at 10:00, conflicting with circular's 25 Nov 12:00"
             ]
+          },
+          {
+            "sourceId": "src-jnu-launch-news",
+            "supports": [
+              "Official 29 Nov news reports the online admission process was inaugurated on 25 Nov; it does not resolve the portal's 22 Nov timestamp or HSC-year conflict."
+            ]
           }
         ],
-        "changeNote": "The signed 11 Nov circular is internally inconsistent: its English section says HSC/Equivalent 2026, while its Bengali section says 2025. It also gives application opening as 25 Nov 2026 at 12:00, while the official admission portal last reported 22 Nov at 10:00. Keep the portal date as the displayed opening but mark the opening/eligibility fields Pending Review until JnU clarifies. The circular permits 2026 HSC supplementary candidates who failed in at most two subjects to apply subject to SSC and unit criteria; no admit-card, result, waiting-list or subsequent admission dates are specified there."
+        "changeNote": "The signed circular's English/Bangla eligibility years conflict, and its 25 Nov 12:00 opening date conflicts with the portal's 22 Nov 10:00 timestamp. Official news on 29 Nov reports the process inauguration on 25 Nov, but does not explain the earlier portal timestamp; all affected details remain Pending Review."
       },
       "eligibility": {
         "eligibleSscYears": [
@@ -3035,23 +3261,25 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-sust-reschedule",
             "supports": [
-              "SUST press release dated 1 November 2026"
+              "SUST press release dated 1 November 2026",
+              "Third-party mirror only; not direct official confirmation."
             ]
           },
           {
             "sourceId": "src-sust-official",
             "supports": [
-              "issuing university"
+              "issuing university",
+              "Official site returned 403 in the 1 Dec audit."
             ]
           }
         ],
-        "changeNote": "শাহজালাল বিশ্ববিদ্যালয়ের ১ নভেম্বরের প্রেস বিজ্ঞপ্তিতে ১৭–১৮ জানুয়ারি ২০২৭ তারিখ নিশ্চিত; ইউনিটভিত্তিক দিন ও আবেদন সময় এখনো এই বিজ্ঞপ্তিতে নেই।"
+        "changeNote": "The reported 17–18 Jan dates come from a third-party press-release copy; direct official SUST confirmation was unavailable (403)."
       }
     },
     {
@@ -3061,32 +3289,35 @@
       "seats": 1309,
       "application": {
         "applicationUrl": "https://ugadmission.buet.ac.bd/",
-        "opensAt": "2026-12-01T10:00:00+06:00",
         "closesOn": "2027-01-07",
-        "feePaymentDeadlineOn": "2027-01-08"
+        "feePaymentDeadlineOn": "2027-01-08",
+        "opensOn": "2026-12-01",
+        "status": "pending_review"
       },
       "exam": {
         "dateOnly": "2027-02-01"
       },
       "circularIds": [],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-buet-admission-portal",
             "supports": [
-              "official admission portal"
+              "official admission portal",
+              "Official portal page returned no readable schedule text in the 1 Dec audit."
             ]
           },
           {
             "sourceId": "src-buet-admission-bdnews24",
             "supports": [
-              "application/test dates and seats"
+              "application/test dates and seats",
+              "Tier 3 report provides date/seat leads only; not official confirmation."
             ]
           }
         ],
-        "changeNote": "BUET-এর ২০২৬–২৭ বিজ্ঞপ্তি প্রকাশের খবর ও ভর্তি পোর্টাল মিলিয়ে তারিখগুলো নেওয়া হয়েছে; আবেদন ফি প্রদানের সময়সীমা ও পরীক্ষার তারিখ বিজ্ঞপ্তির বিবরণ অনুযায়ী।"
+        "changeNote": "Reported dates, 1,309 seats and eligibility remain unconfirmed by a readable official circular/portal. The bdnews24 report does not name a responsible official. The reported 1 Dec opening has no time in the report; no 10:00 time is retained."
       }
     },
     {
@@ -4646,7 +4877,7 @@
       "application": {
         "applicationUrl": "https://admission.baust.edu.bd/",
         "closesOn": "2026-11-26",
-        "status": "awaiting_official_notice"
+        "status": "pending_review"
       },
       "exam": {
         "note": "Official BAUST site labels this intake Winter 2027. An exam date/time was not verifiable in the reviewed official page; do not infer one."
@@ -4654,17 +4885,35 @@
       "programmes": [],
       "circularIds": [],
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-baust-saidpur-winter-2027",
             "supports": [
               "official BAUST page identifies Winter 2027 and application deadline 26 November 2026"
             ]
+          },
+          {
+            "sourceId": "src-baust-saidpur-result",
+            "supports": [
+              "Official BAUST notice archive lists the Winter 2027 admission-test result notice dated 29 Nov 2026; attachment content is not text-accessible."
+            ]
+          },
+          {
+            "sourceId": "src-baust-saidpur-limited-seats",
+            "supports": [
+              "Official BAUST notice archive lists the Winter 2027 limited-seats second-phase notice dated 30 Nov 2026; attachment content is not text-accessible."
+            ]
+          },
+          {
+            "sourceId": "src-baust-saidpur-homepage",
+            "supports": [
+              "Current official homepage displays Admissions Open for the limited-seats Winter 2027 second phase; no closing date is visible."
+            ]
           }
         ],
-        "changeNote": "Official page confirms the Winter 2027 application deadline. Opening date, application fee, exam date and test format were not reliably exposed on the reviewed official page."
+        "changeNote": "The first-phase deadline was 26 Nov; an official result notice appeared 29 Nov and a limited-seats second-phase notice appeared 30 Nov. The homepage currently says the second phase is open, but attachment text and the new closing date/fee/selection details are not accessible; keep the overall application status Pending Review."
       }
     },
     {
@@ -4685,7 +4934,7 @@
         "venue": "BAUET Campus, Qadirabad Cantonment, Natore",
         "format": "MCQ",
         "durationMinutes": 60,
-        "note": "অফিসিয়াল Winter-2026 বিজ্ঞপ্তি অনুযায়ী ফল ১২ জানুয়ারি ২০২৭ প্রকাশের কথা; আবেদন শুরুর তারিখ বিজ্ঞপ্তিতে উল্লেখ নেই।"
+        "note": "অফিসিয়াল Winter-2026 বিজ্ঞপ্তি অনুযায়ী ফল ১২ জানুয়ারি ২০২৭ প্রকাশের কথা; আবেদন শুরুর তারিখ বিজ্ঞপ্তিতে উল্লেখ নেই। The official circular says the admit card becomes downloadable after payment verification (normally 24 hours, 72 hours on weekends) and before the test. Selected names are published on the university website/notice board; a doctor's recommendation is required before admission. No final reporting or fee-payment deadline is stated."
       },
       "seats": 435,
       "programmes": [
@@ -4731,7 +4980,7 @@
       "circularIds": [],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-bauet-winter-2026",
@@ -4740,7 +4989,7 @@
             ]
           }
         ],
-        "changeNote": "Winter-2026 notice is the university's published intake for January 2027. Application opening date was not stated; only the deadline, test and result dates are transcribed."
+        "changeNote": "Official circular rechecked: admit card is downloadable after payment verification (normally 24h, 72h on weekends); selected names are posted on the website/notice board and a doctor's recommendation is required before admission. No final reporting/document/fee deadline is specified."
       }
     },
     {
@@ -4749,7 +4998,7 @@
       "unitGroup": "Undergraduate programs — Spring 2027",
       "application": {
         "applicationUrl": "https://admission.baiust.ac.bd/",
-        "status": "awaiting_official_notice"
+        "status": "pending_review"
       },
       "exam": {
         "note": "Official BAIUST notice register lists a Spring 2027 admission notice (12 November 2026); its accessible official portal did not expose the date schedule in the text reviewed."
@@ -4758,16 +5007,17 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-baiust-spring-2027",
             "supports": [
-              "official BAIUST notice register and live admission portal show a Spring 2027 admission notice"
+              "official BAIUST notice register and live admission portal show a Spring 2027 admission notice",
+              "Official notice register confirms a Spring 2027 admission notice exists; exact undergraduate details were not retrievable."
             ]
           }
         ],
-        "changeNote": "Spring 2027 intake is officially listed, but exact application opening/closing, fees and admission test dates still need transcription from the signed notice."
+        "changeNote": "The official notice register lists a Spring 2027 admission notice dated 12 Nov, but the notice content is not readable in this audit. Exact undergraduate application dates, fee, eligibility, admit-card/test and result stages remain Pending Review."
       }
     },
     {
@@ -4776,12 +5026,14 @@
       "unitGroup": "Undergraduate programs — January 2027",
       "application": {
         "applicationUrl": "https://admission.baustkhulna.ac.bd/",
-        "feeBDT": 1000,
-        "feeNote": "অফিসিয়াল Admission Portal-এ form fee ১,০০০ টাকা দেখানো হয়েছে।",
-        "status": "awaiting_official_notice"
+        "feeNote": "অফিসিয়াল January-2027 বিজ্ঞপ্তিতে ফর্ম ফি ৭০০ টাকা; লাইভ ভর্তি পোর্টালে ১,০০০ টাকা দেখাচ্ছে। কর্তৃপক্ষের স্পষ্টীকরণ না পাওয়া পর্যন্ত নির্দিষ্ট ফি Pending Review.",
+        "status": "pending_review"
       },
       "exam": {
-        "note": "Official January-2027 admission notice lists four-year Bachelor programs. Exact application dates, test date/time and admission schedule were not reliably extracted from the accessible notice text."
+        "note": "Spot admission test/assessment is held during form submission; no fixed test date/time is published. BSc: Mathematics 40, Physics 30, Chemistry 20, English 10. BA English: English 65 (MCQ & descriptive), Bangla 25, General Knowledge 10. BBA: English 30, Bangla 10, ICT 10, plus 50 group-specific marks (Science: Mathematics 40 + Analytical Ability 10; Business: Principles of Business 25 + Accounting 25; Arts: General Knowledge 40 + Analytical Ability 10).",
+        "durationMinutes": 60,
+        "format": "Written & MCQ; HSC syllabus; 100 marks.",
+        "venue": "BAUST Khulna Campus, Khulna."
       },
       "programmes": [
         "Civil Engineering",
@@ -4794,16 +5046,36 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-baust-khulna-january-2027",
             "supports": [
-              "official January-2027 admission notice lists Bachelor programs and official portal lists BDT 1,000 form fee"
+              "official January-2027 admission notice lists Bachelor programs and official portal lists BDT 1,000 form fee",
+              "Official January-2027 notice PDF: programmes, eligibility, test pattern, BDT 700 stated form fee and 21 Jan 2027 last admission date."
+            ]
+          },
+          {
+            "sourceId": "src-baust-khulna-portal",
+            "supports": [
+              "Live official admission portal displays BDT 1,000, conflicting with the PDF's BDT 700."
             ]
           }
         ],
-        "changeNote": "Official notice and application portal exist; detailed application/test dates must be transcribed from the complete four-page notice before being added."
+        "changeNote": "Official January-2027 notice confirms six Bachelor programmes, HSC 2024–2026 eligibility, programme-specific GPA and test pattern, spot assessment during form submission, and last date of admission 21 Jan 2027. The PDF states BDT 700 while the live official portal displays BDT 1,000; the opening date and exact fee remain Pending Review."
+      },
+      "eligibility": {
+        "eligibleHscYears": [
+          2024,
+          2025,
+          2026
+        ],
+        "notes": [
+          "BSc in CE/CSE/EEE/ME: SSC/Dakhil ও HSC/Alim-এর মোট GPA কমপক্ষে 6.00 (চতুর্থ বিষয়সহ); সংশ্লিষ্ট বিষয়ে Diploma holders আবেদন করতে পারে.",
+          "BSc GCE: O-Level-এ Mathematics, Physics ও Chemistry-সহ ৫ বিষয়ে অন্তত C; A-Level-এ Mathematics এবং Physics/Chemistry-সহ ২ বিষয়ে অন্তত C; A/O মোট GPA 6; কোনো E grade গ্রহণযোগ্য নয়.",
+          "BBA ও BA (Honours) in English: SSC ও HSC মোট GPA কমপক্ষে 5.50 (চতুর্থ বিষয়সহ); HSC/সমমান 2024, 2025 বা 2026-এ উত্তীর্ণ হতে হবে.",
+          "BBA/English GCE: O-Level-এ Mathematics, Physics ও Chemistry-সহ ৫ বিষয়ে অন্তত C; A-Level-এ ২ বিষয়ে অন্তত C; A/O মোট GPA 6; কোনো E বা F grade গ্রহণযোগ্য নয়."
+        ]
       }
     }
   ],
@@ -5193,11 +5465,10 @@
       "type": "application_open",
       "title": "অনলাইন আবেদন শুরু",
       "appliesToAllUnits": true,
-      "startsAt": "2026-11-15T12:00:00+06:00",
       "dateOnly": "2026-11-15",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
@@ -5205,8 +5476,39 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ru-application-guideline",
+            "supports": [
+              "Official application instructions, including 12:01 PM opening time and online application steps."
+            ]
+          },
+          {
+            "sourceId": "src-ru-admission-notice",
+            "supports": [
+              "Official admission notice: unit dates/shifts, test format, negative marking, centres and broad eligibility."
+            ]
+          },
+          {
+            "sourceId": "src-ru-unit-conditions",
+            "supports": [
+              "Official unit/department/institute subject-specific conditions document."
+            ]
+          },
+          {
+            "sourceId": "src-ru-department-seats",
+            "supports": [
+              "Official department seat table and unit totals."
+            ]
+          },
+          {
+            "sourceId": "src-ru-notices",
+            "supports": [
+              "Official notice register checked for admit-card and post-test announcements."
+            ]
           }
-        ]
+        ],
+        "changeNote": "Opening date 15 Nov is confirmed; official home page shows 12:00 PM while the application guideline says 12:01 PM, so no exact opening minute is asserted."
       }
     },
     {
@@ -5219,13 +5521,20 @@
       "dateOnly": "2026-11-30",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
             "supports": [
               "2026–27 admission information",
-              "published dates and admission process"
+              "published dates and admission process",
+              "Official portal Important Dates section confirms the listed date."
+            ]
+          },
+          {
+            "sourceId": "src-ru-admission-notice",
+            "supports": [
+              "Official admission notice confirms this unit/application milestone."
             ]
           }
         ]
@@ -5240,17 +5549,25 @@
       "dateOnly": "2027-02-20",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
             "supports": [
               "2026–27 admission information",
-              "published dates and admission process"
+              "published dates and admission process",
+              "Official portal Important Dates section confirms the listed date."
+            ]
+          },
+          {
+            "sourceId": "src-ru-admission-notice",
+            "supports": [
+              "Official admission notice confirms this unit/application milestone."
             ]
           }
         ]
-      }
+      },
+      "description": "20 Feb 2027; shifts 11:00–12:00 and 14:00–15:00. Eight regional centres; select a zone at application."
     },
     {
       "id": "RU-B-EXAM",
@@ -5261,17 +5578,25 @@
       "dateOnly": "2027-02-12",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
             "supports": [
               "2026–27 admission information",
-              "published dates and admission process"
+              "published dates and admission process",
+              "Official portal Important Dates section confirms the listed date."
+            ]
+          },
+          {
+            "sourceId": "src-ru-admission-notice",
+            "supports": [
+              "Official admission notice confirms this unit/application milestone."
             ]
           }
         ]
-      }
+      },
+      "description": "12 Feb 2027; shifts 11:00–12:00 and 15:00–16:00. IBA has an additional written stage for the shortlisted 500."
     },
     {
       "id": "RU-C-EXAM",
@@ -5282,17 +5607,25 @@
       "dateOnly": "2027-02-13",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
             "supports": [
               "2026–27 admission information",
-              "published dates and admission process"
+              "published dates and admission process",
+              "Official portal Important Dates section confirms the listed date."
+            ]
+          },
+          {
+            "sourceId": "src-ru-admission-notice",
+            "supports": [
+              "Official admission notice confirms this unit/application milestone."
             ]
           }
         ]
-      }
+      },
+      "description": "13 Feb 2027; shifts 11:00–12:00 and 14:00–15:00. Eight regional centres; select a zone at application."
     },
     {
       "id": "JU-APP-OPEN",
@@ -5316,14 +5649,11 @@
           {
             "sourceId": "src-ju-revised-circular-2026-11-29",
             "supports": [
-              "revised 29 November 2026 official circular",
-              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
-              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
-              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous."
             ]
           }
         ],
-        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+        "changeNote": "Revised official circular and detailed unit/group table both confirm 1,848 seats; no seat-total discrepancy remains."
       }
     },
     {
@@ -5348,14 +5678,11 @@
           {
             "sourceId": "src-ju-revised-circular-2026-11-29",
             "supports": [
-              "revised 29 November 2026 official circular",
-              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
-              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
-              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous."
             ]
           }
         ],
-        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+        "changeNote": "Revised official circular and detailed unit/group table both confirm 1,848 seats; no seat-total discrepancy remains."
       }
     },
     {
@@ -5379,14 +5706,11 @@
           {
             "sourceId": "src-ju-revised-circular-2026-11-29",
             "supports": [
-              "revised 29 November 2026 official circular",
-              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
-              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
-              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous."
             ]
           }
         ],
-        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+        "changeNote": "Revised official circular and detailed unit/group table both confirm 1,848 seats; no seat-total discrepancy remains."
       }
     },
     {
@@ -5414,14 +5738,11 @@
           {
             "sourceId": "src-ju-revised-circular-2026-11-29",
             "supports": [
-              "revised 29 November 2026 official circular",
-              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
-              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
-              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous."
             ]
           }
         ],
-        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+        "changeNote": "Revised official circular and detailed unit/group table both confirm 1,848 seats; no seat-total discrepancy remains."
       }
     },
     {
@@ -5434,7 +5755,7 @@
       "dateOnly": "2026-11-22",
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-11-30T13:05:11+06:00",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -5450,9 +5771,15 @@
               "official admission portal confirms application portal opening date",
               "official portal: opening 22 Nov 10:00"
             ]
+          },
+          {
+            "sourceId": "src-jnu-launch-news",
+            "supports": [
+              "Official 29 Nov news reports the process inauguration on 25 Nov; the portal's 22 Nov 10:00 timestamp remains unexplained."
+            ]
           }
         ],
-        "changeNote": "Official portal last checked 29 Nov reports 22 Nov 10:00, while the signed circular states 25 Nov 12:00. Retain Pending Review until the issuing authority clarifies."
+        "changeNote": "The signed circular's English/Bangla eligibility years conflict, and its 25 Nov 12:00 opening date conflicts with the portal's 22 Nov 10:00 timestamp. Official news on 29 Nov reports the process inauguration on 25 Nov, but does not explain the earlier portal timestamp; all affected details remain Pending Review."
       }
     },
     {
@@ -6262,23 +6589,25 @@
       "admissionDetailId": "SUST-ALL-2026-27",
       "dateOnly": "2027-01-17",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-sust-reschedule",
             "supports": [
-              "SUST press release dated 1 November 2026"
+              "SUST press release dated 1 November 2026",
+              "Third-party mirror only; not direct official confirmation."
             ]
           },
           {
             "sourceId": "src-sust-official",
             "supports": [
-              "issuing university"
+              "issuing university",
+              "Official site returned 403 in the 1 Dec audit."
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "Third-party press-release copy reports this date; no directly accessible SUST notice was found in the 1 Dec audit."
       }
     },
     {
@@ -6289,23 +6618,25 @@
       "admissionDetailId": "SUST-ALL-2026-27",
       "dateOnly": "2027-01-18",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-sust-reschedule",
             "supports": [
-              "SUST press release dated 1 November 2026"
+              "SUST press release dated 1 November 2026",
+              "Third-party mirror only; not direct official confirmation."
             ]
           },
           {
             "sourceId": "src-sust-official",
             "supports": [
-              "issuing university"
+              "issuing university",
+              "Official site returned 403 in the 1 Dec audit."
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "Third-party press-release copy reports this date; no directly accessible SUST notice was found in the 1 Dec audit."
       }
     },
     {
@@ -6314,26 +6645,27 @@
       "type": "application_open",
       "title": "BUET অনলাইন আবেদন শুরু",
       "appliesToAllUnits": true,
-      "startsAt": "2026-12-01T10:00:00+06:00",
       "dateOnly": "2026-12-01",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-buet-admission-portal",
             "supports": [
-              "official admission portal"
+              "official admission portal",
+              "Official portal was checked on 1 Dec but no readable schedule was exposed."
             ]
           },
           {
             "sourceId": "src-buet-admission-bdnews24",
             "supports": [
-              "application/test dates and seats"
+              "application/test dates and seats",
+              "Tier 3 report only; no named responsible official or direct official circular link."
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "Date is reported by bdnews24 but not confirmed by a readable official circular/portal; keep Pending Review."
       }
     },
     {
@@ -6344,23 +6676,25 @@
       "appliesToAllUnits": true,
       "dateOnly": "2027-01-07",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-buet-admission-portal",
             "supports": [
-              "official admission portal"
+              "official admission portal",
+              "Official portal was checked on 1 Dec but no readable schedule was exposed."
             ]
           },
           {
             "sourceId": "src-buet-admission-bdnews24",
             "supports": [
-              "application/test dates and seats"
+              "application/test dates and seats",
+              "Tier 3 report only; no named responsible official or direct official circular link."
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "Date is reported by bdnews24 but not confirmed by a readable official circular/portal; keep Pending Review."
       }
     },
     {
@@ -6371,23 +6705,25 @@
       "appliesToAllUnits": true,
       "dateOnly": "2027-01-08",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-buet-admission-portal",
             "supports": [
-              "official admission portal"
+              "official admission portal",
+              "Official portal was checked on 1 Dec but no readable schedule was exposed."
             ]
           },
           {
             "sourceId": "src-buet-admission-bdnews24",
             "supports": [
-              "application/test dates and seats"
+              "application/test dates and seats",
+              "Tier 3 report only; no named responsible official or direct official circular link."
             ]
           }
         ],
-        "changeNote": "Payment date reported as 8 January; time was not entered."
+        "changeNote": "Date is reported by bdnews24 but not confirmed by a readable official circular/portal; keep Pending Review."
       }
     },
     {
@@ -6398,23 +6734,25 @@
       "admissionDetailId": "BUET-ALL-2026-27",
       "dateOnly": "2027-02-01",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-buet-admission-portal",
             "supports": [
-              "official admission portal"
+              "official admission portal",
+              "Official portal was checked on 1 Dec but no readable schedule was exposed."
             ]
           },
           {
             "sourceId": "src-buet-admission-bdnews24",
             "supports": [
-              "application/test dates and seats"
+              "application/test dates and seats",
+              "Tier 3 report only; no named responsible official or direct official circular link."
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "Date is reported by bdnews24 but not confirmed by a readable official circular/portal; keep Pending Review."
       }
     },
     {
@@ -7925,21 +8263,23 @@
       "id": "BAUST-APP-DEADLINE",
       "cycleId": "BAUST-2026-27",
       "type": "application_deadline",
-      "title": "BAUST Saidpur Winter 2027 আবেদনের শেষ দিন",
+      "title": "BAUST Saidpur Winter 2027 প্রথম ধাপের আবেদনের শেষ দিন",
       "appliesToAllUnits": true,
       "dateOnly": "2026-11-26",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
         "sources": [
           {
             "sourceId": "src-baust-saidpur-winter-2027",
             "supports": [
-              "official BAUST admission page: Winter 2027 application deadline 26 November 2026"
+              "official BAUST admission page: Winter 2027 application deadline 26 November 2026",
+              "First-phase application instruction page lists 26 Nov 2026 as the deadline."
             ]
           }
         ]
-      }
+      },
+      "description": "First-phase deadline only. A limited-seats second-phase notice was published on 30 Nov and the homepage currently shows the second phase open; its exact deadline is Pending Review."
     },
     {
       "id": "BAUET-APP-DEADLINE",
@@ -8002,6 +8342,75 @@
           }
         ]
       }
+    },
+    {
+      "id": "BAUST-RESULT-PUBLICATION",
+      "cycleId": "BAUST-2026-27",
+      "type": "result_publication",
+      "title": "BAUST Saidpur Winter 2027 admission-test result notice published",
+      "appliesToAllUnits": true,
+      "dateOnly": "2026-11-29",
+      "description": "Official notice archive lists an Admission Test Result (Winter 2027) item dated 29 Nov. The attachment text is not accessible; candidate-level merit data and reporting deadlines remain Pending Review.",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "sources": [
+          {
+            "sourceId": "src-baust-saidpur-result",
+            "supports": [
+              "Official result-notice page title and publication date, 29 Nov 2026."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BAUST-SECOND-PHASE-NOTICE",
+      "cycleId": "BAUST-2026-27",
+      "type": "other",
+      "title": "BAUST Saidpur Winter 2027 limited-seats second-phase notice published",
+      "appliesToAllUnits": true,
+      "dateOnly": "2026-11-30",
+      "description": "Official notice page is dated 30 Nov; current homepage displays Admission Open for Limited Seats (Winter 2027 - 2nd Phase). Exact opening/closing dates and terms are not readable.",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "sources": [
+          {
+            "sourceId": "src-baust-saidpur-limited-seats",
+            "supports": [
+              "Official limited-seats second-phase notice page and publication date, 30 Nov 2026."
+            ]
+          },
+          {
+            "sourceId": "src-baust-saidpur-homepage",
+            "supports": [
+              "Current homepage displays the limited-seats second phase as Admission Open."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BAUST-KHULNA-ADMISSION-DEADLINE",
+      "cycleId": "BAUST-KHULNA-2026-27",
+      "type": "other",
+      "title": "BAUST Khulna January 2027 ভর্তির শেষ দিন",
+      "appliesToAllUnits": true,
+      "dateOnly": "2027-01-21",
+      "description": "The official notice calls this the Last Date of Admission, not an application-opening date. Spot admission test/assessment is held during form submission.",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "sources": [
+          {
+            "sourceId": "src-baust-khulna-january-2027",
+            "supports": [
+              "Official notice explicitly states Last Date of Admission: 21/01/2027 and spot assessment at BAUST Khulna Campus."
+            ]
+          }
+        ]
+      }
     }
   ],
   "examCenters": [],
@@ -8025,10 +8434,7 @@
           {
             "sourceId": "src-ju-revised-circular-2026-11-29",
             "supports": [
-              "revised 29 November 2026 official circular",
-              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
-              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
-              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous."
             ]
           }
         ]
@@ -8258,6 +8664,25 @@
           }
         ]
       }
+    },
+    {
+      "id": "RU-CIRCULAR-2026-27",
+      "cycleId": "RU-2026-27",
+      "title": "Rajshahi University 2026–27 Undergraduate Admission Notice",
+      "documentUrl": "https://admstorage.ru.ac.bd/storage/files/u2h3qHRPTL7pvazKJRwKkar3ZiU7J0nF_1794712872.pdf",
+      "publishedAt": "2026-11-12T00:00:00+06:00",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "sources": [
+          {
+            "sourceId": "src-ru-admission-notice",
+            "supports": [
+              "Official RU 2026–27 admission notice listed on the university's notice register on 12 Nov 2026."
+            ]
+          }
+        ]
+      }
     }
   ],
   "notices": [
@@ -8275,7 +8700,7 @@
       "cycleId": "RU-2026-27",
       "sourceId": "src-ru-portal",
       "title": "RU 2026–27 application and unit-wise examination dates",
-      "summary": "Official admission portal lists application dates and February 2027 unit-wise examination dates.",
+      "summary": "Official portal lists the application window and unit test dates; the same Important Dates panel explicitly displays Admit Card Download: To Be Announced.",
       "publishedAt": null,
       "reviewStatus": "reviewed"
     },
@@ -8374,9 +8799,9 @@
       "cycleId": "JU-2026-27",
       "sourceId": "src-ju-revised-circular-2026-11-29",
       "title": "JU 2026–27 revised undergraduate admission circular — 29 November 2026",
-      "summary": "The revised circular confirms SSC 2023 onward and HSC 2025/2026 eligibility, unit-wise GPA and subject-grade requirements, unchanged application/admit-card/tentative exam dates, and revised unit seat figures. Its headline claims 1,984 seats, while the detailed unit table sums to 1,848; total seats remain Pending Review.",
+      "summary": "The revised circular confirms 1,848 seats; the seven unit/group totals (424+396+402+316+176+64+70) sum to the same total. No seat-total discrepancy was found.",
       "publishedAt": "2026-11-29T00:00:00+06:00",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "AGRI-POST-RESULT-PROCESS-2026-27",
@@ -8401,7 +8826,7 @@
       "cycleId": "JnU-2026-27",
       "sourceId": "src-jnu-circular",
       "title": "JnU ২০২৬–২৭ ভর্তি বিজ্ঞপ্তি: আবেদন শুরুর তারিখ ও HSC পাসের বছর যাচাইাধীন",
-      "summary": "১১ নভেম্বরের স্বাক্ষরিত বিজ্ঞপ্তির ইংরেজি অংশে HSC/সমমান ২০২৬ এবং বাংলা অংশে ২০২৫ লেখা হয়েছে। একই বিজ্ঞপ্তিতে আবেদন শুরুর তারিখ ২৫ নভেম্বর দুপুর ১২টা; অফিসিয়াল ভর্তি পোর্টালে ২২ নভেম্বর সকাল ১০টা দেখানো হয়েছে। SSC ২০২৩/২০২৪, ২০২৬ সালের সর্বোচ্চ দুই বিষয়ে অনুত্তীর্ণ HSC supplementary প্রার্থীদের শর্তসাপেক্ষে আবেদনের বিধান, ইউনিটভিত্তিক ফি ও পরীক্ষার সময়সূচি বিজ্ঞপ্তিতে আছে। GPA/বিষয়ভিত্তিক বিস্তারিত শর্ত, প্রবেশপত্র, ফলাফল, অপেক্ষমান তালিকা ও পরবর্তী ভর্তি ধাপের তারিখ আলাদা নোটিশে না আসা পর্যন্ত প্রকাশিত নয়।",
+      "summary": "The signed circular's Bangla and English sections conflict on HSC passing year; the circular says applications begin 25 Nov 12:00, the portal showed 22 Nov 10:00, and official news reports the process inauguration on 25 Nov. The date/time and eligibility conflict remains unresolved.",
       "publishedAt": "2026-11-11T00:00:00+06:00",
       "reviewStatus": "needs_review"
     },
@@ -8458,6 +8883,159 @@
       "summary": "৩০ নভেম্বর ২০২৬-এর অফিসিয়াল নোটিশে ১ ডিসেম্বরের পরিবর্তে ১০ ডিসেম্বর থেকে Level-1 Term-1 আবেদন শুরুর কথা জানানো হয়েছে। নোটিশে নতুন শুরুর সময় উল্লেখ নেই; ১ ডিসেম্বরের তারিখ বাতিল।",
       "publishedAt": "2026-11-30T00:00:00+06:00",
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "JnU-APPLICATION-LAUNCH-NEWS-2026-27",
+      "cycleId": "JnU-2026-27",
+      "sourceId": "src-jnu-launch-news",
+      "title": "JnU online admission process inauguration reported for 25 November",
+      "summary": "Official university news dated 29 Nov reports that the online admission process was inaugurated on 25 Nov. This corroborates the circular's 25 Nov date but does not explain the portal's 22 Nov 10:00 timestamp; opening date/time remains Pending Review.",
+      "publishedAt": "2026-11-29T00:00:00+06:00",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "BUET-REPORTED-SCHEDULE-PENDING-2026-27",
+      "cycleId": "BUET-2026-27",
+      "sourceId": "src-buet-admission-bdnews24",
+      "title": "BUET 2026–27 schedule reported by bdnews24 — official verification pending",
+      "summary": "The 23 Nov bdnews24 report lists application 1 Dec–7 Jan, fee payment through 8 Jan, test 1 Feb and 1,309 seats, but does not name a responsible official or link the official circular. The official portal returned no readable schedule text in this audit. Reported dates remain Pending Review; no opening time is asserted.",
+      "publishedAt": "2026-11-23T14:00:00+06:00",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "SUST-RESCHEDULE-REPORT-ONLY-2026-27",
+      "cycleId": "SUST-2026-27",
+      "sourceId": "src-sust-reschedule",
+      "title": "SUST 17–18 January test dates — third-party press-release copy only",
+      "summary": "A third-party archive reproduces a SUST press-release copy listing 17–18 Jan 2027. The official SUST website returned 403 and no directly fetched current-cycle notice was found; the dates remain Pending Review.",
+      "publishedAt": null,
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "RU-APPLICATION-GUIDELINE-2026-27",
+      "cycleId": "RU-2026-27",
+      "sourceId": "src-ru-application-guideline",
+      "title": "RU 2026–27 online application guideline and instructions",
+      "summary": "Online application instructions cover SSC/HSC roll, board and passing-year entry, mobile OTP, recent photo/selfie, question-language selection, quota documents and separate exam-zone selection for each unit. The guideline gives 15 Nov 12:01 PM while the portal home page shows 12:00 PM.",
+      "publishedAt": null,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "RU-UNIT-CONDITIONS-2026-27",
+      "cycleId": "RU-2026-27",
+      "sourceId": "src-ru-unit-conditions",
+      "title": "RU 2026–27 unit/department/institute conditions",
+      "summary": "The official notice register lists the unit/department/institute conditions document dated 16 Nov 2026. It contains detailed subject-specific eligibility; full department-by-department transcription remains pending.",
+      "publishedAt": "2026-11-16T00:00:00+06:00",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "RU-DEPARTMENT-SEATS-2026-27",
+      "cycleId": "RU-2026-27",
+      "sourceId": "src-ru-department-seats",
+      "title": "RU 2026–27 department seat table",
+      "summary": "The official notice register lists the seat table dated 19 Nov 2026: Unit A 1,876; Unit B 544; Unit C 1,536; total 3,956.",
+      "publishedAt": "2026-11-19T00:00:00+06:00",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "RU-ADMIT-CARD-TO-BE-ANNOUNCED-2026-27",
+      "cycleId": "RU-2026-27",
+      "sourceId": "src-ru-portal",
+      "title": "RU admit-card download: To Be Announced",
+      "summary": "The current official admission portal explicitly displays “Admit Card Download: To Be Announced”. No admit-card date has been invented or added as a calendar event.",
+      "publishedAt": null,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "RU-APPLICATION-OPEN-TIME-CONFLICT-2026-27",
+      "cycleId": "RU-2026-27",
+      "sourceId": "src-ru-application-guideline",
+      "title": "RU application opening minute differs across official pages",
+      "summary": "The official portal Important Dates panel says 15 Nov 2026 at 12:00 PM; the official application guideline says 12:01 PM. The opening date is confirmed, but the exact minute is not; the calendar records the date only.",
+      "publishedAt": null,
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "RU-POST-TEST-STAGES-2026-27",
+      "cycleId": "RU-2026-27",
+      "sourceId": "src-ru-notices",
+      "title": "RU result, merit/waiting list, migration and final-admission dates not listed yet",
+      "summary": "As of 1 Dec, the official notice register lists the admission notice, unit conditions, seat table and quota conditions, but no result, merit/waiting-list, subject allocation, migration or final-admission timetable. No post-test dates are inferred; recheck after the examinations.",
+      "publishedAt": null,
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "BAUET-ADMIT-CARD-PROCESS-2026-27",
+      "cycleId": "BAUET-2026-27",
+      "sourceId": "src-bauet-winter-2026",
+      "title": "BAUET Winter-2026 admit-card download process",
+      "summary": "After application-fee verification, the applicant can download the admit card from the portal before the test; the circular says verification usually takes 24 hours (72 hours on weekends). No fixed admit-card publication date is specified.",
+      "publishedAt": null,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "BAUET-POST-RESULT-ADMISSION-2026-27",
+      "cycleId": "BAUET-2026-27",
+      "sourceId": "src-bauet-winter-2026",
+      "title": "BAUET Winter-2026 post-result admission requirements",
+      "summary": "The circular says selected applicants' names will be published on the university website and notice board and a doctor's recommendation is required before admission. It gives no final reporting, document-verification or fee-payment deadline; those dates remain Pending Review.",
+      "publishedAt": null,
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "BAUST-WINTER-2027-RESULT-NOTICE",
+      "cycleId": "BAUST-2026-27",
+      "sourceId": "src-baust-saidpur-result",
+      "title": "BAUST Winter 2027 admission-test result notice",
+      "summary": "Official notice archive lists this result notice on 29 Nov 2026. The attachment text is not accessible in this audit; individual merit/selection data and reporting deadlines have not been transcribed.",
+      "publishedAt": "2026-11-29T00:00:00+06:00",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "BAUST-WINTER-2027-LIMITED-SEATS-NOTICE",
+      "cycleId": "BAUST-2026-27",
+      "sourceId": "src-baust-saidpur-limited-seats",
+      "title": "BAUST Winter 2027 limited-seats second-phase admission notice",
+      "summary": "Official notice archive lists this notice on 30 Nov 2026 and the homepage currently shows the second phase open. The attachment text is not accessible; exact application deadline, fee, eligibility and subsequent selection steps remain Pending Review.",
+      "publishedAt": "2026-11-30T00:00:00+06:00",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "BAIUST-SPRING-2027-NOTICE",
+      "cycleId": "BAIUST-2026-27",
+      "sourceId": "src-baiust-spring-2027",
+      "title": "BAIUST Spring 2027 admission notice listed",
+      "summary": "The official BAIUST notice register lists an ADMISSION NOTICE: SPRING 2027 dated 12 Nov 2026. The notice content is not readable in this audit, so no undergraduate dates, fees, eligibility or test details are inferred.",
+      "publishedAt": "2026-11-12T00:00:00+06:00",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "BAUST-KHULNA-FEE-CONFLICT-2026-27",
+      "cycleId": "BAUST-KHULNA-2026-27",
+      "sourceId": "src-baust-khulna-portal",
+      "title": "BAUST Khulna January 2027 application fee conflict",
+      "summary": "The live official admission portal displays BDT 1,000, while the official January-2027 notice PDF states BDT 700 for the application form. No single fee is published in the structured detail until BAUST Khulna clarifies the discrepancy.",
+      "publishedAt": null,
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "BAUST-KHULNA-ADMISSION-DOCUMENTS-2026-27",
+      "cycleId": "BAUST-KHULNA-2026-27",
+      "sourceId": "src-baust-khulna-january-2027",
+      "title": "BAUST Khulna January 2027 admission document checklist",
+      "summary": "The official notice requires original SSC/HSC certificates and mark sheets, candidate and parents' NID or birth certificates, three candidate passport-size photos and one parent passport-size photo during admission. The spot test is held during form submission; no separate result or waiting-list date is stated.",
+      "publishedAt": null,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "RUET-POST-TEST-STAGES-2026-27",
+      "cycleId": "RUET-2026-27",
+      "sourceId": "src-ruet-notices",
+      "title": "RUET admit-card, seat-plan and result dates await official publication",
+      "summary": "The BSS report of the Steering Committee decision says admit-card, seat-plan and result dates will be announced later on the official RUET portal. The current official notice page has no 2026–27 date for these stages; no dates have been inferred.",
+      "publishedAt": null,
+      "reviewStatus": "needs_review"
     }
   ],
   "sources": [
@@ -8471,11 +9049,11 @@
     },
     {
       "id": "src-ru-portal",
-      "label": "University of Rajshahi official admission portal — 2026–27 important dates",
+      "label": "Rajshahi University official 2026–27 admission portal",
       "sourceType": "official_admission_portal",
       "url": "https://admission.ru.ac.bd/index.php",
-      "retrievedAt": "2026-11-23T19:45:00+06:00",
-      "documentReference": "Official portal provides unit/department conditions and seat information; direct fetch on 30 Nov returned 502, so detailed eligibility, fees and seat breakdowns remain unextracted."
+      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "documentReference": "Official portal Important Dates: application 15 Nov 12:00 PM–30 Nov 23:59; admit-card download explicitly says To Be Announced; unit tests 12, 13 and 20 Feb 2027. The 12:00/12:01 opening-minute conflict is retained."
     },
     {
       "id": "src-ju-circular",
@@ -8586,16 +9164,16 @@
       "label": "BUET official undergraduate admission portal — 2026–27",
       "sourceType": "official_admission_portal",
       "url": "https://ugadmission.buet.ac.bd/",
-      "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "Official application and admission information portal; BUET 2026–27 circular reported published 22 November."
+      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "documentReference": "Official undergraduate portal responds with a JavaScript-only page and no readable 2026–27 schedule text in the 1 Dec audit; it does not independently confirm the reported dates."
     },
     {
       "id": "src-buet-admission-bdnews24",
       "label": "bdnews24 — BUET 2026–27 application and test dates (23 November 2026)",
       "sourceType": "third_party_discovery_only",
       "url": "https://bdnews24.com/campus/f5xg6xepjd",
-      "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "Reports BUET announcement: application opens 1 December, closes 7 January, test 1 February; 1,309 seats."
+      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "documentReference": "Tier 3 bdnews24 report dated 23 Nov lists BUET dates and 1,309 seats, but does not name a responsible official or link the official circular; used as a discovery lead only."
     },
     {
       "id": "src-cu-revised-dates",
@@ -8634,16 +9212,16 @@
       "label": "SUST press release dated 1 November 2026 — archived full text",
       "sourceType": "third_party_discovery_only",
       "url": "https://students.bd/en/notice/sust-admission-test-date-rescheduled-2026-2027",
-      "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "Revised SUST test dates 17–18 January 2027, replacing 26–27 January; letterhead and registrar contact reproduced."
+      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "documentReference": "Third-party archive reproduces a SUST press-release copy listing 17–18 Jan 2027; it is not a directly fetched SUST notice, and the official site could not be independently checked."
     },
     {
       "id": "src-sust-official",
       "label": "Shahjalal University of Science and Technology official website",
       "sourceType": "official_university_notice",
       "url": "https://www.sust.edu/",
-      "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "Primary university website; date change is documented in the SUST press-release copy."
+      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "documentReference": "Official SUST website could not be read in the 1 Dec audit (HTTP 403); no direct current-cycle admission notice was retrieved."
     },
     {
       "id": "src-cou-exam-press",
@@ -8834,8 +9412,8 @@
       "label": "Jahangirnagar University revised 2026–27 undergraduate admission circular (29 November 2026)",
       "sourceType": "official_university_notice",
       "url": "https://juniv.edu/discussion/18679/file/18084",
-      "retrievedAt": "2026-11-30T08:56:00+06:00",
-      "documentReference": "Revised official circular (29 Nov 2026): application dates/fees, admit-card start and probable test window; SSC 2023 onward, HSC 2025/26 and unit GPA/subject rules. Headline claims 1,984 seats; detailed unit totals sum to 1,848, unresolved."
+      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "documentReference": "Signed revised circular dated 29 Nov: 67 departments/institutes and 1,848 seats. Printed total 1,848 matches the sum of the seven unit/group totals; no 1,984 figure or seat-total discrepancy appears in the circular."
     },
     {
       "id": "src-agri-acas-portal",
@@ -8946,8 +9524,8 @@
       "label": "BAUST Saidpur official Winter 2027 admission circular and application portal",
       "sourceType": "official_admission_portal",
       "url": "https://baust.edu.bd/admission/apply-online-instruction/",
-      "retrievedAt": "2026-12-01T01:00:00+06:00",
-      "documentReference": "Official BAUST admission page labels the current intake Winter 2027 and states an application deadline of 26 November 2026; application portal: https://admission.baust.edu.bd/."
+      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "documentReference": "Official first-phase instruction page records the 26 Nov 2026 deadline; the official homepage now shows a limited-seats second phase, whose exact deadline and terms are not readable."
     },
     {
       "id": "src-bauet-winter-2026",
@@ -8970,8 +9548,88 @@
       "label": "BAUST Khulna official January 2027 undergraduate admission notice",
       "sourceType": "official_university_notice",
       "url": "https://baustkhulna.ac.bd/wp-content/uploads/2026/11/Admission-Notice_January_2027_Fine-View.pdf",
-      "retrievedAt": "2026-12-01T01:00:00+06:00",
-      "documentReference": "Official January 2027 notice lists six Bachelor programmes. The official admission portal lists a BDT 1,000 form fee; exact application and test dates remain unverified."
+      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "documentReference": "Official January-2027 notice PDF: six Bachelor programmes, BSc GPA 6.00/BBA-English GPA 5.50, spot test during form submission, last date of admission 21 Jan 2027, stated form fee BDT 700, programme-specific test pattern and admission document list."
+    },
+    {
+      "id": "src-jnu-launch-news",
+      "label": "Jagannath University official news — online application inauguration (29 Nov 2026)",
+      "url": "https://jnu.ac.bd/newsite/newsdetails/139385",
+      "sourceType": "official_university_notice",
+      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "documentReference": "Official JnU news item reports the online admission process was inaugurated on 25 Nov 2026. It does not explain the portal's 22 Nov timestamp or resolve the circular's conflicting HSC year."
+    },
+    {
+      "id": "src-ru-application-guideline",
+      "label": "Rajshahi University official 2026–27 application guideline",
+      "url": "https://admission.ru.ac.bd/index.php/student/application-guideline",
+      "sourceType": "official_admission_portal",
+      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "documentReference": "Official guideline: application 15 Nov 2026 12:01 PM–30 Nov 23:59; online registration, mobile OTP, photo/selfie, question-language, quota-document and exam-zone instructions."
+    },
+    {
+      "id": "src-ru-admission-notice",
+      "label": "Rajshahi University 2026–27 admission notice (official PDF)",
+      "url": "https://admstorage.ru.ac.bd/storage/files/u2h3qHRPTL7pvazKJRwKkar3ZiU7J0nF_1794712872.pdf",
+      "sourceType": "official_university_notice",
+      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "documentReference": "Official admission notice dated 12 Nov: unit exam dates and shifts, eight exam zones, MCQ 80 questions/100 marks, 0.25 negative marking, pass mark 40 and group eligibility."
+    },
+    {
+      "id": "src-ru-unit-conditions",
+      "label": "Rajshahi University 2026–27 unit and department conditions (official PDF)",
+      "url": "https://admstorage.ru.ac.bd/storage/files/Lu3Ysp3rkZFxOzRhnqrSvx9n1jU6POIH_1795958906.pdf",
+      "sourceType": "official_university_notice",
+      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "documentReference": "Official unit/department/institute conditions document dated 16 Nov; detailed subject prerequisites and department-specific requirements remain to be fully transcribed."
+    },
+    {
+      "id": "src-ru-department-seats",
+      "label": "Rajshahi University 2026–27 department seat table (official PDF)",
+      "url": "https://admstorage.ru.ac.bd/storage/files/slSZKsZGyDvrrT8FPdmXber43iEcw5bl_1795382747.pdf",
+      "sourceType": "official_university_notice",
+      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "documentReference": "Official department seat table dated 19 Nov: Unit A 1,876, Unit B 544, Unit C 1,536; total 3,956."
+    },
+    {
+      "id": "src-ru-notices",
+      "label": "Rajshahi University 2026–27 official notice register",
+      "url": "https://admission.ru.ac.bd/index.php/student/notices",
+      "sourceType": "official_notice_board",
+      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "documentReference": "Current official register lists the admission notice (12 Nov), unit conditions (16 Nov), and seat/quota notices (19 Nov); no admit-card or post-test dates are listed."
+    },
+    {
+      "id": "src-baust-saidpur-homepage",
+      "label": "BAUST Saidpur official homepage — Winter 2027 second-phase status",
+      "url": "https://baust.edu.bd/",
+      "sourceType": "official_admission_portal",
+      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "documentReference": "Current official homepage displays Admissions Open and a limited-seats Winter 2027 second phase; no closing date/time is visible in the accessible text."
+    },
+    {
+      "id": "src-baust-saidpur-result",
+      "label": "BAUST Saidpur official result notice — Winter 2027",
+      "url": "https://baust.edu.bd/archive/notices/admission-test-result-winter-2027",
+      "sourceType": "official_notice_board",
+      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "documentReference": "Official notice page lists Admission Test Result (Winter 2027), dated 29 Nov 2026; attachment text is not accessible, so candidate-level results and reporting deadlines are not transcribed."
+    },
+    {
+      "id": "src-baust-saidpur-limited-seats",
+      "label": "BAUST Saidpur official limited-seats second-phase notice — Winter 2027",
+      "url": "https://baust.edu.bd/archive/notices/admission-notice-winter-2027-limited-seats",
+      "sourceType": "official_notice_board",
+      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "documentReference": "Official notice page lists Admission Notice: Winter 2027 (Limited Seats), dated 30 Nov 2026; attachment text is not accessible, so exact second-phase dates/terms remain pending."
+    },
+    {
+      "id": "src-baust-khulna-portal",
+      "label": "BAUST Khulna official live admission portal",
+      "url": "https://admission.baustkhulna.ac.bd/",
+      "sourceType": "official_admission_portal",
+      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "documentReference": "Live official portal displays a BDT 1,000 application form fee; the official January 2027 notice PDF states BDT 700. The fee conflict is unresolved."
     }
   ]
 }
