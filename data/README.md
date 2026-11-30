@@ -86,6 +86,7 @@ The build validates the JSON, generates the shell's university/event/detail/circ
 
 - The canonical admission data lives in `data/admission-records.json`. After changing it, run `node scripts/integrate-admission-data.cjs` to regenerate all seven embedded data arrays in `assets/js/main-shell.js`; do not hand-edit only one copy. The integration regression test checks that the committed bundle matches the canonical dataset.
 - Every route record must expose both an official institutional website and an official or shared admission portal. Cluster participants may point to their shared cluster portal; do not invent a separate university portal where none exists.
+- Application opening/closing dates are not guessed. If either endpoint is not published, set `application.status` (for example `awaiting_official_notice`) so the UI can distinguish an unpublished window from the exam schedule's overall status.
 
 ## Coverage baseline — 30 November 2026
 
