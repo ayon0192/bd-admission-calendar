@@ -180,7 +180,9 @@
           }
         ],
         "changeNote": "Only the revised 17–18 January exam dates are announced in the retrieved SUST press release; unit-wise allocation and application dates remain unknown."
-      }
+      },
+      "officialWebsite": "https://www.sust.edu/",
+      "admissionWebsite": "https://admission.sust.edu.bd/"
     },
     {
       "id": "CoU",
@@ -229,10 +231,24 @@
             "supports": [
               "reported membership list identifies PUST among the GST cluster institutions"
             ]
+          },
+          {
+            "sourceId": "src-pust-official",
+            "supports": [
+              "official PUST homepage and notice board"
+            ]
+          },
+          {
+            "sourceId": "src-gst-official-portal",
+            "supports": [
+              "shared GST cluster admission portal used by PUST"
+            ]
           }
         ],
         "changeNote": "PUST participates through the GST cluster; shared test dates are listed under GST, not duplicated here."
-      }
+      },
+      "officialWebsite": "https://pust.ac.bd/",
+      "admissionWebsite": "https://gstadmission.ac.bd/"
     },
     {
       "id": "BUET",
@@ -254,10 +270,18 @@
             "supports": [
               "application/test dates and seats"
             ]
+          },
+          {
+            "sourceId": "src-buet-official-site",
+            "supports": [
+              "official BUET institutional website"
+            ]
           }
         ],
         "changeNote": "BUET's 2026–27 circular was reported published; application 1 December–7 January and test 1 February are source-confirmed. The separate payment deadline is 8 January."
-      }
+      },
+      "officialWebsite": "https://www.buet.ac.bd/",
+      "admissionWebsite": "https://ugadmission.buet.ac.bd/"
     },
     {
       "id": "CUET",
@@ -288,7 +312,9 @@
           }
         ],
         "changeNote": "CUET's 19 September official academic-information notice called 23 January 2027 a probable test date, but its current official Admission page says no undergraduate admission test is presently scheduled. Keep the date tentative; application dates and final circular are unpublished."
-      }
+      },
+      "officialWebsite": "https://cuet.ac.bd/",
+      "admissionWebsite": "https://cuet.ac.bd/admission"
     },
     {
       "id": "RUET",
@@ -396,7 +422,9 @@
           }
         ],
         "changeNote": "BAU-এর কৃষি গুচ্ছে অংশগ্রহণ ও ১,০৬৬ আসন সরাসরি ACAS-এর স্বাক্ষরিত নির্দেশিকা এবং BAU-এর অফিসিয়াল নোটিশ বোর্ডে যাচাই করা হয়েছে; যৌথ ভর্তি-ইভেন্ট AGRI রুটে একবারই দেখানো হয়।"
-      }
+      },
+      "officialWebsite": "https://bau.edu.bd/",
+      "admissionWebsite": "https://acas.edu.bd/"
     },
     {
       "id": "MBBS",
@@ -412,9 +440,23 @@
             "supports": [
               "official DGME 2026–27 admission instructions"
             ]
+          },
+          {
+            "sourceId": "src-medical-dgme-site",
+            "supports": [
+              "official DGME institutional website"
+            ]
+          },
+          {
+            "sourceId": "src-medical-teletalk-portal",
+            "supports": [
+              "official 2026–27 MBBS/BDS application portal"
+            ]
           }
         ]
-      }
+      },
+      "officialWebsite": "https://dgme.gov.bd/",
+      "admissionWebsite": "https://dgme.teletalk.com.bd/mbbs/main.php"
     },
     {
       "id": "BDS",
@@ -430,9 +472,23 @@
             "supports": [
               "official DGME 2026–27 admission instructions"
             ]
+          },
+          {
+            "sourceId": "src-medical-dgme-site",
+            "supports": [
+              "official DGME institutional website"
+            ]
+          },
+          {
+            "sourceId": "src-medical-teletalk-portal",
+            "supports": [
+              "official 2026–27 MBBS/BDS application portal"
+            ]
           }
         ]
-      }
+      },
+      "officialWebsite": "https://dgme.gov.bd/",
+      "admissionWebsite": "https://dgme.teletalk.com.bd/mbbs/main.php"
     },
     {
       "id": "AFMC",
@@ -526,10 +582,18 @@
             "supports": [
               "unit-wise date and time report following the committee meeting"
             ]
+          },
+          {
+            "sourceId": "src-gst-official-portal",
+            "supports": [
+              "official GST integrated admission portal; application dates remain unpublished"
+            ]
           }
         ],
         "changeNote": "Unit-wise test dates confirmed by the GST committee co-convener; application dates, fee and eligibility details remain unannounced."
-      }
+      },
+      "officialWebsite": "https://gstadmission.ac.bd/",
+      "admissionWebsite": "https://gstadmission.ac.bd/"
     },
     {
       "id": "AGRI",
@@ -8269,6 +8333,46 @@
       "url": "https://bmu.edu.bd/notice-details/NOTICE/58",
       "retrievedAt": "2026-11-30T19:03:42+06:00",
       "documentReference": "Earlier official notice #58 dated 5 Oct 2026 listed 29–30 Dec 2026. It is superseded by official revised notice #67 dated 24 Nov 2026 and the 26 Nov current-cycle circular."
+    },
+    {
+      "id": "src-pust-official",
+      "label": "Pabna University of Science and Technology official website",
+      "sourceType": "official_university_notice",
+      "url": "https://pust.ac.bd/",
+      "retrievedAt": "2026-11-30T19:49:00+06:00",
+      "documentReference": "PUST official homepage and notice board; PUST participates in the GST cluster, so the shared admission route is the GST portal."
+    },
+    {
+      "id": "src-buet-official-site",
+      "label": "Bangladesh University of Engineering and Technology official website",
+      "sourceType": "official_university_notice",
+      "url": "https://www.buet.ac.bd/",
+      "retrievedAt": "2026-11-30T19:49:00+06:00",
+      "documentReference": "BUET official institutional website; undergraduate admission is handled through the separate official UG admission portal."
+    },
+    {
+      "id": "src-medical-dgme-site",
+      "label": "Directorate General of Medical Education official website",
+      "sourceType": "official_authority_announcement",
+      "url": "https://dgme.gov.bd/",
+      "retrievedAt": "2026-11-30T19:49:00+06:00",
+      "documentReference": "DGME official website for government medical and dental admission notices and information."
+    },
+    {
+      "id": "src-medical-teletalk-portal",
+      "label": "DGME official MBBS and BDS application portal — 2026–27",
+      "sourceType": "official_admission_portal",
+      "url": "https://dgme.teletalk.com.bd/mbbs/main.php",
+      "retrievedAt": "2026-11-30T19:49:00+06:00",
+      "documentReference": "Live DGME/Teletalk application portal identifies the 2026–27 MBBS & BDS admission session."
+    },
+    {
+      "id": "src-gst-official-portal",
+      "label": "GST integrated admission official portal",
+      "sourceType": "official_admission_portal",
+      "url": "https://gstadmission.ac.bd/",
+      "retrievedAt": "2026-11-30T19:49:00+06:00",
+      "documentReference": "The GST portal is cited as the official application and admission route in university-issued GST instructions. Its 2026–27 application circular/window remains unpublished in the sources checked."
     }
   ]
 }
