@@ -4,7 +4,7 @@
   // Worker URL: deploy the Worker first, then replace only this hostname.
   const ASSISTANT_API_URL = "https://bdac.ayon0192.workers.dev/api/chat";
   const MAX_QUESTION_CHARS = 500;
-  const INITIAL_MESSAGE = "ভর্তি ক্যালেন্ডারের তথ্য নিয়ে প্রশ্ন করো। আমি শুধু এই সাইটের তথ্য থেকেই উত্তর দেব।";
+  const INITIAL_MESSAGE = "বাংলা, English বা Banglish—যেভাবেই প্রশ্ন করো, আমি BDAC ভর্তি ক্যালেন্ডারের তথ্য থেকে উত্তর দেওয়ার চেষ্টা করব।";
 
   if (document.getElementById("bdacAiAssistant")) return;
 
