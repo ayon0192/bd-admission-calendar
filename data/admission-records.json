@@ -80,7 +80,7 @@
       "admissionWebsite": "https://admission.juniv.edu",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -88,8 +88,18 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
-        ]
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
       }
     },
     {
@@ -256,7 +266,7 @@
       "institutionGroup": "engineering_university",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-cuet-official-date",
@@ -335,7 +345,7 @@
       "institutionGroup": "specialized_public_institution",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T20:25:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -466,7 +476,7 @@
       "institutionGroup": "specialized_public_institution",
       "verification": {
         "status": "awaiting_official_notice",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-iut-notices",
@@ -476,7 +486,7 @@
             ]
           }
         ],
-        "changeNote": "Official IUT notice portal was rechecked on 29 November 2026; it still shows the 2025–26 cycle closed and contains no 2026–27 undergraduate notice. Keep awaiting official notice."
+        "changeNote": "Rechecked the official IUT notice portal on 30 November 2026. It still identifies the 2025–26 cycle as closed and lists no 2026–27 undergraduate admission circular or dates. Keep awaiting official notice; do not carry over 2025–26 migration or registration events."
       },
       "officialWebsite": "https://www.iutoic-dhaka.edu",
       "admissionWebsite": "https://admission.iutoic-dhaka.edu"
@@ -555,8 +565,8 @@
       "officialWebsite": "https://www.aaub.edu.bd",
       "admissionWebsite": "https://admission.aaub.edu.bd",
       "verification": {
-        "status": "tentative",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-aaub-admission-portal",
@@ -571,9 +581,21 @@
             "supports": [
               "current live official portal says BSc exam date is not declared"
             ]
+          },
+          {
+            "sourceId": "src-aaub-bsc-date-notice",
+            "supports": [
+              "signed Registrar notice dated 17 September 2026 lists BSc test date 5 December 2026 and two venues"
+            ]
+          },
+          {
+            "sourceId": "src-aaub-admission-info-current",
+            "supports": [
+              "current official Admission Information page lists BSc test date 30 January 2027 and two venues"
+            ]
           }
         ],
-        "changeNote": "An earlier indexed version of the official portal displayed 30 January 2027, but the current live portal explicitly says the BSc admission exam date is Not Declared and the detailed notice will be published soon. Keep 30 January tentative only; do not treat it or the earlier venues as confirmed."
+        "changeNote": "Official primary sources conflict: the signed Registrar notice dated 17 September 2026 lists the BSc test on 5 December 2026; the current official Admission Information page lists 30 January 2027; and the live admission portal currently displays the BSc exam date as Not Declared with a detailed notice forthcoming. Keep 30 January tentative, do not add 5 December as a confirmed event, and retain Pending Review until AAUB reconciles the schedule in a current detailed notice."
       }
     }
   ],
@@ -649,7 +671,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -657,8 +679,18 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
-        ]
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
       }
     },
     {
@@ -819,7 +851,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-cuet-official-date",
@@ -894,7 +926,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T20:25:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -1019,7 +1051,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "awaiting_official_notice",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-iut-notices",
@@ -1028,7 +1060,7 @@
             ]
           }
         ],
-        "changeNote": "Official IUT notice portal was rechecked on 29 November 2026; it still shows the 2025–26 cycle closed and contains no 2026–27 undergraduate notice. Keep awaiting official notice."
+        "changeNote": "Rechecked the official IUT notice portal on 30 November 2026. It still identifies the 2025–26 cycle as closed and lists no 2026–27 undergraduate admission circular or dates. Keep awaiting official notice; do not carry over 2025–26 migration or registration events."
       }
     },
     {
@@ -1098,8 +1130,8 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "tentative",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-aaub-admission-portal",
@@ -1112,9 +1144,21 @@
             "supports": [
               "current live official portal says BSc exam date is not declared"
             ]
+          },
+          {
+            "sourceId": "src-aaub-bsc-date-notice",
+            "supports": [
+              "signed Registrar notice dated 17 September 2026 lists BSc test date 5 December 2026 and two venues"
+            ]
+          },
+          {
+            "sourceId": "src-aaub-admission-info-current",
+            "supports": [
+              "current official Admission Information page lists BSc test date 30 January 2027 and two venues"
+            ]
           }
         ],
-        "changeNote": "An earlier indexed version of the official portal displayed 30 January 2027, but the current live portal explicitly says the BSc admission exam date is Not Declared and the detailed notice will be published soon. Keep 30 January tentative only; do not treat it or the earlier venues as confirmed."
+        "changeNote": "Official primary sources conflict: the signed Registrar notice dated 17 September 2026 lists the BSc test on 5 December 2026; the current official Admission Information page lists 30 January 2027; and the live admission portal currently displays the BSc exam date as Not Declared with a detailed notice forthcoming. Keep 30 January tentative, do not add 5 December as a confirmed event, and retain Pending Review until AAUB reconciles the schedule in a current detailed notice."
       }
     }
   ],
@@ -1378,7 +1422,8 @@
         "applicationUrl": "https://admission.juniv.edu",
         "opensAt": "2026-11-22T10:00:00+06:00",
         "closesAt": "2026-12-15T23:59:00+06:00",
-        "feeBDT": 800
+        "feeBDT": 800,
+        "feeNote": "প্রযোজ্য আবেদন ফির সঙ্গে ১.২% সার্ভিস চার্জ দিতে হবে।"
       },
       "exam": {
         "admitCard": {
@@ -1390,7 +1435,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -1398,7 +1443,33 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+      },
+      "seats": 424,
+      "seatNote": "Official revised circular unit-table value. The circular headline states 1,984 total seats, while the detailed unit table sums to 1,848; the difference remains unresolved.",
+      "eligibility": {
+        "earliestSscYear": 2023,
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumCombinedGpa": 7.5,
+        "minimumSscGpa": 3.5,
+        "minimumHscGpa": 3.5,
+        "notes": [
+          "A Unit: SSC+HSC combined GPA at least 7.50; each exam at least 3.50. Department subject grades: Mathematics—Math B; Statistics—Math or Statistics A-; Chemistry—Chemistry and Math B; Physics—Math and Physics B; Geological Sciences—Physics, Chemistry and Math B; CSE and IIT—Math and Physics A-; Environmental Sciences—Math, Chemistry, Physics and Biology B.",
+          "GCE: O-Level at least five subjects from 2021 onward and A-Level at least two subjects in 2025 or 2026; across the seven subjects, at least four B grades and three C grades, plus the unit-specific subject-grade rules in the circular."
         ]
       }
     },
@@ -1410,7 +1481,8 @@
         "applicationUrl": "https://admission.juniv.edu",
         "opensAt": "2026-11-22T10:00:00+06:00",
         "closesAt": "2026-12-15T23:59:00+06:00",
-        "feeBDT": 800
+        "feeBDT": 800,
+        "feeNote": "প্রযোজ্য আবেদন ফির সঙ্গে ১.২% সার্ভিস চার্জ দিতে হবে।"
       },
       "exam": {
         "admitCard": {
@@ -1422,7 +1494,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -1430,7 +1502,30 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+      },
+      "seats": 396,
+      "seatNote": "Official revised circular unit-table value. The circular headline states 1,984 total seats, while the detailed unit table sums to 1,848; the difference remains unresolved.",
+      "eligibility": {
+        "earliestSscYear": 2023,
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "notes": [
+          "B Unit: Science group combined GPA at least 7.50 with each exam at least 3.50; Humanities/Business/other groups combined GPA at least 6.50 with each at least 3.00. Subject grades: Economics—English and one of Math/Statistics/Economics/Accounting B; Government & Politics, Anthropology and Law—Bangla and English B; Urban & Regional Planning—Math and English B; Public Administration—English B; Geography & Environment has no additional subject grade listed.",
+          "GCE: O-Level at least five subjects from 2021 onward and A-Level at least two subjects in 2025 or 2026; across the seven subjects, at least four B grades and three C grades, plus the unit-specific subject-grade rules in the circular."
         ]
       }
     },
@@ -1442,7 +1537,8 @@
         "applicationUrl": "https://admission.juniv.edu",
         "opensAt": "2026-11-22T10:00:00+06:00",
         "closesAt": "2026-12-15T23:59:00+06:00",
-        "feeBDT": 800
+        "feeBDT": 800,
+        "feeNote": "প্রযোজ্য আবেদন ফির সঙ্গে ১.২% সার্ভিস চার্জ দিতে হবে।"
       },
       "exam": {
         "admitCard": {
@@ -1454,7 +1550,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -1462,7 +1558,30 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+      },
+      "seats": 402,
+      "seatNote": "Official revised circular unit-table value. The circular headline states 1,984 total seats, while the detailed unit table sums to 1,848; the difference remains unresolved.",
+      "eligibility": {
+        "earliestSscYear": 2023,
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "notes": [
+          "C Unit: Science/Business/other groups combined GPA at least 7.50 with each at least 3.50; Humanities group combined GPA at least 6.50 with each at least 3.00. Bangla department requires Bangla A- and 50% in Bangla MCQ; English department requires English A- and 50% in English MCQ; other listed departments require Bangla or English B.",
+          "GCE: O-Level at least five subjects from 2021 onward and A-Level at least two subjects in 2025 or 2026; across the seven subjects, at least four B grades and three C grades, plus the unit-specific subject-grade rules in the circular."
         ]
       }
     },
@@ -1474,7 +1593,8 @@
         "applicationUrl": "https://admission.juniv.edu",
         "opensAt": "2026-11-22T10:00:00+06:00",
         "closesAt": "2026-12-15T23:59:00+06:00",
-        "feeBDT": 800
+        "feeBDT": 800,
+        "feeNote": "প্রযোজ্য আবেদন ফির সঙ্গে ১.২% সার্ভিস চার্জ দিতে হবে।"
       },
       "exam": {
         "admitCard": {
@@ -1486,7 +1606,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -1494,7 +1614,33 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+      },
+      "seats": 316,
+      "seatNote": "Official revised circular unit-table value. The circular headline states 1,984 total seats, while the detailed unit table sums to 1,848; the difference remains unresolved.",
+      "eligibility": {
+        "earliestSscYear": 2023,
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumCombinedGpa": 8,
+        "minimumSscGpa": 3.5,
+        "minimumHscGpa": 3.5,
+        "notes": [
+          "D Unit: combined GPA at least 8.00 with each exam at least 3.50. Botany/Zoology require Biology A-; Pharmacy requires Chemistry and Biology A- plus Physics and Math B; Biochemistry requires Chemistry and Biology A-; Microbiology requires Chemistry, Biology and Math A-; Biotechnology requires Chemistry, Physics, Biology and Math A-; Public Health requires Chemistry, Biology and Math A- plus English B. Additional subject-wise MCQ thresholds are stated in the circular.",
+          "GCE: O-Level at least five subjects from 2021 onward and A-Level at least two subjects in 2025 or 2026; across the seven subjects, at least four B grades and three C grades, plus the unit-specific subject-grade rules in the circular."
         ]
       }
     },
@@ -1506,7 +1652,8 @@
         "applicationUrl": "https://admission.juniv.edu",
         "opensAt": "2026-11-22T10:00:00+06:00",
         "closesAt": "2026-12-15T23:59:00+06:00",
-        "feeBDT": 700
+        "feeBDT": 700,
+        "feeNote": "প্রযোজ্য আবেদন ফির সঙ্গে ১.২% সার্ভিস চার্জ দিতে হবে।"
       },
       "exam": {
         "admitCard": {
@@ -1518,7 +1665,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -1526,7 +1673,30 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+      },
+      "seats": 176,
+      "seatNote": "Official revised circular unit-table value. The circular headline states 1,984 total seats, while the detailed unit table sums to 1,848; the difference remains unresolved.",
+      "eligibility": {
+        "earliestSscYear": 2023,
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "notes": [
+          "E Unit: Science group combined GPA at least 7.50 with each exam at least 3.50; Business/Humanities/other groups combined GPA at least 6.50 with each at least 3.00. Business/Humanities/other groups require English and one of Accounting/Math/Economics/Business Policy B; Science requires English and Math A-.",
+          "GCE: O-Level at least five subjects from 2021 onward and A-Level at least two subjects in 2025 or 2026; across the seven subjects, at least four B grades and three C grades, plus the unit-specific subject-grade rules in the circular."
         ]
       }
     },
@@ -1538,7 +1708,8 @@
         "applicationUrl": "https://admission.juniv.edu",
         "opensAt": "2026-11-22T10:00:00+06:00",
         "closesAt": "2026-12-15T23:59:00+06:00",
-        "feeBDT": 600
+        "feeBDT": 600,
+        "feeNote": "প্রযোজ্য আবেদন ফির সঙ্গে ১.২% সার্ভিস চার্জ দিতে হবে।"
       },
       "exam": {
         "admitCard": {
@@ -1550,7 +1721,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -1558,7 +1729,33 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+      },
+      "seats": 64,
+      "seatNote": "Official revised circular unit-table value. The circular headline states 1,984 total seats, while the detailed unit table sums to 1,848; the difference remains unresolved.",
+      "eligibility": {
+        "earliestSscYear": 2023,
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumCombinedGpa": 6.5,
+        "minimumSscGpa": 3,
+        "minimumHscGpa": 3,
+        "notes": [
+          "C1 Unit: combined GPA at least 6.50 with each exam at least 3.00. Candidates must separately pass MCQ and practical tests; practical test minimum is 40% of 20 marks.",
+          "GCE: O-Level at least five subjects from 2021 onward and A-Level at least two subjects in 2025 or 2026; across the seven subjects, at least four B grades and three C grades, plus the unit-specific subject-grade rules in the circular."
         ]
       }
     },
@@ -1570,7 +1767,8 @@
         "applicationUrl": "https://admission.juniv.edu",
         "opensAt": "2026-11-22T10:00:00+06:00",
         "closesAt": "2026-12-15T23:59:00+06:00",
-        "feeBDT": 600
+        "feeBDT": 600,
+        "feeNote": "প্রযোজ্য আবেদন ফির সঙ্গে ১.২% সার্ভিস চার্জ দিতে হবে।"
       },
       "exam": {
         "admitCard": {
@@ -1582,7 +1780,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -1590,7 +1788,30 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+      },
+      "seats": 70,
+      "seatNote": "Official revised circular unit-table value. The circular headline states 1,984 total seats, while the detailed unit table sums to 1,848; the difference remains unresolved.",
+      "eligibility": {
+        "earliestSscYear": 2023,
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "notes": [
+          "IBA-JU: Science group combined GPA at least 7.50 with each exam at least 3.50; Humanities/Business/other groups combined GPA at least 6.50 with each at least 3.00. Science requires English and Higher Math/Statistics B; Humanities/Business/other groups require English and one of Accounting/Economics/Math/Business Organization/Finance-related subjects B.",
+          "GCE: O-Level at least five subjects from 2021 onward and A-Level at least two subjects in 2025 or 2026; across the seven subjects, at least four B grades and three C grades, plus the unit-specific subject-grade rules in the circular."
         ]
       }
     },
@@ -1896,7 +2117,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T20:25:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -1905,7 +2126,8 @@
               "published application/exam dates and relevant admission details"
             ]
           }
-        ]
+        ],
+        "changeNote": "Rechecked against the official 19 November 2026 circular. The 15 January shortlist and 15 February result dates are explicitly described as probable/expected; keep both events tentative. Application, admit-card and 29 January exam dates remain as stated in the circular."
       }
     },
     {
@@ -2703,7 +2925,7 @@
       "circularIds": [],
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-cuet-official-date",
@@ -3460,8 +3682,8 @@
         "dateOnly": "2027-01-30"
       },
       "verification": {
-        "status": "tentative",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-aaub-admission-portal",
@@ -3476,9 +3698,21 @@
             "supports": [
               "current live official portal says BSc exam date is not declared"
             ]
+          },
+          {
+            "sourceId": "src-aaub-bsc-date-notice",
+            "supports": [
+              "signed Registrar notice dated 17 September 2026 lists BSc test date 5 December 2026 and two venues"
+            ]
+          },
+          {
+            "sourceId": "src-aaub-admission-info-current",
+            "supports": [
+              "current official Admission Information page lists BSc test date 30 January 2027 and two venues"
+            ]
           }
         ],
-        "changeNote": "An earlier indexed version of the official portal displayed 30 January 2027, but the current live portal explicitly says the BSc admission exam date is Not Declared and the detailed notice will be published soon. Keep 30 January tentative only; do not treat it or the earlier venues as confirmed."
+        "changeNote": "Official primary sources conflict: the signed Registrar notice dated 17 September 2026 lists the BSc test on 5 December 2026; the current official Admission Information page lists 30 January 2027; and the live admission portal currently displays the BSc exam date as Not Declared with a detailed notice forthcoming. Keep 30 January tentative, do not add 5 December as a confirmed event, and retain Pending Review until AAUB reconciles the schedule in a current detailed notice."
       }
     }
   ],
@@ -3979,7 +4213,7 @@
       "dateOnly": "2026-11-22",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -3987,8 +4221,18 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
-        ]
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
       }
     },
     {
@@ -4001,7 +4245,7 @@
       "dateOnly": "2026-12-15",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -4009,8 +4253,18 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
-        ]
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
       }
     },
     {
@@ -4022,7 +4276,7 @@
       "dateOnly": "2026-12-25",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -4030,8 +4284,18 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
-        ]
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
       }
     },
     {
@@ -4047,7 +4311,7 @@
       },
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -4055,8 +4319,18 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+            ]
           }
-        ]
+        ],
+        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
       }
     },
     {
@@ -4376,7 +4650,7 @@
       "dateOnly": "2027-01-15",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-23T20:25:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -4399,7 +4673,7 @@
       "dateOnly": "2027-01-29",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T20:25:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -4420,7 +4694,7 @@
       "dateOnly": "2027-02-15",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-23T20:25:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -5262,7 +5536,7 @@
       "dateOnly": "2027-01-23",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-cuet-official-date",
@@ -5283,7 +5557,7 @@
             ]
           }
         ],
-        "changeNote": "CUET's 19 September official academic-information notice called 23 January 2027 a probable test date, but its current official Admission page says no undergraduate admission test is presently scheduled. Keep the date tentative; application dates and final circular are unpublished."
+        "changeNote": "Rechecked the official CUET academic-information announcement (19 September 2026), which calls 23 January 2027 a probable date, and the current official Admission page, which says no undergraduate admission test is presently scheduled. Keep 23 January tentative; application dates and final schedule remain unpublished."
       }
     },
     {
@@ -6076,8 +6350,8 @@
       "admissionDetailId": "AAUB-BSC-2026-27",
       "dateOnly": "2027-01-30",
       "verification": {
-        "status": "tentative",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-aaub-admission-portal",
@@ -6090,9 +6364,21 @@
             "supports": [
               "current live official portal says BSc exam date is not declared"
             ]
+          },
+          {
+            "sourceId": "src-aaub-bsc-date-notice",
+            "supports": [
+              "signed Registrar notice dated 17 September 2026 lists BSc test date 5 December 2026 and two venues"
+            ]
+          },
+          {
+            "sourceId": "src-aaub-admission-info-current",
+            "supports": [
+              "current official Admission Information page lists BSc test date 30 January 2027 and two venues"
+            ]
           }
         ],
-        "changeNote": "An earlier indexed version of the official portal displayed 30 January 2027, but the current live portal explicitly says the BSc admission exam date is Not Declared and the detailed notice will be published soon. Keep 30 January tentative only; do not treat it or the earlier venues as confirmed."
+        "changeNote": "Official primary sources conflict: the signed Registrar notice dated 17 September 2026 lists the BSc test on 5 December 2026; the current official Admission Information page lists 30 January 2027; and the live admission portal currently displays the BSc exam date as Not Declared with a detailed notice forthcoming. Keep 30 January tentative, do not add 5 December as a confirmed event, and retain Pending Review until AAUB reconciles the schedule in a current detailed notice."
       }
     }
   ],
@@ -6101,17 +6387,26 @@
     {
       "id": "JU-CIRCULAR-2026-27",
       "cycleId": "JU-2026-27",
-      "title": "Jahangirnagar University 2026–27 undergraduate admission circular",
-      "documentUrl": "https://juniv.edu.bd/discussion/18670/file/18081",
-      "publishedAt": null,
+      "title": "Jahangirnagar University revised 2026–27 undergraduate admission circular (29 November 2026)",
+      "documentUrl": "https://juniv.edu/discussion/18679/file/18084",
+      "publishedAt": "2026-11-29T00:00:00+06:00",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T20:55:00+06:00",
+        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
             "supports": [
               "official 2026–27 circular/notice document"
+            ]
+          },
+          {
+            "sourceId": "src-ju-revised-circular-2026-11-29",
+            "supports": [
+              "revised 29 November 2026 official circular",
+              "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
+              "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
             ]
           }
         ]
@@ -6385,9 +6680,27 @@
       "cycleId": "AAUB-2026-27",
       "sourceId": "src-aaub-admission-portal",
       "title": "AAUB ২০২৬–২৭ BSc ভর্তি পরীক্ষার তারিখ প্রকাশ",
-      "summary": "আগের indexed portal-এ ৩০ জানুয়ারি ২০২৭ তারিখ দেখা গেলেও বর্তমান live portal-এ BSc পরীক্ষার তারিখ Not Declared দেখাচ্ছে। বিস্তারিত বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত ৩০ জানুয়ারির তারিখ tentative থাকবে।",
+      "summary": "The AAUB sources conflict: the signed 17 September Registrar notice lists 5 December 2026, the current official Admission Information page lists 30 January 2027, and the live admission portal says the BSc exam date is Not Declared. The 30 January date remains tentative pending a current detailed notice.",
       "publishedAt": null,
-      "reviewStatus": "reviewed"
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "AAUB-BSC-DATE-NOTICE-2026-09-17",
+      "cycleId": "AAUB-2026-27",
+      "sourceId": "src-aaub-bsc-date-notice",
+      "title": "AAUB 2026–27 undergraduate and postgraduate admission test date notice",
+      "summary": "The signed Registrar notice dated 17 September 2026 lists the BSc admission test on 5 December 2026 at BAF Shaheen College Dhaka and AAUB Lalmonirhat Campus. This conflicts with the current official Admission Information page (30 January 2027) and live portal (Not Declared); do not treat the date as the current confirmed schedule pending clarification.",
+      "publishedAt": "2026-09-17T00:00:00+06:00",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "JU-REVISED-CIRCULAR-2026-27",
+      "cycleId": "JU-2026-27",
+      "sourceId": "src-ju-revised-circular-2026-11-29",
+      "title": "JU 2026–27 revised undergraduate admission circular — 29 November 2026",
+      "summary": "The revised circular confirms SSC 2023 onward and HSC 2025/2026 eligibility, unit-wise GPA and subject-grade requirements, unchanged application/admit-card/tentative exam dates, and revised unit seat figures. Its headline claims 1,984 seats, while the detailed unit table sums to 1,848; total seats remain Pending Review.",
+      "publishedAt": "2026-11-29T00:00:00+06:00",
+      "reviewStatus": "needs_review"
     }
   ],
   "sources": [
@@ -6468,8 +6781,8 @@
       "label": "IUT official admission portal notices",
       "sourceType": "official_admission_portal",
       "url": "https://admission.iutoic-dhaka.edu/notice",
-      "retrievedAt": "2026-11-29T00:53:00+06:00",
-      "documentReference": "Checked 29 November 2026: portal still labels its cycle 2025–2026 and shows admission closed; no 2026–27 undergraduate circular or dates are listed."
+      "retrievedAt": "2026-11-30T08:56:00+06:00",
+      "documentReference": "Official notice portal rechecked 30 November 2026: portal remains labelled Admission 2025–2026 and shows that cycle closed; no 2026–27 undergraduate circular or schedule is listed."
     },
     {
       "id": "src-afmc-site",
@@ -6500,8 +6813,8 @@
       "label": "BUTEX official 2026–27 undergraduate admission circular (19 November 2026)",
       "sourceType": "official_university_notice",
       "url": "https://www.butex.edu.bd/wp-content/uploads/2026/11/20261119_%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BF.pdf",
-      "retrievedAt": "2026-11-23T20:25:00+06:00",
-      "documentReference": "2026–27 BSc in Textile Engineering admission circular; application 1 Dec 2026–10 Jan 2027; written test 29 Jan 2027."
+      "retrievedAt": "2026-11-30T08:56:00+06:00",
+      "documentReference": "Official 19 November 2026 undergraduate circular: application 1 December 2026–10 January 2027; shortlist expected 15 January 2027 (probable); written test 29 January 2027; result expected 15 February 2027 (probable)."
     },
     {
       "id": "src-cou-home",
@@ -6660,8 +6973,8 @@
       "label": "CUET official academic information — 2026–27 undergraduate admission test date",
       "sourceType": "official_university_notice",
       "url": "https://cuet.ac.bd/academic-information",
-      "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "CUET page says the probable Level-1 undergraduate admission test date is 23 January 2027."
+      "retrievedAt": "2026-11-30T08:56:00+06:00",
+      "documentReference": "Official CUET academic-information announcement dated 19 September 2026 calls 23 January 2027 the probable 2026–27 undergraduate admission test date."
     },
     {
       "id": "src-cuet-date-dailysun",
@@ -6732,16 +7045,40 @@
       "label": "CUET official 2026–27 undergraduate admission page — no test currently scheduled",
       "sourceType": "official_admission_portal",
       "url": "https://cuet.ac.bd/admission",
-      "retrievedAt": "2026-11-29T00:53:00+06:00",
-      "documentReference": "Current official Admission page says no undergraduate admission test is currently scheduled; the 23 January 2027 date remains only a probable date on CUET's 19 September academic-information notice."
+      "retrievedAt": "2026-11-30T08:56:00+06:00",
+      "documentReference": "Current official CUET Admission page says no undergraduate admission test is presently scheduled; final dates and circular will be announced through official channels."
     },
     {
       "id": "src-aaub-admission-current",
       "label": "AAUB current official 2026–27 BSc admission portal — test date not declared",
       "sourceType": "official_admission_portal",
       "url": "https://admission.aaub.edu.bd/",
-      "retrievedAt": "2026-11-29T00:53:00+06:00",
-      "documentReference": "Current live portal explicitly says BSc application start date, end date and admission exam date are Not Declared; the detailed admission test notice will be published soon."
+      "retrievedAt": "2026-11-30T08:56:00+06:00",
+      "documentReference": "Current live official admission portal explicitly displays BSc application start/end dates and admission exam date as Not Declared and says the detailed admission test notice will be published soon."
+    },
+    {
+      "id": "src-aaub-bsc-date-notice",
+      "label": "AAUB Registrar's official 2026–27 undergraduate and postgraduate admission test date notice (17 September 2026)",
+      "sourceType": "official_university_notice",
+      "url": "https://aaub.edu.bd/public/storage/upload/notice-file/260917070850-6478Admission%20%20Date%20Notice.pdf",
+      "retrievedAt": "2026-11-30T08:56:00+06:00",
+      "documentReference": "Signed Registrar notice dated 17 September 2026 lists the BSc admission test on 5 December 2026 at BAF Shaheen College Dhaka and AAUB Lalmonirhat Campus."
+    },
+    {
+      "id": "src-aaub-admission-info-current",
+      "label": "AAUB official Admission Information page — 2026–27 BSc schedule",
+      "sourceType": "official_admission_portal",
+      "url": "https://www.aaub.edu.bd/content/admission-info",
+      "retrievedAt": "2026-11-30T08:56:00+06:00",
+      "documentReference": "Current official Admission Information page lists the BSc admission test on 30 January 2027, Saturday, at BAF Shaheen College Dhaka and AAUB Lalmonirhat Campus; it links the BSc eligibility criteria."
+    },
+    {
+      "id": "src-ju-revised-circular-2026-11-29",
+      "label": "Jahangirnagar University revised 2026–27 undergraduate admission circular (29 November 2026)",
+      "sourceType": "official_university_notice",
+      "url": "https://juniv.edu/discussion/18679/file/18084",
+      "retrievedAt": "2026-11-30T08:56:00+06:00",
+      "documentReference": "Revised official circular (29 Nov 2026): application dates/fees, admit-card start and probable test window; SSC 2023 onward, HSC 2025/26 and unit GPA/subject rules. Headline claims 1,984 seats; detailed unit totals sum to 1,848, unresolved."
     }
   ]
 }
