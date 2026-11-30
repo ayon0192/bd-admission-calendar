@@ -60,6 +60,50 @@ test("official admission dataset is integrated without demo records",()=>{
  assert.doesNotMatch(app,/Sample University|DEMO_EVENTS|ev-buet-exam/);
 });
 
+
+test("admission details display center-specific fees, eligibility notes, seat notes and exam logistics",()=>{
+ assert.match(app,/a\.feeNote/);
+ assert.match(app,/g\.notes/);
+ assert.match(app,/d\.seatNote/);
+ assert.match(app,/e\.venue/);
+ assert.match(app,/e\.format/);
+});
+test("latest official admission lifecycle updates are embedded in the production bundle",()=>{
+ const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
+ const embeddedEvents=JSON.parse(app.match(/const ADMISSION_EVENTS=(\[[\s\S]*?\]);\nconst UNIVERSITIES=/)[1]);
+ const embeddedDetails=JSON.parse(app.match(/const ADMISSION_DETAILS=(\[[\s\S]*?\]);\nconst ADMISSION_CIRCULARS=/)[1]);
+ const kuet=embeddedDetails.find(x=>x.id==="KUET-ALL-2026-27");
+ const agri=embeddedDetails.find(x=>x.id==="AGRI-ALL-2026-27");
+ assert.ok(embeddedEvents.some(x=>x.id==="KUET-APP-OPEN"));
+ assert.ok(embeddedEvents.some(x=>x.id==="KUET-ELIGIBLE-LIST"));
+ assert.ok(embeddedEvents.some(x=>x.id==="AGRI-RESULT"));
+ assert.equal(kuet.application.feeNote,data.admissionDetails.find(x=>x.id==="KUET-ALL-2026-27").application.feeNote);
+ assert.equal(agri.application.feeBDT,1600);
+ assert.equal(embeddedDetails.find(x=>x.id==="MIST-A-2026-27").status,"pending_review");
+});
+
+
+test("official DU fees, BUTEX admit-card period and medical admit-card dates are represented",()=>{
+ const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
+ const butex=data.events.find(x=>x.id==="BUTEX-ADMIT-PERIOD");
+ assert.deepEqual(butex.dateRange,{startsOn:"2027-01-17",endsOn:"2027-01-24"});
+ assert.equal(data.events.find(x=>x.id==="BUTEX-SHORTLIST").verification.status,"officially_confirmed");
+ assert.deepEqual(["DU-IBA-2026-27","DU-SCI-2026-27","DU-ALSS-2026-27","DU-FINE-2026-27","DU-BUS-2026-27"].map(id=>data.admissionDetails.find(x=>x.id===id).application.feeBDT),[1500,1200,1200,1400,1200]);
+ assert.ok(data.admissionDetails.find(x=>x.id==="MBBS-ALL-2026-27").exam.admitCard.availableFrom);
+ assert.ok(data.admissionDetails.find(x=>x.id==="BDS-ALL-2026-27").exam.admitCard.availableFrom);
+ assert.ok(data.admissionDetails.find(x=>x.id==="AFMC-ALL-2026-27").exam.admitCard.availableFrom);
+});
+
+
+test("BUP admit-card, fee and exam instructions plus JnU conflicting eligibility data are rendered",()=>{
+ const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
+ assert.ok(data.admissionDetails.filter(x=>x.cycleId==="BUP-2026-27").every(x=>x.exam.admitCard.availableFrom==="2027-01-11T00:00:00+06:00" && x.exam.note && x.application.feeNote));
+ assert.ok(data.admissionDetails.filter(x=>x.cycleId==="BUP-2026-27").some(x=>x.eligibility.groupSpecificRequirements?.length));
+ assert.ok(data.admissionDetails.filter(x=>x.cycleId==="JnU-2026-27").every(x=>x.verification.status==="pending_review"));
+ assert.equal(data.events.find(x=>x.id==="JnU-APP-OPEN").verification.status,"pending_review");
+ assert.match(app,/g\.groupSpecificRequirements/);
+});
+
 test("application bootstrap globals are declared before route initialization",()=>{
  const names=["TYPE_LABEL","TYPE_ORDER","todayKey","state","PAGE_TITLES","ROUTES","PAGE_HASH","INFO_TO_UNI_TAB","VALID_UNI_TABS"];
  const routeStart=app.indexOf("function hashParts()");
