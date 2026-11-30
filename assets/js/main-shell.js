@@ -989,7 +989,7 @@ function renderUniTabPanel(u,records,events){
  // syllabus & seats
  const sylTxt=e.syllabus?e.syllabus:missingFieldLabel(d.status,"applicable");
  const seatsTxt=d.seats!=null?(d.seats.toLocaleString("bn-BD")+"টি"):(d.programmes&&d.programmes.length?"নিচে বিভাগভিত্তিক আসন দেওয়া হয়েছে":missingFieldLabel(d.status,"applicable"));
- const progHtml=(d.programmes&&d.programmes.length)?'<ul class="uni-prog-list">'+d.programmes.map(p=>'<li>'+esc(p.name)+' — '+Number(p.seats||0).toLocaleString("bn-BD")+'</li>').join("")+'</ul>':'<p class="micro">বিভাগভিত্তিক বিভাজন: '+esc(missingFieldLabel(d.status,d.seats!=null?"na":"applicable"))+'</p>';
+ const progHtml=(d.programmes&&d.programmes.length)?'<ul class="uni-prog-list">'+d.programmes.map(p=>typeof p==="string"?'<li>'+esc(p)+'</li>':'<li>'+esc(p&&p.name||"বিভাগের নাম প্রকাশিত নয়")+(p&&p.seats!=null?" — "+Number(p.seats).toLocaleString("bn-BD"):"")+'</li>').join("")+'</ul>':'<p class="micro">বিভাগভিত্তিক বিভাজন: '+esc(missingFieldLabel(d.status,d.seats!=null?"na":"applicable"))+'</p>';
  return picker+'<section class="info-section stack-sm"><div class="row between wrap"><h3>'+esc(unitLabel(d.unit))+'</h3>'+badgeHtml(statusView(d))+'</div>'+(unitVer?'<p class="micro">'+esc(unitVer)+'</p>':"")+
   '<p><strong>সিলেবাস:</strong> '+esc(sylTxt)+'</p>'+
   '<p><strong>মোট আসন:</strong> '+esc(seatsTxt)+'</p>'+(d.seatNote?'<p class="micro">'+esc(d.seatNote)+'</p>':"")+progHtml+'</section>';
