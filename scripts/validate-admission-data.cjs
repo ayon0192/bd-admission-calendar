@@ -16,6 +16,15 @@ for (const collection of Core.COLLECTIONS) {
 }
 if (data.universities.length !== 25) throw new Error("Expected exactly 25 admission routes.");
 if (data.admissionCycles.length !== 25) throw new Error("Expected one 2026-27 cycle per route (25).");
+for (const detail of data.admissionDetails) {
+  if (!Array.isArray(detail.programmes)) continue;
+  for (const [index, programme] of detail.programmes.entries()) {
+    if (typeof programme === "string" && programme.trim()) continue;
+    if (!programme || typeof programme !== "object" || typeof programme.name !== "string" || !programme.name.trim() || (programme.seats != null && (!Number.isInteger(programme.seats) || programme.seats < 0))) {
+      throw new Error("Invalid programme entry at " + detail.id + ".programmes[" + index + "].");
+    }
+  }
+}
 const event = id => data.events.find(x => x.id === id);
 if (!event("DU-APP-DEADLINE") || event("DU-APP-DEADLINE").startsAt !== "2026-11-28T00:00:00+06:00") throw new Error("DU extended deadline is missing or incorrect.");
 if (event("RU-A-EXAM")?.dateOnly !== "2027-02-20" || event("RU-B-EXAM")?.dateOnly !== "2027-02-12" || event("RU-C-EXAM")?.dateOnly !== "2027-02-13") throw new Error("RU official unit exam dates are missing or incorrect.");
