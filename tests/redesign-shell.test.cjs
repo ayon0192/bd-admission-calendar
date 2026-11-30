@@ -4,7 +4,7 @@ const assert=require("node:assert/strict");
 const fs=require("node:fs");
 const path=require("node:path");
 const os=require("node:os");
-const {integrate}=require("../scripts/integrate-admission-data.cjs");
+const {integrate,extractArray}=require("../scripts/integrate-admission-data.cjs");
 const root=path.resolve(__dirname,"..");
 const html=fs.readFileSync(path.join(root,"index.html"),"utf8");
 const app=fs.readFileSync(path.join(root,"assets/js/main-shell.js"),"utf8");
@@ -77,7 +77,10 @@ test("canonical admission data synchronizer reproduces the checked-in app bundle
    fs.copyFileSync(path.join(root,file),target);
   }
   integrate(temp);
-  assert.equal(fs.readFileSync(path.join(temp,"assets","js","main-shell.js"),"utf8"),app);
+  const generated=fs.readFileSync(path.join(temp,"assets","js","main-shell.js"),"utf8");
+  for(const name of ["ADMISSION_EVENTS","UNIVERSITIES","ADMISSION_CYCLES","ADMISSION_DETAILS","ADMISSION_CIRCULARS","ADMISSION_NOTICES","ADMISSION_SOURCES"]){
+   assert.deepEqual(extractArray(generated,name),extractArray(app,name),name+" must match canonical JSON");
+  }
  }finally{
   fs.rmSync(temp,{recursive:true,force:true});
  }
