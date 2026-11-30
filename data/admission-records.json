@@ -984,7 +984,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-11-30T19:54:00+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-date-bss",
@@ -997,9 +997,15 @@
             "supports": [
               "official university notice portal"
             ]
+          },
+          {
+            "sourceId": "src-ruet-application-window-bss",
+            "supports": [
+              "Steering Committee decision: application window 12 December 2026–7 January 2027"
+            ]
           }
         ],
-        "changeNote": "Admission test date 28 January 2027 announced by the Steering Committee; application timeline not yet added."
+        "changeNote": "RUET Steering Committee-এর সিদ্ধান্ত অনুযায়ী আবেদন ১২ ডিসেম্বর ২০২৬–৭ জানুয়ারি ২০২৭ এবং ভর্তি পরীক্ষা ২৮ জানুয়ারি ২০২৭; পূর্ণ অফিসিয়াল সার্কুলার প্রকাশিত হলে পুনরায় যাচাই করতে হবে।"
       }
     },
     {
@@ -2998,7 +3004,8 @@
       "unitGroup": "স্নাতক প্রথম বর্ষ",
       "application": {
         "applicationUrl": "https://admission.ruet.ac.bd/",
-        "status": "awaiting_official_notice"
+        "opensOn": "2026-12-12",
+        "closesOn": "2027-01-07"
       },
       "exam": {
         "dateOnly": "2027-01-28",
@@ -3020,9 +3027,15 @@
             "supports": [
               "official university notice portal"
             ]
+          },
+          {
+            "sourceId": "src-ruet-application-window-bss",
+            "supports": [
+              "Steering Committee decision: application opens 12 December 2026 and closes 7 January 2027"
+            ]
           }
         ],
-        "changeNote": "RUET Steering Committee-এর সিদ্ধান্ত অনুযায়ী ২৮ জানুয়ারি ২০২৭ পরীক্ষা; আবেদন সূচি প্রকাশিত হলে হালনাগাদ করতে হবে।"
+        "changeNote": "RUET Steering Committee-এর সিদ্ধান্ত অনুযায়ী আবেদন ১২ ডিসেম্বর ২০২৬ শুরু ও ৭ জানুয়ারি ২০২৭ শেষ; পরীক্ষা ২৮ জানুয়ারি ২০২৭। আবেদন-সময়ের তথ্য BSS-এর ২৫ নভেম্বরের প্রতিবেদন থেকে কর্তৃপক্ষের সিদ্ধান্ত হিসেবে নথিভুক্ত; পূর্ণ অফিসিয়াল সার্কুলার প্রকাশিত হলে পুনরায় মিলিয়ে নিতে হবে।"
       }
     },
     {
@@ -7494,6 +7507,48 @@
           }
         ]
       }
+    },
+    {
+      "id": "RUET-APP-OPEN",
+      "cycleId": "RUET-2026-27",
+      "type": "application_open",
+      "title": "RUET অনলাইন আবেদন শুরু",
+      "appliesToAllUnits": true,
+      "dateOnly": "2026-12-12",
+      "verification": {
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-11-30T19:54:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-ruet-application-window-bss",
+            "supports": [
+              "Steering Committee decision: application opening date 12 December 2026"
+            ]
+          }
+        ],
+        "changeNote": "আবেদন শুরুর তারিখ RUET Steering Committee-এর সিদ্ধান্ত হিসেবে BSS-এ প্রকাশিত; পূর্ণ অফিসিয়াল সার্কুলার প্রকাশিত হলে পুনরায় যাচাই করতে হবে।"
+      }
+    },
+    {
+      "id": "RUET-APP-DEADLINE",
+      "cycleId": "RUET-2026-27",
+      "type": "application_deadline",
+      "title": "RUET অনলাইন আবেদনের শেষ দিন",
+      "appliesToAllUnits": true,
+      "dateOnly": "2027-01-07",
+      "verification": {
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-11-30T19:54:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-ruet-application-window-bss",
+            "supports": [
+              "Steering Committee decision: application closing date 7 January 2027"
+            ]
+          }
+        ],
+        "changeNote": "আবেদন শুরুর তারিখ RUET Steering Committee-এর সিদ্ধান্ত হিসেবে BSS-এ প্রকাশিত; পূর্ণ অফিসিয়াল সার্কুলার প্রকাশিত হলে পুনরায় যাচাই করতে হবে।"
+      }
     }
   ],
   "examCenters": [],
@@ -8391,6 +8446,14 @@
       "url": "https://gstadmission.ac.bd/",
       "retrievedAt": "2026-11-30T19:49:00+06:00",
       "documentReference": "The GST portal is cited as the official application and admission route in university-issued GST instructions. Its 2026–27 application circular/window remains unpublished in the sources checked."
+    },
+    {
+      "id": "src-ruet-application-window-bss",
+      "label": "BSS — RUET 2026–27 application window (25 November 2026)",
+      "sourceType": "third_party_discovery_only",
+      "url": "https://www.bssnews.net/news/450074",
+      "retrievedAt": "2026-11-30T19:54:00+06:00",
+      "documentReference": "BSS report dated 25 November 2026: Steering Committee decision; applications 12 December 2026–7 January 2027; test 28 January 2027 at RUET and BUET centres."
     }
   ]
 }
