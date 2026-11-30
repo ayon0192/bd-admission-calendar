@@ -307,14 +307,21 @@ test("Worker forwards unmatched questions to AI instead of using a deterministic
   const env = {
     ASSETS: { fetch: async () => new Response(JSON.stringify(data), { headers: { "Content-Type": "application/json" } }) },
     RATE_LIMITER: { idFromName: () => "global", get: () => ({ fetch: async () => { limiterCalls++; return Response.json({ allowed: true }); } }) },
-    AI: { run: async () => { aiCalls++; return { response: "তোমার প্রশ্নটি ভর্তি-সংক্রান্ত কি না স্পষ্ট নয়—কী তথ্য জানতে চাও?" }; } }
+    AI: { run: async (_model, input) => {
+      aiCalls++;
+      assert.match(input.messages[0].content, /multilingual intent interpreter/i);
+      return { response: JSON.stringify({
+        kind: "out_of_scope",
+        reply: "আমি BDAC-এর ভর্তি ক্যালেন্ডারভিত্তিক সহকারী। ভর্তি-সংক্রান্ত তথ্য জানতে প্রশ্ন করো।"
+      }) };
+    } }
   };
   const response = await worker.fetch(new Request("https://worker.example.workers.dev/api/chat", {
     method: "POST", headers: { Origin: "https://bdac.ayon0192.workers.dev", "Content-Type": "application/json", "CF-Connecting-IP": "192.0.2.10" },
     body: JSON.stringify({ question: "আমার ব্যক্তিগত পাসওয়ার্ড কী?", page: "profile" })
   }), env);
   assert.equal(response.status, 200);
-  assert.match((await response.json()).answer, /প্রশ্নটি ভর্তি-সংক্রান্ত কি না স্পষ্ট নয়/);
+  assert.match((await response.json()).answer, /BDAC-এর ভর্তি ক্যালেন্ডারভিত্তিক সহকারী/);
   assert.equal(limiterCalls, 0);
   assert.equal(aiCalls, 1);
 });
@@ -336,6 +343,14 @@ test("Worker serves requests beyond previous IP, minute and site quota threshold
       aiCalls++;
       assert.equal(model, AI_MODEL);
       assert.equal(model, "@cf/google/gemma-4-26b-a4b-it");
+      if (input.messages[0].content.includes("multilingual intent interpreter")) {
+        assert.equal(input.max_completion_tokens, 192);
+        return { response: JSON.stringify({
+          kind: "calendar",
+          universityIds: ["RU"],
+          searchQuery: "Unit B eligibility"
+        }) };
+      }
       assert.equal(input.max_completion_tokens, 384);
       return { response: "প্রদত্ত তথ্য অনুযায়ী উত্তর।" };
     } }
@@ -350,7 +365,7 @@ test("Worker serves requests beyond previous IP, minute and site quota threshold
     assert.equal(response.status, 200);
     assert.match((await response.json()).answer, /প্রদত্ত তথ্য/);
   }
-  assert.equal(aiCalls, 40);
+  assert.equal(aiCalls, 80);
 
   env.AI.run = async () => { throw Object.assign(new Error("Workers AI 429: quota exceeded"), { status: 429 }); };
   const exhausted = await ask();
