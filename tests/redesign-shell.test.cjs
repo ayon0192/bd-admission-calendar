@@ -7,6 +7,7 @@ const os=require("node:os");
 const {integrate,extractArray}=require("../scripts/integrate-admission-data.cjs");
 const root=path.resolve(__dirname,"..");
 const html=fs.readFileSync(path.join(root,"index.html"),"utf8");
+const build=fs.readFileSync(path.join(root,"scripts/build.cjs"),"utf8");
 const app=fs.readFileSync(path.join(root,"assets/js/main-shell.js"),"utf8");
 const css=fs.readFileSync(path.join(root,"assets/css/main-shell.css"),"utf8");
 const sw=fs.readFileSync(path.join(root,"sw.js"),"utf8");
@@ -208,8 +209,10 @@ test("no inline scripts or styles; CSP remains self-hosted",()=>{
 test("offline shell uses redesigned assets without an unavailable realtime backend",()=>{
  assert.match(app,/navigator\.serviceWorker\.register\("sw\.js"/);
  assert.doesNotMatch(app,/WebSocket|connectRealtime|scheduleRealtimeReconnect|\/api\/updates\/socket/);
- assert.match(sw,/assets\/css\/main-shell\.css\?v=20261129-owner-arrows-1/);
- assert.match(sw,/assets\/js\/main-shell\.js\?v=20261129-owner-arrows-1/);
+ const assetVersion=build.match(/const assetVersion = "([^"]+)"/)?.[1];
+ assert.ok(assetVersion);
+ assert.ok(sw.includes("main-shell.css?v="+assetVersion));
+ assert.ok(sw.includes("main-shell.js?v="+assetVersion));
  assert.match(sw,/assets\/js\/release-updates\.js\?v=20261128-polling-1/);
  assert.match(sw,/addEventListener\("push"/);
  assert.match(sw,/addEventListener\("notificationclick"/);
