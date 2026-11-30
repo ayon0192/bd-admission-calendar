@@ -5,9 +5,9 @@ Canonical structured dataset: `admission-records.json`.
 ## Coverage at this revision — checked 30 November 2026
 
 - 24 route/institution records and 24 admission-cycle records are retained, including BUP's undergraduate cycle and AAUB's specialized BSc route.
-- Current dataset: 61 unit/detail records, 107 calendar events, 10 circular/official-announcement records, 10 reviewed notices, 3 Pending Review notices and 47 source records.
+- Current dataset: 61 unit/detail records, 112 calendar events, 11 circular/official-announcement records, 12 reviewed notices, 3 Pending Review notices and 49 source records.
 - Full official circular/portal dates are available for DU, RU, JU, JnU, KUET and BUTEX. Official CoU press releases now confirm its revised application window and unit-wise test schedule.
-- Authority-announced schedules have also been added for BUET, CU, Khulna University, SUST, RUET, GST, the Agricultural Cluster, MBBS and BDS. MIST details are recorded from a full archived copy of its 2026–27 notice and remain labelled authority-announced pending direct portal extraction.
+- Authority-announced schedules have also been added for BUET, CU, Khulna University, SUST, RUET, GST, the Agricultural Cluster, MBBS and BDS. MIST's archived 2026–27 schedule is now Pending Review: the official portal currently exposes a 2026 programme page rather than a directly verifiable 2026–27 circular.
 - CUET's 23 January 2027 date is explicitly tentative because CUET's own page describes it as a probable date.
 - IUT remains awaiting a verifiable 2026–27 undergraduate circular in the sources checked. AFMC's official 26 November circular has since been verified and is documented below.
 - PUST and BAU are listed as cluster participants; their shared test dates are shown under the respective GST/Agricultural Cluster routes to avoid duplicate calendar events.
@@ -16,7 +16,7 @@ Canonical structured dataset: `admission-records.json`.
 - RU official portal dates: Unit B 12 February, Unit C 13 February, Unit A 20 February 2027.
 - JU's 10–21 January exam period remains tentative; its official circular identifies a probable window rather than final unit dates.
 - JnU's signed 11 November circular gives unit-wise exams on 1, 8, 15, 22 and 23 January 2027.
-- KUET's official prospectus sets the exam on 8 January 2027, 09:30–12:30; application closes 10 December at 17:00.
+- KUET's official prospectus confirms application opening 10 November at 10:00, deadline 10 December at 17:00, center-wise fees (Khulna BDT 1,500; Dhaka/Rajshahi BDT 1,800, service charge extra), 1,105 seats, eligible list 20 December, test 8 January 09:30–12:30 and merit/department-choice/admission instructions on 21 January. Admit-card download follows the eligible list; later department allocation and migration dates are not specified.
 - BUTEX's official 19 November circular gives application dates 1 December 2026–10 January 2027 and a written test on 29 January 2027, 10:00–12:00. Its probable shortlist/result dates remain tentative.
 - CoU official releases: application 10–31 December 2026; Unit A 5 February 11:00, Unit B 6 February 15:00, Unit C 7 February 11:00.
 - CU revised application period: 10 December 2026–10 January 2027; fee payment deadline 12 January. Tests: C 29 January, A 30 January, B1 3 February, B2 4 February, B 5 February, D 6 February and D1 8 February.
@@ -24,8 +24,8 @@ Canonical structured dataset: `admission-records.json`.
 - SUST's 1 November press release moves the test to 17–18 January 2027; unit-wise allocation/application window remains unknown.
 - BUET application opens 1 December, closes 7 January; fee payment through 8 January; test 1 February 2027. The dates are marked authority-announced based on BUET's reported circular.
 - RUET's Steering Committee announced 28 January 2027; application window remains unannounced.
-- Agricultural Cluster: official 19 November circular confirms application 25 November–15 December 2026, fee BDT 1,500 excluding transaction charge, 3,775 seats across nine universities, SSC/HSC eligibility, and test 2 January 2027, 11:00–12:00.
-- Medical and dental tests are planned for 18 December 2026 after the Appellate Division's 23 November order; the DGME circular was still expected and application dates were not inferred.
+- Agricultural Cluster: the direct ACAS-hosted signed 19 November guideline confirms application 25 November–15 December 2026, fee BDT 1,600 excluding transaction charge, 3,795 seats across nine universities, SSC/HSC eligibility and test 2 January 2027, 11:00–12:00. It also specifies merit/waiting lists, preference submission, up to three auto-migrations, waiting-list calls and two-stage final admission. ACAS currently shows result publication on 7 January. Admit-card date remains Pending Review because the signed guideline says 21 December while the live homepage step shows 27 December; the signed guideline separately sets seat-plan publication for 27 December.
+- DGME's official MBBS/BDS schedule is verified: applications 25 November 18:30–3 December 23:59, fee payment through 4 December 23:59, admit cards 14–17 December, and tests 18 December 10:00–11:15; application fee BDT 1,000.
 - MIST archived 2026–27 circular: application 5–21 January 2027; Unit C 5 February; Units A/B 6 February.
 - GST test schedule: Unit B 19 March, Unit C and D 20 March, Unit A 27 March 2027. Unit D time is 15:00–16:00; other units are 11:00–12:00. Application details remain pending.
 
@@ -33,7 +33,7 @@ Canonical structured dataset: `admission-records.json`.
 
 - Primary sources include university-issued circulars/press releases, official admission portals, government bodies and official cluster sites.
 - Trusted national reporting (Prothom Alo, The Daily Star, bdnews24, BSS, The Daily Observer, and similar established outlets) may support an authority-announced schedule where the university decision/official notice is described by named university officials.
-- An archive/mirror of a signed university circular is not described as a directly fetched university page. Such records remain `authority_announced` until the issuing portal can be independently inspected.
+- An archive/mirror of a signed university circular is not described as a directly fetched university page. When the issuing portal cannot independently confirm the current-cycle details, the affected records remain `pending_review`; named-authority reporting may remain `authority_announced` but is never presented as `officially_confirmed`.
 - `officially_confirmed`, `authority_announced` and `tentative` are distinct states. A published but tentative date is never upgraded to final.
 - Dates, times and fees are stored only where a source supports them. Unknown fields are omitted; prior-cycle information is not reused.
 - Newer revised notices supersede older dates. Conflicts and collisions are flagged rather than silently resolved.

@@ -326,7 +326,7 @@
       "admissionWebsite": "https://admission.kuet.ac.bd",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
         "sources": [
           {
             "sourceId": "src-kuet-portal",
@@ -334,8 +334,15 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-kuet-guidelines-2026-27",
+            "supports": [
+              "official 2026–27 undergraduate admission prospectus"
+            ]
           }
-        ]
+        ],
+        "changeNote": "Direct 2026–27 KUET prospectus verified."
       }
     },
     {
@@ -448,13 +455,14 @@
       "shortName": "Military Institute of Science and Technology",
       "institutionGroup": "specialized_public_institution",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official MIST admission portal"
+              "official MIST admission portal",
+              "official portal checked; current displayed cycle is 2026, not a directly verifiable 2026–27 notice"
             ]
           },
           {
@@ -464,7 +472,7 @@
             ]
           }
         ],
-        "changeNote": "A full 2026–27 MIST notice copy provides application and unit-wise exam schedule; verify against the official portal when its notice page is readable."
+        "changeNote": "The official MIST admission portal currently exposes a 2026 undergraduate-program page (application deadline 19 January 2026), not a directly verifiable 2026–27 notice. The 2026–27 dates remain supported only by a third-party archived copy; retain Pending Review until the issuing portal publishes or confirms the current-cycle circular."
       },
       "officialWebsite": "https://mist.ac.bd",
       "admissionWebsite": "https://admission.mist.ac.bd"
@@ -907,7 +915,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
         "sources": [
           {
             "sourceId": "src-kuet-portal",
@@ -915,8 +923,15 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-kuet-guidelines-2026-27",
+            "supports": [
+              "official 2026–27 undergraduate admission prospectus"
+            ]
           }
-        ]
+        ],
+        "changeNote": "Direct 2026–27 KUET prospectus verified."
       }
     },
     {
@@ -1025,13 +1040,14 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official MIST admission portal"
+              "official MIST admission portal",
+              "official portal checked; current displayed cycle is 2026, not a directly verifiable 2026–27 notice"
             ]
           },
           {
@@ -1041,7 +1057,7 @@
             ]
           }
         ],
-        "changeNote": "A full 2026–27 MIST notice copy provides application and unit-wise exam schedule; verify against the official portal when its notice page is readable."
+        "changeNote": "The official MIST admission portal currently exposes a 2026 undergraduate-program page (application deadline 19 January 2026), not a directly verifiable 2026–27 notice. The 2026–27 dates remain supported only by a third-party archived copy; retain Pending Review until the issuing portal publishes or confirms the current-cycle circular."
       }
     },
     {
@@ -2010,17 +2026,30 @@
       "cycleId": "KUET-2026-27",
       "unitGroup": "Engineering, BURP & B.Arch",
       "application": {
-        "applicationUrl": "https://admission.kuet.ac.bd",
-        "closesAt": "2026-12-10T17:00:00+06:00"
+        "applicationUrl": "https://admission.kuet.ac.bd/",
+        "closesAt": "2026-12-10T17:00:00+06:00",
+        "opensAt": "2026-11-10T10:00:00+06:00",
+        "feePaymentDeadlineAt": "2026-12-10T17:00:00+06:00",
+        "feeNote": "পরীক্ষা কেন্দ্র অনুযায়ী আবেদন ফি: খুলনা ১,৫০০ টাকা; ঢাকা ও রাজশাহী ১,৮০০ টাকা। সার্ভিস চার্জ অতিরিক্ত।"
       },
       "exam": {
         "dateOnly": "2027-01-08",
-        "durationMinutes": null
+        "durationMinutes": 180,
+        "startsAt": "2027-01-08T09:30:00+06:00",
+        "endsAt": "2027-01-08T12:30:00+06:00",
+        "format": "MCQ — 500 marks",
+        "venue": "খুলনা, ঢাকা ও রাজশাহী",
+        "admitCard": {
+          "url": "https://admission.kuet.ac.bd/",
+          "note": "যোগ্য প্রার্থীর তালিকা প্রকাশের পর Applicant Dashboard থেকে প্রবেশপত্র সংগ্রহ করতে হবে; prospectus-এ পৃথক নির্দিষ্ট download date দেওয়া হয়নি।"
+        }
       },
-      "circularIds": [],
+      "circularIds": [
+        "KUET-CIRCULAR-2026-27"
+      ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
         "sources": [
           {
             "sourceId": "src-kuet-portal",
@@ -2028,9 +2057,41 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-kuet-guidelines-2026-27",
+            "supports": [
+              "official KUET prospectus: eligibility, fee by center, seats and full published schedule"
+            ]
           }
+        ],
+        "changeNote": "KUET-এর সরাসরি অফিসিয়াল prospectus থেকে আবেদন শুরুর সময়, কেন্দ্রভিত্তিক ফি, যোগ্যতা, ১,১০৫ আসন, যোগ্য প্রার্থীর তালিকা, পরীক্ষার সময় এবং ২১ জানুয়ারির মেধাতালিকা/বিভাগ পছন্দ/ভর্তি নির্দেশনা যাচাই করা হয়েছে।"
+      },
+      "eligibility": {
+        "eligibleSscYears": [
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2026
+        ],
+        "minimumSscGpa": 4,
+        "requiredHscSubjects": [
+          "Mathematics",
+          "Physics",
+          "Chemistry",
+          "English"
+        ],
+        "requiredHscGroup": "Science",
+        "notes": [
+          "HSC/সমমানের গণিত, পদার্থবিজ্ঞান, রসায়ন ও ইংরেজি—প্রতিটি বিষয়ে ন্যূনতম GP 3.00 প্রয়োজন।",
+          "Biomedical Engineering-এ আগ্রহী HSC প্রার্থীর Biology-তে ন্যূনতম GP 4.00 প্রয়োজন।",
+          "GCE O-Level-এ অন্তত পাঁচ বিষয়ে B এবং A-Level-এ Physics, Chemistry ও Mathematics-এ B প্রয়োজন; Biomedical Engineering-এর জন্য A-Level Biology-তেও B প্রয়োজন।",
+          "বিদেশি বোর্ডের ক্ষেত্রে prospectus-এ বর্ণিত সমমানের শর্ত প্রযোজ্য।"
         ]
-      }
+      },
+      "seats": 1105,
+      "seatNote": "KUET ২০২৬–২৭ prospectus অনুযায়ী ১৭টি বিভাগে ১,১০৫টি আসন; এর মধ্যে ৫টি সংরক্ষিত আসন।"
     },
     {
       "id": "BUTEX-ALL-2026-27",
@@ -2717,20 +2778,24 @@
         "applicationUrl": "https://acas.edu.bd/",
         "opensOn": "2026-11-25",
         "closesOn": "2026-12-15",
-        "feeBDT": 1500,
-        "feeNote": "ট্রানজেকশন চার্জ ১,৫০০ টাকার বাইরে অতিরিক্ত প্রযোজ্য।"
+        "feeBDT": 1600,
+        "feeNote": "আবেদন ফি অফেরতযোগ্য ১,৬০০ টাকা; ট্রানজেকশন চার্জ অতিরিক্ত।"
       },
       "exam": {
         "dateOnly": "2027-01-02",
         "startsAt": "2027-01-02T11:00:00+06:00",
-        "endsAt": "2027-01-02T12:00:00+06:00"
+        "endsAt": "2027-01-02T12:00:00+06:00",
+        "admitCard": {
+          "availableFrom": "2026-12-21T00:00:00+06:00",
+          "url": "https://acas.edu.bd/"
+        }
       },
       "circularIds": [
         "AGRI-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
         "sources": [
           {
             "sourceId": "src-agri-official-circular",
@@ -2738,13 +2803,21 @@
               "official circular application period and fee",
               "official total seat count of 3,775",
               "SSC/HSC eligibility",
-              "admission test date and time"
+              "admission test date and time",
+              "official signed circular: fee BDT 1,600, 3,795 seats, eligibility, exam and 21 December admit-card window"
+            ]
+          },
+          {
+            "sourceId": "src-agri-acas-portal",
+            "supports": [
+              "official portal currently displays 27 December on the admit-card step and 7 January result"
             ]
           }
-        ]
+        ],
+        "changeNote": "আবেদন ফি ১,৬০০ টাকা, মোট আসন ৩,৭৯৫, যোগ্যতা ও পরীক্ষার তথ্য স্বাক্ষরিত ACAS নির্দেশিকায় নিশ্চিত। তবে প্রবেশপত্র ডাউনলোডের তারিখে অমিল: স্বাক্ষরিত নির্দেশিকায় ২১ ডিসেম্বর, বর্তমান ACAS হোমপেজের ধাপে ২৭ ডিসেম্বর দেখানো হয়েছে; কর্তৃপক্ষের স্পষ্টীকরণ না পাওয়া পর্যন্ত এই অংশ Pending Review।"
       },
-      "seats": 3775,
-      "seatNote": "৯টি কৃষি বিশ্ববিদ্যালয়ের সরকারি বিজ্ঞপ্তিতে ঘোষিত মোট আসন; বিশ্ববিদ্যালয়ের চাহিদায় পরিবর্তন হতে পারে।",
+      "seats": 3795,
+      "seatNote": "৯টি কৃষি গুচ্ছভুক্ত পাবলিক বিশ্ববিদ্যালয়ের সরকারি নির্দেশিকায় ঘোষিত মোট ৩,৭৯৫টি আসন; বিশ্ববিদ্যালয়ের চাহিদায় পরিবর্তন হতে পারে।",
       "eligibility": {
         "eligibleSscYears": [
           2022,
@@ -2763,7 +2836,10 @@
           "Physics",
           "Mathematics"
         ],
-        "requiredHscGroup": "Science"
+        "requiredHscGroup": "Science",
+        "notes": [
+          "২০২৫ সালে SSC/সমমান মানোন্নয়ন পরীক্ষায় উত্তীর্ণ প্রার্থীরাও আবেদন করতে পারবেন।"
+        ]
       }
     },
     {
@@ -2774,7 +2850,8 @@
         "applicationUrl": "https://acas.edu.bd/",
         "opensOn": "2026-11-25",
         "closesOn": "2026-12-15",
-        "feeBDT": 1600
+        "feeBDT": 1600,
+        "feeNote": "কৃষি গুচ্ছের অভিন্ন আবেদন ফি ১,৬০০ টাকা; ট্রানজেকশন চার্জ অতিরিক্ত।"
       },
       "exam": {
         "dateOnly": "2027-01-02",
@@ -2783,13 +2860,14 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
         "sources": [
           {
             "sourceId": "src-agri-bau-circular",
             "supports": [
-              "official BAU notice board lists the nine-university cluster circular"
+              "official BAU notice board lists the nine-university cluster circular",
+              "BAU official notice board lists the cluster circular"
             ]
           },
           {
@@ -2797,9 +2875,40 @@
             "supports": [
               "cluster circular application/test information"
             ]
+          },
+          {
+            "sourceId": "src-agri-official-circular",
+            "supports": [
+              "official cluster circular: common fee, BAU seat count and eligibility"
+            ]
           }
         ],
-        "changeNote": "BAU কৃষি গুচ্ছের নয়টি বিশ্ববিদ্যালয়ের একটি; যৌথ আবেদন ও পরীক্ষার সময়সূচি AGRI রুটে একবার দেখানো হয়েছে।"
+        "changeNote": "BAU কৃষি গুচ্ছের অংশ; অভিন্ন আবেদন ফি ১,৬০০ টাকা, BAU আসন ১,০৬৬ এবং যোগ্যতা সরাসরি ACAS-এর স্বাক্ষরিত নির্দেশিকায় যাচাই করা হয়েছে।"
+      },
+      "seats": 1066,
+      "seatNote": "কৃষি গুচ্ছের ২০২৬–২৭ নির্দেশিকায় বাংলাদেশ কৃষি বিশ্ববিদ্যালয়ের মোট আসন ১,০৬৬।",
+      "eligibility": {
+        "eligibleSscYears": [
+          2022,
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumSscGpa": 4,
+        "minimumHscGpa": 4,
+        "requiredHscSubjects": [
+          "Biology",
+          "Chemistry",
+          "Physics",
+          "Mathematics"
+        ],
+        "requiredHscGroup": "Science",
+        "notes": [
+          "২০২৫ সালে SSC/সমমান মানোন্নয়ন পরীক্ষায় উত্তীর্ণ প্রার্থীরাও আবেদন করতে পারবেন।"
+        ]
       }
     },
     {
@@ -2965,13 +3074,14 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official MIST admission portal"
+              "official MIST admission portal",
+              "official portal checked; no directly verifiable 2026–27 detail found"
             ]
           },
           {
@@ -2981,7 +3091,7 @@
             ]
           }
         ],
-        "changeNote": "MIST পোর্টাল ও MIST-প্রকাশিত বিজ্ঞপ্তির সংরক্ষিত পূর্ণ কপি মিলিয়ে সময়সূচি নেওয়া হয়েছে; সরাসরি পোর্টাল থেকে বিজ্ঞপ্তি পাঠযোগ্য হলে পুনরায় মিলিয়ে নিতে হবে।"
+        "changeNote": "The official MIST admission portal currently exposes a 2026 undergraduate-program page (application deadline 19 January 2026), not a directly verifiable 2026–27 notice. The 2026–27 dates remain supported only by a third-party archived copy; retain Pending Review until the issuing portal publishes or confirms the current-cycle circular."
       }
     },
     {
@@ -3000,13 +3110,14 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official MIST admission portal"
+              "official MIST admission portal",
+              "official portal checked; no directly verifiable 2026–27 detail found"
             ]
           },
           {
@@ -3016,7 +3127,7 @@
             ]
           }
         ],
-        "changeNote": "MIST পোর্টাল ও MIST-প্রকাশিত বিজ্ঞপ্তির সংরক্ষিত পূর্ণ কপি মিলিয়ে সময়সূচি নেওয়া হয়েছে; সরাসরি পোর্টাল থেকে বিজ্ঞপ্তি পাঠযোগ্য হলে পুনরায় মিলিয়ে নিতে হবে।"
+        "changeNote": "The official MIST admission portal currently exposes a 2026 undergraduate-program page (application deadline 19 January 2026), not a directly verifiable 2026–27 notice. The 2026–27 dates remain supported only by a third-party archived copy; retain Pending Review until the issuing portal publishes or confirms the current-cycle circular."
       }
     },
     {
@@ -3035,13 +3146,14 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official MIST admission portal"
+              "official MIST admission portal",
+              "official portal checked; no directly verifiable 2026–27 detail found"
             ]
           },
           {
@@ -3051,7 +3163,7 @@
             ]
           }
         ],
-        "changeNote": "MIST পোর্টাল ও MIST-প্রকাশিত বিজ্ঞপ্তির সংরক্ষিত পূর্ণ কপি মিলিয়ে সময়সূচি নেওয়া হয়েছে; সরাসরি পোর্টাল থেকে বিজ্ঞপ্তি পাঠযোগ্য হলে পুনরায় মিলিয়ে নিতে হবে।"
+        "changeNote": "The official MIST admission portal currently exposes a 2026 undergraduate-program page (application deadline 19 January 2026), not a directly verifiable 2026–27 notice. The 2026–27 dates remain supported only by a third-party archived copy; retain Pending Review until the issuing portal publishes or confirms the current-cycle circular."
       }
     },
     {
@@ -4543,7 +4655,7 @@
       "dateOnly": "2026-12-10",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
         "sources": [
           {
             "sourceId": "src-kuet-portal",
@@ -4551,20 +4663,27 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-kuet-guidelines-2026-27",
+            "supports": [
+              "official prospectus schedule and instructions"
+            ]
           }
         ]
-      }
+      },
+      "startsAt": "2026-12-10T17:00:00+06:00"
     },
     {
       "id": "KUET-EXAM",
       "cycleId": "KUET-2026-27",
       "type": "admission_test",
-      "title": "KUET ভর্তি পরীক্ষা",
+      "title": "KUET ভর্তি পরীক্ষা — সকাল ৯:৩০ থেকে দুপুর ১২:৩০",
       "admissionDetailId": "KUET-ALL-2026-27",
       "dateOnly": "2027-01-08",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
         "sources": [
           {
             "sourceId": "src-kuet-portal",
@@ -4572,20 +4691,28 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-kuet-guidelines-2026-27",
+            "supports": [
+              "official prospectus schedule and instructions"
+            ]
           }
         ]
-      }
+      },
+      "startsAt": "2027-01-08T09:30:00+06:00",
+      "endsAt": "2027-01-08T12:30:00+06:00"
     },
     {
       "id": "KUET-RESULT",
       "cycleId": "KUET-2026-27",
       "type": "result_publication",
-      "title": "KUET ফলাফল ও মেধাতালিকা প্রকাশ",
+      "title": "KUET মেধাক্রম, বিভাগ পছন্দ ও ভর্তি নির্দেশনা প্রকাশ",
       "appliesToAllUnits": true,
       "dateOnly": "2027-01-21",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
         "sources": [
           {
             "sourceId": "src-kuet-portal",
@@ -4593,9 +4720,16 @@
               "2026–27 admission information",
               "published dates and admission process"
             ]
+          },
+          {
+            "sourceId": "src-kuet-guidelines-2026-27",
+            "supports": [
+              "official prospectus schedule and instructions"
+            ]
           }
         ]
-      }
+      },
+      "description": "২১ জানুয়ারি ২০২৭-এ মেধাক্রম তালিকা প্রকাশ, বিভাগ পছন্দের নির্দেশনা, ভর্তি নিয়মাবলী ও ভর্তির তারিখ ঘোষণা করা হবে। পরবর্তী ভর্তি/অটোমাইগ্রেশনের নির্দিষ্ট তারিখ prospectus-এ দেওয়া হয়নি।"
     },
     {
       "id": "BUTEX-APP-OPEN",
@@ -5569,13 +5703,14 @@
       "startsAt": "2027-01-05T10:00:00+06:00",
       "dateOnly": "2027-01-05",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official MIST admission portal"
+              "official MIST admission portal",
+              "official portal checked; no directly verifiable 2026–27 schedule found"
             ]
           },
           {
@@ -5585,7 +5720,7 @@
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "The official MIST admission portal currently exposes a 2026 undergraduate-program page (application deadline 19 January 2026), not a directly verifiable 2026–27 notice. The 2026–27 dates remain supported only by a third-party archived copy; retain Pending Review until the issuing portal publishes or confirms the current-cycle circular."
       }
     },
     {
@@ -5597,13 +5732,14 @@
       "startsAt": "2027-01-21T23:59:00+06:00",
       "dateOnly": "2027-01-21",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official MIST admission portal"
+              "official MIST admission portal",
+              "official portal checked; no directly verifiable 2026–27 schedule found"
             ]
           },
           {
@@ -5613,7 +5749,7 @@
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "The official MIST admission portal currently exposes a 2026 undergraduate-program page (application deadline 19 January 2026), not a directly verifiable 2026–27 notice. The 2026–27 dates remain supported only by a third-party archived copy; retain Pending Review until the issuing portal publishes or confirms the current-cycle circular."
       }
     },
     {
@@ -5624,13 +5760,14 @@
       "appliesToAllUnits": true,
       "dateOnly": "2027-01-25",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official MIST admission portal"
+              "official MIST admission portal",
+              "official portal checked; no directly verifiable 2026–27 schedule found"
             ]
           },
           {
@@ -5640,7 +5777,7 @@
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "The official MIST admission portal currently exposes a 2026 undergraduate-program page (application deadline 19 January 2026), not a directly verifiable 2026–27 notice. The 2026–27 dates remain supported only by a third-party archived copy; retain Pending Review until the issuing portal publishes or confirms the current-cycle circular."
       }
     },
     {
@@ -5653,13 +5790,14 @@
       "endsAt": "2027-02-05T11:00:00+06:00",
       "dateOnly": "2027-02-05",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official MIST admission portal"
+              "official MIST admission portal",
+              "official portal checked; no directly verifiable 2026–27 schedule found"
             ]
           },
           {
@@ -5669,7 +5807,7 @@
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "The official MIST admission portal currently exposes a 2026 undergraduate-program page (application deadline 19 January 2026), not a directly verifiable 2026–27 notice. The 2026–27 dates remain supported only by a third-party archived copy; retain Pending Review until the issuing portal publishes or confirms the current-cycle circular."
       }
     },
     {
@@ -5682,13 +5820,14 @@
       "endsAt": "2027-02-06T12:00:00+06:00",
       "dateOnly": "2027-02-06",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official MIST admission portal"
+              "official MIST admission portal",
+              "official portal checked; no directly verifiable 2026–27 schedule found"
             ]
           },
           {
@@ -5698,7 +5837,7 @@
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "The official MIST admission portal currently exposes a 2026 undergraduate-program page (application deadline 19 January 2026), not a directly verifiable 2026–27 notice. The 2026–27 dates remain supported only by a third-party archived copy; retain Pending Review until the issuing portal publishes or confirms the current-cycle circular."
       }
     },
     {
@@ -5711,13 +5850,14 @@
       "endsAt": "2027-02-06T16:00:00+06:00",
       "dateOnly": "2027-02-06",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official MIST admission portal"
+              "official MIST admission portal",
+              "official portal checked; no directly verifiable 2026–27 schedule found"
             ]
           },
           {
@@ -5727,7 +5867,7 @@
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "The official MIST admission portal currently exposes a 2026 undergraduate-program page (application deadline 19 January 2026), not a directly verifiable 2026–27 notice. The 2026–27 dates remain supported only by a third-party archived copy; retain Pending Review until the issuing portal publishes or confirms the current-cycle circular."
       }
     },
     {
@@ -6380,6 +6520,127 @@
         ],
         "changeNote": "Official primary sources conflict: the signed Registrar notice dated 17 September 2026 lists the BSc test on 5 December 2026; the current official Admission Information page lists 30 January 2027; and the live admission portal currently displays the BSc exam date as Not Declared with a detailed notice forthcoming. Keep 30 January tentative, do not add 5 December as a confirmed event, and retain Pending Review until AAUB reconciles the schedule in a current detailed notice."
       }
+    },
+    {
+      "id": "AGRI-ADMIT-OPEN",
+      "cycleId": "AGRI-2026-27",
+      "type": "admit_card_open",
+      "title": "কৃষি গুচ্ছ প্রবেশপত্র ডাউনলোড শুরু — তারিখ যাচাইাধীন",
+      "appliesToAllUnits": true,
+      "dateOnly": "2026-12-21",
+      "description": "স্বাক্ষরিত নির্দেশিকায় ২১ ডিসেম্বর থেকে পরীক্ষার পূর্ব পর্যন্ত প্রবেশপত্র ডাউনলোডের কথা বলা হয়েছে। বর্তমান ACAS হোমপেজের ধাপে ২৭ ডিসেম্বর দেখানো হচ্ছে; কর্তৃপক্ষের স্পষ্টীকরণ না পাওয়া পর্যন্ত তারিখটি Pending Review।",
+      "verification": {
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "sources": [
+          {
+            "sourceId": "src-agri-official-circular",
+            "supports": [
+              "official circular: 21 December admit-card window",
+              "official circular: 27 December seat-plan publication",
+              "official circular: merit/waiting list and post-result admission process"
+            ]
+          },
+          {
+            "sourceId": "src-agri-acas-portal",
+            "supports": [
+              "official portal: 7 January 2027 result date",
+              "official portal: conflicting 27 December admit-card step"
+            ]
+          }
+        ],
+        "changeNote": "Signed guideline says 21 Dec; current official homepage step shows 27 Dec. Do not treat the admit-card opening date as settled until clarified."
+      }
+    },
+    {
+      "id": "AGRI-SEAT-PLAN",
+      "cycleId": "AGRI-2026-27",
+      "type": "other",
+      "title": "কৃষি গুচ্ছ ভর্তি পরীক্ষার আসন বিন্যাস প্রকাশ",
+      "appliesToAllUnits": true,
+      "dateOnly": "2026-12-27",
+      "description": "স্বাক্ষরিত ভর্তি নির্দেশিকার সময়সূচিতে ২৭ ডিসেম্বর ওয়েবসাইটে আসন বিন্যাস প্রকাশের কথা বলা হয়েছে।",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "sources": [
+          {
+            "sourceId": "src-agri-official-circular",
+            "supports": [
+              "official circular schedule: seat arrangement published on 27 December 2026"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "AGRI-RESULT",
+      "cycleId": "AGRI-2026-27",
+      "type": "result_publication",
+      "title": "কৃষি গুচ্ছ ভর্তি পরীক্ষার ফলাফল প্রকাশ",
+      "appliesToAllUnits": true,
+      "dateOnly": "2027-01-07",
+      "description": "বর্তমান ACAS অফিসিয়াল ভর্তি পোর্টালে ফলাফল প্রকাশের তারিখ ৭ জানুয়ারি ২০২৭ দেখানো হয়েছে। ফলাফলে মেধা ও অপেক্ষমান তালিকা থাকবে।",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "sources": [
+          {
+            "sourceId": "src-agri-acas-portal",
+            "supports": [
+              "official ACAS portal: result date 7 January 2027"
+            ]
+          },
+          {
+            "sourceId": "src-agri-official-circular",
+            "supports": [
+              "official circular: merit and waiting lists are prepared from the result"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "KUET-APP-OPEN",
+      "cycleId": "KUET-2026-27",
+      "type": "application_open",
+      "title": "KUET অনলাইন আবেদন শুরু",
+      "appliesToAllUnits": true,
+      "startsAt": "2026-11-10T10:00:00+06:00",
+      "dateOnly": "2026-11-10",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "sources": [
+          {
+            "sourceId": "src-kuet-guidelines-2026-27",
+            "supports": [
+              "official prospectus schedule and instructions"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "KUET-ELIGIBLE-LIST",
+      "cycleId": "KUET-2026-27",
+      "type": "other",
+      "title": "KUET ভর্তি পরীক্ষায় অংশগ্রহণের যোগ্য প্রার্থীর তালিকা প্রকাশ",
+      "appliesToAllUnits": true,
+      "dateOnly": "2026-12-20",
+      "description": "যোগ্য প্রার্থীদের পূর্ণ তালিকা KUET-এর ওয়েবসাইটে প্রকাশ করা হবে; এরপর Applicant Dashboard থেকে প্রবেশপত্র সংগ্রহ করা যাবে।",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "sources": [
+          {
+            "sourceId": "src-kuet-guidelines-2026-27",
+            "supports": [
+              "official prospectus schedule and instructions"
+            ]
+          }
+        ]
+      }
     }
   ],
   "examCenters": [],
@@ -6491,20 +6752,28 @@
     {
       "id": "AGRI-CIRCULAR-2026-27",
       "cycleId": "AGRI-2026-27",
-      "title": "Agricultural Cluster 2026–27 undergraduate admission circular (listed by BAU on 22 November)",
-      "documentUrl": "https://www.sau.edu.bd/public/uploads/pdf/academic/admission/2026-11-25_6b0664fc479a2.pdf",
-      "publishedAt": null,
+      "title": "Agricultural Cluster 2026–27 undergraduate admission guideline (19 November 2026; ACAS official portal copy)",
+      "documentUrl": "https://acas.edu.bd/api/file/download/notice/7aef7a89-d16a-40e3-ab57-5c664142c054.pdf",
+      "publishedAt": "2026-11-19T00:00:00+06:00",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
         "sources": [
           {
             "sourceId": "src-agri-official-circular",
             "supports": [
-              "official signed 2026–27 cluster circular"
+              "official signed 2026–27 cluster circular",
+              "official signed ACAS 2026–27 guideline"
+            ]
+          },
+          {
+            "sourceId": "src-agri-acas-portal",
+            "supports": [
+              "official portal result date and current admission workflow"
             ]
           }
-        ]
+        ],
+        "changeNote": "Direct ACAS-hosted signed guideline checked; current portal independently confirms the 7 January result sequence. Admit-card date conflict is tracked separately."
       }
     },
     {
@@ -6578,6 +6847,25 @@
             "sourceId": "src-bup-circular",
             "supports": [
               "official BUP circular dated 17 November 2026"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "KUET-CIRCULAR-2026-27",
+      "cycleId": "KUET-2026-27",
+      "title": "KUET 2026–27 undergraduate admission prospectus and guidelines",
+      "documentUrl": "https://admission.kuet.ac.bd/uploads/notices/2.Prospectus-Ban.pdf",
+      "publishedAt": "2026-11-11T00:00:00+06:00",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "sources": [
+          {
+            "sourceId": "src-kuet-guidelines-2026-27",
+            "supports": [
+              "official prospectus and admission schedule"
             ]
           }
         ]
@@ -6701,6 +6989,24 @@
       "summary": "The revised circular confirms SSC 2023 onward and HSC 2025/2026 eligibility, unit-wise GPA and subject-grade requirements, unchanged application/admit-card/tentative exam dates, and revised unit seat figures. Its headline claims 1,984 seats, while the detailed unit table sums to 1,848; total seats remain Pending Review.",
       "publishedAt": "2026-11-29T00:00:00+06:00",
       "reviewStatus": "needs_review"
+    },
+    {
+      "id": "AGRI-POST-RESULT-PROCESS-2026-27",
+      "cycleId": "AGRI-2026-27",
+      "sourceId": "src-agri-official-circular",
+      "title": "কৃষি গুচ্ছ: ফলাফল-পরবর্তী পছন্দক্রম, অটোমাইগ্রেশন ও চূড়ান্ত ভর্তি প্রক্রিয়া",
+      "summary": "স্বাক্ষরিত নির্দেশিকায় ফলাফলের পর মেধা ও অপেক্ষমান তালিকা প্রকাশ, বিশ্ববিদ্যালয়/ডিগ্রি পছন্দক্রম প্রদান, সর্বোচ্চ তিনবার অটোমাইগ্রেশন, শূন্য আসনে অপেক্ষমান তালিকা থেকে নির্বাচন, ১০,০০০ টাকা দিয়ে প্রথম ধাপে প্রার্থিতা নিশ্চিতকরণ এবং চূড়ান্ত বরাদ্দের পর স্বশরীরে অবশিষ্ট ফি, স্বাস্থ্য পরীক্ষা ও মূল কাগজপত্র জমার দুই ধাপের ভর্তি প্রক্রিয়া নির্ধারিত আছে। অটোমাইগ্রেশন, অপেক্ষমান তালিকার পরবর্তী কল ও চূড়ান্ত উপস্থিতির নির্দিষ্ট তারিখ নির্দেশিকায় দেওয়া হয়নি; নতুন নোটিশ/SMS না আসা পর্যন্ত কোনো তারিখ যোগ করা হয়নি।",
+      "publishedAt": null,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "KUET-ADMISSION-GUIDELINES-2026-27",
+      "cycleId": "KUET-2026-27",
+      "sourceId": "src-kuet-guidelines-2026-27",
+      "title": "KUET 2026–27 prospectus: eligibility, center-wise fee and admission stages",
+      "summary": "Official prospectus confirms SSC 2023/2024 and HSC 2026 eligibility, GPA/subject conditions, 1,105 seats, application 10 November 10:00–10 December 17:00, fee BDT 1,500 at Khulna or BDT 1,800 at Dhaka/Rajshahi excluding service charge, eligible list 20 December, test 8 January 09:30–12:30 and merit/department-choice/admission instructions on 21 January. Admit-card download follows publication of the eligible list; no separate date is specified. Department choice, admission, document verification and auto-migration follow the merit list; exact subsequent dates are not yet published.",
+      "publishedAt": "2026-11-11T00:00:00+06:00",
+      "reviewStatus": "reviewed"
     }
   ],
   "sources": [
@@ -6741,8 +7047,8 @@
       "label": "Khulna University of Engineering & Technology official admission portal — 2026–27",
       "sourceType": "official_admission_portal",
       "url": "https://admission.kuet.ac.bd/",
-      "retrievedAt": "2026-11-23T19:45:00+06:00",
-      "documentReference": "Application/fee deadline 10 December; admission test 8 January; result 21 January."
+      "retrievedAt": "2026-11-30T12:53:25+06:00",
+      "documentReference": "Official KUET admission portal checked with the 2026–27 prospectus; application, test, merit-list and result workflow."
     },
     {
       "id": "src-cu-portal",
@@ -6946,11 +7252,11 @@
     },
     {
       "id": "src-agri-official-circular",
-      "label": "Agricultural Cluster official 2026–27 admission circular (19 November 2026; published on SAU official site)",
+      "label": "Agricultural Cluster official 2026–27 admission guideline (19 November 2026; ACAS portal)",
       "sourceType": "official_university_notice",
-      "url": "https://www.sau.edu.bd/public/uploads/pdf/academic/admission/2026-11-25_6b0664fc479a2.pdf",
-      "retrievedAt": "2026-11-29T00:53:00+06:00",
-      "documentReference": "Central Admission Committee circular: 9 public universities, 3,775 seats, SSC 2022–24 and HSC 2025–26 eligibility, application 25 Nov–15 Dec, BDT 1,500 excluding transaction charge, test 2 Jan 2027 11:00–12:00."
+      "url": "https://acas.edu.bd/api/file/download/notice/7aef7a89-d16a-40e3-ab57-5c664142c054.pdf",
+      "retrievedAt": "2026-11-30T12:53:25+06:00",
+      "documentReference": "Central Admission Committee guideline signed by the Registrar of Sher-e-Bangla Agricultural University and Member-Secretary: 3,795 seats, application 25 Nov–15 Dec, BDT 1,600 excluding transaction charge, eligibility, 2 Jan 2027 test, admit-card window 21 Dec, seat plan 27 Dec, result 7 Jan and post-result merit/waiting-list, preference, three auto-migration rounds and two-stage admission."
     },
     {
       "id": "src-medical-dgme",
@@ -6997,8 +7303,8 @@
       "label": "MIST official undergraduate admission portal",
       "sourceType": "official_admission_portal",
       "url": "https://admission.mist.ac.bd/",
-      "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "Official MIST admission portal referenced by the 2026–27 circular archive."
+      "retrievedAt": "2026-11-30T12:53:25+06:00",
+      "documentReference": "Official portal rechecked 30 November 2026; currently exposes a 2026 undergraduate-program page with a 19 January 2026 application deadline, not a directly verifiable 2026–27 notice."
     },
     {
       "id": "src-clash-5feb-prothomalo",
@@ -7079,6 +7385,22 @@
       "url": "https://juniv.edu/discussion/18679/file/18084",
       "retrievedAt": "2026-11-30T08:56:00+06:00",
       "documentReference": "Revised official circular (29 Nov 2026): application dates/fees, admit-card start and probable test window; SSC 2023 onward, HSC 2025/26 and unit GPA/subject rules. Headline claims 1,984 seats; detailed unit totals sum to 1,848, unresolved."
+    },
+    {
+      "id": "src-agri-acas-portal",
+      "label": "Agricultural Cluster official admission portal — 2026–27",
+      "sourceType": "official_admission_portal",
+      "url": "https://acas.edu.bd/",
+      "retrievedAt": "2026-11-30T12:53:25+06:00",
+      "documentReference": "The live official portal displays the 2026–27 application and result sequence. Its homepage labels 27 December as admit-card download, while the signed guideline states 21 December for admit-card download and 27 December for seat-plan publication; admit-card opening therefore remains Pending Review."
+    },
+    {
+      "id": "src-kuet-guidelines-2026-27",
+      "label": "KUET official 2026–27 undergraduate admission guidelines (published 11 November 2026)",
+      "sourceType": "official_university_notice",
+      "url": "https://admission.kuet.ac.bd/uploads/notices/2.Prospectus-Ban.pdf",
+      "retrievedAt": "2026-11-30T12:53:25+06:00",
+      "documentReference": "Official prospectus: applications open 10 Nov 2026 at 10:00; application/fee deadline 10 Dec at 17:00; eligible-candidate list 20 Dec; test 8 Jan 2027 09:30–12:30; merit list, department-choice instructions and admission dates 21 Jan. Fee is BDT 1,500 at Khulna and BDT 1,800 at Dhaka/Rajshahi, excluding service charge; eligibility and 1,105 seats are specified."
     }
   ]
 }
