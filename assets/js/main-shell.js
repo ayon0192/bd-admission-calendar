@@ -978,7 +978,9 @@ function renderUniTabPanel(u,records,events){
   const dateTxt=(e.startsAt||e.dateOnly)?formatIsoDhaka(e.startsAt,e.dateOnly,d.status):(e.dateRange?(dateLabel(e.dateRange.startsOn)+" – "+dateLabel(e.dateRange.endsOn)):missingFieldLabel(d.status,isClusterRoute?"na":"applicable"));
   const durTxt=e.durationMinutes?e.durationMinutes.toLocaleString("bn-BD")+" মিনিট":missingFieldLabel(d.status,isClusterRoute?"na":"applicable");
   const admit=e.admitCard||{};
-  const admitTxt=(admit.availableFrom||admit.url)?((admit.availableFrom?formatIsoDhaka(admit.availableFrom,null,d.status):"তারিখ প্রকাশিত হয়নি")+(admit.availableUntil?" – "+formatIsoDhaka(admit.availableUntil,null,d.status):"")):missingFieldLabel(d.status,isClusterRoute?"na":"applicable");
+  const admitStart=admit.availableFromOn?dateLabel(admit.availableFromOn)+" · সময় প্রকাশিত নয়":(admit.availableFrom?formatIsoDhaka(admit.availableFrom,null,d.status):"");
+  const admitEnd=admit.availableUntilOn?dateLabel(admit.availableUntilOn)+" · সময় প্রকাশিত নয়":(admit.availableUntil?formatIsoDhaka(admit.availableUntil,null,d.status):"");
+  const admitTxt=(admitStart||admit.url)?((admitStart||"তারিখ প্রকাশিত হয়নি")+(admitEnd?" – "+admitEnd:"")):missingFieldLabel(d.status,isClusterRoute?"na":"applicable");
   return picker+'<section class="info-section stack-sm"><div class="row between wrap"><h3>'+esc(unitLabel(d.unit))+'</h3>'+badgeHtml(statusView(d))+'</div>'+(unitVer?'<p class="micro">'+esc(unitVer)+'</p>':"")+
    '<p><strong>পরীক্ষার তারিখ ও সময়:</strong> '+esc(dateTxt)+'</p>'+
    '<p><strong>সময়কাল:</strong> '+esc(durTxt)+'</p>'+
