@@ -54,7 +54,7 @@ function smokeTest() {
   const requiredPages = ["page-dashboard", "page-calendar", "page-universities", "page-info", "page-notices", "page-profile"];
   if (requiredPages.some(id => !html.includes('id="' + id + '"'))) throw new Error("The redesigned six-page shell is incomplete.");
   if (!html.includes('id="themeToggle"') || !app.includes("function applyTheme()") || !app.includes("button.setAttribute(\"aria-pressed\"")) throw new Error("Single-button theme toggle is missing.");
-  if (!/const ADMISSION_EVENTS=\[\{/.test(app) || !/const UNIVERSITIES=\[\{/.test(app) || data.universities.length !== 24 || data.events.length < 40) throw new Error("Official admission data is missing from the production build.");
+  if (!/const ADMISSION_EVENTS=\[\{/.test(app) || !/const UNIVERSITIES=\[\{/.test(app) || data.universities.length !== 25 || data.events.length < 40) throw new Error("Official admission data is missing from the production build.");
   const embeddedEvents = JSON.parse(app.match(/const ADMISSION_EVENTS=(\[[\s\S]*?\]);\nconst UNIVERSITIES=/)[1]);
   const embeddedUniversities = JSON.parse(app.match(/const UNIVERSITIES=(\[[\s\S]*?\]);\nconst ADMISSION_CYCLES=/)[1]);
   if (embeddedUniversities.length !== data.universities.length || embeddedEvents.length !== data.events.length) throw new Error("The production app bundle is out of sync with admission-records.json.");

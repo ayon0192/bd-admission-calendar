@@ -14,8 +14,8 @@ const ids = list => new Set(list.map(x => x.id));
 for (const collection of Core.COLLECTIONS) {
   if (ids(data[collection]).size !== data[collection].length) throw new Error(collection + " contains duplicate IDs.");
 }
-if (data.universities.length !== 24) throw new Error("Expected exactly 24 admission routes.");
-if (data.admissionCycles.length !== 24) throw new Error("Expected one 2026-27 cycle per route.");
+if (data.universities.length !== 25) throw new Error("Expected exactly 25 admission routes.");
+if (data.admissionCycles.length !== 25) throw new Error("Expected one 2026-27 cycle per route (25).");
 const event = id => data.events.find(x => x.id === id);
 if (!event("DU-APP-DEADLINE") || event("DU-APP-DEADLINE").startsAt !== "2026-11-28T00:00:00+06:00") throw new Error("DU extended deadline is missing or incorrect.");
 if (event("RU-A-EXAM")?.dateOnly !== "2027-02-20" || event("RU-B-EXAM")?.dateOnly !== "2027-02-12" || event("RU-C-EXAM")?.dateOnly !== "2027-02-13") throw new Error("RU official unit exam dates are missing or incorrect.");
@@ -60,6 +60,36 @@ if (data.admissionDetails.filter(x => x.cycleId === "DU-2026-27" || x.cycleId ==
 if (data.universities.find(x => x.id === "MIST")?.verification?.status !== "pending_review" || data.admissionCycles.find(x => x.id === "MIST-2026-27")?.verification?.status !== "pending_review") throw new Error("MIST archived-only 2026–27 data must remain Pending Review.");
 if (data.admissionDetails.filter(x => x.cycleId === "MIST-2026-27").some(x => x.verification?.status !== "pending_review") || data.events.filter(x => x.cycleId === "MIST-2026-27").some(x => x.verification?.status !== "pending_review")) throw new Error("All MIST archived-only 2026–27 details and events must remain Pending Review.");
 if (data.universities.find(x => x.id === "BAU")?.verification?.status !== "officially_confirmed") throw new Error("BAU cluster participation must be supported by the direct ACAS circular.");
+
+
+
+const bmuUniversity = data.universities.find(x => x.id === "BMU");
+const bmuCycle = data.admissionCycles.find(x => x.id === "BMU-2026-27");
+const bmuDetails = data.admissionDetails.filter(x => x.cycleId === "BMU-2026-27");
+const bmuEvent = id => event(id);
+if (bmuUniversity?.institutionGroup !== "specialized_public_institution" || bmuUniversity?.verification?.status !== "officially_confirmed") throw new Error("BMU must be included as an officially sourced specialized public institution.");
+if (bmuCycle?.verification?.status !== "officially_confirmed" || bmuDetails.length !== 4) throw new Error("BMU 2026–27 cycle and all four faculty records must be present.");
+if (bmuDetails.some(x => x.verification?.status !== "officially_confirmed" || x.application?.opensOn !== "2026-12-05" || x.application?.closesOn !== "2026-12-31" || x.application?.feeBDT !== 1000 || x.exam?.admitCard?.url !== "https://applyonline.bmu.edu.bd")) throw new Error("BMU official faculty application/fee/admit-card details are incomplete.");
+if (bmuDetails.some(x => !Array.isArray(x.circularIds) || !x.circularIds.includes("BMU-CIRCULAR-2026-27"))) throw new Error("BMU faculty records must link the official circular.");
+if (bmuDetails.reduce((n,x)=>n+(x.programmes||[]).length,0) !== 5) throw new Error("BMU's five listed undergraduate programmes are incomplete.");
+if (bmuDetails.some(x => JSON.stringify(x.eligibility?.eligibleSscYears) !== "[2023,2024]" || JSON.stringify(x.eligibility?.eligibleHscYears) !== "[2025,2026]")) throw new Error("BMU SSC/HSC passing-year eligibility is incomplete.");
+if (bmuEvent("BMU-APP-OPEN")?.dateOnly !== "2026-12-05" || bmuEvent("BMU-APP-DEADLINE")?.dateOnly !== "2026-12-31") throw new Error("BMU application dates are missing.");
+if (bmuEvent("BMU-ADMIT-OPEN")?.dateOnly !== "2027-01-12" || bmuEvent("BMU-ADMIT-DEADLINE")?.dateOnly !== "2027-01-28") throw new Error("BMU admit-card dates are missing.");
+const bmuExamDates = { "BMU-FEOS-EXAM":["2027-01-29","2027-01-29T10:00:00+06:00","2027-01-29T11:30:00+06:00"], "BMU-FET-EXAM":["2027-01-29","2027-01-29T15:00:00+06:00","2027-01-29T16:30:00+06:00"], "BMU-FMGP-EXAM":["2027-01-30","2027-01-30T10:00:00+06:00","2027-01-30T11:30:00+06:00"], "BMU-FSA-EXAM":["2027-01-30","2027-01-30T15:00:00+06:00","2027-01-30T16:30:00+06:00"] };
+for (const [id,[day,start,end]] of Object.entries(bmuExamDates)) {
+  const x=bmuEvent(id);
+  if (x?.verification?.status !== "officially_confirmed" || x?.dateOnly !== day || x?.startsAt !== start || x?.endsAt !== end) throw new Error(id + " is missing or has an unsupported date/time.");
+}
+if (data.circulars.find(x=>x.id==="BMU-CIRCULAR-2026-27")?.documentUrl !== "https://api-beta.bmu.edu.bd/upload/img/d55d88f5-d52d-431d-827c-61de2a3ce36d.pdf") throw new Error("BMU official admission circular reference is missing.");
+if (data.notices.find(x=>x.id==="BMU-ORIGINAL-TEST-SCHEDULE-SUPERSEDED-2026-27")?.reviewStatus !== "reviewed" || data.notices.find(x=>x.id==="BMU-POST-TEST-STAGES-2026-27")?.reviewStatus !== "reviewed") throw new Error("BMU superseded schedule and unpublished post-test stages must be documented.");
+if (data.events.some(x=>x.cycleId==="BMU-2026-27" && ["2026-12-29","2026-12-30"].includes(x.dateOnly))) throw new Error("BMU's superseded December 2026 test dates must not remain as current events.");
+
+if (bmuDetails.some(x => x.exam?.format !== "MCQ; 100 marks; 0.25 deducted per wrong answer." || x.exam?.admitCard?.availableFromOn !== "2027-01-12" || x.exam?.admitCard?.availableUntilOn !== "2027-01-28")) throw new Error("BMU exam method, negative marking or date-only admit-card window is missing.");
+if (!bmuDetails.find(x=>x.id==="BMU-FEOS-2026-27")?.eligibility?.notes?.some(x=>x.includes("O-Level pass in at least 5 subjects including Mathematics, Physics, Chemistry and Biology"))) throw new Error("BMU FEOS GCE eligibility is incomplete.");
+if (!bmuDetails.find(x=>x.id==="BMU-FET-2026-27")?.eligibility?.notes?.some(x=>x.includes("A-Level pass in Mathematics, Chemistry and Physics"))) throw new Error("BMU FET GCE eligibility is incomplete.");
+if (data.notices.find(x=>x.id==="BMU-APPLICATION-AND-EXAM-INSTRUCTIONS-2026-27")?.reviewStatus !== "reviewed") throw new Error("BMU application/test instructions must be documented.");
+if (data.notices.find(x=>x.id==="BMU-MERIT-WEIGHT-CONFLICT-2026-27")?.reviewStatus !== "needs_review") throw new Error("BMU's 110% merit-weight discrepancy must remain Pending Review.");
+if (!data.notices.find(x=>x.id==="BMU-POST-TEST-STAGES-2026-27")?.summary?.includes("May 2027")) throw new Error("BMU's expected May 2027 class start must be documented without an invented day.");
 
 
 process.stdout.write("Admission data valid: " + data.universities.length + " routes, " + data.admissionDetails.length + " unit records, " + data.events.length + " events.\n");

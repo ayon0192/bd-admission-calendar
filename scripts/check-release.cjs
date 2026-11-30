@@ -44,7 +44,7 @@ function check(root = path.resolve(__dirname, "..")) {
   appScripts.forEach(x => require(/\bdefer\b/i.test(x.attrs), "Application JavaScript must be deferred."));
   require(/const ADMISSION_EVENTS=\[\{/.test(app), "Official admission events were not integrated.");
   require(/const UNIVERSITIES=\[\{/.test(app), "Official university directory was not integrated.");
-  require(dataset.universities.length === 24 && dataset.events.length >= 40, "The official admission dataset is incomplete.");
+  require(dataset.universities.length === 25 && dataset.events.length >= 40, "The official admission dataset is incomplete.");
   const embeddedEvents = JSON.parse(app.match(/const ADMISSION_EVENTS=(\[[\s\S]*?\]);\nconst UNIVERSITIES=/)[1]);
   const embeddedUniversities = JSON.parse(app.match(/const UNIVERSITIES=(\[[\s\S]*?\]);\nconst ADMISSION_CYCLES=/)[1]);
   require(embeddedUniversities.length === dataset.universities.length && embeddedEvents.length === dataset.events.length, "The production app bundle is out of sync with the canonical admission dataset.");

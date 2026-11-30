@@ -40,7 +40,7 @@ test("theme has exactly one icon-only toggle, no theme select, and persists loca
 
 test("official admission dataset is integrated without demo records",()=>{
  const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
- assert.equal(data.universities.length,24);
+ assert.equal(data.universities.length,25);
  const embeddedEvents=JSON.parse(app.match(/const ADMISSION_EVENTS=(\[[\s\S]*?\]);\nconst UNIVERSITIES=/)[1]);
  const embeddedUniversities=JSON.parse(app.match(/const UNIVERSITIES=(\[[\s\S]*?\]);\nconst ADMISSION_CYCLES=/)[1]);
  const embeddedDetails=JSON.parse(app.match(/const ADMISSION_DETAILS=(\[[\s\S]*?\]);\nconst ADMISSION_CIRCULARS=/)[1]);
@@ -56,6 +56,10 @@ test("official admission dataset is integrated without demo records",()=>{
  assert.match(app,/const ADMISSION_DETAILS=\[\{/);
  assert.match(app,/const ADMISSION_CYCLES=\[\{/);
  assert.ok(app.includes("BUTEX"));
+ assert.ok(app.includes("BMU"));
+ assert.ok(app.includes("2027-01-29"));
+ assert.ok(data.admissionDetails.filter(x=>x.cycleId==="BMU-2026-27").every(x=>x.exam.admitCard.availableFromOn==="2027-01-12"&&x.exam.admitCard.availableUntilOn==="2027-01-28"));
+ assert.match(app,/admit\.availableFromOn/);
  assert.ok(app.includes("2027-02-20"));
  assert.doesNotMatch(app,/Sample University|DEMO_EVENTS|ev-buet-exam/);
 });

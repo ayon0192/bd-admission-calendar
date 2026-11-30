@@ -511,6 +511,10 @@
       if(exam.venue!==undefined&&exam.venue!==null&&(typeof exam.venue!=="string"||exam.venue.length>300))errors.push("admissionDetail:"+r.id+".exam.venue exceeds 300 characters.");
       date(admit.availableFrom,"admissionDetail:"+r.id+".exam.admitCard.availableFrom");
       date(admit.availableUntil,"admissionDetail:"+r.id+".exam.admitCard.availableUntil");
+      if(admit.availableFromOn!==undefined&&admit.availableFromOn!==null&&!parseDateKey(admit.availableFromOn))errors.push("admissionDetail:"+r.id+".exam.admitCard.availableFromOn must be a valid YYYY-MM-DD date.");
+      if(admit.availableUntilOn!==undefined&&admit.availableUntilOn!==null&&!parseDateKey(admit.availableUntilOn))errors.push("admissionDetail:"+r.id+".exam.admitCard.availableUntilOn must be a valid YYYY-MM-DD date.");
+      if(admit.availableFromOn&&admit.availableUntilOn&&admit.availableFromOn>admit.availableUntilOn)errors.push("admissionDetail:"+r.id+".exam.admitCard date-only window ends before it starts.");
+      if(admit.availableFrom&&admit.availableFromOn||admit.availableUntil&&admit.availableUntilOn)errors.push("admissionDetail:"+r.id+".exam.admitCard cannot mix timed and date-only bounds.");
       url(admit.url,"admissionDetail:"+r.id+".exam.admitCard.url");
       if(exam.durationMinutes!==undefined&&exam.durationMinutes!==null&&(!Number.isInteger(exam.durationMinutes)||exam.durationMinutes<1))errors.push("admissionDetail:"+r.id+" has an invalid exam duration.");
       if(r.circularIds!==undefined&&!Array.isArray(r.circularIds))errors.push("admissionDetail:"+r.id+".circularIds must be an array.");
