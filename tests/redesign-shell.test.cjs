@@ -65,6 +65,12 @@ test("official admission dataset is integrated without demo records",()=>{
 });
 
 
+test("programme lists render both string names and structured name/seat records without undefined labels",()=>{
+ assert.match(app,/d\.programmes\.map\(p=>typeof p==="string"\?/);
+ assert.match(app,/esc\(p&&p\.name\|\|"বিভাগের নাম প্রকাশিত নয়"\)/);
+ assert.doesNotMatch(app,/d\.programmes\.map\(p=>'<li>'\+esc\(p\.name\)/);
+});
+
 test("admission details display center-specific fees, eligibility notes, seat notes and exam logistics",()=>{
  assert.match(app,/a\.feeNote/);
  assert.match(app,/g\.notes/);
