@@ -16,6 +16,9 @@ for (const collection of Core.COLLECTIONS) {
 }
 if (data.universities.length !== 25) throw new Error("Expected exactly 25 admission routes.");
 if (data.admissionCycles.length !== 25) throw new Error("Expected one 2026-27 cycle per route (25).");
+if (data.universities.some(x => !/^https?:\/\//.test(x.officialWebsite || "") || !/^https?:\/\//.test(x.admissionWebsite || ""))) {
+  throw new Error("Every admission route must link to an official institutional website and its official or shared admission portal.");
+}
 for (const detail of data.admissionDetails) {
   if (!Array.isArray(detail.programmes)) continue;
   for (const [index, programme] of detail.programmes.entries()) {
