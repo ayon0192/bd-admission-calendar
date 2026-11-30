@@ -1422,7 +1422,8 @@
         "applicationUrl": "https://admission.juniv.edu",
         "opensAt": "2026-11-22T10:00:00+06:00",
         "closesAt": "2026-12-15T23:59:00+06:00",
-        "feeBDT": 800
+        "feeBDT": 800,
+        "feeNote": "প্রযোজ্য আবেদন ফির সঙ্গে ১.২% সার্ভিস চার্জ দিতে হবে।"
       },
       "exam": {
         "admitCard": {
@@ -1480,7 +1481,8 @@
         "applicationUrl": "https://admission.juniv.edu",
         "opensAt": "2026-11-22T10:00:00+06:00",
         "closesAt": "2026-12-15T23:59:00+06:00",
-        "feeBDT": 800
+        "feeBDT": 800,
+        "feeNote": "প্রযোজ্য আবেদন ফির সঙ্গে ১.২% সার্ভিস চার্জ দিতে হবে।"
       },
       "exam": {
         "admitCard": {
@@ -1535,7 +1537,8 @@
         "applicationUrl": "https://admission.juniv.edu",
         "opensAt": "2026-11-22T10:00:00+06:00",
         "closesAt": "2026-12-15T23:59:00+06:00",
-        "feeBDT": 800
+        "feeBDT": 800,
+        "feeNote": "প্রযোজ্য আবেদন ফির সঙ্গে ১.২% সার্ভিস চার্জ দিতে হবে।"
       },
       "exam": {
         "admitCard": {
@@ -1590,7 +1593,8 @@
         "applicationUrl": "https://admission.juniv.edu",
         "opensAt": "2026-11-22T10:00:00+06:00",
         "closesAt": "2026-12-15T23:59:00+06:00",
-        "feeBDT": 800
+        "feeBDT": 800,
+        "feeNote": "প্রযোজ্য আবেদন ফির সঙ্গে ১.২% সার্ভিস চার্জ দিতে হবে।"
       },
       "exam": {
         "admitCard": {
@@ -1648,7 +1652,8 @@
         "applicationUrl": "https://admission.juniv.edu",
         "opensAt": "2026-11-22T10:00:00+06:00",
         "closesAt": "2026-12-15T23:59:00+06:00",
-        "feeBDT": 700
+        "feeBDT": 700,
+        "feeNote": "প্রযোজ্য আবেদন ফির সঙ্গে ১.২% সার্ভিস চার্জ দিতে হবে।"
       },
       "exam": {
         "admitCard": {
@@ -1703,7 +1708,8 @@
         "applicationUrl": "https://admission.juniv.edu",
         "opensAt": "2026-11-22T10:00:00+06:00",
         "closesAt": "2026-12-15T23:59:00+06:00",
-        "feeBDT": 600
+        "feeBDT": 600,
+        "feeNote": "প্রযোজ্য আবেদন ফির সঙ্গে ১.২% সার্ভিস চার্জ দিতে হবে।"
       },
       "exam": {
         "admitCard": {
@@ -1761,7 +1767,8 @@
         "applicationUrl": "https://admission.juniv.edu",
         "opensAt": "2026-11-22T10:00:00+06:00",
         "closesAt": "2026-12-15T23:59:00+06:00",
-        "feeBDT": 600
+        "feeBDT": 600,
+        "feeNote": "প্রযোজ্য আবেদন ফির সঙ্গে ১.২% সার্ভিস চার্জ দিতে হবে।"
       },
       "exam": {
         "admitCard": {
