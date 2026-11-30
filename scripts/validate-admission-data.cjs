@@ -138,8 +138,38 @@ if (bauetDetail?.application?.closesOn !== "2027-01-06" || bauetDetail?.exam?.da
   throw new Error("BAUET official Winter-2026 admission schedule is missing or incorrect.");
 }
 if (event("BAUST-APP-DEADLINE")?.dateOnly !== "2026-11-26") throw new Error("BAUST Saidpur Winter 2027 application deadline is missing.");
-if (data.admissionDetails.find(x => x.id === "BAIUST-ALL-2026-27")?.application?.status !== "awaiting_official_notice" ||
-    data.admissionDetails.find(x => x.id === "BAUST-KHULNA-ALL-2026-27")?.application?.status !== "awaiting_official_notice") {
-  throw new Error("Untranscribed BAIUST and BAUST Khulna application windows must remain explicitly pending.");
+if (data.admissionDetails.find(x => x.id === "BAIUST-ALL-2026-27")?.application?.status !== "pending_review" ||
+    data.admissionDetails.find(x => x.id === "BAUST-KHULNA-ALL-2026-27")?.application?.status !== "pending_review") {
+  throw new Error("BAIUST and BAUST Khulna have notices, but inaccessible/conflicting application details must remain Pending Review.");
 }
+
+const byEventId = id => data.events.find(x => x.id === id);
+const byNoticeId = id => data.notices.find(x => x.id === id);
+if (data.admissionCycles.find(x => x.id === "BUET-2026-27")?.verification?.status !== "pending_review" ||
+    byEventId("BUET-APP-OPEN")?.startsAt || byEventId("BUET-APP-OPEN")?.verification?.status !== "pending_review" ||
+    byNoticeId("BUET-REPORTED-SCHEDULE-PENDING-2026-27")?.reviewStatus !== "needs_review") throw new Error("BUET report-only schedule must remain Pending Review.");
+if (data.admissionCycles.find(x => x.id === "SUST-2026-27")?.verification?.status !== "pending_review" ||
+    data.events.filter(x => x.cycleId === "SUST-2026-27").some(x => x.verification?.status !== "pending_review") ||
+    byNoticeId("SUST-RESCHEDULE-REPORT-ONLY-2026-27")?.reviewStatus !== "needs_review") throw new Error("SUST mirror-only schedule must remain Pending Review.");
+const juSeatTotal = data.admissionDetails.filter(x => x.cycleId === "JU-2026-27").reduce((n,x) => n + (x.seats || 0), 0);
+if (juSeatTotal !== 1848 || byNoticeId("JU-REVISED-CIRCULAR-2026-27")?.reviewStatus !== "reviewed") throw new Error("JU revised circular total must reconcile to 1,848.");
+if (!byNoticeId("JnU-APPLICATION-LAUNCH-NEWS-2026-27") || data.admissionDetails.filter(x => x.cycleId === "JnU-2026-27").some(x => x.verification?.status !== "pending_review")) throw new Error("JnU inauguration evidence must not resolve existing conflicts.");
+const ruDetails = data.admissionDetails.filter(x => x.cycleId === "RU-2026-27").sort((a,b) => a.id.localeCompare(b.id));
+if (JSON.stringify(ruDetails.map(x => x.application?.feeBDT)) !== "[1320,1100,1320]" ||
+    JSON.stringify(ruDetails.map(x => x.seats)) !== "[1876,544,1536]" ||
+    ruDetails.some(x => !x.eligibility?.eligibleHscYears?.includes(2025) || !x.exam?.format?.includes("80 questions") || !x.exam?.note)) throw new Error("RU published fees, seats, eligibility or test logistics are incomplete.");
+if (ruDetails.some(x => x.verification?.status !== "pending_review") ||
+    byNoticeId("RU-ADMIT-CARD-TO-BE-ANNOUNCED-2026-27")?.reviewStatus !== "reviewed" ||
+    byNoticeId("RU-POST-TEST-STAGES-2026-27")?.reviewStatus !== "needs_review" || byEventId("RU-APP-OPEN")?.startsAt) throw new Error("RU pending stages or opening-minute conflict are not represented safely.");
+if (byEventId("BAUST-RESULT-PUBLICATION")?.dateOnly !== "2026-11-29" ||
+    byEventId("BAUST-SECOND-PHASE-NOTICE")?.dateOnly !== "2026-11-30" ||
+    data.admissionDetails.find(x => x.id === "BAUST-ALL-2026-27")?.verification?.status !== "pending_review") throw new Error("BAUST result and second phase are missing or over-verified.");
+const khulna = data.admissionDetails.find(x => x.id === "BAUST-KHULNA-ALL-2026-27");
+if (byEventId("BAUST-KHULNA-ADMISSION-DEADLINE")?.dateOnly !== "2027-01-21" || khulna?.application?.feeBDT !== undefined ||
+    !khulna?.application?.feeNote?.includes("৭০০") || !khulna?.application?.feeNote?.includes("১,০০০") ||
+    !khulna?.eligibility?.eligibleHscYears?.includes(2024) || !khulna?.exam?.note?.includes("form submission")) throw new Error("BAUST Khulna deadline, fee conflict or eligibility is incomplete.");
+if (byNoticeId("BAUET-ADMIT-CARD-PROCESS-2026-27")?.reviewStatus !== "reviewed" ||
+    byNoticeId("BAUET-POST-RESULT-ADMISSION-2026-27")?.reviewStatus !== "needs_review" ||
+    byNoticeId("BAIUST-SPRING-2027-NOTICE")?.reviewStatus !== "needs_review" ||
+    byNoticeId("RUET-POST-TEST-STAGES-2026-27")?.reviewStatus !== "needs_review") throw new Error("BAUET, BAIUST or RUET lifecycle notices are missing.");
 process.stdout.write("Admission data valid: " + data.universities.length + " routes, " + data.admissionDetails.length + " unit records, " + data.events.length + " events.\n");
