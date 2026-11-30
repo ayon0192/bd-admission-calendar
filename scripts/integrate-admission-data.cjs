@@ -122,7 +122,7 @@ function integrate(root = path.resolve(__dirname, "..")) {
 if (require.main === module) {
   try {
     const names = integrate();
-    process.stdout.write("Synchronized canonical admission data into main-shell.js (" + names.length + " arrays).\\n");
+    process.stdout.write("Synchronized canonical admission data into main-shell.js (" + names.length + " arrays).\n");
   } catch (error) {
     process.stderr.write("Admission data integration failed: " + error.message + "\n");
     process.exitCode = 1;
