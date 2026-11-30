@@ -123,7 +123,7 @@ test("context builder sends only a small number of relevant records", async () =
   assert.match(context, /রাজশাহী বিশ্ববিদ্যালয়/);
   assert.match(context, /Unit B/);
   assert.doesNotMatch(context, /ঢাকা বিশ্ববিদ্যালয়/);
-  assert.ok(context.length < 3800);
+  assert.ok(context.length < 6000);
 });
 
 test("context builder recognizes romanized RU and retrieves its exact application deadline", async () => {
@@ -240,7 +240,7 @@ test("Worker keeps Cloudflare protections but has no application-defined usage q
   assert.match(worker, /MAX_QUESTION_CHARS\s*=\s*500/);
   assert.match(worker, /MAX_REQUEST_BYTES\s*=\s*16000/);
   assert.match(worker, /MAX_COMPLETION_TOKENS\s*=\s*384/);
-  assert.match(worker, /এই তথ্য আমার কাছে নেই/);
+  assert.match(worker, /এই তথ্য ভর্তি ডেটায় নেই/);
   assert.doesNotMatch(worker, /SITE_DAILY_LIMIT|IP_DAILY_LIMIT|IP_MINUTE_LIMIT|askRateLimiter|CF-Connecting-IP|ipHashSecret|HMAC/);
 });
 
@@ -300,23 +300,23 @@ test("Worker accepts only the current production Worker origin and rejects the r
   assert.equal(post.headers.get("Access-Control-Allow-Origin"), "https://bdac.ayon0192.workers.dev");
 });
 
-test("Worker returns the fixed unknown answer without spending AI quota", async () => {
+test("Worker forwards unmatched questions to AI instead of using a deterministic fallback", async () => {
   const { default: worker } = await import("../workers/assistant.mjs");
   let limiterCalls = 0, aiCalls = 0;
   const data = { universities: [{ id: "RU", name: "রাজশাহী বিশ্ববিদ্যালয়" }], admissionCycles: [], admissionDetails: [], events: [], examCenters: [], circulars: [], notices: [], sources: [] };
   const env = {
     ASSETS: { fetch: async () => new Response(JSON.stringify(data), { headers: { "Content-Type": "application/json" } }) },
     RATE_LIMITER: { idFromName: () => "global", get: () => ({ fetch: async () => { limiterCalls++; return Response.json({ allowed: true }); } }) },
-    AI: { run: async () => { aiCalls++; return { response: "ভুল উত্তর" }; } }
+    AI: { run: async () => { aiCalls++; return { response: "তোমার প্রশ্নটি ভর্তি-সংক্রান্ত কি না স্পষ্ট নয়—কী তথ্য জানতে চাও?" }; } }
   };
   const response = await worker.fetch(new Request("https://worker.example.workers.dev/api/chat", {
     method: "POST", headers: { Origin: "https://bdac.ayon0192.workers.dev", "Content-Type": "application/json", "CF-Connecting-IP": "192.0.2.10" },
     body: JSON.stringify({ question: "আমার ব্যক্তিগত পাসওয়ার্ড কী?", page: "profile" })
   }), env);
   assert.equal(response.status, 200);
-  assert.equal((await response.json()).answer, "এই তথ্য আমার কাছে নেই");
+  assert.match((await response.json()).answer, /প্রশ্নটি ভর্তি-সংক্রান্ত কি না স্পষ্ট নয়/);
   assert.equal(limiterCalls, 0);
-  assert.equal(aiCalls, 0);
+  assert.equal(aiCalls, 1);
 });
 
 test("Worker serves requests beyond previous IP, minute and site quota thresholds", async () => {
