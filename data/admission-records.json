@@ -2962,7 +2962,7 @@
         "applicationUrl": "https://acas.edu.bd/",
         "opensOn": "2026-11-25",
         "closesOn": "2026-12-15",
-        "feeBDT": 1600,
+        "feeBDT": 1500,
         "feeNote": "ট্রানজেকশন চার্জ অতিরিক্ত।"
       },
       "exam": {
@@ -2984,11 +2984,11 @@
           {
             "sourceId": "src-agri-official-circular",
             "supports": [
-              "official circular application period and fee",
-              "official total seat count of 3,775",
+              "official circular application period and fee BDT 1,500",
+              "official total seat count of 3,765",
               "SSC/HSC eligibility",
               "admission test date and time",
-              "official signed circular: fee BDT 1,600, 3,795 seats, eligibility, exam and 21 December admit-card window"
+              "signed ACAS guideline: fee BDT 1,500, 3,765 seats, eligibility, exam and 21 December admit-card window"
             ]
           },
           {
@@ -2998,10 +2998,10 @@
             ]
           }
         ],
-        "changeNote": "আবেদন ফি ১,৬০০ টাকা, মোট আসন ৩,৭৯৫, যোগ্যতা ও পরীক্ষার তথ্য স্বাক্ষরিত ACAS নির্দেশিকায় নিশ্চিত। তবে প্রবেশপত্র ডাউনলোডের তারিখে অমিল: স্বাক্ষরিত নির্দেশিকায় ২১ ডিসেম্বর, বর্তমান ACAS হোমপেজের ধাপে ২৭ ডিসেম্বর দেখানো হয়েছে; কর্তৃপক্ষের স্পষ্টীকরণ না পাওয়া পর্যন্ত এই অংশ Pending Review।"
+        "changeNote": "আবেদন ফি ১,৫০০ টাকা, মোট আসন ৩,৭৬৫, যোগ্যতা ও পরীক্ষার তথ্য ACAS-এর ১৯ নভেম্বরের স্বাক্ষরিত নির্দেশিকায় নিশ্চিত। তবে প্রবেশপত্র ডাউনলোডের তারিখে অমিল: স্বাক্ষরিত নির্দেশিকায় ২১ ডিসেম্বর, বর্তমান ACAS হোমপেজের ধাপে ২৭ ডিসেম্বর দেখানো হয়েছে; কর্তৃপক্ষের স্পষ্টীকরণ না পাওয়া পর্যন্ত এই অংশ Pending Review।"
       },
-      "seats": 3795,
-      "seatNote": "৯টি কৃষি গুচ্ছভুক্ত পাবলিক বিশ্ববিদ্যালয়ের সরকারি নির্দেশিকায় ঘোষিত মোট ৩,৭৯৫টি আসন; বিশ্ববিদ্যালয়ের চাহিদায় পরিবর্তন হতে পারে।",
+      "seats": 3765,
+      "seatNote": "১৯ নভেম্বর ২০২৬-এর ACAS স্বাক্ষরিত নির্দেশিকায় ৯টি কৃষি বিশ্ববিদ্যালয়ের মোট ৩,৭৬৫টি আসন; বিশ্ববিদ্যালয়ের চাহিদায় পরিবর্তন হতে পারে।",
       "eligibility": {
         "eligibleSscYears": [
           2022,
@@ -3034,7 +3034,7 @@
         "applicationUrl": "https://acas.edu.bd/",
         "opensOn": "2026-11-25",
         "closesOn": "2026-12-15",
-        "feeBDT": 1600,
+        "feeBDT": 1500,
         "feeNote": "ট্রানজেকশন চার্জ অতিরিক্ত।"
       },
       "exam": {
@@ -3067,7 +3067,7 @@
             ]
           }
         ],
-        "changeNote": "BAU কৃষি গুচ্ছের অংশ; অভিন্ন আবেদন ফি ১,৬০০ টাকা, BAU আসন ১,০৬৬ এবং যোগ্যতা সরাসরি ACAS-এর স্বাক্ষরিত নির্দেশিকায় যাচাই করা হয়েছে।"
+        "changeNote": "BAU কৃষি গুচ্ছের অংশ; অভিন্ন আবেদন ফি ১,৫০০ টাকা, BAU আসন ১,০৬৬ এবং যোগ্যতা সরাসরি ACAS-এর স্বাক্ষরিত নির্দেশিকায় যাচাই করা হয়েছে।"
       },
       "seats": 1066,
       "seatNote": "কৃষি গুচ্ছের ২০২৬–২৭ নির্দেশিকায় বাংলাদেশ কৃষি বিশ্ববিদ্যালয়ের মোট আসন ১,০৬৬।",
@@ -7524,7 +7524,7 @@
       "id": "AGRI-CIRCULAR-2026-27",
       "cycleId": "AGRI-2026-27",
       "title": "Agricultural Cluster 2026–27 undergraduate admission guideline (19 November 2026; ACAS official portal copy)",
-      "documentUrl": "https://acas.edu.bd/api/file/download/notice/7aef7a89-d16a-40e3-ab57-5c664142c054.pdf",
+      "documentUrl": "https://acas.edu.bd/api/file/download/notice/c7e7fcdb-24bb-41f6-b460-0f2a8fcb0c3e.pdf",
       "publishedAt": "2026-11-19T00:00:00+06:00",
       "verification": {
         "status": "officially_confirmed",
@@ -8092,15 +8092,15 @@
       "sourceType": "third_party_discovery_only",
       "url": "https://students.bd/bn/notice/agricultural-cluster-admission-circular-2026-2027",
       "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "This archived secondary copy reports BDT 1,600 and a conflicting seat total. The signed official circular (src-agri-official-circular) confirms BDT 1,500 excluding transaction charge and 3,775 seats; use the official source for verified values."
+      "documentReference": "This archived secondary copy reports BDT 1,600 and a conflicting seat total. The direct ACAS-hosted signed circular confirms BDT 1,500 excluding transaction charge and 3,765 seats; use the official source for verified values."
     },
     {
       "id": "src-agri-official-circular",
       "label": "Agricultural Cluster official 2026–27 admission guideline (19 November 2026; ACAS portal)",
       "sourceType": "official_university_notice",
-      "url": "https://acas.edu.bd/api/file/download/notice/7aef7a89-d16a-40e3-ab57-5c664142c054.pdf",
+      "url": "https://acas.edu.bd/api/file/download/notice/c7e7fcdb-24bb-41f6-b460-0f2a8fcb0c3e.pdf",
       "retrievedAt": "2026-11-30T12:53:25+06:00",
-      "documentReference": "ACAS signed guideline: 3,795 seats; fee BDT 1,600; applications 25 Nov–15 Dec; eligibility; test 2 Jan; admit card from 21 Dec; seat plan 27 Dec; result 7 Jan; merit/waiting lists, preferences, three migrations and two-stage admission."
+      "documentReference": "ACAS-hosted signed 19 November 2026 guideline: 3,765 seats; fee BDT 1,500 excluding transaction charge; applications 25 Nov–15 Dec; eligibility; test 2 Jan; admit-card from 21 Dec; seat plan 27 Dec; result 7 Jan; merit/waiting lists, preferences, migrations and final admission."
     },
     {
       "id": "src-medical-dgme",
