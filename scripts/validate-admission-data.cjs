@@ -123,4 +123,23 @@ if (data.notices.find(x=>x.id==="BMU-MERIT-WEIGHT-CONFLICT-2026-27")?.reviewStat
 if (!data.notices.find(x=>x.id==="BMU-POST-TEST-STAGES-2026-27")?.summary?.includes("May 2027")) throw new Error("BMU's expected May 2027 class start must be documented without an invented day.");
 
 
+const armyUniversityIds = ["BAUST","BAUET","BAIUST","BAUST-KHULNA"];
+for (const id of armyUniversityIds) {
+  const university = data.universities.find(x => x.id === id);
+  const cycle = data.admissionCycles.find(x => x.universityId === id);
+  const detail = data.admissionDetails.find(x => x.cycleId === cycle?.id);
+  if (!university || university.institutionGroup !== "army_administered_private_university" || !university.officialWebsite || !university.admissionWebsite || !cycle || !detail) {
+    throw new Error("Army-operated university route is incomplete: " + id);
+  }
+}
+const bauetDetail = data.admissionDetails.find(x => x.id === "BAUET-ALL-2026-27");
+if (bauetDetail?.application?.closesOn !== "2027-01-06" || bauetDetail?.exam?.dateOnly !== "2027-01-10" ||
+    event("BAUET-EXAM")?.startsAt !== "2027-01-10T11:00:00+06:00" || event("BAUET-RESULT")?.dateOnly !== "2027-01-12") {
+  throw new Error("BAUET official Winter-2026 admission schedule is missing or incorrect.");
+}
+if (event("BAUST-APP-DEADLINE")?.dateOnly !== "2026-11-26") throw new Error("BAUST Saidpur Winter 2027 application deadline is missing.");
+if (data.admissionDetails.find(x => x.id === "BAIUST-ALL-2026-27")?.application?.status !== "awaiting_official_notice" ||
+    data.admissionDetails.find(x => x.id === "BAUST-KHULNA-ALL-2026-27")?.application?.status !== "awaiting_official_notice") {
+  throw new Error("Untranscribed BAIUST and BAUST Khulna application windows must remain explicitly pending.");
+}
 process.stdout.write("Admission data valid: " + data.universities.length + " routes, " + data.admissionDetails.length + " unit records, " + data.events.length + " events.\n");
