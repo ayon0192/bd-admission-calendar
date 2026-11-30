@@ -93,6 +93,7 @@ const FIELD_LABELS = Object.freeze({
 function normalize(value) {
   return String(value ?? "").normalize("NFKC").toLocaleLowerCase("bn-BD")
     .replace(/[০-৯]/g, (digit) => String("০১২৩৪৫৬৭৮৯".indexOf(digit)))
+    .replace(/[_-]+/g, " ")
     .replace(/(য়ের|ে|এর|র|কে|টি|টা|গুলো|গুলোর|সমূহ)$/u, "");
 }
 
@@ -145,6 +146,16 @@ function termsFor(question) {
         if (normalized.length > 1 && !GENERIC.has(normalized)) terms.add(normalized);
       }
     }
+  }
+  // Preserve unit labels as meaningful multi-token entities ("Unit B", "B Unit").
+  for (const match of normalizedQuestion.matchAll(/\bunit\s*([a-z0-9]+)\b/giu)) {
+    terms.add(`unit ${match[1].toLocaleLowerCase("en")}`);
+  }
+  for (const match of normalizedQuestion.matchAll(/\b([a-z0-9]+)\s*unit\b/giu)) {
+    terms.add(`unit ${match[1].toLocaleLowerCase("en")}`);
+  }
+  for (const match of normalizedQuestion.matchAll(/ইউনিট\s*([a-z0-9]+)/giu)) {
+    terms.add(`unit ${match[1].toLocaleLowerCase("en")}`);
   }
   for (const letter of ["a", "b", "c", "d"]) {
     if (new RegExp(`(?:unit|ইউনিট)\\\\s*${letter}\\\\b`, "i").test(normalizedQuestion)) terms.add(`unit ${letter}`);
