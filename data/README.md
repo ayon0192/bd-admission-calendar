@@ -4,10 +4,11 @@ Canonical structured dataset: `admission-records.json`.
 
 ## Coverage at this revision — checked 30 November 2026
 
-- 24 route/institution records and 24 admission-cycle records are retained, including BUP's undergraduate cycle and AAUB's specialized BSc route.
-- Current dataset: 61 unit/detail records, 113 calendar events, 11 circular/official-announcement records, 12 reviewed notices, 4 Pending Review notices and 49 source records.
-- Full official circular/portal dates are available for DU, RU, JU, JnU, KUET and BUTEX. Official CoU press releases now confirm its revised application window and unit-wise test schedule.
+- 25 route/institution records and 25 admission-cycle records are retained, including BUP's undergraduate cycle, AAUB's specialized BSc route and Bangladesh Maritime University (BMU).
+- Current dataset: 65 unit/detail records, 121 calendar events, 12 circular/official-announcement records, 15 reviewed notices, 4 Pending Review notices and 52 source records.
+- Full official circular/portal dates are available for DU, RU, JU, JnU, KUET, BUTEX and BMU. Official CoU press releases now confirm its revised application window and unit-wise test schedule.
 - Authority-announced schedules have also been added for BUET, CU, Khulna University, SUST, RUET, GST, the Agricultural Cluster, MBBS and BDS. MIST's archived 2026–27 schedule is now Pending Review: the official portal currently exposes a 2026 programme page rather than a directly verifiable 2026–27 circular.
+- Bangladesh Maritime University (BMU) is added as a public specialized admission route. Its 26 November 2026 official circular covers FEOS (Oceanography and Chemistry), FET (Naval Architecture and Offshore Engineering), FMGP (Maritime Law) and FSA (Port Management and Logistics): applications 5–31 December, BDT 1,000 per faculty including processing, admit-card download 12–28 January, and faculty-wise tests on 29–30 January 2027. Four faculty details, five programmes, five selectable exam-centre options and eight calendar milestones are recorded. The circular does not set dates for result/merit/waiting lists, allocation/migration or final admission; these remain awaiting a subsequent official notice.
 - CUET's 23 January 2027 date is explicitly tentative because CUET's own page describes it as a probable date.
 - IUT remains awaiting a verifiable 2026–27 undergraduate circular in the sources checked. AFMC's official 26 November circular has since been verified and is documented below.
 - PUST and BAU are listed as cluster participants; their shared test dates are shown under the respective GST/Agricultural Cluster routes to avoid duplicate calendar events.
@@ -71,6 +72,8 @@ The build validates the JSON, generates the shell's university/event/detail/circ
 
 
 ## Latest audit — 30 November 2026
+
+- BMU's 24 November official revised schedule (notice #67) and 26 November circular (notice #68) supersede the 5 October notice #58, which had listed 29–30 December 2026. The current faculty-wise schedule is FEOS 29 January 10:00–11:30, FET 29 January 15:00–16:30, FMGP 30 January 10:00–11:30 and FSA 30 January 15:00–16:30. The official circular does not publish a result date or post-test admission/migration timetable; no such dates were inferred.
 
 - AAUB's BSc admission schedule has conflicting official primary sources: the signed Registrar notice dated 17 September lists 5 December 2026; the current official Admission Information page lists 30 January 2027; and the live admission portal says the BSc exam date is Not Declared and a detailed notice will be published soon. The 30 January event remains tentative, the 5 December date is recorded as a conflicting official notice rather than a confirmed event, and the schedule remains pending AAUB clarification. No application dates, fee, or additional eligibility details were inferred.
 
