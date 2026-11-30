@@ -38,6 +38,15 @@ function findArrayEnd(text, openIndex) {
   }
   throw new Error("Could not find the end of an embedded JSON array.");
 }
+function extractArray(text, name) {
+  const marker = "const " + name + "=";
+  const start = text.indexOf(marker);
+  if (start < 0 || text.indexOf(marker, start + marker.length) >= 0) throw new Error("Expected exactly one embedded " + name + " array.");
+  const open = text.indexOf("[", start + marker.length);
+  if (open < 0) throw new Error("Missing embedded " + name + " array.");
+  const end = findArrayEnd(text, open);
+  return JSON.parse(text.slice(open, end));
+}
 function replaceArray(text, name, values) {
   const marker = "const " + name + "=";
   const start = text.indexOf(marker);
@@ -128,4 +137,4 @@ if (require.main === module) {
     process.exitCode = 1;
   }
 }
-module.exports = { integrate, buildEmbeddedData, replaceArray };
+module.exports = { integrate, buildEmbeddedData, replaceArray, extractArray };
