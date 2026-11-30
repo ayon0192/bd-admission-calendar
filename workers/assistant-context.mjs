@@ -283,7 +283,7 @@ function questionWithHistory(question, history) {
   return previous && FOLLOW_UP_PATTERN.test(question) ? `${previous} ${question}` : question;
 }
 
-function findUniversityForQuestion(data, question) {
+export function findUniversityForQuestion(data, question) {
   const universities = Array.isArray(data?.universities) ? data.universities : [];
   const normalized = normalize(question);
   const tokens = normalized.match(/[\p{L}\p{M}\p{N}]+/gu) || [];
