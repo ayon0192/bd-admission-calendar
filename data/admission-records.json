@@ -1041,7 +1041,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-01T00:54:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -1049,8 +1049,16 @@
               "2026–27 admission circular",
               "published application/exam dates and relevant admission details"
             ]
+          },
+          {
+            "sourceId": "src-butex-application-postponement",
+            "supports": [
+              "official notice dated 30 November 2026 postpones 2026–27 application start from 1 December to 10 December",
+              "revised opening date; notice does not publish a time"
+            ]
           }
-        ]
+        ],
+        "changeNote": "৩০ নভেম্বর ২০২৬-এর BUTEX অফিসিয়াল নোটিশে পূর্বঘোষিত ১ ডিসেম্বর আবেদন শুরুর তারিখ পরিবর্তন করে ১০ ডিসেম্বর করা হয়েছে। নতুন নোটিশে সময় উল্লেখ নেই, তাই শুধু তারিখ রাখা হয়েছে; আবেদনের শেষ সময়, ফি, প্রবেশপত্র ও পরীক্ষা পূর্বের সার্কুলার অনুযায়ী।"
       }
     },
     {
@@ -2393,10 +2401,10 @@
         }
       ],
       "application": {
-        "opensAt": "2026-12-01T10:00:00+06:00",
         "closesAt": "2027-01-10T23:59:00+06:00",
         "feeBDT": 300,
-        "applicationUrl": "http://but.teletalk.com.bd"
+        "applicationUrl": "http://but.teletalk.com.bd",
+        "opensOn": "2026-12-10"
       },
       "eligibility": {
         "minimumSscGpa": 4,
@@ -2431,7 +2439,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
+        "lastVerifiedAt": "2026-12-01T00:54:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -2440,9 +2448,16 @@
               "published application/exam dates and relevant admission details",
               "official circular: eligible list 15 Jan and admit-card download 17–24 Jan"
             ]
+          },
+          {
+            "sourceId": "src-butex-application-postponement",
+            "supports": [
+              "official notice dated 30 November 2026 postpones 2026–27 application start from 1 December to 10 December",
+              "revised opening date; notice does not publish a time"
+            ]
           }
         ],
-        "changeNote": "Rechecked against the official 19 November 2026 circular. The 15 January shortlist and 15 February result dates are explicitly described as probable/expected; keep both events tentative. Application, admit-card and 29 January exam dates remain as stated in the circular."
+        "changeNote": "৩০ নভেম্বর ২০২৬-এর BUTEX অফিসিয়াল নোটিশে পূর্বঘোষিত ১ ডিসেম্বর আবেদন শুরুর তারিখ পরিবর্তন করে ১০ ডিসেম্বর করা হয়েছে। নতুন নোটিশে সময় উল্লেখ নেই, তাই শুধু তারিখ রাখা হয়েছে; আবেদনের শেষ সময়, ফি, প্রবেশপত্র ও পরীক্ষা পূর্বের সার্কুলার অনুযায়ী।"
       }
     },
     {
@@ -5356,11 +5371,10 @@
       "type": "application_open",
       "title": "BUTEX অনলাইন আবেদন শুরু",
       "admissionDetailId": "BUTEX-ALL-2026-27",
-      "startsAt": "2026-12-01T10:00:00+06:00",
-      "dateOnly": "2026-12-01",
+      "dateOnly": "2026-12-10",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
+        "lastVerifiedAt": "2026-12-01T00:54:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -5369,9 +5383,18 @@
               "published application/exam dates and relevant admission details",
               "official circular: application, eligible list and examination schedule"
             ]
+          },
+          {
+            "sourceId": "src-butex-application-postponement",
+            "supports": [
+              "official notice dated 30 November 2026 postpones 2026–27 application start from 1 December to 10 December",
+              "revised opening date; notice does not publish a time"
+            ]
           }
-        ]
-      }
+        ],
+        "changeNote": "৩০ নভেম্বর ২০২৬-এর BUTEX অফিসিয়াল নোটিশে পূর্বঘোষিত ১ ডিসেম্বর আবেদন শুরুর তারিখ পরিবর্তন করে ১০ ডিসেম্বর করা হয়েছে। নতুন নোটিশে সময় উল্লেখ নেই, তাই শুধু তারিখ রাখা হয়েছে; আবেদনের শেষ সময়, ফি, প্রবেশপত্র ও পরীক্ষা পূর্বের সার্কুলার অনুযায়ী।"
+      },
+      "description": "৩০ নভেম্বরের অফিসিয়াল নোটিশে আবেদন শুরুর তারিখ ১ ডিসেম্বর থেকে ১০ ডিসেম্বর করা হয়েছে; নতুন নোটিশে সময় উল্লেখ নেই।"
     },
     {
       "id": "BUTEX-APP-DEADLINE",
@@ -7608,15 +7631,23 @@
       "publishedAt": "2026-11-19T00:00:00+06:00",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T20:55:00+06:00",
+        "lastVerifiedAt": "2026-12-01T00:54:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
             "supports": [
               "official 2026–27 circular/notice document"
             ]
+          },
+          {
+            "sourceId": "src-butex-application-postponement",
+            "supports": [
+              "official notice dated 30 November 2026 postpones 2026–27 application start from 1 December to 10 December",
+              "revised opening date; notice does not publish a time"
+            ]
           }
-        ]
+        ],
+        "changeNote": "The 19 November circular remains the source for the deadline, application fee, admit-card window and test. Its original 1 December opening date is superseded by the official 30 November notice moving the opening to 10 December; no new time is stated."
       }
     },
     {
@@ -7988,6 +8019,15 @@
       "summary": "২৬ নভেম্বরের অফিসিয়াল সার্কুলার মোট ১০০ নম্বর বলেছে, কিন্তু MCQ ৭০%, HSC ৩০% এবং SSC ১০% উল্লেখ করেছে—যার যোগফল ১১০%। কোনো সংশোধনী/ব্যাখ্যা পাওয়া যায়নি। কোনো সংশোধিত weighting অনুমান করা হয়নি; BMU-এর স্পষ্টীকরণ না আসা পর্যন্ত Pending Review।",
       "publishedAt": "2026-11-26T00:00:00+06:00",
       "reviewStatus": "needs_review"
+    },
+    {
+      "id": "BUTEX-APPLICATION-START-POSTPONED-2026-27",
+      "cycleId": "BUTEX-2026-27",
+      "sourceId": "src-butex-application-postponement",
+      "title": "BUTEX ২০২৬–২৭ স্নাতক ভর্তির আবেদন শুরুর তারিখ ১০ ডিসেম্বর পর্যন্ত পিছিয়েছে",
+      "summary": "৩০ নভেম্বর ২০২৬-এর অফিসিয়াল নোটিশে ১ ডিসেম্বরের পরিবর্তে ১০ ডিসেম্বর থেকে Level-1 Term-1 আবেদন শুরুর কথা জানানো হয়েছে। নোটিশে নতুন শুরুর সময় উল্লেখ নেই; ১ ডিসেম্বরের তারিখ বাতিল।",
+      "publishedAt": "2026-11-30T00:00:00+06:00",
+      "reviewStatus": "reviewed"
     }
   ],
   "sources": [
@@ -8100,8 +8140,8 @@
       "label": "BUTEX official 2026–27 undergraduate admission circular (19 November 2026)",
       "sourceType": "official_university_notice",
       "url": "https://www.butex.edu.bd/wp-content/uploads/2026/11/20261119_%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BF.pdf",
-      "retrievedAt": "2026-11-30T13:00:51+06:00",
-      "documentReference": "Official 19 Nov 2026 circular: applications 1 Dec–10 Jan; eligible list 15 Jan; admit card 17 Jan 10:00–24 Jan 23:59; test 29 Jan 10:00–12:00; result 15 Feb is probable."
+      "retrievedAt": "2026-12-01T00:54:00+06:00",
+      "documentReference": "Official 19 Nov 2026 circular: application opens 10 Dec (original 1 Dec start superseded by official 30 Nov notice) and closes 10 Jan; eligible list 15 Jan; admit card 17 Jan 10:00–24 Jan 23:59; test 29 Jan 10:00–12:00; result 15 Feb is probable."
     },
     {
       "id": "src-cou-home",
@@ -8454,6 +8494,14 @@
       "url": "https://www.bssnews.net/news/450074",
       "retrievedAt": "2026-11-30T19:54:00+06:00",
       "documentReference": "BSS report dated 25 November 2026: Steering Committee decision; applications 12 December 2026–7 January 2027; test 28 January 2027 at RUET and BUET centres."
+    },
+    {
+      "id": "src-butex-application-postponement",
+      "label": "BUTEX official notice — 2026–27 undergraduate application start postponed to 10 December (30 November 2026)",
+      "sourceType": "official_university_notice",
+      "url": "https://www.butex.edu.bd/%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%B8%E0%A6%BF-%E0%A6%87%E0%A6%A8-%E0%A6%9F%E0%A7%87%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%9F%E0%A6%BE%E0%A6%87%E0%A6%B2-%E0%A6%87%E0%A6%9E%E0%A7%8D%E0%A6%9C-3/",
+      "retrievedAt": "2026-12-01T00:54:00+06:00",
+      "documentReference": "Official BUTEX notice dated 30 November 2026: the 2026–27 Level-1 Term-1 application start moves from 1 December 2026 to 10 December 2026 for unavoidable reasons. The notice does not state a new start time; the 1 December opening is superseded."
     }
   ]
 }
