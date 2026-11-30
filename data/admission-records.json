@@ -1218,18 +1218,20 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T13:08:00+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process",
-              "official DU portal: unit-wise application fee and admit-card download window"
+              "official DU portal: unit-wise application fee and admit-card download window",
+              "official portal lists separate unit admission-guideline pages; unit GPA/subject conditions still need transcription"
             ]
           }
-        ]
+        ],
+        "changeNote": "Unit-specific GPA and subject eligibility are published through separate official DU unit-guideline pages, but those criteria have not yet been fully transcribed into this dataset. Unit fee and admit-card windows are verified from the official portal; do not interpret the missing eligibility fields as 'not published'. Keep the detail Pending Review until the full official unit criteria are extracted."
       }
     },
     {
@@ -1254,18 +1256,20 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T13:08:00+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process",
-              "official DU portal: unit-wise application fee and admit-card download window"
+              "official DU portal: unit-wise application fee and admit-card download window",
+              "official portal lists separate unit admission-guideline pages; unit GPA/subject conditions still need transcription"
             ]
           }
-        ]
+        ],
+        "changeNote": "Unit-specific GPA and subject eligibility are published through separate official DU unit-guideline pages, but those criteria have not yet been fully transcribed into this dataset. Unit fee and admit-card windows are verified from the official portal; do not interpret the missing eligibility fields as 'not published'. Keep the detail Pending Review until the full official unit criteria are extracted."
       }
     },
     {
@@ -1290,18 +1294,20 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T13:08:00+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process",
-              "official DU portal: unit-wise application fee and admit-card download window"
+              "official DU portal: unit-wise application fee and admit-card download window",
+              "official portal lists separate unit admission-guideline pages; unit GPA/subject conditions still need transcription"
             ]
           }
-        ]
+        ],
+        "changeNote": "Unit-specific GPA and subject eligibility are published through separate official DU unit-guideline pages, but those criteria have not yet been fully transcribed into this dataset. Unit fee and admit-card windows are verified from the official portal; do not interpret the missing eligibility fields as 'not published'. Keep the detail Pending Review until the full official unit criteria are extracted."
       }
     },
     {
@@ -1326,18 +1332,20 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T13:08:00+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process",
-              "official DU portal: unit-wise application fee and admit-card download window"
+              "official DU portal: unit-wise application fee and admit-card download window",
+              "official portal lists separate unit admission-guideline pages; unit GPA/subject conditions still need transcription"
             ]
           }
-        ]
+        ],
+        "changeNote": "Unit-specific GPA and subject eligibility are published through separate official DU unit-guideline pages, but those criteria have not yet been fully transcribed into this dataset. Unit fee and admit-card windows are verified from the official portal; do not interpret the missing eligibility fields as 'not published'. Keep the detail Pending Review until the full official unit criteria are extracted."
       }
     },
     {
@@ -1362,18 +1370,20 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T13:08:00+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process",
-              "official DU portal: unit-wise application fee and admit-card download window"
+              "official DU portal: unit-wise application fee and admit-card download window",
+              "official portal lists separate unit admission-guideline pages; unit GPA/subject conditions still need transcription"
             ]
           }
-        ]
+        ],
+        "changeNote": "Unit-specific GPA and subject eligibility are published through separate official DU unit-guideline pages, but those criteria have not yet been fully transcribed into this dataset. Unit fee and admit-card windows are verified from the official portal; do not interpret the missing eligibility fields as 'not published'. Keep the detail Pending Review until the full official unit criteria are extracted."
       }
     },
     {
@@ -1390,17 +1400,19 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T13:08:00+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
             "supports": [
               "2026–27 admission information",
-              "published dates and admission process"
+              "published dates and admission process",
+              "official portal lists unit conditions and department seats; direct 30 Nov retrieval failed with 502"
             ]
           }
-        ]
+        ],
+        "changeNote": "The official RU admission portal lists separate 'Conditions for Units/Departments/Institutes' and department-seat information, but the live portal returned HTTP 502 during the 30 Nov audit. Unit-specific eligibility, fee and seat breakdowns have not been extracted; do not treat missing fields as unpublished or infer values. Keep the detail Pending Review until the official content can be retrieved."
       }
     },
     {
@@ -1417,17 +1429,19 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T13:08:00+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
             "supports": [
               "2026–27 admission information",
-              "published dates and admission process"
+              "published dates and admission process",
+              "official portal lists unit conditions and department seats; direct 30 Nov retrieval failed with 502"
             ]
           }
-        ]
+        ],
+        "changeNote": "The official RU admission portal lists separate 'Conditions for Units/Departments/Institutes' and department-seat information, but the live portal returned HTTP 502 during the 30 Nov audit. Unit-specific eligibility, fee and seat breakdowns have not been extracted; do not treat missing fields as unpublished or infer values. Keep the detail Pending Review until the official content can be retrieved."
       }
     },
     {
@@ -1444,17 +1458,19 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-11-30T13:08:00+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
             "supports": [
               "2026–27 admission information",
-              "published dates and admission process"
+              "published dates and admission process",
+              "official portal lists unit conditions and department seats; direct 30 Nov retrieval failed with 502"
             ]
           }
-        ]
+        ],
+        "changeNote": "The official RU admission portal lists separate 'Conditions for Units/Departments/Institutes' and department-seat information, but the live portal returned HTTP 502 during the 30 Nov audit. Unit-specific eligibility, fee and seat breakdowns have not been extracted; do not treat missing fields as unpublished or infer values. Keep the detail Pending Review until the official content can be retrieved."
       }
     },
     {
@@ -7243,7 +7259,7 @@
       "sourceType": "official_admission_portal",
       "url": "https://admission.eis.du.ac.bd/en/408b7c8ad06e4d9954fa2d948a01f508/1025155142_1",
       "retrievedAt": "2026-11-30T13:00:51+06:00",
-      "documentReference": "DU portal: unit fees—IBA BDT 1,500; Science/ALSS/Business BDT 1,200; Fine Arts BDT 1,400. Admit cards: IBA/Science from 2 Dec; other units from 7 Dec, until one hour before each test."
+      "documentReference": "DU portal: unit fees—IBA BDT 1,500; Science/ALSS/Business BDT 1,200; Fine Arts BDT 1,400; admit-card windows by unit. Separate official unit eligibility guides exist but are not yet fully transcribed."
     },
     {
       "id": "src-ru-portal",
@@ -7251,7 +7267,7 @@
       "sourceType": "official_admission_portal",
       "url": "https://admission.ru.ac.bd/index.php",
       "retrievedAt": "2026-11-23T19:45:00+06:00",
-      "documentReference": "Online application and unit-wise admission test dates."
+      "documentReference": "Official portal provides unit/department conditions and seat information; direct fetch on 30 Nov returned 502, so detailed eligibility, fees and seat breakdowns remain unextracted."
     },
     {
       "id": "src-ju-circular",

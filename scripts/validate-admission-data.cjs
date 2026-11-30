@@ -54,6 +54,7 @@ if (data.admissionDetails.filter(x => x.cycleId === "BUP-2026-27").some(x => x.e
 if (data.admissionCycles.find(x => x.id === "JnU-2026-27")?.verification?.status !== "pending_review" || event("JnU-APP-OPEN")?.verification?.status !== "pending_review") throw new Error("JnU official-source conflicts must remain Pending Review.");
 if (data.admissionDetails.filter(x => x.cycleId === "JnU-2026-27").some(x => x.verification?.status !== "pending_review")) throw new Error("All JnU details affected by official-source conflicts must remain Pending Review.");
 if (data.notices.find(x => x.id === "JnU-ADMISSION-CIRCULAR-REVIEW-2026-27")?.reviewStatus !== "needs_review") throw new Error("JnU circular conflict notice must remain in review.");
+if (data.admissionDetails.filter(x => x.cycleId === "DU-2026-27" || x.cycleId === "RU-2026-27").some(x => x.verification?.status !== "pending_review")) throw new Error("DU/RU unit details with untranscribed official eligibility/fee information must remain Pending Review.");
 
 
 if (data.universities.find(x => x.id === "MIST")?.verification?.status !== "pending_review" || data.admissionCycles.find(x => x.id === "MIST-2026-27")?.verification?.status !== "pending_review") throw new Error("MIST archived-only 2026–27 data must remain Pending Review.");
