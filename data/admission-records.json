@@ -2689,7 +2689,8 @@
       "cycleId": "KU-2026-27",
       "unitGroup": "Unit A",
       "application": {
-        "applicationUrl": "https://admission.ku.ac.bd/"
+        "applicationUrl": "https://admission.ku.ac.bd/",
+        "status": "awaiting_official_notice"
       },
       "exam": {
         "dateOnly": "2027-02-04"
@@ -2721,7 +2722,8 @@
       "cycleId": "KU-2026-27",
       "unitGroup": "Unit B",
       "application": {
-        "applicationUrl": "https://admission.ku.ac.bd/"
+        "applicationUrl": "https://admission.ku.ac.bd/",
+        "status": "awaiting_official_notice"
       },
       "exam": {
         "dateOnly": "2027-02-04"
@@ -2753,7 +2755,8 @@
       "cycleId": "KU-2026-27",
       "unitGroup": "Unit C",
       "application": {
-        "applicationUrl": "https://admission.ku.ac.bd/"
+        "applicationUrl": "https://admission.ku.ac.bd/",
+        "status": "awaiting_official_notice"
       },
       "exam": {
         "dateOnly": "2027-02-05"
@@ -2785,7 +2788,8 @@
       "cycleId": "KU-2026-27",
       "unitGroup": "Unit D",
       "application": {
-        "applicationUrl": "https://admission.ku.ac.bd/"
+        "applicationUrl": "https://admission.ku.ac.bd/",
+        "status": "awaiting_official_notice"
       },
       "exam": {
         "dateOnly": "2027-02-05"
@@ -2816,7 +2820,9 @@
       "id": "SUST-ALL-2026-27",
       "cycleId": "SUST-2026-27",
       "unitGroup": "১ম বর্ষ ১ম সেমিস্টার — দুই দিনের পরীক্ষা",
-      "application": {},
+      "application": {
+        "status": "awaiting_official_notice"
+      },
       "exam": {
         "dateOnly": "2027-01-17",
         "dateRange": {
@@ -2991,7 +2997,8 @@
       "cycleId": "RUET-2026-27",
       "unitGroup": "স্নাতক প্রথম বর্ষ",
       "application": {
-        "applicationUrl": "https://admission.ruet.ac.bd/"
+        "applicationUrl": "https://admission.ruet.ac.bd/",
+        "status": "awaiting_official_notice"
       },
       "exam": {
         "dateOnly": "2027-01-28",
@@ -3286,7 +3293,8 @@
       "cycleId": "CUET-2026-27",
       "unitGroup": "স্নাতক Level-1",
       "application": {
-        "applicationUrl": "https://cuet.ac.bd/"
+        "applicationUrl": "https://cuet.ac.bd/",
+        "status": "awaiting_official_notice"
       },
       "exam": {
         "dateOnly": "2027-01-23"
@@ -3430,7 +3438,9 @@
       "id": "GST-B-2026-27",
       "cycleId": "GST-2026-27",
       "unitGroup": "Unit B — Humanities",
-      "application": {},
+      "application": {
+        "status": "awaiting_official_notice"
+      },
       "exam": {
         "dateOnly": "2027-03-19",
         "startsAt": "2027-03-19T11:00:00+06:00",
@@ -3461,7 +3471,9 @@
       "id": "GST-C-2026-27",
       "cycleId": "GST-2026-27",
       "unitGroup": "Unit C — Business Studies",
-      "application": {},
+      "application": {
+        "status": "awaiting_official_notice"
+      },
       "exam": {
         "dateOnly": "2027-03-20",
         "startsAt": "2027-03-20T11:00:00+06:00",
@@ -3492,7 +3504,9 @@
       "id": "GST-D-2026-27",
       "cycleId": "GST-2026-27",
       "unitGroup": "Unit D — Architecture",
-      "application": {},
+      "application": {
+        "status": "awaiting_official_notice"
+      },
       "exam": {
         "dateOnly": "2027-03-20",
         "startsAt": "2027-03-20T15:00:00+06:00",
@@ -3523,7 +3537,9 @@
       "id": "GST-A-2026-27",
       "cycleId": "GST-2026-27",
       "unitGroup": "Unit A — Science",
-      "application": {},
+      "application": {
+        "status": "awaiting_official_notice"
+      },
       "exam": {
         "dateOnly": "2027-03-27",
         "startsAt": "2027-03-27T11:00:00+06:00",
@@ -3555,7 +3571,8 @@
       "cycleId": "PUST-2026-27",
       "unitGroup": "GST গুচ্ছের মাধ্যমে ভর্তি (PUST)",
       "application": {
-        "applicationUrl": "https://gstadmission.ac.bd/"
+        "applicationUrl": "https://gstadmission.ac.bd/",
+        "status": "awaiting_official_notice"
       },
       "exam": {
         "note": "Unit-wise date/time is shared under the GST route; PUST does not run a separate test in this cluster."
@@ -4102,7 +4119,8 @@
         "BSc in Aircraft Maintenance Engineering (Avionics)"
       ],
       "application": {
-        "applicationUrl": "https://admission.aaub.edu.bd/"
+        "applicationUrl": "https://admission.aaub.edu.bd/",
+        "status": "awaiting_official_notice"
       },
       "exam": {
         "dateOnly": "2027-01-30"
