@@ -2054,8 +2054,7 @@
         "format": "MCQ — 500 marks",
         "venue": "খুলনা, ঢাকা ও রাজশাহী",
         "admitCard": {
-          "url": "https://admission.kuet.ac.bd/",
-          "note": "যোগ্য প্রার্থীর তালিকা প্রকাশের পর Applicant Dashboard থেকে প্রবেশপত্র সংগ্রহ করতে হবে; prospectus-এ পৃথক নির্দিষ্ট download date দেওয়া হয়নি।"
+          "url": "https://admission.kuet.ac.bd/"
         }
       },
       "circularIds": [
@@ -7271,7 +7270,7 @@
       "sourceType": "official_university_notice",
       "url": "https://acas.edu.bd/api/file/download/notice/7aef7a89-d16a-40e3-ab57-5c664142c054.pdf",
       "retrievedAt": "2026-11-30T12:53:25+06:00",
-      "documentReference": "Central Admission Committee guideline signed by the Registrar of Sher-e-Bangla Agricultural University and Member-Secretary: 3,795 seats, application 25 Nov–15 Dec, BDT 1,600 excluding transaction charge, eligibility, 2 Jan 2027 test, admit-card window 21 Dec, seat plan 27 Dec, result 7 Jan and post-result merit/waiting-list, preference, three auto-migration rounds and two-stage admission."
+      "documentReference": "ACAS signed guideline: 3,795 seats; fee BDT 1,600; applications 25 Nov–15 Dec; eligibility; test 2 Jan; admit card from 21 Dec; seat plan 27 Dec; result 7 Jan; merit/waiting lists, preferences, three migrations and two-stage admission."
     },
     {
       "id": "src-medical-dgme",
@@ -7407,7 +7406,7 @@
       "sourceType": "official_admission_portal",
       "url": "https://acas.edu.bd/",
       "retrievedAt": "2026-11-30T12:53:25+06:00",
-      "documentReference": "The live official portal displays the 2026–27 application and result sequence. Its homepage labels 27 December as admit-card download, while the signed guideline states 21 December for admit-card download and 27 December for seat-plan publication; admit-card opening therefore remains Pending Review."
+      "documentReference": "Official portal shows application and result dates; homepage lists admit card 27 Dec, conflicting with signed guideline's 21 Dec; seat plan is 27 Dec."
     },
     {
       "id": "src-kuet-guidelines-2026-27",
@@ -7415,7 +7414,7 @@
       "sourceType": "official_university_notice",
       "url": "https://admission.kuet.ac.bd/uploads/notices/2.Prospectus-Ban.pdf",
       "retrievedAt": "2026-11-30T12:53:25+06:00",
-      "documentReference": "Official prospectus: applications open 10 Nov 2026 at 10:00; application/fee deadline 10 Dec at 17:00; eligible-candidate list 20 Dec; test 8 Jan 2027 09:30–12:30; merit list, department-choice instructions and admission dates 21 Jan. Fee is BDT 1,500 at Khulna and BDT 1,800 at Dhaka/Rajshahi, excluding service charge; eligibility and 1,105 seats are specified."
+      "documentReference": "Official prospectus: application 10 Nov 10:00–10 Dec 17:00; fees BDT 1,500 Khulna / BDT 1,800 Dhaka-Rajshahi (service charge extra); 1,105 seats; eligible list 20 Dec; test 8 Jan 09:30–12:30; merit and admission instructions 21 Jan."
     }
   ]
 }
