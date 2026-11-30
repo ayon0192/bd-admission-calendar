@@ -1,5 +1,5 @@
 import { AI_MODEL } from "./ai-config.mjs";
-import { buildRelevantContext, findUniversityForQuestion, resolveDeterministicCalendarAnswer, resolveFollowUpAnswer } from "./assistant-context.mjs";
+import { buildRelevantContext, resolveDeterministicCalendarAnswer, resolveFollowUpAnswer, resolveSmallTalkAnswer } from "./assistant-context.mjs";
 
 const ALLOWED_ORIGINS = new Set([
   "https://bdac.ayon0192.workers.dev"
@@ -259,6 +259,9 @@ export async function handleChat(request, env) {
     .map((turn) => ({ role: turn.role, content: turn.content.slice(0, MAX_HISTORY_CHARS) })) : [];
   if (!question) return respond(400, { message: "আগে একটি প্রশ্ন লিখুন।" });
   if (question.length > MAX_QUESTION_CHARS) return respond(413, { message: "প্রশ্ন সর্বোচ্চ ৫০০ অক্ষরের মধ্যে লিখুন।" });
+
+  const smallTalkAnswer = resolveSmallTalkAnswer(question);
+  if (smallTalkAnswer) return respond(200, { answer: smallTalkAnswer });
 
   if (body.mode === "owner-explain") {
     const ownerContext = ownerElementContext(body.element);
