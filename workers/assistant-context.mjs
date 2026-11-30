@@ -93,7 +93,8 @@ const FIELD_LABELS = Object.freeze({
 function normalize(value) {
   return String(value ?? "").normalize("NFKC").toLocaleLowerCase("bn-BD")
     .replace(/[০-৯]/g, (digit) => String("০১২৩৪৫৬৭৮৯".indexOf(digit)))
-    .replace(/(য়ের|ে|এর|র|কে|টি|টা|গুলো|গুলোর|সমূহ)$/u, "");
+    .replace(/[_-]+/g, " ")
+    .replace(/(য়ের|ে\u09B0|এর|র|কে|টি|টা|গুলো|গুলোর|সমূহ)$/u, "");
 }
 
 function editDistanceAtMostOne(left, right) {
@@ -119,10 +120,12 @@ function editDistanceAtMostOne(left, right) {
 }
 
 function canonicalAlias(term) {
+  const stemmed = String(term ?? "").replace(/(য়ের|ে\u09B0|এর|র|কে|টি|টা|গুলো|গুলোর|সমূহ)$/u, "");
+  if (ALIASES[stemmed]) return stemmed;
   if (ALIASES[term]) return term;
-  if (term.length < 3 || term.length > 8) return term;
+  if (stemmed.length < 3 || stemmed.length > 8) return stemmed;
   const candidates = Object.keys(ALIASES).filter((key) => /^[a-z]+$/i.test(key) && key.length >= 3);
-  return candidates.find((key) => editDistanceAtMostOne(term, key)) || term;
+  return candidates.find((key) => editDistanceAtMostOne(stemmed, key)) || stemmed;
 }
 
 function termsFor(question) {
@@ -145,6 +148,16 @@ function termsFor(question) {
         if (normalized.length > 1 && !GENERIC.has(normalized)) terms.add(normalized);
       }
     }
+  }
+  // Preserve unit labels as meaningful multi-token entities ("Unit B", "B Unit").
+  for (const match of normalizedQuestion.matchAll(/\bunit\s*([a-z0-9]+)\b/giu)) {
+    terms.add(`unit ${match[1].toLocaleLowerCase("en")}`);
+  }
+  for (const match of normalizedQuestion.matchAll(/\b([a-z0-9]+)\s*unit\b/giu)) {
+    terms.add(`unit ${match[1].toLocaleLowerCase("en")}`);
+  }
+  for (const match of normalizedQuestion.matchAll(/ইউনিট\s*([a-z0-9]+)/giu)) {
+    terms.add(`unit ${match[1].toLocaleLowerCase("en")}`);
   }
   for (const letter of ["a", "b", "c", "d"]) {
     if (new RegExp(`(?:unit|ইউনিট)\\\\s*${letter}\\\\b`, "i").test(normalizedQuestion)) terms.add(`unit ${letter}`);
@@ -283,7 +296,7 @@ function questionWithHistory(question, history) {
   return previous && FOLLOW_UP_PATTERN.test(question) ? `${previous} ${question}` : question;
 }
 
-function findUniversityForQuestion(data, question) {
+export function findUniversityForQuestion(data, question) {
   const universities = Array.isArray(data?.universities) ? data.universities : [];
   const normalized = normalize(question);
   const tokens = normalized.match(/[\p{L}\p{M}\p{N}]+/gu) || [];
@@ -345,6 +358,30 @@ function sourcesForMatches(data, matches) {
   return [...ids].map((id) => sources.find((source) => source.id === id)).filter((source) =>
     source && typeof source.url === "string" && /^https:\/\//i.test(source.url)
   ).slice(0, 2);
+}
+
+function requestedUnitForQuestion(question) {
+  const normalized = normalize(question);
+  const match = normalized.match(/\bunit\s*([a-z0-9]+)\b/i) ||
+    normalized.match(/\b([a-z0-9]+)\s*unit\b/i) ||
+    normalized.match(/ইউনিট\s*([a-z0-9]+)/i);
+  const label = match ? (match[1] || match[2] || match[3]) : "";
+  return label ? "unit " + label.toLocaleLowerCase("en") : "";
+}
+
+function recordMatchesRequestedUnit(record, related, requestedUnit) {
+  if (!requestedUnit) return true;
+  const records = [record];
+  if (record?.admissionDetailId && Array.isArray(related)) {
+    const linkedDetail = related.find((item) => item?.id === record.admissionDetailId);
+    if (linkedDetail) records.push(linkedDetail);
+  }
+  const labelText = records.flatMap((item) => [
+    item.unitGroup, item.unitName, item.unit, item.title, item.name
+  ]).filter((value) => typeof value === "string").join(" ");
+  const normalized = normalize(labelText);
+  const letter = requestedUnit.slice("unit ".length);
+  return normalized.includes(requestedUnit) || normalized.includes(letter + " unit");
 }
 
 function verificationLabel(status) {
@@ -410,10 +447,12 @@ export function resolveDeterministicCalendarAnswer(data, question, history = [])
   const universities = Array.isArray(data.universities) ? data.universities : [];
   const cycles = Array.isArray(data.admissionCycles) ? data.admissionCycles : [];
   const events = Array.isArray(data.events) ? data.events : [];
+  const details = Array.isArray(data.admissionDetails) ? data.admissionDetails : [];
+  const requestedUnit = requestedUnitForQuestion(effectiveQuestion);
   const rawTokens = normalize(effectiveQuestion).match(/[\p{L}\p{M}\p{N}]+/gu) || [];
   const terms = termsFor(effectiveQuestion);
   const canonicalTokens = rawTokens.map(canonicalAlias);
-  const exactCodes = rawTokens.filter((token) => token.length <= 5 &&
+  const exactCodes = [...new Set([...rawTokens, ...terms])].filter((token) => token.length <= 5 &&
     universities.some((university) => normalize(university.id) === token));
   let candidates = universities.map((university) => {
     const id = normalize(university.id);
@@ -443,8 +482,13 @@ export function resolveDeterministicCalendarAnswer(data, question, history = [])
     const eventUniversityId = event.universityId || cycle?.universityId;
     if (eventUniversityId !== university.id) return false;
     const status = event.verification?.status;
+    const linkedDetail = event.admissionDetailId
+      ? details.find((detail) => detail.id === event.admissionDetailId)
+      : null;
     return (!status || ["officially_confirmed", "authority_announced"].includes(status)) &&
-      (!asksDeadline || event.type === "application_deadline") && (event.startsAt || event.dateOnly);
+      (!asksDeadline || event.type === "application_deadline") &&
+      recordMatchesRequestedUnit(event, linkedDetail ? [linkedDetail] : [], requestedUnit) &&
+      (event.startsAt || event.dateOnly);
   }).map((event) => {
     const rawDate = event.startsAt || event.dateOnly;
     const parsed = /^\d{4}-\d{2}-\d{2}$/.test(rawDate) ? new Date(`${rawDate}T00:00:00Z`) : new Date(rawDate);
@@ -476,6 +520,7 @@ export function buildRelevantContext(data, question, page = "", history = []) {
   const terms = termsFor(question);
   const scored = [];
   const university = findUniversityForQuestion(data, question);
+  const requestedUnit = requestedUnitForQuestion(question);
   for (const collection of COLLECTIONS) {
     const records = Array.isArray(data[collection]) ? data[collection] : [];
     for (const record of records) {
@@ -487,7 +532,8 @@ export function buildRelevantContext(data, question, page = "", history = []) {
         recordUniversityId === university.id ||
         related.some((item) => item?.id === university.id || item?.universityId === university.id)
       ));
-      if (university ? belongsToQuestionUniversity : score >= 2) {
+      const matchesUnit = recordMatchesRequestedUnit(record, related, requestedUnit);
+      if (matchesUnit && (university ? belongsToQuestionUniversity : score >= 2)) {
         scored.push({ record, score: score + (belongsToQuestionUniversity ? 20 : 0), related });
       }
     }

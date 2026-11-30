@@ -48,14 +48,18 @@ test("when deterministic lookup has no answer and retrieval context is empty, fo
   const response = await handleChat(makeRequest("Explain quantum physics in simple terms"), makeEnv(async (_model, input) => {
     calls++;
     receivedMessages = input.messages;
-    return { response: "এটি পদার্থবিজ্ঞানের একটি শাখা।" };
+    assert.match(input.messages[0].content, /multilingual intent interpreter/i);
+    return { response: JSON.stringify({
+      kind: "out_of_scope",
+      reply: "আমি BDAC-এর ভর্তি ক্যালেন্ডারভিত্তিক সহকারী।"
+    }) };
   }));
   const payload = await response.json();
   assert.equal(response.status, 200);
   assert.equal(calls, 1);
   assert.match(receivedMessages.at(-1).content, /Explain quantum physics in simple terms/);
-  assert.match(receivedMessages.at(-1).content, /SITE_CONTEXT/);
-  assert.equal(payload.answer, "এটি পদার্থবিজ্ঞানের একটি শাখা।");
+  assert.match(receivedMessages.at(-1).content, /Explain quantum physics in simple terms/);
+  assert.equal(payload.answer, "আমি BDAC-এর ভর্তি ক্যালেন্ডারভিত্তিক সহকারী।");
 });
 
 test("when deterministic lookup answers, do not call AI", async () => {
