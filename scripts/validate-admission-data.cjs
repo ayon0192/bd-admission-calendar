@@ -40,6 +40,14 @@ if (event("RU-A-EXAM")?.dateOnly !== "2027-02-20" || event("RU-B-EXAM")?.dateOnl
 if (["RU-A-EXAM","RU-B-EXAM","RU-C-EXAM"].some(id => event(id)?.startsAt || event(id)?.endsAt)) throw new Error("RU exam times remain unannounced.");
 if (event("JU-EXAM-WINDOW")?.verification?.status !== "tentative") throw new Error("JU's tentative exam window must remain visibly tentative.");
 if (!event("BUTEX-EXAM") || event("BUTEX-EXAM").startsAt !== "2027-01-29T10:00:00+06:00") throw new Error("BUTEX official exam date/time is missing.");
+const butexDetail = data.admissionDetails.find(x => x.id === "BUTEX-ALL-2026-27");
+if (butexDetail?.application?.opensOn !== "2026-12-10" || butexDetail?.application?.opensAt ||
+    event("BUTEX-APP-OPEN")?.dateOnly !== "2026-12-10" || event("BUTEX-APP-OPEN")?.startsAt) {
+  throw new Error("BUTEX's 30 November revised application opening date must supersede 1 December without inventing a new opening time.");
+}
+if (!data.notices.find(x => x.id === "BUTEX-APPLICATION-START-POSTPONED-2026-27" && x.reviewStatus === "reviewed")) {
+  throw new Error("BUTEX's official application postponement notice must be recorded.");
+}
 if (event("COU-APP-OPEN")?.dateOnly !== "2026-12-10" || event("COU-APP-OPEN")?.verification?.status !== "officially_confirmed") throw new Error("Comilla University official application-start announcement is missing or mislabelled.");
 if (event("COU-APP-DEADLINE")?.dateOnly !== "2026-12-31" || event("COU-A-EXAM")?.dateOnly !== "2027-02-05" || event("COU-B-EXAM")?.dateOnly !== "2027-02-06" || event("COU-C-EXAM")?.dateOnly !== "2027-02-07") throw new Error("CoU official application or unit exam dates are missing.");
 if (event("BUET-EXAM")?.dateOnly !== "2027-02-01" || event("BUET-APP-OPEN")?.dateOnly !== "2026-12-01") throw new Error("BUET 2026–27 dates are missing.");
