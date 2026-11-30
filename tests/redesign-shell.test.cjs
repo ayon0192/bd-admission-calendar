@@ -102,6 +102,24 @@ test("unpublished application windows are explicitly marked independently of exa
  assert.match(app,/missingFieldLabel\(a\.status\|\|d\.status,"applicable"\)/);
 });
 
+test("four Army-operated private universities have separate official 2026–27 routes",()=>{
+ const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
+ const ids=["BAUST","BAUET","BAIUST","BAUST-KHULNA"];
+ for(const id of ids){
+  const university=data.universities.find(x=>x.id===id);
+  assert.equal(university.institutionGroup,"army_administered_private_university");
+  assert.ok(/^https?:\/\//.test(university.officialWebsite));
+  assert.ok(/^https?:\/\//.test(university.admissionWebsite));
+  assert.ok(data.admissionCycles.some(x=>x.universityId===id));
+  assert.ok(data.admissionDetails.some(x=>x.cycleId===data.admissionCycles.find(y=>y.universityId===id).id));
+ }
+ assert.equal(data.events.find(x=>x.id==="BAUST-APP-DEADLINE").dateOnly,"2026-11-26");
+ assert.equal(data.events.find(x=>x.id==="BAUET-EXAM").dateOnly,"2027-01-10");
+ assert.equal(data.events.find(x=>x.id==="BAUET-RESULT").dateOnly,"2027-01-12");
+ assert.equal(data.admissionDetails.find(x=>x.id==="BAIUST-ALL-2026-27").application.status,"awaiting_official_notice");
+ assert.equal(data.admissionDetails.find(x=>x.id==="BAUST-KHULNA-ALL-2026-27").application.status,"awaiting_official_notice");
+});
+
 test("programme lists render both string names and structured name/seat records without undefined labels",()=>{
  assert.match(app,/d\.programmes\.map\(p=>typeof p==="string"\?/);
  assert.match(app,/esc\(p&&p\.name\|\|"বিভাগের নাম প্রকাশিত নয়"\)/);
