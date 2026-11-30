@@ -622,7 +622,7 @@
       "admissionWebsite": "https://applyonline.bmu.edu.bd",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T18:50:55+06:00",
+        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -1221,7 +1221,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T18:50:55+06:00",
+        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -4108,7 +4108,7 @@
         "notes": [
           "Only SSC 2023/2024 and HSC/equivalent 2025/2026 candidates are eligible.",
           "At least one of Mathematics, English, Physics, Chemistry or Biology must carry grade A; the remaining HSC subjects must meet the circular's grade-B requirement.",
-          "GCE applicants must satisfy the circular's O-Level/A-Level subject and grade conditions."
+          "GCE: O-Level pass in at least 5 subjects including Mathematics, Physics, Chemistry and Biology (no more than 2 C grades); A-Level pass in at least 2 subjects including Mathematics and one of Physics, Chemistry or Biology (no more than 1 C grade)."
         ]
       },
       "exam": {
@@ -4119,14 +4119,16 @@
         "dateOnly": "2027-01-29",
         "startsAt": "2027-01-29T10:00:00+06:00",
         "endsAt": "2027-01-29T11:30:00+06:00",
-        "durationMinutes": 90
+        "durationMinutes": 90,
+        "format": "MCQ; 100 marks; 0.25 deducted per wrong answer.",
+        "note": "Admit-card window: 12–28 January 2027 (daily hours not stated). Subjects: Mathematics 25, Physics 25, Chemistry 25 and Biology 25. Merit ranking is subject-wise, with a pass required in each subject."
       },
       "circularIds": [
         "BMU-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T18:50:55+06:00",
+        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -4172,7 +4174,7 @@
         "notes": [
           "Only SSC 2023/2024 and HSC/equivalent 2025/2026 candidates are eligible.",
           "At least two of English, Physics, Chemistry and Mathematics must carry grade A; the remaining listed subjects must meet the circular's grade-B requirement.",
-          "GCE applicants must satisfy the circular's O-Level/A-Level subject and grade conditions."
+          "GCE: O-Level pass in at least 5 subjects including Mathematics, Physics and Chemistry (no more than 2 C grades); A-Level pass in Mathematics, Chemistry and Physics (no more than 1 C grade)."
         ]
       },
       "exam": {
@@ -4183,14 +4185,16 @@
         "dateOnly": "2027-01-29",
         "startsAt": "2027-01-29T15:00:00+06:00",
         "endsAt": "2027-01-29T16:30:00+06:00",
-        "durationMinutes": 90
+        "durationMinutes": 90,
+        "format": "MCQ; 100 marks; 0.25 deducted per wrong answer.",
+        "note": "Admit-card window: 12–28 January 2027 (daily hours not stated). Subjects: English 25, Mathematics 25, Physics 25 and Chemistry 25. Merit ranking is subject-wise, with a pass required in each subject."
       },
       "circularIds": [
         "BMU-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T18:50:55+06:00",
+        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -4235,7 +4239,7 @@
         "notes": [
           "All HSC/equivalent groups may apply; only SSC 2023/2024 and HSC/equivalent 2025/2026 candidates are eligible.",
           "Minimum GPA 3.00 in each examination and combined GPA 7.00; the circular requires grade B in all subjects.",
-          "GCE applicants must satisfy the circular's O-Level/A-Level subject and grade conditions."
+          "GCE: O-Level pass in at least 5 subjects (no more than 2 C grades); A-Level pass in at least 2 subjects (no more than 1 C grade)."
         ]
       },
       "exam": {
@@ -4246,14 +4250,16 @@
         "dateOnly": "2027-01-30",
         "startsAt": "2027-01-30T10:00:00+06:00",
         "endsAt": "2027-01-30T11:30:00+06:00",
-        "durationMinutes": 90
+        "durationMinutes": 90,
+        "format": "MCQ; 100 marks; 0.25 deducted per wrong answer.",
+        "note": "Admit-card window: 12–28 January 2027 (daily hours not stated). Subjects: English 25, Bangla 25, General Knowledge 25, Analytical Ability and Critical Reasoning 25. Merit ranking is subject-wise, with a pass required in each subject."
       },
       "circularIds": [
         "BMU-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T18:50:55+06:00",
+        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -4298,7 +4304,7 @@
         "notes": [
           "All HSC/equivalent groups may apply; only SSC 2023/2024 and HSC/equivalent 2025/2026 candidates are eligible.",
           "Minimum GPA 3.00 in each examination and combined GPA 7.00; the circular requires grade B in all subjects.",
-          "GCE applicants must satisfy the circular's O-Level/A-Level subject and grade conditions."
+          "GCE: O-Level pass in at least 5 subjects including Mathematics (no more than 2 C grades); A-Level pass in at least 2 subjects (no more than 1 C grade)."
         ]
       },
       "exam": {
@@ -4309,14 +4315,16 @@
         "dateOnly": "2027-01-30",
         "startsAt": "2027-01-30T15:00:00+06:00",
         "endsAt": "2027-01-30T16:30:00+06:00",
-        "durationMinutes": 90
+        "durationMinutes": 90,
+        "format": "MCQ; 100 marks; 0.25 deducted per wrong answer.",
+        "note": "Admit-card window: 12–28 January 2027 (daily hours not stated). Subjects: English 25, Mathematics (SSC syllabus) 25, General Knowledge 25, Analytical Ability and Critical Reasoning 25. Merit ranking is subject-wise, with a pass required in each subject."
       },
       "circularIds": [
         "BMU-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T18:50:55+06:00",
+        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -7190,7 +7198,7 @@
       "dateOnly": "2026-12-05",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T18:50:55+06:00",
+        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -7216,7 +7224,7 @@
       "dateOnly": "2026-12-31",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T18:50:55+06:00",
+        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -7242,7 +7250,7 @@
       "dateOnly": "2027-01-12",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T18:50:55+06:00",
+        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -7268,7 +7276,7 @@
       "dateOnly": "2027-01-28",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T18:50:55+06:00",
+        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -7296,7 +7304,7 @@
       "dateOnly": "2027-01-29",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T18:50:55+06:00",
+        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -7324,7 +7332,7 @@
       "dateOnly": "2027-01-29",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T18:50:55+06:00",
+        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -7352,7 +7360,7 @@
       "dateOnly": "2027-01-30",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T18:50:55+06:00",
+        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -7380,7 +7388,7 @@
       "dateOnly": "2027-01-30",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T18:50:55+06:00",
+        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -7634,7 +7642,7 @@
       "publishedAt": "2026-11-26T00:00:00+06:00",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T18:50:55+06:00",
+        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -7814,9 +7822,27 @@
       "cycleId": "BMU-2026-27",
       "sourceId": "src-bmu-circular",
       "title": "BMU ২০২৬–২৭: ফলাফল ও পরীক্ষার পরবর্তী ভর্তি ধাপের তারিখ পরবর্তী নোটিশের অপেক্ষায়",
-      "summary": "২৬ নভেম্বরের circular-এ আবেদন, ফি, প্রবেশপত্র ও faculty-wise পরীক্ষার সময়সূচি রয়েছে; কিন্তু ফলাফল/মেধাতালিকা/অপেক্ষমান তালিকা প্রকাশ, বিভাগ বরাদ্দ, migration, final admission, document verification বা অতিরিক্ত admission round-এর তারিখ উল্লেখ নেই। এগুলো BMU কর্তৃপক্ষ প্রকাশ করেছে বলে দাবি করা হচ্ছে না; পরবর্তী official notice না পাওয়া পর্যন্ত কোনো date/event যোগ করা হয়নি।",
+      "summary": "The 26 November circular specifies application, fee, admit-card period and faculty-wise tests; it also gives subject-wise merit-list rules but does not publish a result date, waiting-list publication date, allocation/migration schedule, final-admission/document-verification deadline or additional rounds. Classes are only described as expected to begin in May 2027, with no exact date. No post-test dates have been inferred.",
       "publishedAt": null,
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "BMU-APPLICATION-AND-EXAM-INSTRUCTIONS-2026-27",
+      "cycleId": "BMU-2026-27",
+      "sourceId": "src-bmu-circular",
+      "title": "BMU ২০২৬–২৭: আবেদন ও ভর্তি পরীক্ষার নির্দেশনা",
+      "summary": "আবেদনপত্রে সাম্প্রতিক ছবি ও স্বাক্ষর স্পষ্টভাবে দিতে হবে এবং পাঁচটি কেন্দ্রের (ঢাকা, চট্টগ্রাম, খুলনা, রংপুর, রাজশাহী) মধ্যে পছন্দ উল্লেখ করতে হবে। পরীক্ষা MCQ, পূর্ণমান ১০০; প্রতিটি ভুল উত্তরে ০.২৫ নম্বর কর্তন। বিষয়ভিত্তিক নম্বর ও প্রতিটি বিষয়ে পাসের শর্ত অনুষদভিত্তিক পরীক্ষার নোটে রাখা হয়েছে।",
+      "publishedAt": "2026-11-26T00:00:00+06:00",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "BMU-MERIT-WEIGHT-CONFLICT-2026-27",
+      "cycleId": "BMU-2026-27",
+      "sourceId": "src-bmu-circular",
+      "title": "BMU ২০২৬–২৭: মেধা-স্কোরের শতাংশে অভ্যন্তরীণ অসঙ্গতি",
+      "summary": "২৬ নভেম্বরের অফিসিয়াল সার্কুলার মোট ১০০ নম্বর বলেছে, কিন্তু MCQ ৭০%, HSC ৩০% এবং SSC ১০% উল্লেখ করেছে—যার যোগফল ১১০%। কোনো সংশোধনী/ব্যাখ্যা পাওয়া যায়নি। কোনো সংশোধিত weighting অনুমান করা হয়নি; BMU-এর স্পষ্টীকরণ না আসা পর্যন্ত Pending Review।",
+      "publishedAt": "2026-11-26T00:00:00+06:00",
+      "reviewStatus": "needs_review"
     }
   ],
   "sources": [
@@ -8217,7 +8243,7 @@
       "label": "Bangladesh Maritime University official 2026–27 undergraduate admission circular (26 November 2026)",
       "sourceType": "official_university_notice",
       "url": "https://www.bmu.edu.bd/notice-details/NOTICE/68",
-      "retrievedAt": "2026-11-30T18:50:55+06:00",
+      "retrievedAt": "2026-11-30T19:03:42+06:00",
       "documentReference": "Official notice #68 (26 Nov 2026): 2026–27 undergraduate circular with five programmes in four faculties; eligibility, BDT 1,000 faculty fee including processing, 5–31 Dec applications, 12–28 Jan admit-card window, five exam centres and faculty-wise test schedule. No result/post-test dates listed."
     },
     {
@@ -8225,7 +8251,7 @@
       "label": "Bangladesh Maritime University official revised undergraduate admission test schedule (24 November 2026)",
       "sourceType": "official_university_notice",
       "url": "https://bmu.edu.bd/notice-details/NOTICE/67",
-      "retrievedAt": "2026-11-30T18:50:55+06:00",
+      "retrievedAt": "2026-11-30T19:03:42+06:00",
       "documentReference": "Official revised schedule notice #67 dated 24 Nov 2026: the 2026–27 undergraduate admission tests are set for 29 and 30 Jan 2027, replacing the earlier Dec 29–30 schedule."
     },
     {
@@ -8233,7 +8259,7 @@
       "label": "Bangladesh Maritime University earlier undergraduate test schedule (5 October 2026; superseded)",
       "sourceType": "official_university_notice",
       "url": "https://bmu.edu.bd/notice-details/NOTICE/58",
-      "retrievedAt": "2026-11-30T18:50:55+06:00",
+      "retrievedAt": "2026-11-30T19:03:42+06:00",
       "documentReference": "Earlier official notice #58 dated 5 Oct 2026 listed 29–30 Dec 2026. It is superseded by official revised notice #67 dated 24 Nov 2026 and the 26 Nov current-cycle circular."
     }
   ]
