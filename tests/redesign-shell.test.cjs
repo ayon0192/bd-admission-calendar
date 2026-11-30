@@ -138,6 +138,19 @@ test("latest official admission lifecycle updates are embedded in the production
 });
 
 
+test("BUTEX application opening date follows the official 30 November postponement notice",()=>{
+ const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
+ const detail=data.admissionDetails.find(x=>x.id==="BUTEX-ALL-2026-27");
+ const event=data.events.find(x=>x.id==="BUTEX-APP-OPEN");
+ const notice=data.notices.find(x=>x.id==="BUTEX-APPLICATION-START-POSTPONED-2026-27");
+ assert.equal(detail.application.opensOn,"2026-12-10");
+ assert.equal(detail.application.opensAt,undefined);
+ assert.equal(event.dateOnly,"2026-12-10");
+ assert.equal(event.startsAt,undefined);
+ assert.equal(notice.reviewStatus,"reviewed");
+ assert.equal(notice.sourceId,"src-butex-application-postponement");
+});
+
 test("official DU fees, BUTEX admit-card period and medical admit-card dates are represented",()=>{
  const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
  const butex=data.events.find(x=>x.id==="BUTEX-ADMIT-PERIOD");
