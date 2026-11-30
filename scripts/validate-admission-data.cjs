@@ -22,6 +22,10 @@ if (data.universities.some(x => !/^https?:\/\//.test(x.officialWebsite || "") ||
   throw new Error("Every admission route must link to an official institutional website and its official or shared admission portal.");
 }
 for (const detail of data.admissionDetails) {
+  const app = detail.application || {};
+  if ((!app.opensAt && !app.opensOn || !app.closesAt && !app.closesOn) && !app.status) {
+    throw new Error("Application window must have an explicit status when an opening or closing date is missing: " + detail.id);
+  }
   if (!Array.isArray(detail.programmes)) continue;
   for (const [index, programme] of detail.programmes.entries()) {
     if (typeof programme === "string" && programme.trim()) continue;
