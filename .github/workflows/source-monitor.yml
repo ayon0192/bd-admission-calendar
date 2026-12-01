@@ -1,0 +1,64 @@
+name: BDAC Source Monitor & Auto Updater
+
+on:
+  repository_dispatch:
+    types: [source-changed, manual-telegram-input, telegram-approve, telegram-undo]
+  workflow_dispatch:
+    inputs:
+      test_url:
+        description: "Test official notice URL (optional)"
+        required: false
+        default: ""
+      test_text:
+        description: "Test notice text (optional)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bdac-source-monitor
+  cancel-in-progress: false
+
+jobs:
+  process-update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run monitor & validation
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
+          DISPATCH_EVENT_TYPE: ${{ github.event_name == 'repository_dispatch' && github.event.action || 'manual-telegram-input' }}
+          DISPATCH_PAYLOAD: ${{ github.event_name == 'repository_dispatch' && toJson(github.event.client_payload) || format('{{"url":{0},"text":{1}}}', toJson(inputs.test_url), toJson(inputs.test_text)) }}
+        run: node scripts/monitor-sources.mjs
+
+      - name: Commit and push validated updates
+        run: |
+          git config user.name "BDAC Monitor Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/admission-records.json
+          if [ -f .github/monitor-proposals.json ]; then
+            git add .github/monitor-proposals.json
+          fi
+          if git status --porcelain assets/js/main-shell.js | grep -q .; then
+            git add assets/js/main-shell.js
+          fi
+          if ! git diff --cached --quiet; then
+            git pull --rebase origin main
+            git commit -m "chore(data): auto-update verified admission notice"
+            git push origin main
+          else
+            echo "No validated changes to commit."
+          fi
