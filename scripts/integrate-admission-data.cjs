@@ -92,7 +92,7 @@ function buildEmbeddedData(data) {
       exam:university?examTarget(university):"General",type:event.type,
       date:event.dateRange?event.dateRange.startsOn:(event.dateOnly||String(event.startsAt||"").slice(0,10)),
       dateEnd:event.dateRange?event.dateRange.endsOn:"",time:eventTime(event.startsAt),
-      verified:status==="officially_confirmed"||status==="authority_announced",conflict:status==="changed",
+      verified:status==="officially_confirmed",conflict:status==="changed",
       status:status,statusLabel:statusLabel(status),title:event.title||"",
       description:event.description||event.verification.changeNote||"",sourceUrl:source?source.url:"",sourceLabel:source?source.label:""};
   });

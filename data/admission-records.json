@@ -1592,7 +1592,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-11-30T13:08:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -1602,9 +1602,15 @@
               "official DU portal: unit-wise application fee and admit-card download window",
               "official portal lists separate unit admission-guideline pages; unit GPA/subject conditions still need transcription"
             ]
+          },
+          {
+            "sourceId": "src-du-guideline-iba-2026-27",
+            "supports": [
+              "Official IBA Unit guideline page is published and dated 11 November 2026; exact GPA and subject prerequisites remain pending transcription."
+            ]
           }
         ],
-        "changeNote": "Unit-specific GPA and subject eligibility are published through separate official DU unit-guideline pages, but those criteria have not yet been fully transcribed into this dataset. Unit fee and admit-card windows are verified from the official portal; do not interpret the missing eligibility fields as 'not published'. Keep the detail Pending Review until the full official unit criteria are extracted."
+        "changeNote": "The official IBA Unit guideline page was rechecked on 2 December 2026 and is dated 11 November 2026. Its full guideline body/attachment is not exposed in the accessible parsed page, so exact GPA and subject prerequisites remain Pending Review. Do not interpret the missing eligibility values as \"not published\"."
       }
     },
     {
@@ -1630,7 +1636,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-11-30T13:08:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -1640,9 +1646,15 @@
               "official DU portal: unit-wise application fee and admit-card download window",
               "official portal lists separate unit admission-guideline pages; unit GPA/subject conditions still need transcription"
             ]
+          },
+          {
+            "sourceId": "src-du-guideline-science-2026-27",
+            "supports": [
+              "Official Science Unit guideline page is published and dated 11 November 2026; exact GPA and subject prerequisites remain pending transcription."
+            ]
           }
         ],
-        "changeNote": "Unit-specific GPA and subject eligibility are published through separate official DU unit-guideline pages, but those criteria have not yet been fully transcribed into this dataset. Unit fee and admit-card windows are verified from the official portal; do not interpret the missing eligibility fields as 'not published'. Keep the detail Pending Review until the full official unit criteria are extracted."
+        "changeNote": "The official Science Unit guideline page was rechecked on 2 December 2026 and is dated 11 November 2026. Its full guideline body/attachment is not exposed in the accessible parsed page, so exact GPA and subject prerequisites remain Pending Review. Do not interpret the missing eligibility values as \"not published\"."
       }
     },
     {
@@ -1668,7 +1680,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-11-30T13:08:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -1678,9 +1690,15 @@
               "official DU portal: unit-wise application fee and admit-card download window",
               "official portal lists separate unit admission-guideline pages; unit GPA/subject conditions still need transcription"
             ]
+          },
+          {
+            "sourceId": "src-du-guideline-alss-2026-27",
+            "supports": [
+              "Official Arts, Law and Social Science Unit guideline page is published and dated 11 November 2026; exact GPA and subject prerequisites remain pending transcription."
+            ]
           }
         ],
-        "changeNote": "Unit-specific GPA and subject eligibility are published through separate official DU unit-guideline pages, but those criteria have not yet been fully transcribed into this dataset. Unit fee and admit-card windows are verified from the official portal; do not interpret the missing eligibility fields as 'not published'. Keep the detail Pending Review until the full official unit criteria are extracted."
+        "changeNote": "The official Arts, Law and Social Science Unit guideline page was rechecked on 2 December 2026 and is dated 11 November 2026. Its full guideline body/attachment is not exposed in the accessible parsed page, so exact GPA and subject prerequisites remain Pending Review. Do not interpret the missing eligibility values as \"not published\"."
       }
     },
     {
@@ -1706,7 +1724,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-11-30T13:08:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -1716,9 +1734,15 @@
               "official DU portal: unit-wise application fee and admit-card download window",
               "official portal lists separate unit admission-guideline pages; unit GPA/subject conditions still need transcription"
             ]
+          },
+          {
+            "sourceId": "src-du-guideline-fine-arts-2026-27",
+            "supports": [
+              "Official Fine Arts Unit guideline page is published and dated 11 November 2026; exact GPA and subject prerequisites remain pending transcription."
+            ]
           }
         ],
-        "changeNote": "Unit-specific GPA and subject eligibility are published through separate official DU unit-guideline pages, but those criteria have not yet been fully transcribed into this dataset. Unit fee and admit-card windows are verified from the official portal; do not interpret the missing eligibility fields as 'not published'. Keep the detail Pending Review until the full official unit criteria are extracted."
+        "changeNote": "The official Fine Arts Unit guideline page was rechecked on 2 December 2026 and is dated 11 November 2026. Its full guideline body/attachment is not exposed in the accessible parsed page, so exact GPA and subject prerequisites remain Pending Review. Do not interpret the missing eligibility values as \"not published\"."
       }
     },
     {
@@ -1744,7 +1768,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-11-30T13:08:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -1754,9 +1778,15 @@
               "official DU portal: unit-wise application fee and admit-card download window",
               "official portal lists separate unit admission-guideline pages; unit GPA/subject conditions still need transcription"
             ]
+          },
+          {
+            "sourceId": "src-du-guideline-business-2026-27",
+            "supports": [
+              "Official Business Studies Unit guideline page is published and dated 11 November 2026; exact GPA and subject prerequisites remain pending transcription."
+            ]
           }
         ],
-        "changeNote": "Unit-specific GPA and subject eligibility are published through separate official DU unit-guideline pages, but those criteria have not yet been fully transcribed into this dataset. Unit fee and admit-card windows are verified from the official portal; do not interpret the missing eligibility fields as 'not published'. Keep the detail Pending Review until the full official unit criteria are extracted."
+        "changeNote": "The official Business Studies Unit guideline page was rechecked on 2 December 2026 and is dated 11 November 2026. Its full guideline body/attachment is not exposed in the accessible parsed page, so exact GPA and subject prerequisites remain Pending Review. Do not interpret the missing eligibility values as \"not published\"."
       }
     },
     {
@@ -4924,8 +4954,8 @@
         "applicationUrl": "https://admission.bauet.ac.bd/",
         "closesOn": "2027-01-06",
         "feeBDT": 700,
-        "feeNote": "অফিসিয়াল বিজ্ঞপ্তিতে আবেদন ফি ৭০০ টাকা; bKash charge অতিরিক্ত।",
-        "status": "awaiting_official_notice"
+        "feeNote": "Official circular: application fee BDT 700; bKash payment amount BDT 715 including the BDT 15 charge. Application opening date: প্রকাশিত হয়নি in the circular.",
+        "status": "pending_review"
       },
       "exam": {
         "dateOnly": "2027-01-10",
@@ -4934,7 +4964,7 @@
         "venue": "BAUET Campus, Qadirabad Cantonment, Natore",
         "format": "MCQ",
         "durationMinutes": 60,
-        "note": "অফিসিয়াল Winter-2026 বিজ্ঞপ্তি অনুযায়ী ফল ১২ জানুয়ারি ২০২৭ প্রকাশের কথা; আবেদন শুরুর তারিখ বিজ্ঞপ্তিতে উল্লেখ নেই। The official circular says the admit card becomes downloadable after payment verification (normally 24 hours, 72 hours on weekends) and before the test. Selected names are published on the university website/notice board; a doctor's recommendation is required before admission. No final reporting or fee-payment deadline is stated."
+        "note": "Official circular: result publication is scheduled for 12 January 2027. Admit card becomes downloadable after payment verification (normally 24 hours, 72 hours on weekends) and before the test. Selected names are to be published on the university website and notice board; a doctor's recommendation is required before admission. The circular does not state the application opening date, final reporting/document/fee deadline, or any subsequent waiting-list/merit-list round schedule."
       },
       "seats": 435,
       "programmes": [
@@ -4973,23 +5003,30 @@
       ],
       "eligibility": {
         "notes": [
-          "Engineering (CE/CSE/EEE/ICE/ME): SSC/HSC Science with Mathematics, Physics and Chemistry; minimum GPA 3.00 in each required subject and combined SSC+HSC GPA 6.00.",
-          "BBA, English and LLB: minimum GPA 2.50 in both SSC and HSC; if one is 2.00, combined GPA must be at least 6.00."
+          "Engineering (CE/CSE/EEE/ICE/ME): SSC/Dakhil Science and HSC/Alim Science (or equivalent), with Mathematics, Physics and Chemistry each at minimum GPA 3.00; combined SSC+HSC GPA at least 6.00 including the additional subject; no F grade in any subject.",
+          "GCE applicants for Engineering: O Level minimum C in five subjects including Mathematics, Physics and Chemistry; A Level minimum C in two subjects including Mathematics and Physics/Chemistry. The circular specifies B in four and C in three of seven subjects and no E grade.",
+          "Related diploma holders for Engineering: SSC/Dakhil Science GPA at least 3.00 and Diploma in Engineering CGPA at least 2.50.",
+          "Direct-admission viva route for Engineering: the circular lists combined SSC+HSC GPA 6.50; diploma holders are listed with SSC Science GPA 3.50 and Diploma in Engineering CGPA 2.50, subject to the documents specified in the circular.",
+          "BBA, BA (Hons) in English Language and Literature, and LLB (Hons): minimum GPA 2.50 in both SSC and HSC; if one is 2.00, the combined GPA must be at least 6.00; no F grade in any subject.",
+          "GCE applicants for BBA/English/LLB: O Level minimum C in five subjects and A Level minimum C in two subjects; the circular specifies B in four and C in three of seven subjects and no E grade.",
+          "Direct-admission viva route for BBA/English/LLB: the circular lists combined SSC+HSC GPA 6.00, with the documents specified in the circular."
         ]
       },
       "circularIds": [],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-bauet-winter-2026",
             "supports": [
-              "official Winter-2026 circular: application deadline, test date/time, venue, fee, seat counts, programs and eligibility"
+              "Official circular: application deadline 6 January 2027, test 10 January 2027 11:00–12:00 at BAUET campus, result 12 January 2027.",
+              "Official circular: BDT 700 application fee and BDT 715 bKash payment amount including charge; undergraduate programme list and 435 seats.",
+              "Official circular: programme-specific SSC/HSC and GCE eligibility, related diploma route, direct-admission viva thresholds, admit-card payment-verification process and medical recommendation before admission."
             ]
           }
         ],
-        "changeNote": "Official circular rechecked: admit card is downloadable after payment verification (normally 24h, 72h on weekends); selected names are posted on the website/notice board and a doctor's recommendation is required before admission. No final reporting/document/fee deadline is specified."
+        "changeNote": "Official Winter-2026 circular rechecked 2 December 2026. The application opening date is not stated and remains Pending Review; application fee is BDT 700 with BDT 715 total bKash payment. The circular also specifies direct-admission viva routes for Engineering and BBA/English/LLB, selected-name publication and medical recommendation. No final reporting deadline or subsequent waiting-list schedule is published in this circular."
       }
     },
     {
@@ -8290,7 +8327,7 @@
       "dateOnly": "2027-01-06",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-bauet-winter-2026",
@@ -8312,7 +8349,7 @@
       "endsAt": "2027-01-10T12:00:00+06:00",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-bauet-winter-2026",
@@ -8332,7 +8369,7 @@
       "dateOnly": "2027-01-12",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-bauet-winter-2026",
@@ -8970,7 +9007,7 @@
       "cycleId": "BAUET-2026-27",
       "sourceId": "src-bauet-winter-2026",
       "title": "BAUET Winter-2026 admit-card download process",
-      "summary": "After application-fee verification, the applicant can download the admit card from the portal before the test; the circular says verification usually takes 24 hours (72 hours on weekends). No fixed admit-card publication date is specified.",
+      "summary": "After the BDT 700 application fee is paid, the applicant can download the admit card after payment verification (normally 24 hours, 72 hours on weekends) and before the test. The circular gives no fixed admit-card release date.",
       "publishedAt": null,
       "reviewStatus": "reviewed"
     },
@@ -8979,7 +9016,7 @@
       "cycleId": "BAUET-2026-27",
       "sourceId": "src-bauet-winter-2026",
       "title": "BAUET Winter-2026 post-result admission requirements",
-      "summary": "The circular says selected applicants' names will be published on the university website and notice board and a doctor's recommendation is required before admission. It gives no final reporting, document-verification or fee-payment deadline; those dates remain Pending Review.",
+      "summary": "Selected names are to be published on the university website and notice board; a doctor's recommendation is required before admission. The circular also lists direct-admission viva routes (combined SSC+HSC GPA 6.50 for Engineering; 6.00 for BBA/English/LLB, with separate diploma-holder conditions). No final reporting/document/fee-payment deadline or subsequent waiting-list/merit-list schedule is stated; those stages remain Pending Review.",
       "publishedAt": null,
       "reviewStatus": "needs_review"
     },
@@ -9036,6 +9073,51 @@
       "summary": "The BSS report of the Steering Committee decision says admit-card, seat-plan and result dates will be announced later on the official RUET portal. The current official notice page has no 2026–27 date for these stages; no dates have been inferred.",
       "publishedAt": null,
       "reviewStatus": "needs_review"
+    },
+    {
+      "id": "DU-GUIDELINE-SCIENCE-2026-27",
+      "cycleId": "DU-2026-27",
+      "sourceId": "src-du-guideline-science-2026-27",
+      "title": "DU Science Unit admission guidelines published",
+      "summary": "Official DU portal lists the Science Unit admission guideline page dated 11 November 2026. The exact GPA and subject prerequisites remain Pending Review because the full guideline body/attachment could not be extracted from the accessible page.",
+      "publishedAt": "2026-11-11",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "DU-GUIDELINE-ALSS-2026-27",
+      "cycleId": "DU-2026-27",
+      "sourceId": "src-du-guideline-alss-2026-27",
+      "title": "DU Arts, Law and Social Science Unit admission guidelines published",
+      "summary": "Official DU portal lists the Arts, Law and Social Science Unit admission guideline page dated 11 November 2026. The exact GPA and subject prerequisites remain Pending Review because the full guideline body/attachment could not be extracted from the accessible page.",
+      "publishedAt": "2026-11-11",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "DU-GUIDELINE-BUSINESS-2026-27",
+      "cycleId": "DU-2026-27",
+      "sourceId": "src-du-guideline-business-2026-27",
+      "title": "DU Business Studies Unit admission guidelines published",
+      "summary": "Official DU portal lists the Business Studies Unit admission guideline page dated 11 November 2026. The exact GPA and subject prerequisites remain Pending Review because the full guideline body/attachment could not be extracted from the accessible page.",
+      "publishedAt": "2026-11-11",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "DU-GUIDELINE-FINE-ARTS-2026-27",
+      "cycleId": "DU-2026-27",
+      "sourceId": "src-du-guideline-fine-arts-2026-27",
+      "title": "DU Fine Arts Unit admission guidelines published",
+      "summary": "Official DU portal lists the Fine Arts Unit admission guideline page dated 11 November 2026. The exact GPA and subject prerequisites remain Pending Review because the full guideline body/attachment could not be extracted from the accessible page.",
+      "publishedAt": "2026-11-11",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "DU-GUIDELINE-IBA-2026-27",
+      "cycleId": "DU-2026-27",
+      "sourceId": "src-du-guideline-iba-2026-27",
+      "title": "DU IBA Unit admission guidelines published",
+      "summary": "Official DU portal lists the IBA Unit admission guideline page dated 11 November 2026. The exact GPA and subject prerequisites remain Pending Review because the full guideline body/attachment could not be extracted from the accessible page.",
+      "publishedAt": "2026-11-11",
+      "reviewStatus": "reviewed"
     }
   ],
   "sources": [
@@ -9044,8 +9126,8 @@
       "label": "University of Dhaka official admission portal — 2026–27 important dates and special notice",
       "sourceType": "official_admission_portal",
       "url": "https://admission.eis.du.ac.bd/en/408b7c8ad06e4d9954fa2d948a01f508/1025155142_1",
-      "retrievedAt": "2026-11-30T13:00:51+06:00",
-      "documentReference": "DU portal: unit fees—IBA BDT 1,500; Science/ALSS/Business BDT 1,200; Fine Arts BDT 1,400; admit-card windows by unit. Separate official unit eligibility guides exist but are not yet fully transcribed."
+      "retrievedAt": "2026-12-02T04:19:28+06:00",
+      "documentReference": "Official DU admission portal rechecked 2 December: unit-wise fees and admit-card windows; special notice extends applications to 28 November; five separate unit-guideline pages are dated 11 November 2026. Exact GPA/subject requirements remain pending transcription."
     },
     {
       "id": "src-ru-portal",
@@ -9412,7 +9494,7 @@
       "label": "Jahangirnagar University revised 2026–27 undergraduate admission circular (29 November 2026)",
       "sourceType": "official_university_notice",
       "url": "https://juniv.edu/discussion/18679/file/18084",
-      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "retrievedAt": "2026-12-02T04:19:28+06:00",
       "documentReference": "Signed revised circular dated 29 Nov: 67 departments/institutes and 1,848 seats. Printed total 1,848 matches the sum of the seven unit/group totals; no 1,984 figure or seat-total discrepancy appears in the circular."
     },
     {
@@ -9532,15 +9614,15 @@
       "label": "BAUET official Winter 2026 undergraduate admission notice",
       "sourceType": "official_university_notice",
       "url": "https://bauet.ac.bd/wp-content/uploads/2026/08/Admission-Circular-Winter-2026-updated-pdf.pdf",
-      "retrievedAt": "2026-12-01T01:00:00+06:00",
-      "documentReference": "Official BAUET circular: application deadline 6 January 2027; admission test 10 January 2027, 11:00–12:00 at BAUET campus; result 12 January 2027; application fee BDT 700 plus bKash charge; 8 undergraduate programs and 435 intake seats."
+      "retrievedAt": "2026-12-02T04:19:28+06:00",
+      "documentReference": "Official Winter-2026 circular rechecked 2 December: undergraduate programmes/seats, application deadline 6 January 2027, test 10 January 11:00–12:00 at BAUET campus, result 12 January, BDT 700 application fee with BDT 715 total bKash payment, eligibility by programme, direct-admission viva routes, payment-verification-based admit-card download and medical recommendation before admission. No application opening date or final reporting deadline is stated."
     },
     {
       "id": "src-baiust-spring-2027",
       "label": "BAIUST official notice register — Spring 2027 undergraduate admission notice",
       "sourceType": "official_notice_board",
       "url": "https://baiust.ac.bd/notices/",
-      "retrievedAt": "2026-12-01T01:00:00+06:00",
+      "retrievedAt": "2026-12-02T04:19:28+06:00",
       "documentReference": "BAIUST official notices search result lists an 'ADMISSION NOTICE: SPRING 2027' dated 12 November 2026. The live portal shows a Spring-2027 admission notice and an Apply Online link, but exact application/test dates were not accessible in the notice text reviewed."
     },
     {
@@ -9548,7 +9630,7 @@
       "label": "BAUST Khulna official January 2027 undergraduate admission notice",
       "sourceType": "official_university_notice",
       "url": "https://baustkhulna.ac.bd/wp-content/uploads/2026/11/Admission-Notice_January_2027_Fine-View.pdf",
-      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "retrievedAt": "2026-12-02T04:19:28+06:00",
       "documentReference": "Official January-2027 notice PDF: six Bachelor programmes, BSc GPA 6.00/BBA-English GPA 5.50, spot test during form submission, last date of admission 21 Jan 2027, stated form fee BDT 700, programme-specific test pattern and admission document list."
     },
     {
@@ -9556,7 +9638,7 @@
       "label": "Jagannath University official news — online application inauguration (29 Nov 2026)",
       "url": "https://jnu.ac.bd/newsite/newsdetails/139385",
       "sourceType": "official_university_notice",
-      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "retrievedAt": "2026-12-02T04:19:28+06:00",
       "documentReference": "Official JnU news item reports the online admission process was inaugurated on 25 Nov 2026. It does not explain the portal's 22 Nov timestamp or resolve the circular's conflicting HSC year."
     },
     {
@@ -9572,7 +9654,7 @@
       "label": "Rajshahi University 2026–27 admission notice (official PDF)",
       "url": "https://admstorage.ru.ac.bd/storage/files/u2h3qHRPTL7pvazKJRwKkar3ZiU7J0nF_1794712872.pdf",
       "sourceType": "official_university_notice",
-      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "retrievedAt": "2026-12-02T04:19:28+06:00",
       "documentReference": "Official admission notice dated 12 Nov: unit exam dates and shifts, eight exam zones, MCQ 80 questions/100 marks, 0.25 negative marking, pass mark 40 and group eligibility."
     },
     {
@@ -9580,7 +9662,7 @@
       "label": "Rajshahi University 2026–27 unit and department conditions (official PDF)",
       "url": "https://admstorage.ru.ac.bd/storage/files/Lu3Ysp3rkZFxOzRhnqrSvx9n1jU6POIH_1795958906.pdf",
       "sourceType": "official_university_notice",
-      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "retrievedAt": "2026-12-02T04:19:28+06:00",
       "documentReference": "Official unit/department/institute conditions document dated 16 Nov; detailed subject prerequisites and department-specific requirements remain to be fully transcribed."
     },
     {
@@ -9588,7 +9670,7 @@
       "label": "Rajshahi University 2026–27 department seat table (official PDF)",
       "url": "https://admstorage.ru.ac.bd/storage/files/slSZKsZGyDvrrT8FPdmXber43iEcw5bl_1795382747.pdf",
       "sourceType": "official_university_notice",
-      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "retrievedAt": "2026-12-02T04:19:28+06:00",
       "documentReference": "Official department seat table dated 19 Nov: Unit A 1,876, Unit B 544, Unit C 1,536; total 3,956."
     },
     {
@@ -9612,7 +9694,7 @@
       "label": "BAUST Saidpur official result notice — Winter 2027",
       "url": "https://baust.edu.bd/archive/notices/admission-test-result-winter-2027",
       "sourceType": "official_notice_board",
-      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "retrievedAt": "2026-12-02T04:19:28+06:00",
       "documentReference": "Official notice page lists Admission Test Result (Winter 2027), dated 29 Nov 2026; attachment text is not accessible, so candidate-level results and reporting deadlines are not transcribed."
     },
     {
@@ -9620,7 +9702,7 @@
       "label": "BAUST Saidpur official limited-seats second-phase notice — Winter 2027",
       "url": "https://baust.edu.bd/archive/notices/admission-notice-winter-2027-limited-seats",
       "sourceType": "official_notice_board",
-      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "retrievedAt": "2026-12-02T04:19:28+06:00",
       "documentReference": "Official notice page lists Admission Notice: Winter 2027 (Limited Seats), dated 30 Nov 2026; attachment text is not accessible, so exact second-phase dates/terms remain pending."
     },
     {
@@ -9628,8 +9710,48 @@
       "label": "BAUST Khulna official live admission portal",
       "url": "https://admission.baustkhulna.ac.bd/",
       "sourceType": "official_admission_portal",
-      "retrievedAt": "2026-12-01T04:40:14+06:00",
+      "retrievedAt": "2026-12-02T04:19:28+06:00",
       "documentReference": "Live official portal displays a BDT 1,000 application form fee; the official January 2027 notice PDF states BDT 700. The fee conflict is unresolved."
+    },
+    {
+      "id": "src-du-guideline-science-2026-27",
+      "label": "DU Science Unit official 2026–27 admission guidelines",
+      "sourceType": "official_admission_portal",
+      "url": "https://admission.eis.du.ac.bd/en/b45de047fde97gsg488cadae3cfe8e88dc01/1025115907_1",
+      "retrievedAt": "2026-12-02T04:19:28+06:00",
+      "documentReference": "Official University of Dhaka admission portal page titled for the Science Unit, dated 11-NOV-26. The page title and publication date are visible, but the full guideline body/attachment is not exposed in the accessible parsed page; exact GPA and subject prerequisites are not transcribed."
+    },
+    {
+      "id": "src-du-guideline-alss-2026-27",
+      "label": "DU Arts, Law and Social Science Unit official 2026–27 admission guidelines",
+      "sourceType": "official_admission_portal",
+      "url": "https://admission.eis.du.ac.bd/en/b45de047fde9788c53fradae3cfe8e88dc02/1625103154_1",
+      "retrievedAt": "2026-12-02T04:19:28+06:00",
+      "documentReference": "Official University of Dhaka admission portal page titled for the Arts, Law and Social Science Unit, dated 11-NOV-26. The page title and publication date are visible, but the full guideline body/attachment is not exposed in the accessible parsed page; exact GPA and subject prerequisites are not transcribed."
+    },
+    {
+      "id": "src-du-guideline-business-2026-27",
+      "label": "DU Business Studies Unit official 2026–27 admission guidelines",
+      "sourceType": "official_admission_portal",
+      "url": "https://admission.eis.du.ac.bd/en/b45de047fde9788cad5h6esae3cfe8e88dc03/1725304686_1",
+      "retrievedAt": "2026-12-02T04:19:28+06:00",
+      "documentReference": "Official University of Dhaka admission portal page titled for the Business Studies Unit, dated 11-NOV-26. The page title and publication date are visible, but the full guideline body/attachment is not exposed in the accessible parsed page; exact GPA and subject prerequisites are not transcribed."
+    },
+    {
+      "id": "src-du-guideline-fine-arts-2026-27",
+      "label": "DU Fine Arts Unit official 2026–27 admission guidelines",
+      "sourceType": "official_admission_portal",
+      "url": "https://admission.eis.du.ac.bd/en/b45de047fde97fsgfg8cadaghge3cfe8e88dc05/1725304686_1",
+      "retrievedAt": "2026-12-02T04:19:28+06:00",
+      "documentReference": "Official University of Dhaka admission portal page titled for the Fine Arts Unit, dated 11-NOV-26. The page title and publication date are visible, but the full guideline body/attachment is not exposed in the accessible parsed page; exact GPA and subject prerequisites are not transcribed."
+    },
+    {
+      "id": "src-du-guideline-iba-2026-27",
+      "label": "DU IBA Unit official 2026–27 admission guidelines",
+      "sourceType": "official_admission_portal",
+      "url": "https://admission.eis.du.ac.bd/en/b45de047fde973543hj88ae3cfe8e88dc06/1725304686_1",
+      "retrievedAt": "2026-12-02T04:19:28+06:00",
+      "documentReference": "Official University of Dhaka admission portal page titled for the IBA Unit, dated 11-NOV-26. The page title and publication date are visible, but the full guideline body/attachment is not exposed in the accessible parsed page; exact GPA and subject prerequisites are not transcribed."
     }
   ]
 }
