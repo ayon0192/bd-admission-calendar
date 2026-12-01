@@ -1,10 +1,10 @@
 "use strict";
-const CACHE_NAME = "admission-calendar-v34-admission-window-1";
+const CACHE_NAME = "admission-calendar-v36-admission-lifecycle-1";
 const DATA_CACHE = "admission-data-v1";
 const APP_SHELL = [
   "./", "./index.html",
-  "./assets/css/main-shell.css?v=20261201-admission-window-1",
-  "./assets/js/main-shell.js?v=20261201-admission-window-1",
+  "./assets/css/main-shell.css?v=20261202-admission-lifecycle-1",
+  "./assets/js/main-shell.js?v=20261202-admission-lifecycle-1",
   "./assets/css/ai-assistant.css?v=20261129-ai-no-select-1",
   "./assets/js/ai-assistant.js?v=20261129-ai-no-select-1",
   "./assets/css/owner-select.css?v=20261128-owner-1",
