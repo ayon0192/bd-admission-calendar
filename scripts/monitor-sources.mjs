@@ -63,7 +63,7 @@ async function fetchCleanPage(url) {
       .replace(/<[^>]+>/g, " ")
       .replace(/\s+/g, " ")
       .trim()
-      .slice(0, 25000);
+      .slice(0, 18000);
   } catch {
     return null;
   } finally {
@@ -72,36 +72,55 @@ async function fetchCleanPage(url) {
 }
 
 async function callGemini(promptText) {
-  const models = ["gemini-3.8-flash", "gemini-3.5-flash-lite"];
+  const models = ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"];
+  let lastErr = "";
+
   for (const model of models) {
-    try {
-      const resp = await fetch(
-        `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
-        {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            "x-goog-api-key": GEMINI_KEY
-          },
-          body: JSON.stringify({
-            contents: [{ parts: [{ text: promptText }] }],
-            generationConfig: {
-              temperature: 0.1,
-              responseMimeType: "application/json"
-            }
-          })
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try {
+        const resp = await fetch(
+          `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
+          {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "x-goog-api-key": GEMINI_KEY
+            },
+            body: JSON.stringify({
+              contents: [{ parts: [{ text: promptText }] }],
+              generationConfig: {
+                temperature: 0.1,
+                responseMimeType: "application/json"
+              }
+            })
+          }
+        );
+
+        if (resp.status === 429 || resp.status === 503) {
+          lastErr = `${model}: HTTP ${resp.status}`;
+          console.warn(lastErr);
+          await new Promise((r) => setTimeout(r, 4000));
+          continue;
         }
-      );
-      if (!resp.ok) continue;
-      const json = await resp.json();
-      const rawText = json?.candidates?.[0]?.content?.parts?.[0]?.text;
-      const parsed = safeJsonParse(rawText);
-      if (parsed) return parsed;
-    } catch {
-      continue;
+        if (!resp.ok) {
+          lastErr = `${model}: HTTP ${resp.status}`;
+          console.error(lastErr, await resp.text());
+          break;
+        }
+
+        const json = await resp.json();
+        const rawText = json?.candidates?.[0]?.content?.parts?.[0]?.text;
+        const parsed = safeJsonParse(rawText);
+        if (parsed) return { result: parsed, error: null };
+        lastErr = `${model}: Invalid JSON`;
+        break;
+      } catch (e) {
+        lastErr = `${model}: ${e.message}`;
+        break;
+      }
     }
   }
-  return null;
+  return { result: null, error: lastErr || "AI request failed" };
 }
 
 async function sendTelegram(htmlText, replyMarkup = null) {
@@ -114,11 +133,26 @@ async function sendTelegram(htmlText, replyMarkup = null) {
   };
   if (replyMarkup) body.reply_markup = replyMarkup;
 
-  await fetch(`https://api.telegram.org/bot${TG_TOKEN}/sendMessage`, {
+  const resp = await fetch(`https://api.telegram.org/bot${TG_TOKEN}/sendMessage`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(body)
   });
+
+  if (!resp.ok) {
+    console.error("Telegram HTML error:", resp.status, await resp.text());
+    const plainBody = {
+      chat_id: TG_CHAT_ID,
+      text: htmlText.replace(/<[^>]+>/g, "").slice(0, 3900),
+      disable_web_page_preview: true
+    };
+    if (replyMarkup) plainBody.reply_markup = replyMarkup;
+    await fetch(`https://api.telegram.org/bot${TG_TOKEN}/sendMessage`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(plainBody)
+    });
+  }
 }
 
 function loadProposals() {
@@ -169,9 +203,7 @@ async function handleTelegramUndo(data) {
     return;
   }
   const idx = (data.events || []).findIndex((e) => e.id === snap.previousEvent.id);
-  if (idx !== -1) {
-    data.events[idx] = snap.previousEvent;
-  }
+  if (idx !== -1) data.events[idx] = snap.previousEvent;
   if (snap.noticeId) {
     data.notices = (data.notices || []).filter((n) => n.id !== snap.noticeId);
   }
@@ -256,21 +288,15 @@ async function handleSourceOrManual(data) {
   const sampleNotice = (data.notices || [])[0] || {};
   const sampleSource = (data.sources || [])[0] || {};
 
-  const existingEventsDigest = (data.events || []).map((e) => ({
-    id: e.id,
-    cycleId: e.cycleId,
-    title: e.title,
-    startsAt: e.startsAt,
-    endsAt: e.endsAt,
-    dateOnly: e.dateOnly,
-    status: e.verification?.status
-  }));
+  // ৭০% কম টোকেন ব্যবহারের জন্য সংক্ষিপ্ত টেক্সট ফরম্যাট
+  const existingEventsText = (data.events || [])
+    .map((e) => `${e.id} | ${e.cycleId} | ${e.title} | ${e.dateOnly || e.startsAt || ""}${e.endsAt ? " -> " + e.endsAt : ""} | ${e.verification?.status || ""}`)
+    .join("\n");
 
-  const recentNoticesDigest = (data.notices || []).slice(0, 20).map((n) => ({
-    id: n.id,
-    title: n.title || n.headline || "",
-    summary: n.summary || n.body || ""
-  }));
+  const recentNoticesText = (data.notices || [])
+    .slice(0, 15)
+    .map((n) => `${n.id}: ${n.title || n.headline || n.summary || ""}`)
+    .join("\n");
 
   const prompt = `
 You are an ultra-strict data verifier for BD Admission Calendar (Bangladesh 2026-27 university & medical admission).
@@ -281,31 +307,31 @@ Source URL: ${targetUrl || "N/A"}
 Source tier: ${tier}
 Current Dhaka time (+06:00): ${nowIso}
 
-EXISTING_CALENDAR_EVENTS (ALL current dates):
-${JSON.stringify(existingEventsDigest)}
+EXISTING_CALENDAR_EVENTS:
+${existingEventsText}
 
 RECENT_NOTICES:
-${JSON.stringify(recentNoticesDigest)}
+${recentNoticesText}
 
 Notice JSON format example (match exact keys):
 ${JSON.stringify(sampleNotice, null, 2)}
 
 UNTRUSTED_CONTENT:
 """
-${rawContent.slice(0, 20000)}
+${rawContent.slice(0, 16000)}
 """
 
 STRICT DECISION RULES:
-1. Check EXISTING_CALENDAR_EVENTS and RECENT_NOTICES. If the admission dates/facts in UNTRUSTED_CONTENT are ALREADY present in our calendar with no new change, set "decision": "already_in_calendar".
-2. If the content is NOT about Bangladesh university/medical/cluster 2026-27 admission dates/circulars/results/admit cards, set "decision": "not_admission".
-3. CRITICAL ANTI-RUMOR RULE: If the news says words like "হতে পারে", "সম্ভাব্য", "বিবেচনাধীন", "খসড়া", "আগামী বৈঠকে সিদ্ধান্ত", "জানা গেছে ... হতে পারে" (tentative / unconfirmed speculation), set "decision": "tentative_or_rumor". NEVER propose updating calendar event dates for tentative rumors!
-4. ONLY if there is an EXPLICIT, FINAL, CONFIRMED new date/deadline/circular announcement (e.g., "বিজ্ঞপ্তি প্রকাশ", "আবেদন শুরু/সময় বাড়ানো হয়েছে", "পরীক্ষার চূড়ান্ত তারিখ নির্ধারণ"), set "decision": "confirmed_update".
+1. If admission dates/facts in UNTRUSTED_CONTENT are ALREADY in EXISTING_CALENDAR_EVENTS or RECENT_NOTICES with no new change -> "decision": "already_in_calendar".
+2. If NOT about Bangladesh university/medical/cluster 2026-27 admission dates/circulars/results/admit cards -> "decision": "not_admission".
+3. CRITICAL ANTI-RUMOR RULE: If the news says "হতে পারে", "সম্ভাব্য", "বিবেচনাধীন", "খসড়া", "আগামী বৈঠকে সিদ্ধান্ত" (tentative/speculation) -> "decision": "tentative_or_rumor". NEVER propose eventPatch for rumors!
+4. ONLY if there is an EXPLICIT, FINAL, CONFIRMED new date/deadline/circular announcement -> "decision": "confirmed_update".
 
 Return ONLY JSON:
 {
   "decision": "already_in_calendar" | "not_admission" | "tentative_or_rumor" | "confirmed_update",
   "headlineBn": "খবরের বা নোটিশের সংক্ষিপ্ত শিরোনাম (বাংলায়)",
-  "exactFactsBn": "লিংক না খুলেই যেন সব বোঝা যায় এমনভাবে বাংলায় ৩-৪টি স্পষ্ট বুলেট পয়েন্টে লিখো: (• কোন বিশ্ববিদ্যালয়/ইউনিট, • হুবহু নতুন তারিখ/সময়/ফি কী, • কী পরিবর্তন বা সিদ্ধান্ত হয়েছে)",
+  "exactFactsBn": "লিংক না খুলেই যেন সব বোঝা যায় এমনভাবে বাংলায় ৩-৪টি স্পষ্ট বুলেট পয়েন্টে লিখো: (• কোন বিশ্ববিদ্যালয়/ইউনিট, • হুবহু নতুন তারিখ/সময়/ফি কী, • কী পরিবর্তন হয়েছে)",
   "changeNote": "Short factual note of what changed",
   "newNotice": null OR {
     // Match sampleNotice keys! Set reviewStatus: "needs_review", sourceId: "${sourceId}"
@@ -319,21 +345,27 @@ Return ONLY JSON:
 }
 `;
 
-  const ai = await callGemini(prompt);
-  if (!ai) return;
+  const { result: ai, error: aiError } = await callGemini(prompt);
+  if (!ai) {
+    if (EVENT_TYPE === "manual-telegram-input") {
+      await sendTelegram(`⚠️ AI এই মুহূর্তে প্রসেস করতে পারেনি (<code>${escHtml(aiError)}</code>)। ১ মিনিট পর আবার চেষ্টা করুন।`);
+    }
+    return;
+  }
 
   if (ai.decision === "already_in_calendar" || ai.decision === "not_admission") {
     if (EVENT_TYPE === "manual-telegram-input") {
-      await sendTelegram(`ℹ️ এটি ইতিমধ্যেই ক্যালেন্ডারে আছে অথবা নতুন কোনো আপডেট নয়।\n🔗 ${escHtml(targetUrl)}`);
+      await sendTelegram(`ℹ️ এটি ইতিমধ্যেই ক্যালেন্ডারে আছে অথবা নতুন কোনো আপডেট নয়।\n🔗 ${escHtml(targetUrl || "N/A")}`);
     }
     return;
   }
 
   const titleLine = ai.headlineBn || articleTitle || label;
+  const factsText = Array.isArray(ai.exactFactsBn) ? ai.exactFactsBn.join("\n") : String(ai.exactFactsBn || "");
 
   if (ai.decision === "tentative_or_rumor") {
     await sendTelegram(
-      `📌 <b>সম্ভাব্য/অনিশ্চিত খবর (${escHtml(label)})</b>\n<i>(নিশ্চিত না হওয়ায় ক্যালেন্ডারের তারিখ বদলানো হয়নি)</i>\n\n<b>বিষয়:</b> ${escHtml(titleLine)}\n\n<b>যে তথ্যের জন্য মেসেজ পাঠানো হয়েছে:</b>\n${escHtml(ai.exactFactsBn)}\n\n🔗 <b>আসল লিংক:</b> ${escHtml(targetUrl || "N/A")}`
+      `📌 <b>সম্ভাব্য/অনিশ্চিত খবর (${escHtml(label)})</b>\n<i>(নিশ্চিত না হওয়ায় ক্যালেন্ডারের তারিখ বদলানো হয়নি)</i>\n\n<b>বিষয়:</b> ${escHtml(titleLine)}\n\n<b>যে তথ্যের জন্য মেসেজ পাঠানো হয়েছে:</b>\n${escHtml(factsText)}\n\n🔗 <b>আসল লিংক:</b> ${escHtml(targetUrl || "N/A")}`
     );
     return;
   }
@@ -399,7 +431,7 @@ Return ONLY JSON:
   if (!check.ok) {
     revertDataFiles();
     await sendTelegram(
-      `⚠️ <b>নতুন নিশ্চিত আপডেট (${escHtml(label)}) — অটো-অ্যাড হয়নি</b>\n<i>(Validation ধাপ: <code>${escHtml(check.step)}</code>)</i>\n\n<b>বিষয়:</b> ${escHtml(titleLine)}\n\n<b>যে তথ্যের জন্য মেসেজ পাঠানো হয়েছে:</b>\n${escHtml(ai.exactFactsBn)}\n\n🔗 <b>আসল লিংক:</b> ${escHtml(targetUrl || "N/A")}`
+      `⚠️ <b>নতুন নিশ্চিত আপডেট (${escHtml(label)}) — অটো-অ্যাড হয়নি</b>\n<i>(Validation ধাপ: <code>${escHtml(check.step)}</code>)</i>\n\n<b>বিষয়:</b> ${escHtml(titleLine)}\n\n<b>যে তথ্যের জন্য মেসেজ পাঠানো হয়েছে:</b>\n${escHtml(factsText)}\n\n🔗 <b>আসল লিংক:</b> ${escHtml(targetUrl || "N/A")}`
     );
     return;
   }
@@ -427,7 +459,7 @@ Return ONLY JSON:
     : `✅ <b>সাইটে নতুন নোটিশ যোগ ও লাইভ হচ্ছে!</b>`;
 
   await sendTelegram(
-    `${statusText}\n\n📰 <b>সূত্র:</b> ${escHtml(label)}\n📌 <b>বিষয়:</b> ${escHtml(titleLine)}${diffLine}\n\n<b>বিস্তারিত তথ্য:</b>\n${escHtml(ai.exactFactsBn)}\n\n🔗 <b>আসল লিংক:</b> ${escHtml(targetUrl || "N/A")}`,
+    `${statusText}\n\n📰 <b>সূত্র:</b> ${escHtml(label)}\n📌 <b>বিষয়:</b> ${escHtml(titleLine)}${diffLine}\n\n<b>বিস্তারিত তথ্য:</b>\n${escHtml(factsText)}\n\n🔗 <b>আসল লিংক:</b> ${escHtml(targetUrl || "N/A")}`,
     replyMarkup
   );
 }
