@@ -116,10 +116,31 @@ test("four Army-operated private universities have separate official 2026–27 r
  assert.equal(data.events.find(x=>x.id==="BAUST-APP-DEADLINE").dateOnly,"2026-11-26");
  assert.equal(data.events.find(x=>x.id==="BAUET-EXAM").dateOnly,"2027-01-10");
  assert.equal(data.events.find(x=>x.id==="BAUET-RESULT").dateOnly,"2027-01-12");
- assert.equal(data.admissionDetails.find(x=>x.id==="BAIUST-ALL-2026-27").application.status,"awaiting_official_notice");
- assert.equal(data.admissionDetails.find(x=>x.id==="BAUST-KHULNA-ALL-2026-27").application.status,"awaiting_official_notice");
+ assert.equal(data.admissionDetails.find(x=>x.id==="BAIUST-ALL-2026-27").application.status,"pending_review");
+ assert.equal(data.admissionDetails.find(x=>x.id==="BAUST-KHULNA-ALL-2026-27").application.status,"pending_review");
 });
 
+test("source reliability, official lifecycle notices and unresolved conflicts are preserved",()=>{
+ const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
+ const event=id=>data.events.find(x=>x.id===id);
+ const notice=id=>data.notices.find(x=>x.id===id);
+ assert.equal(data.admissionCycles.find(x=>x.id==="BUET-2026-27").verification.status,"pending_review");
+ assert.equal(event("BUET-APP-OPEN").startsAt,undefined);
+ assert.equal(event("BUET-APP-OPEN").verification.status,"pending_review");
+ assert.equal(data.admissionCycles.find(x=>x.id==="SUST-2026-27").verification.status,"pending_review");
+ assert.ok(data.events.filter(x=>x.cycleId==="SUST-2026-27").every(x=>x.verification.status==="pending_review"));
+ assert.equal(notice("JU-REVISED-CIRCULAR-2026-27").reviewStatus,"reviewed");
+ assert.equal(data.admissionDetails.filter(x=>x.cycleId==="JU-2026-27").reduce((n,x)=>n+(x.seats||0),0),1848);
+ assert.equal(notice("JnU-APPLICATION-LAUNCH-NEWS-2026-27").reviewStatus,"needs_review");
+ assert.equal(event("JnU-APP-OPEN").verification.status,"pending_review");
+ const ru=data.admissionDetails.filter(x=>x.cycleId==="RU-2026-27").sort((a,b)=>a.id.localeCompare(b.id));
+ assert.deepEqual(ru.map(x=>x.application.feeBDT),[1320,1100,1320]);
+ assert.deepEqual(ru.map(x=>x.seats),[1876,544,1536]);
+ assert.equal(notice("RU-ADMIT-CARD-TO-BE-ANNOUNCED-2026-27").reviewStatus,"reviewed");
+ assert.equal(notice("RU-POST-TEST-STAGES-2026-27").reviewStatus,"needs_review");
+ assert.equal(notice("BAUET-ADMIT-CARD-PROCESS-2026-27").reviewStatus,"reviewed");
+ assert.equal(notice("BAUET-POST-RESULT-ADMISSION-2026-27").reviewStatus,"needs_review");
+});
 test("programme lists render both string names and structured name/seat records without undefined labels",()=>{
  assert.match(app,/d\.programmes\.map\(p=>typeof p==="string"\?/);
  assert.match(app,/esc\(p&&p\.name\|\|"বিভাগের নাম প্রকাশিত নয়"\)/);
@@ -148,6 +169,7 @@ test("latest official admission lifecycle updates are embedded in the production
  assert.equal(ruetClose.date,"2027-01-07");
  assert.equal(ruetOpen.status,"authority_announced");
  assert.equal(ruetClose.status,"authority_announced");
+ assert.ok(embeddedEvents.filter(x=>x.status==="authority_announced").every(x=>x.verified===false),"Tier 3 authority-reported dates must remain provisional, not Verified.");
  assert.ok(embeddedEvents.some(x=>x.id==="KUET-APP-OPEN"));
  assert.ok(embeddedEvents.some(x=>x.id==="KUET-ELIGIBLE-LIST"));
  assert.ok(embeddedEvents.some(x=>x.id==="AGRI-RESULT"));
@@ -168,6 +190,38 @@ test("BUTEX application opening date follows the official 30 November postponeme
  assert.equal(event.startsAt,undefined);
  assert.equal(notice.reviewStatus,"reviewed");
  assert.equal(notice.sourceId,"src-butex-application-postponement");
+});
+
+test("DU unit guideline publication is recorded while exact eligibility remains Pending Review",()=>{
+ const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
+ const rows=[
+  ["DU-SCI-2026-27","src-du-guideline-science-2026-27","DU-GUIDELINE-SCIENCE-2026-27"],
+  ["DU-ALSS-2026-27","src-du-guideline-alss-2026-27","DU-GUIDELINE-ALSS-2026-27"],
+  ["DU-BUS-2026-27","src-du-guideline-business-2026-27","DU-GUIDELINE-BUSINESS-2026-27"],
+  ["DU-FINE-2026-27","src-du-guideline-fine-arts-2026-27","DU-GUIDELINE-FINE-ARTS-2026-27"],
+  ["DU-IBA-2026-27","src-du-guideline-iba-2026-27","DU-GUIDELINE-IBA-2026-27"]
+ ];
+ for(const [detailId,sourceId,noticeId] of rows){
+  const detail=data.admissionDetails.find(x=>x.id===detailId);
+  const source=data.sources.find(x=>x.id===sourceId);
+  const notice=data.notices.find(x=>x.id===noticeId);
+  assert.equal(detail.verification.status,"pending_review");
+  assert.ok(detail.verification.sources.some(x=>x.sourceId===sourceId));
+  assert.equal(source.sourceType,"official_admission_portal");
+  assert.equal(notice.publishedAt,"2026-11-11");
+  assert.equal(notice.reviewStatus,"reviewed");
+ }
+});
+
+test("BAUET records its published direct-admission criteria and leaves the unpublished opening date pending",()=>{
+ const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
+ const d=data.admissionDetails.find(x=>x.id==="BAUET-ALL-2026-27");
+ assert.equal(d.application.status,"pending_review");
+ assert.equal(d.application.feeBDT,700);
+ assert.match(d.application.feeNote,/BDT 715/);
+ assert.ok(d.eligibility.notes.some(x=>x.includes("6.50")));
+ assert.ok(d.eligibility.notes.some(x=>x.includes("6.00")));
+ assert.match(d.exam.note,/waiting-list/);
 });
 
 test("official DU fees, BUTEX admit-card period and medical admit-card dates are represented",()=>{
