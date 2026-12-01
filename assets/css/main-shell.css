@@ -670,3 +670,61 @@ a.btn-main:hover{text-decoration:none}
 .icon-btn.owner-select-trigger svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .calendar-selection-toggle .badge{position:absolute;top:-6px;right:-6px;min-width:19px;height:19px;padding:1px 4px;font-size:11px;line-height:17px;border:2px solid var(--card);border-radius:999px}
 @media(max-width:1099px){.calendar-selection-toggle:not([hidden]){display:flex}}
+
+/* ==== Calendar UX v3 upgrade ==== */
+.cal-filter-btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:6px 12px;border:1px solid var(--border-strong);border-radius:10px;background:var(--card);color:var(--text);font-size:14px;font-weight:600;white-space:nowrap}
+.cal-filter-btn svg{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.cal-filter-pill{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 5px;border-radius:var(--r-pill);background:var(--primary);color:var(--on-primary);font-size:12px;line-height:1}
+@media(min-width:1100px){.cal-filter-btn{display:none}}
+
+.cal-quick-strip{display:flex;gap:7px;overflow-x:auto;padding:2px 0 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.cal-quick-strip::-webkit-scrollbar{display:none}
+.cal-quick-chip{flex:none;min-height:44px;padding:6px 12px;border:1px solid var(--border);border-radius:var(--r-pill);background:var(--card);color:var(--text);font-size:13px;font-weight:600;white-space:nowrap}
+.cal-quick-chip:hover{background:var(--soft)}
+.cal-quick-chip.active{background:var(--primary-soft);border-color:var(--primary);color:var(--primary-strong)}
+
+.cal-live-fold{border:1px solid var(--border);border-radius:var(--r-card);background:var(--card);padding:10px 12px;display:grid;gap:8px}
+.cal-live-fold>summary{min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:15px;font-weight:600;color:var(--text);cursor:pointer;list-style:none}
+.cal-live-fold>summary::-webkit-details-marker{display:none}
+.cal-live-list{display:grid;gap:8px;padding-top:4px;border-top:1px solid var(--border)}
+.cal-live-card{display:grid;gap:6px;padding:10px 12px;border:1px solid var(--border);border-radius:12px;background:var(--soft)}
+.cal-live-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.cal-live-top strong{font-size:15px;line-height:1.35;color:var(--text)}
+.cal-live-meta{font-size:13px;color:var(--text-2);line-height:1.4}
+.cal-live-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+.cal-live-actions .btn{min-height:44px;font-size:13px;padding:6px 11px}
+
+.cal-past-fold{margin-top:8px;border:1px dashed var(--border-strong);border-radius:12px;padding:8px 12px;background:var(--card)}
+.cal-past-fold>summary{min-height:44px;display:flex;align-items:center;font-size:14px;font-weight:600;color:var(--text-2);cursor:pointer}
+
+/* Fix unreadable 8px mobile text in month cells; restore clean dots on mobile & readable labels on desktop */
+.day{height:56px;min-height:56px;padding:2px 0;grid-template-rows:32px 14px;align-content:center}
+.day-dots{height:14px;min-height:14px;flex-direction:row;align-items:center;justify-content:center;gap:3px;width:100%;overflow:hidden}
+.day-dots .cal-dot{width:auto;min-width:8px;height:10px;font-size:9px;line-height:10px}
+.day-more{font-size:11px;line-height:1;color:var(--text-2)}
+.day-events{display:none}
+@media(min-width:1100px){
+ .day{height:auto;min-height:112px;padding:6px;grid-template-rows:34px auto;align-content:start}
+ .day-dots{display:none}
+ .day-events{display:grid;gap:3px;width:100%}
+ .day-event{display:block;width:100%;min-height:30px;margin-top:0;border:0;text-align:left;border-radius:6px;padding:4px 6px;font-size:12px;line-height:1.3;font-weight:600;overflow-wrap:anywhere}
+ .day-event.open{background:var(--ok-bg);color:var(--ok-fg)}
+ .day-event.deadline{background:var(--near-bg);color:var(--near-fg)}
+ .day-event.admit{background:var(--done-bg);color:var(--done-fg)}
+ .day-event.exam{background:var(--info-bg);color:var(--info-fg)}
+ .day-event.result{background:var(--maybe-bg);color:var(--maybe-fg)}
+ .day-event.other{background:var(--soft);color:var(--text)}
+}
+
+/* Smooth single scroll in mobile filter bottom-sheet */
+@media(max-width:1099px){
+ .cal-filter-host.is-sheet .cal-filter-card{gap:10px}
+ .cal-filter-host.is-sheet .multi-filter-panel{max-height:none}
+}
+
+/* Rich actionable event detail modal */
+.cal-detail-body{display:grid;gap:10px}
+.cal-detail-meta{display:grid;gap:4px;font-size:14px;color:var(--text)}
+.cal-detail-note{padding:10px 12px;border-radius:10px;background:var(--soft);font-size:14px;line-height:1.5;color:var(--text)}
+.cal-detail-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.cal-detail-actions .btn{min-height:44px;font-size:14px}
