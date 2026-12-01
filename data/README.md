@@ -107,6 +107,7 @@ The project now tracks these four separately, but the 59-public-university insti
 
 
 ## Latest audit — 2 December 2026
+- DU guideline notices retain `publishedAt: null`: the official portal pages expose a publication date (11 November 2026) but no publication time, so the date is stated in the notice summary/source reference rather than inventing a timestamp.
 - Rechecked the five DU unit-guideline pages on the official admission portal. Each is dated 11 November 2026. Five source and notice records now identify the published Science, Arts/Law/Social Science, Business Studies, Fine Arts and IBA guidelines. Exact GPA/subject requirements remain Pending Review because the accessible pages expose title/date metadata but not the complete guideline text or attachment.
 - Rechecked the official JU revised circular: the total remains 1,848 seats. Rechecked JnU's official 29 November news item: it confirms the 25 November inauguration, but does not resolve the 22 November 10:00 portal timestamp versus the signed circular's 25 November 12:00 opening.
 - Rechecked the official BAUET Winter-2026 circular: the application fee is BDT 700 and the bKash payment amount is BDT 715; it gives programme-specific eligibility and direct-admission viva routes. The circular does not state an application opening date, final reporting deadline or subsequent waiting-list schedule, so those remain Pending Review.
