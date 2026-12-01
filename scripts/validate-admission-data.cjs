@@ -187,7 +187,7 @@ for (const [detailId, sourceId, noticeId] of duGuidelineMap) {
   if (!detail || detail.verification?.status !== "pending_review" ||
       !detail.verification?.sources?.some(x => x.sourceId === sourceId) ||
       source?.sourceType !== "official_admission_portal" ||
-      notice?.publishedAt !== "2026-11-11" || notice?.reviewStatus !== "reviewed") {
+      notice?.publishedAt !== null || !notice?.summary?.includes("11 November 2026") || notice?.reviewStatus !== "reviewed") {
     throw new Error("DU unit guideline publication must be recorded without over-verifying eligibility: " + detailId);
   }
 }

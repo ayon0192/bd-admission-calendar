@@ -9080,7 +9080,7 @@
       "sourceId": "src-du-guideline-science-2026-27",
       "title": "DU Science Unit admission guidelines published",
       "summary": "Official DU portal lists the Science Unit admission guideline page dated 11 November 2026. The exact GPA and subject prerequisites remain Pending Review because the full guideline body/attachment could not be extracted from the accessible page.",
-      "publishedAt": "2026-11-11",
+      "publishedAt": null,
       "reviewStatus": "reviewed"
     },
     {
@@ -9089,7 +9089,7 @@
       "sourceId": "src-du-guideline-alss-2026-27",
       "title": "DU Arts, Law and Social Science Unit admission guidelines published",
       "summary": "Official DU portal lists the Arts, Law and Social Science Unit admission guideline page dated 11 November 2026. The exact GPA and subject prerequisites remain Pending Review because the full guideline body/attachment could not be extracted from the accessible page.",
-      "publishedAt": "2026-11-11",
+      "publishedAt": null,
       "reviewStatus": "reviewed"
     },
     {
@@ -9098,7 +9098,7 @@
       "sourceId": "src-du-guideline-business-2026-27",
       "title": "DU Business Studies Unit admission guidelines published",
       "summary": "Official DU portal lists the Business Studies Unit admission guideline page dated 11 November 2026. The exact GPA and subject prerequisites remain Pending Review because the full guideline body/attachment could not be extracted from the accessible page.",
-      "publishedAt": "2026-11-11",
+      "publishedAt": null,
       "reviewStatus": "reviewed"
     },
     {
@@ -9107,7 +9107,7 @@
       "sourceId": "src-du-guideline-fine-arts-2026-27",
       "title": "DU Fine Arts Unit admission guidelines published",
       "summary": "Official DU portal lists the Fine Arts Unit admission guideline page dated 11 November 2026. The exact GPA and subject prerequisites remain Pending Review because the full guideline body/attachment could not be extracted from the accessible page.",
-      "publishedAt": "2026-11-11",
+      "publishedAt": null,
       "reviewStatus": "reviewed"
     },
     {
@@ -9116,7 +9116,7 @@
       "sourceId": "src-du-guideline-iba-2026-27",
       "title": "DU IBA Unit admission guidelines published",
       "summary": "Official DU portal lists the IBA Unit admission guideline page dated 11 November 2026. The exact GPA and subject prerequisites remain Pending Review because the full guideline body/attachment could not be extracted from the accessible page.",
-      "publishedAt": "2026-11-11",
+      "publishedAt": null,
       "reviewStatus": "reviewed"
     }
   ],
@@ -9615,7 +9615,7 @@
       "sourceType": "official_university_notice",
       "url": "https://bauet.ac.bd/wp-content/uploads/2026/08/Admission-Circular-Winter-2026-updated-pdf.pdf",
       "retrievedAt": "2026-12-02T04:19:28+06:00",
-      "documentReference": "Official Winter-2026 circular rechecked 2 December: undergraduate programmes/seats, application deadline 6 January 2027, test 10 January 11:00–12:00 at BAUET campus, result 12 January, BDT 700 application fee with BDT 715 total bKash payment, eligibility by programme, direct-admission viva routes, payment-verification-based admit-card download and medical recommendation before admission. No application opening date or final reporting deadline is stated."
+      "documentReference": "Official Winter-2026 circular: UG programmes/seats; deadline 6 Jan 2027; test 10 Jan 11:00–12:00; result 12 Jan; BDT700 fee/BDT715 bKash total; eligibility, direct-viva routes, admit-card verification and medical recommendation. No opening/final reporting date stated."
     },
     {
       "id": "src-baiust-spring-2027",
@@ -9719,7 +9719,7 @@
       "sourceType": "official_admission_portal",
       "url": "https://admission.eis.du.ac.bd/en/b45de047fde97gsg488cadae3cfe8e88dc01/1025115907_1",
       "retrievedAt": "2026-12-02T04:19:28+06:00",
-      "documentReference": "Official University of Dhaka admission portal page titled for the Science Unit, dated 11-NOV-26. The page title and publication date are visible, but the full guideline body/attachment is not exposed in the accessible parsed page; exact GPA and subject prerequisites are not transcribed."
+      "documentReference": "Official DU portal page for the Science Unit, dated 11 Nov 2026. Full guideline text/attachment is not exposed in the accessible page; exact GPA and subject criteria remain pending."
     },
     {
       "id": "src-du-guideline-alss-2026-27",
@@ -9727,7 +9727,7 @@
       "sourceType": "official_admission_portal",
       "url": "https://admission.eis.du.ac.bd/en/b45de047fde9788c53fradae3cfe8e88dc02/1625103154_1",
       "retrievedAt": "2026-12-02T04:19:28+06:00",
-      "documentReference": "Official University of Dhaka admission portal page titled for the Arts, Law and Social Science Unit, dated 11-NOV-26. The page title and publication date are visible, but the full guideline body/attachment is not exposed in the accessible parsed page; exact GPA and subject prerequisites are not transcribed."
+      "documentReference": "Official DU portal page for the Arts, Law and Social Science Unit, dated 11 Nov 2026. Full guideline text/attachment is not exposed in the accessible page; exact GPA and subject criteria remain pending."
     },
     {
       "id": "src-du-guideline-business-2026-27",
@@ -9735,7 +9735,7 @@
       "sourceType": "official_admission_portal",
       "url": "https://admission.eis.du.ac.bd/en/b45de047fde9788cad5h6esae3cfe8e88dc03/1725304686_1",
       "retrievedAt": "2026-12-02T04:19:28+06:00",
-      "documentReference": "Official University of Dhaka admission portal page titled for the Business Studies Unit, dated 11-NOV-26. The page title and publication date are visible, but the full guideline body/attachment is not exposed in the accessible parsed page; exact GPA and subject prerequisites are not transcribed."
+      "documentReference": "Official DU portal page for the Business Studies Unit, dated 11 Nov 2026. Full guideline text/attachment is not exposed in the accessible page; exact GPA and subject criteria remain pending."
     },
     {
       "id": "src-du-guideline-fine-arts-2026-27",
@@ -9743,7 +9743,7 @@
       "sourceType": "official_admission_portal",
       "url": "https://admission.eis.du.ac.bd/en/b45de047fde97fsgfg8cadaghge3cfe8e88dc05/1725304686_1",
       "retrievedAt": "2026-12-02T04:19:28+06:00",
-      "documentReference": "Official University of Dhaka admission portal page titled for the Fine Arts Unit, dated 11-NOV-26. The page title and publication date are visible, but the full guideline body/attachment is not exposed in the accessible parsed page; exact GPA and subject prerequisites are not transcribed."
+      "documentReference": "Official DU portal page for the Fine Arts Unit, dated 11 Nov 2026. Full guideline text/attachment is not exposed in the accessible page; exact GPA and subject criteria remain pending."
     },
     {
       "id": "src-du-guideline-iba-2026-27",
@@ -9751,7 +9751,7 @@
       "sourceType": "official_admission_portal",
       "url": "https://admission.eis.du.ac.bd/en/b45de047fde973543hj88ae3cfe8e88dc06/1725304686_1",
       "retrievedAt": "2026-12-02T04:19:28+06:00",
-      "documentReference": "Official University of Dhaka admission portal page titled for the IBA Unit, dated 11-NOV-26. The page title and publication date are visible, but the full guideline body/attachment is not exposed in the accessible parsed page; exact GPA and subject prerequisites are not transcribed."
+      "documentReference": "Official DU portal page for the IBA Unit, dated 11 Nov 2026. Full guideline text/attachment is not exposed in the accessible page; exact GPA and subject criteria remain pending."
     }
   ]
 }

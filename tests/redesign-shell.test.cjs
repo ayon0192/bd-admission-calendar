@@ -208,7 +208,8 @@ test("DU unit guideline publication is recorded while exact eligibility remains 
   assert.equal(detail.verification.status,"pending_review");
   assert.ok(detail.verification.sources.some(x=>x.sourceId===sourceId));
   assert.equal(source.sourceType,"official_admission_portal");
-  assert.equal(notice.publishedAt,"2026-11-11");
+  assert.equal(notice.publishedAt,null);
+  assert.ok(notice.summary.includes("11 November 2026"));
   assert.equal(notice.reviewStatus,"reviewed");
  }
 });
