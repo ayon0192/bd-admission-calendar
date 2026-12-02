@@ -498,8 +498,8 @@
     },
     {
       "id": "AFMC",
-      "name": "আর্মড ফোর্সেস মেডিকেল কলেজ",
-      "shortName": "Armed Forces Medical College",
+      "name": "আর্মড ফোর্সেস মেডিকেল কলেজ ও ৫টি আর্মি মেডিকেল কলেজ",
+      "shortName": "AFMC + 5 Army Medical Colleges",
       "institutionGroup": "specialized_public_institution",
       "verification": {
         "status": "officially_confirmed",
@@ -1303,7 +1303,7 @@
       "id": "AFMC-2026-27",
       "universityId": "AFMC",
       "session": "2026-27",
-      "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
+      "cycleLabel": "AFMC ও ৫টি Army Medical College — ২০২৬–২০২৭ MBBS",
       "verification": {
         "status": "pending_review",
         "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
@@ -4137,7 +4137,7 @@
     {
       "id": "AFMC-ALL-2026-27",
       "cycleId": "AFMC-2026-27",
-      "unitGroup": "AFMC, 5 Army Medical Colleges and Navy Medical College — MBBS",
+      "unitGroup": "AFMC + 5 Army Medical Colleges — MBBS",
       "application": {
         "applicationUrl": "http://afmc.teletalk.com.bd",
         "opensAt": "2026-11-29T12:00:00+06:00",
@@ -4161,8 +4161,8 @@
         "ageAsOfDate": "2026-07-01",
         "notes": [
           "২০২৫ বা ২০২৬ সালের HSC/সমমান; SSC ২০২৩ সালের আগে হলে অযোগ্য। SSC ও HSC উভয় পরীক্ষায় বিজ্ঞান বিভাগ; HSC-তে Biology, Physics ও Chemistry থাকতে হবে। সাধারণ প্রার্থীর SSC+HSC GPA কমপক্ষে ৮.৫০ এবং HSC Biology GPA কমপক্ষে ৩.৫০; নির্দিষ্ট পশ্চাৎপদ জনগোষ্ঠীর জন্য পৃথক GPA শর্ত আছে।",
-          "AFMC-এর শারীরিক শর্তে বয়স ১ জুলাই ২০২৬ তারিখে সর্বোচ্চ ২০ বছর, স্বাভাবিক উচ্চতা, BMI-ভিত্তিক ওজন, negative eye test, 6/6 দৃষ্টিশক্তি (চশমা/সিলিন্ডার সীমাসহ), colour blindness অযোগ্যতা ও অন্যান্য শারীরিক মানদণ্ড রয়েছে।",
-          "AFMC-এর শারীরিক শর্তে বয়স ১ জুলাই ২০২৬ তারিখে সর্বোচ্চ ২০ বছর; উচ্চতা বয়স-উপযোগী, BMI অনুযায়ী ওজন, negative eye test, 6/6 দৃষ্টিশক্তি (চশমা সর্বোচ্চ +0.5 D এবং cylindrical power +1.5 D সীমার মধ্যে), colour blindness অযোগ্যতা এবং অন্যান্য শারীরিক মানদণ্ড রয়েছে।",
+          "AFMC-এর ক্ষেত্রে শারীরিক যোগ্যতায় উচ্চতা বয়সের সঙ্গে সামঞ্জস্যপূর্ণ, BMI অনুযায়ী ওজন (±২০ পাউন্ড পর্যন্ত শিথিলযোগ্য), এজ টেস্টে নেগেটিভ, দৃষ্টিশক্তি ৬/৬ (চশমাসহ +০.৫ D এবং cylindrical power +১.৫ D-এর মধ্যে), colour blindness অযোগ্যতা; Gross Physical Deformity ও দুরারোগ্য ব্যাধির পৃথক শর্ত রয়েছে।",
+          "৫টি Army Medical College-এর প্রার্থীদের মেডিকেল বোর্ডে স্বাস্থ্য পরীক্ষায় যোগ্য হতে হবে এবং সংশ্লিষ্ট কলেজের তত্ত্বাবধানে dope test negative হতে হবে।",
           "ভুল উত্তরে ০.২৫ নম্বর কর্তন; লিখিত পরীক্ষায় ৪০/১০০-এর কম পেলে মেধাতালিকায় অন্তর্ভুক্ত করা হবে না। মূল্যায়ন: SSC GPA×8 (সর্বোচ্চ ৪০), HSC GPA×12 (সর্বোচ্চ ৬০), MCQ ১০০; ২০২৫ HSC প্রার্থীর মোট নম্বর থেকে ৩ নম্বর কর্তন।"
         ]
       },
@@ -4172,7 +4172,7 @@
         "endsAt": "2027-01-15T11:15:00+06:00",
         "durationMinutes": 75,
         "format": "MCQ",
-        "venue": "AFMC/৫টি Army Medical College-এর প্রার্থীদের জন্য ঢাকা, চট্টগ্রাম, কুমিল্লা, যশোর, বগুড়া ও রংপুর সেনানিবাস; আবেদনকালে পছন্দক্রমে ২টি কেন্দ্র নির্বাচন করতে হবে। (একই বিজ্ঞপ্তিতে Navy Medical College-এর অতিরিক্ত কেন্দ্রও আছে, যা এই ক্যালেন্ডারের পরিধির বাইরে।)",
+        "venue": "ঢাকা, চট্টগ্রাম, কুমিল্লা, যশোর, বগুড়া, রংপুর সেনানিবাস এবং BNS ঈসা খান, পতেঙ্গা—মোট ৭টি পরীক্ষাকেন্দ্র; আবেদনকালে পছন্দক্রমে ২টি কেন্দ্র নির্বাচন করতে হবে। BNS ঈসা খান পরীক্ষাকেন্দ্র; নেভি মেডিকেল কলেজ এই ক্যালেন্ডারের প্রতিষ্ঠান-পরিধিতে নেই।",
         "admitCard": {
           "availableFrom": "2027-01-12T00:00:00+06:00",
           "url": "http://afmc.teletalk.com.bd",
@@ -7485,7 +7485,7 @@
       "id": "AFMC-APP-OPEN",
       "cycleId": "AFMC-2026-27",
       "type": "application_open",
-      "title": "AFMC/Army/Navy Medical অনলাইন আবেদন শুরু",
+      "title": "AFMC ও ৫টি Army Medical College অনলাইন আবেদন শুরু",
       "appliesToAllUnits": true,
       "startsAt": "2026-11-29T12:00:00+06:00",
       "dateOnly": "2026-11-29",
@@ -7512,7 +7512,7 @@
       "id": "AFMC-APP-DEADLINE",
       "cycleId": "AFMC-2026-27",
       "type": "application_deadline",
-      "title": "AFMC/Army/Navy Medical অনলাইন আবেদনের শেষ সময়",
+      "title": "AFMC ও ৫টি Army Medical College অনলাইন আবেদনের শেষ সময়",
       "appliesToAllUnits": true,
       "startsAt": "2026-12-08T23:59:00+06:00",
       "dateOnly": "2026-12-08",
@@ -7539,7 +7539,7 @@
       "id": "AFMC-ADMIT-PERIOD",
       "cycleId": "AFMC-2026-27",
       "type": "admit_card_open",
-      "title": "AFMC/Army/Navy Medical প্রবেশপত্র ডাউনলোড",
+      "title": "AFMC ও ৫টি Army Medical College প্রবেশপত্র ডাউনলোড",
       "appliesToAllUnits": true,
       "dateOnly": "2027-01-12",
       "dateRange": {
@@ -7569,7 +7569,7 @@
       "id": "AFMC-EXAM",
       "cycleId": "AFMC-2026-27",
       "type": "admission_test",
-      "title": "AFMC/Army/Navy Medical MBBS ভর্তি পরীক্ষা",
+      "title": "AFMC ও ৫টি Army Medical College MBBS ভর্তি পরীক্ষা",
       "admissionDetailId": "AFMC-ALL-2026-27",
       "startsAt": "2027-01-15T10:00:00+06:00",
       "endsAt": "2027-01-15T11:15:00+06:00",
@@ -8988,7 +8988,7 @@
       "id": "AFMC-NOTICE-2026-27",
       "cycleId": "AFMC-2026-27",
       "sourceId": "src-afmc-instructions-2026-27",
-      "title": "AFMC, Army Medical Colleges ও Navy Medical College ২০২৬–২৭ MBBS ভর্তি বিজ্ঞপ্তি",
+      "title": "AFMC ও ৫টি Army Medical College ২০২৬–২৭ MBBS ভর্তি নির্দেশনা",
       "summary": "Official documents conflict on the current application deadline: the original circular source records 4 Jan 2027, while the current-cycle summary in the detailed instructions states 8 Dec 2026 23:59; a later paragraph in that PDF repeats the prior-cycle 4 Jan 2026 date. The application deadline remains Pending Review pending authority clarification. The admit-card window and 15 Jan 10:00–11:15 test are stated in the detailed instructions.",
       "publishedAt": null,
       "reviewStatus": "needs_review"
