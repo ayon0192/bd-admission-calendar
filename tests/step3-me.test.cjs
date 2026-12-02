@@ -63,7 +63,7 @@ test("page source: storage, wizard, reset-only data controls and privacy copy ar
   assert.match(js, /localStorage\.setItem\(V2_KEY/); assert.match(js, /localStorage\.removeItem\("bdac\.preferences\.v1"\)/);
   assert.doesNotMatch(js, /downloadPrefs|importPrefs|importFile|data-pf="export"|data-pf="import"/);
   const dataStart = js.indexOf("function dataHtml(){");
-  const dataEnd = js.indexOf("\\nfunction renderProfile()", dataStart);
+  const dataEnd = js.indexOf("\nfunction renderProfile()", dataStart);
   assert.ok(dataStart >= 0 && dataEnd > dataStart);
   assert.match(js.slice(dataStart, dataEnd), /data-pf="reset-ask"/);
   assert.match(js, /সব পছন্দ মুছো/); assert.match(js, /নিশ্চিত\?/); assert.match(js, /পরে করব/);
