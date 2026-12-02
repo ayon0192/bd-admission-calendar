@@ -9396,7 +9396,7 @@
       "sourceType": "official_admission_portal",
       "url": "https://admission.ru.ac.bd/index.php",
       "retrievedAt": "2026-12-03T01:16:00+06:00",
-      "documentReference": "Official RU portal rechecked 3 Dec: application window 15–30 Nov, admit card To Be Announced, unit tests 12/13/20 Feb; new notice says photo/selfie Accept/Reject status on 8 Dec and rejected applicants may replace photos/selfies without penalty through 20 Dec 18:00. Homepage's shifted 18:00 exam dates remain in conflict with signed notice/application portal; do not infer test times."
+      "documentReference": "Official RU portal rechecked 3 Dec: admit card To Be Announced; tests 12/13/20 Feb; photo/selfie status 8 Dec and rejected-photo corrections through 20 Dec 18:00. Homepage time-shift conflict with signed notice remains unresolved."
     },
     {
       "id": "src-ju-circular",
@@ -9412,7 +9412,7 @@
       "sourceType": "official_university_notice",
       "url": "https://jnu.ac.bd/assets/notice/9ea6d52bc7a947d600093ba06052e3cc.pdf",
       "retrievedAt": "2026-12-03T01:16:00+06:00",
-      "documentReference": "Official signed circular rechecked 3 Dec 2026: English section states HSC 2026 and application 25 Nov 12:00–10 Dec 23:59; Bangla section still prints HSC 2025 and the Unit E fee has an inconsistent numeric/word rendering. Portal has an earlier 22 Nov 10:00 timestamp; official university news says the process was inaugurated on 25 Nov. Keep the cycle Pending Review."
+      "documentReference": "Signed 11 Nov circular: English section says HSC 2026; Bangla says 2025; application 25 Nov 12:00–10 Dec 23:59; Unit E fee text conflicts. Portal shows 22 Nov 10:00; official news says launch 25 Nov. Keep Pending Review."
     },
     {
       "id": "src-kuet-portal",
@@ -9972,7 +9972,7 @@
       "sourceType": "official_university_notice",
       "url": "https://afmc.edu.bd/upload/FileUpload/1795701854.pdf",
       "retrievedAt": "2026-12-03T01:16:00+06:00",
-      "documentReference": "Official AFMC instructions: current-cycle section states applications 29 Nov–8 Dec 2026, BDT 1,000 fee payable within 24 hours, admit-card download 12–15 Jan 2027, and test 15 Jan 10:00–11:15 at seven cantonment centres. The same PDF later repeats 29 Nov 2025–4 Jan 2026 in an old-cycle paragraph; flag that stale text rather than applying it to 2026–27."
+      "documentReference": "Current-cycle summary states 29 Nov–8 Dec 2026, fee BDT 1,000 within 24h, admit card 12–15 Jan, test 15 Jan 10:00–11:15. Same PDF repeats 2025–26 dates; original official circular lists 4 Jan 2027, so deadline remains Pending Review."
     },
     {
       "id": "src-cou-admission-index",
