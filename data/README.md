@@ -5,7 +5,8 @@ Canonical structured dataset: `admission-records.json`.
 ## Coverage at this revision — checked 2 December 2026
 
 - 29 admission-route records and 29 admission-cycle records are retained, including BUP, AAUB, BMU and four separately tracked Army-operated private universities: BAUST Saidpur, BAUET, BAIUST and BAUST Khulna.
-- Current dataset: 69 unit/detail records, 130 calendar events, 13 circular/official-announcement records, 44 notice records (review status tracked) and 79 source records.
+- Current dataset: 69 unit/detail records, 130 calendar events, 13 circular/official-announcement records, 44 notice records (review status tracked) and 72 source records.
+- The 2 December cleanup removed seven unreferenced source entries, including obsolete duplicate portal references; all 72 remaining sources are linked from an admission route, cycle, detail, event, circular or notice. MBBS and BDS retain separate event rows because they are independently selectable calendar routes despite sharing DGME's combined schedule.
 - `exam.admitCard.availableFromOn` and `availableUntilOn` are optional date-only fields for official admit-card windows that publish dates but no daily opening/closing time; timed windows continue using the existing timestamp fields.
 - Official circular/portal sources and current-cycle milestones are recorded for DU, RU, JU, JnU, KUET, BUTEX and BMU; JnU's conflicting opening date and HSC-year wording remain Pending Review. Official CoU press releases now confirm its revised application window and unit-wise test schedule.
 - BUET and SUST schedule claims are now Pending Review: BUET is supported only by a Tier 3 report without a named responsible official or readable official circular; SUST dates are in a third-party press-release copy while the official site returned 403. CU, KU, RUET and GST remain authority-announced only where the report directly attributes a decision to a responsible official or committee.
