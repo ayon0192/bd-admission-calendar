@@ -7520,7 +7520,7 @@
     {
       "id": "MBBS-FEE-DEADLINE",
       "cycleId": "MBBS-2026-27",
-      "type": "application_deadline",
+      "type": "fee_payment_deadline",
       "title": "MBBS ভর্তি আবেদন ফি জমার শেষ সময়",
       "appliesToAllUnits": true,
       "startsAt": "2026-12-04T23:59:00+06:00",
@@ -7607,7 +7607,7 @@
     {
       "id": "BDS-FEE-DEADLINE",
       "cycleId": "BDS-2026-27",
-      "type": "application_deadline",
+      "type": "fee_payment_deadline",
       "title": "BDS ভর্তি আবেদন ফি জমার শেষ সময়",
       "appliesToAllUnits": true,
       "startsAt": "2026-12-04T23:59:00+06:00",
