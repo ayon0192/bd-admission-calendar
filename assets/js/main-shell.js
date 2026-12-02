@@ -232,86 +232,6 @@ function greetingText(){
 }
 function safeUrl(u){return typeof u==="string"&&/^https?:\/\//i.test(u)?u:"";}
 function badgeHtml(view){return '<span class="badge" data-tone="'+view.tone+'"><svg viewBox="0 0 24 24" aria-hidden="true">'+BADGE_ICON[view.tone]+'</svg>'+esc(view.label)+'</span>';}
-/* ==== ICS-LOGIC-START (pure RFC 5545 generator, no DOM; unit-tested) ==== */
-function icsEscape(s){return String(s??"").replace(/\\/g,"\\\\").replace(/;/g,"\\;").replace(/,/g,"\\,").replace(/\r?\n/g,"\\n");}
-function foldIcsLine(line){
- if(line.length<=70)return line;
- let out="",cur="";
- for(const ch of line){if(cur.length>=70){out+=(out?"\r\n ":"")+cur;cur=ch;}else cur+=ch;}
- if(cur)out+=(out?"\r\n ":"")+cur;
- return out;
-}
-function toIcsUtc(dateStr,timeStr){
- const ms=Date.parse(dateStr+"T"+timeStr+":00+06:00");
- const d=new Date(ms);
- return d.getUTCFullYear()+String(d.getUTCMonth()+1).padStart(2,"0")+String(d.getUTCDate()).padStart(2,"0")+"T"+String(d.getUTCHours()).padStart(2,"0")+String(d.getUTCMinutes()).padStart(2,"0")+String(d.getUTCSeconds()).padStart(2,"0")+"Z";
-}
-function toIcsDate(dateStr){return dateStr.replace(/-/g,"");}
-function icsAlarmsForEvent(known,offsets,summary){
- const list=Array.isArray(offsets)?offsets:[10080,4320,1440,180];
- return list.map(min=>{
-  let trigger="";
-  if(known){trigger=min%1440===0?("-P"+(min/1440)+"D"):("-PT"+min+"M");}
-  else{
-   if(min===180)trigger="PT8H";
-   else if(min%1440===0)trigger="-P"+(min/1440)+"D";
-   else trigger="-PT"+min+"M";
-  }
-  return ["BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:"+icsEscape(summary),"TRIGGER:"+trigger,"END:VALARM"].map(foldIcsLine).join("\r\n");
- }).join("\r\n");
-}
-function buildIcsEvent(e,offsets,nowIso){
- const known=evTimeKnown(e),sv=statusView(e),tent=sv.key==="possible"||sv.key==="pending"||!e.verified;
- const baseTitle=e.university+" — "+(e.title||TYPE_LABEL[e.type]||"ভর্তি কার্যক্রম")+(e.unit&&e.unit!=="সকল ইউনিট"?" ("+e.unit+")":"");
- const summary=tent?(baseTitle+" (সম্ভাব্য)"):baseTitle;
- const descParts=[];
- if(!known)descParts.push("সময় প্রকাশিত নয়; অফিসিয়াল সাইটে মিলিয়ে নাও।");
- descParts.push("অবস্থা: "+sv.label);
- if(e.sourceUrl)descParts.push("উৎস: "+e.sourceUrl);
- const desc=descParts.join("\n");
- const stamp=(nowIso||new Date().toISOString()).replace(/[-:]/g,"").replace(/\.\d{3}/,"");
- const lines=["BEGIN:VEVENT","UID:"+e.id+"@bd-admission-calendar.pages.dev","DTSTAMP:"+stamp];
- if(known){
-  const startUtc=toIcsUtc(e.date,e.time);
-  const endMs=Date.parse(e.date+"T"+e.time+":00+06:00")+3600000;
-  const ed=new Date(endMs);
-  const endUtc=ed.getUTCFullYear()+String(ed.getUTCMonth()+1).padStart(2,"0")+String(ed.getUTCDate()).padStart(2,"0")+"T"+String(ed.getUTCHours()).padStart(2,"0")+String(ed.getUTCMinutes()).padStart(2,"0")+String(ed.getUTCSeconds()).padStart(2,"0")+"Z";
-  lines.push("DTSTART:"+startUtc,"DTEND:"+endUtc);
- }else{
-  const endIso=addDaysISO(e.dateEnd||e.date,1);
-  lines.push("DTSTART;VALUE=DATE:"+toIcsDate(e.date),"DTEND;VALUE=DATE:"+toIcsDate(endIso));
- }
- lines.push("SUMMARY:"+icsEscape(summary),"DESCRIPTION:"+icsEscape(desc));
- if(e.sourceUrl)lines.push("URL:"+e.sourceUrl);
- const body=lines.map(foldIcsLine).join("\r\n");
- const alarms=icsAlarmsForEvent(known,offsets,summary);
- return body+(alarms?"\r\n"+alarms:"")+"\r\nEND:VEVENT";
-}
-function buildIcsCalendar(events,offsets,nowIso){
- const head=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//BD Admission Calendar//Vhorti Sohayika//BN","CALSCALE:GREGORIAN","METHOD:PUBLISH"].join("\r\n");
- const body=(events||[]).map(e=>buildIcsEvent(e,offsets,nowIso)).join("\r\n");
- return head+"\r\n"+(body?body+"\r\n":"")+"END:VCALENDAR\r\n";
-}
-/* ==== ICS-LOGIC-END ==== */
-function downloadIcsFile(filename,icsText){
- const blob=new Blob([icsText],{type:"text/calendar;charset=utf-8"});
- const a=document.createElement("a");
- a.href=URL.createObjectURL(blob);a.download=filename;document.body.appendChild(a);a.click();a.remove();
- setTimeout(()=>URL.revokeObjectURL(a.href),1500);
-}
-function icsButtonHtml(e){
- return '<button type="button" class="icon-btn calendar-add-btn" data-ics-id="'+esc(e.id)+'" aria-label="ফোনের ক্যালেন্ডারে যোগ করো" title="ফোনের ক্যালেন্ডারে যোগ করো"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M12 13v5M9.5 15.5h5"/></svg></button>';
-}
-function bulkIcsEvents(){
- const today=dhakaToday();
- const base=ADMISSION_EVENTS.filter(e=>!e.conflict&&(e.dateEnd||e.date)>=today&&!isTentativeEvent(e));
- if(!targetsEmpty(state.targets)){
-  const owners=unitOwners();
-  const mine=base.filter(e=>matchesTargets(e,state.targets,owners));
-  if(mine.length)return mine;
- }
- return base.filter(e=>DEADLINE_TYPES.includes(e.type)||e.type==="admission_test");
-}
 function mainAction(e){
  const uni=UNIVERSITIES.find(u=>u.id===e.universityId),portal=safeUrl(uni&&uni.admissionWebsite),notice=safeUrl(e.sourceUrl);
  const text=e.type==="admit_card_deadline"?"প্রবেশপত্র নাও · অফিসিয়াল সাইট":"আবেদন করো · অফিসিয়াল সাইট";
@@ -320,10 +240,16 @@ function mainAction(e){
  if(notice)return ext(notice,"বিজ্ঞপ্তি পড়ো · অফিসিয়াল সূত্র");
  return '<button class="btn btn-main" type="button" data-action="event-detail" data-id="'+esc(e.id)+'">উৎস দেখো</button>';
 }
+function eventSubtitle(e){
+ const kind=TYPE_LABEL[e.type]||"ইভেন্ট",title=String(e.title||"").trim(),unit=unitLabel(e.unit);
+ if(!unit||unit==="সকল ইউনিট")return (title&&title!==kind?title:kind)+" · সকল ইউনিট";
+ if(title&&title.toLowerCase().includes(String(e.unit||"").toLowerCase()))return title;
+ return kind+" · "+unit;
+}
 function checklistHtml(e){
  const key=appKey(e);
  return '<fieldset class="checklist" aria-label="আবেদনের ধাপ">'+checklistOf(e).map(s=>{const id="chk-"+key.replace(/[^A-Za-z0-9_-]/g,"_")+"-"+s.key+"-"+e.id.replace(/[^A-Za-z0-9_-]/g,"_");
-  return '<label class="check-chip" for="'+id+'"><input type="checkbox" id="'+id+'" data-check-key="'+esc(key)+'" data-check-step="'+s.key+'" data-event="'+esc(e.id)+'"'+(s.on?" checked":"")+'><span>'+esc(s.label)+'</span></label>';}).join("")+'</fieldset>';
+  return '<label class="check-chip" for="'+id+'"><input type="checkbox" id="'+id+'" data-check-key="'+esc(key)+'" data-check-step="'+s.key+'" data-event="'+esc(e.id)+'"'+(s.on?" checked":"")+'><span>'+esc(s.label)+'</span></label>';}).join("")+'<p class="cheer" data-cheer></p></fieldset>';
 }
 function deadlineCard(e){
  const sv=statusView(e),c=countdownInfo(e),p=dateParts(e.date),known=evTimeKnown(e),iso=known?e.date+"T"+e.time+":00+06:00":e.date;
@@ -332,9 +258,8 @@ function deadlineCard(e){
  return '<article class="deadline-card" data-id="'+esc(e.id)+'" data-status="'+sv.key+'" data-urgency="'+c.urgency+'">'+
   '<div class="deadline-top"><div class="dl-date" aria-hidden="true"><strong>'+p.day.toLocaleString("bn-BD")+'</strong><span>'+esc(p.month)+'</span></div>'+
   '<div class="deadline-heading"><div class="deadline-title-line"><h3>'+esc(e.university)+'</h3>'+(sv.key==="confirmed"?status:"")+'<span class="count-chip" data-end-id="'+esc(e.id)+'">'+esc(c.text)+'</span></div>'+
-  '<p class="dl-meta">'+esc(TYPE_LABEL[e.type]||"ইভেন্ট")+' · '+esc(unitLabel(e.unit))+'</p>'+
-  '<p class="dl-meta deadline-time"><time datetime="'+iso+'">'+when+'</time></p><div class="deadline-status">'+(sv.key==="confirmed"?"":status)+'</div></div></div>'+
-  '<div class="deadline-actions">'+mainAction(e)+icsButtonHtml(e)+'</div>'+checklistHtml(e)+'</article>';
+  '<p class="dl-meta">'+esc(eventSubtitle(e))+' · <time datetime="'+iso+'">'+when+'</time></p><div class="deadline-status">'+(sv.key==="confirmed"?"":status)+'</div></div></div>'+
+  '<div class="deadline-actions">'+mainAction(e)+'</div>'+checklistHtml(e)+'</article>';
 }
 function miniMonthHtml(){
  const t=dhakaToday(),[y,m]=t.split("-").map(Number),first=new Date(Date.UTC(y,m-1,1)),days=new Date(Date.UTC(y,m,0)).getUTCDate();
@@ -509,12 +434,8 @@ function applicationsHtml(){
  });
  return '<section class="rail-card"><h2>আমার আবেদন</h2>'+(rows.length?'<ul class="app-list">'+rows.join("")+'</ul>':'<p class="micro">এখনো কোনো আবেদনে চেকলিস্ট শুরু করোনি। "আজ" পেজের কার্ডে টিক দিলে এখানে দেখা যাবে।</p>')+'</section>';
 }
-function remindersHtml(){
- const on=loadV2().reminders.offsetsMinutes;
- return '<section class="rail-card"><h2>রিমাইন্ডার</h2><p class="micro">বাছা সময়গুলো ফোনের ক্যালেন্ডারে যোগ করার সময় কাজে লাগবে।</p><fieldset class="checklist"><legend>কখন মনে করিয়ে দেব?</legend>'+OFFSET_CHOICES.map(o=>'<div class="check-row"><input type="checkbox" id="off-'+o[0]+'" data-offset="'+o[0]+'"'+(on.includes(o[0])?" checked":"")+'><label for="off-'+o[0]+'">'+o[1]+'</label></div>').join("")+'</fieldset><button type="button" class="btn btn-main" data-ics-bulk="1">সব আসন্ন তারিখ ফোনের ক্যালেন্ডারে যোগ করো</button><p class="micro" id="icsBulkStatus" role="status"></p><p class="micro">নোটিফিকেশন এখন বন্ধ আছে। চালু করার বাটন না চাপলে কোনো অনুমতি চাওয়া হবে না।</p></section>';
-}
 function dataHtml(){
- return '<section class="rail-card"><h2>ডেটা</h2><div class="stack-sm"><button class="btn" type="button" data-pf="export">পছন্দ এক্সপোর্ট (ফাইল)</button><button class="btn" type="button" data-pf="import">ফাইল থেকে ইমপোর্ট</button><input type="file" id="importFile" accept="application/json,.json" hidden>'+
+ return '<section class="rail-card"><h2>ডেটা নিয়ন্ত্রণ</h2><p class="micro">লক্ষ্য ও আবেদনের টিক শুধু আপনার ফোনের ব্রাউজারেই থাকে।</p><div class="stack-sm">'+
   (state.resetAsk?'<div class="confirm-box" role="alertdialog" aria-labelledby="resetTitle"><p id="resetTitle"><strong>নিশ্চিত?</strong> পছন্দ, লক্ষ্য আর চেকলিস্ট সব মুছে যাবে। এটা ফেরানো যাবে না।</p><div class="wiz-actions"><button class="btn" type="button" data-pf="reset-no">না, থাক</button><button class="btn btn-main" type="button" data-pf="reset-yes">হ্যাঁ, সব মুছো</button></div></div>':'<button class="btn" type="button" data-pf="reset-ask">সব পছন্দ মুছো</button>')+
   '<p class="micro" id="pfStatus" role="status">'+esc(state.pfMessage||"")+'</p></div></section>';
 }
@@ -523,35 +444,11 @@ function renderProfile(){
  if(state.wizard){root.innerHTML='<div class="me">'+wizardHtml()+'</div>';return;}
  const summary=targetSummary(state.targets),updated=dataUpdatedLabel();
  root.innerHTML='<header class="today-head"><h1>আমি</h1><p class="subtext">তোমার পছন্দ শুধু এই ফোনের ব্রাউজারে থাকে। কোনো লগইন নেই।</p></header>'+prunedNote()+
-  '<div class="me"><div class="me-col"><section class="rail-card"><h2>আমার লক্ষ্য</h2>'+(summary?'<p>'+esc(summary)+'</p>':'<p class="micro">এখনো লক্ষ্য ঠিক করা হয়নি।</p>')+'<button class="btn" type="button" data-pf="wizard">'+(summary?"বদলাও":"লক্ষ্য ঠিক করো")+'</button></section>'+applicationsHtml()+remindersHtml()+'</div>'+
-  '<div class="me-col">'+
-  '<section class="rail-card"><h2>গোপনীয়তা</h2><p>তোমার পছন্দ শুধু এই ফোনের ব্রাউজারে থাকে। কোনো লগইন নেই।</p></section>'+dataHtml()+'</div></div>'+
+  '<div class="me"><div class="me-col"><section class="rail-card"><h2>আমার লক্ষ্য</h2>'+(summary?'<p>'+esc(summary)+'</p>':'<p class="micro">এখনো লক্ষ্য ঠিক করা হয়নি।</p>')+'<button class="btn" type="button" data-pf="wizard">'+(summary?"বদলাও":"লক্ষ্য ঠিক করো")+'</button></section>'+applicationsHtml()+'</div>'+
+  '<div class="me-col">'+dataHtml()+'</div></div>'+
   '<p class="micro today-foot">তথ্য হালনাগাদ: '+(updated?esc(updated):"প্রকাশিত হয়নি")+' · '+UNIVERSITIES.length.toLocaleString("bn-BD")+'টি প্রতিষ্ঠান · '+ADMISSION_EVENTS.length.toLocaleString("bn-BD")+'টি ইভেন্ট।</p>';
 }
 function focusEl(id){const el=$(id);if(el){el.setAttribute("tabindex","-1");el.focus();}}
-function downloadPrefs(){
- const blob=new Blob([JSON.stringify(loadV2(),null,2)],{type:"application/json"}),a=document.createElement("a");
- a.href=URL.createObjectURL(blob);a.download="bd-admission-preferences-"+dhakaToday()+".json";document.body.appendChild(a);a.click();a.remove();
- setTimeout(()=>URL.revokeObjectURL(a.href),1000);
- state.pfMessage="ফাইল নামানো হয়েছে।";
-}
-function importPrefs(file){
- if(!file)return;
- const fail=()=>{state.pfMessage="ফাইলটি ঠিক নেই, তাই কিছু বদলাইনি।";renderProfile();};
- if(file.size>51200)return fail();
- const rd=new FileReader();
- rd.onerror=fail;
- rd.onload=()=>{
-  let raw=null;try{raw=JSON.parse(String(rd.result));}catch(err){return fail();}
-  const o=validateStore(raw,storeCtx());if(!o)return fail();
-  o.targets=cleanTargets(o.targets,storeCtx()).targets;
-  v2Memory=o;flushV2();
-  state.theme=o.theme;state.targets=o.targets;state.onboarding=o.onboarding;state.pruned=0;
-  state.calendarFilters=Object.assign({},o.calendar.filters);state.reminderFilters=Object.assign({},o.reminders.filters);
-  state.pfMessage="ইমপোর্ট হয়েছে।";applyTheme();renderAll();
- };
- rd.readAsText(file);
-}
 function wizardStep(n){
  const d=state.draft;
  if(n===2&&d.groupIds.length)d.universityIds=d.universityIds.filter(id=>{const u=UNIVERSITIES.find(x=>x.id===id);return u&&d.groupIds.includes(u.institutionGroup);});
@@ -569,8 +466,6 @@ function bindProfile(){
   else if(a==="wiz-save"){b.dispatchEvent(new Event("wizsave",{bubbles:true}));}
   else if(a==="wiz-cancel"){state.wizard=0;renderProfile();focusEl("page-profile");}
   else if(a==="theme"){state.theme=state.theme==="dark"?"light":"dark";persistPrefs();applyTheme();renderProfile();const t=document.querySelector('[data-pf="theme"]');if(t)t.focus();}
-  else if(a==="export"){downloadPrefs();renderProfile();}
-  else if(a==="import"){const f=$("importFile");if(f)f.click();}
   else if(a==="reset-ask"){state.resetAsk=true;renderProfile();}
   else if(a==="reset-no"){state.resetAsk=false;renderProfile();}
   else if(a==="reset-yes"){clearTimeout(v2Timer);v2Timer=0;v2Memory=null;try{localStorage.removeItem(V2_KEY);localStorage.removeItem("bdac.preferences.v1");}catch(err){}location.reload();}
@@ -581,8 +476,6 @@ function bindProfile(){
  document.addEventListener("change",ev=>{
   const t=ev.target;
   if(t.dataset&&t.dataset.wiz){const list=state.draft[t.dataset.wiz],i=list.indexOf(t.value);if(t.checked&&i<0)list.push(t.value);if(!t.checked&&i>=0)list.splice(i,1);}
-  else if(t.dataset&&t.dataset.offset){const o=loadV2(),n=Number(t.dataset.offset);o.reminders.offsetsMinutes=ALLOWED_OFFSETS.filter(x=>x===n?t.checked:o.reminders.offsetsMinutes.includes(x));saveV2();}
-  else if(t.id==="importFile"){importPrefs(t.files&&t.files[0]);t.value="";}
  });
 }
 function tickCountdowns(){
@@ -603,9 +496,9 @@ function bindToday(){
   const box=ev.target.closest&&ev.target.closest("[data-check-key]");if(!box)return;
   const o=loadV2(),key=box.dataset.checkKey,rec=o.checklist[key]||(o.checklist[key]={});
   rec[box.dataset.checkStep]=box.checked;rec.updatedAt=new Date().toISOString();saveV2();
-  const e=ADMISSION_EVENTS.find(x=>x.id===box.dataset.event),note=box.closest(".checklist").querySelector("[data-cheer]");
+  const e=ADMISSION_EVENTS.find(x=>x.id===box.dataset.event),note=box.closest(".checklist")?.querySelector("[data-cheer]");
   const all=e&&isAppDone(e);
-  if(box.checked)note.textContent=all?"সব ধাপ শেষ! এটা নিশ্চিন্ত।":CHEERS[cheerIndex++%CHEERS.length];else note.textContent="";
+  if(note){if(box.checked)note.textContent=all?"সব ধাপ শেষ! এটা নিশ্চিন্ত।":CHEERS[cheerIndex++%CHEERS.length];else note.textContent="";}
   if(all){clearTimeout(doneTimer);doneTimer=setTimeout(()=>{if(state.page==="dashboard"){renderDashboard();const h=$("nearTitle");if(h){h.setAttribute("tabindex","-1");h.focus({preventScroll:true});}}},1600);}
  });
 }
@@ -761,16 +654,13 @@ function renderCalEventRow(e,compactDate=false){
  const dateText=e.dateEnd?dateLabel(e.date)+" – "+dateLabel(e.dateEnd):dateLabel(e.date);
  const timeText=known?timeLabel(e.time):"সময় প্রকাশিত নয়";
  const urgentChip=c.urgency==="past"?'<span class="count-chip">শেষ হয়েছে</span>':'<span class="count-chip" data-urgency="'+c.urgency+'">'+esc(c.text)+'</span>';
- const title=e.title||TYPE_LABEL[e.type]||"ভর্তি কার্যক্রম";
  const status=sv.key==="confirmed"?'<span class="verified-mark" role="img" aria-label="অফিসিয়াল সূত্রে নিশ্চিত" title="অফিসিয়াল সূত্রে নিশ্চিত"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 9 4-1 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>':badgeHtml(sv);
- const possessive=e.university.endsWith("য়")?e.university.slice(0,-1)+"য়ের":e.university+"-এর";
- const detailLabel=compactDate?possessive+" বিস্তারিত":"বিস্তারিত";
  return '<article class="cal-event-row" data-status="'+sv.key+'" data-urgency="'+c.urgency+'">'+
   '<div class="cal-event-top"><span class="cal-type-badge" data-kind="'+sh.cls+'"><span aria-hidden="true">'+sh.sym+'</span> '+esc(TYPE_LABEL[e.type]||sh.label)+'</span>'+status+'</div>'+
   '<h4 class="cal-event-uni">'+esc(e.university)+'</h4>'+
-  '<p class="dl-meta">'+esc(title)+' · '+esc(unitLabel(e.unit))+'</p>'+
+  '<p class="dl-meta">'+esc(eventSubtitle(e))+'</p>'+
   '<p class="dl-meta cal-event-time">'+(compactDate?esc(timeText):esc(dateText)+" · "+esc(timeText))+'</p>'+
-  '<div class="cal-event-foot">'+urgentChip+'<div class="row wrap">'+icsButtonHtml(e)+'<button class="btn small" type="button" data-action="event-detail" data-id="'+esc(e.id)+'">'+esc(detailLabel)+'<span class="sr-only"> — '+esc(e.university)+' · '+esc(title)+'</span></button></div></div></article>';
+  '<div class="cal-event-foot">'+urgentChip+'<button class="btn small" type="button" data-action="event-detail" data-id="'+esc(e.id)+'">বিস্তারিত<span class="sr-only"> — '+esc(e.university)+'</span></button></div></article>';
 }
 function renderCalendarLegend(){
  const items=[["open","●","আবেদন শুরু"],["deadline","◆","আবেদনের শেষ"],["deadline","◇","ফি জমার শেষ"],["admit","▲","প্রবেশপত্র"],["exam","■","ভর্তি পরীক্ষা"],["result","★","ফল"]];
@@ -812,7 +702,7 @@ function updateCalendarResults(){
  const events=filteredCalendarEvents();
  const cnt=$("calResultCount");if(cnt)cnt.textContent=resultCountText(events.length);
  const chips=$("calActiveChips");if(chips)chips.innerHTML=renderCalChipsHtml();
- const badge=$("calFilterCount");if(badge){const n=activeCalendarChips().length;badge.textContent=n?n.toLocaleString("bn-BD"):"";badge.hidden=!n;}
+ const badge=$("selectionFilterCount");if(badge){const n=activeCalendarChips().length;badge.textContent=n.toLocaleString("bn-BD");badge.hidden=!n;}
  const sc=$("calSheetCount");if(sc)sc.textContent=events.length.toLocaleString("bn-BD")+"টি ইভেন্ট";
  const done=$("calFilterDoneBtn");if(done)done.textContent="ফলাফল দেখো ("+events.length.toLocaleString("bn-BD")+")";
  const res=$("calResults");if(res)res.innerHTML=renderCalendarResultsHtml(events);
@@ -845,8 +735,9 @@ function renderCalendarView(events){
   const selected=state.selectedDate||state.year+"-"+String(state.month).padStart(2,"0")+"-01";
   const calendar='<div class="calendar-wrap"><div class="calendar-head">'+weekDayHeaders(CALENDAR_WEEK_START).map(x=>'<span>'+x+'</span>').join("")+'</div><div class="calendar-days">'+grid.cells.map(c=>{
    const ev=events.filter(x=>eventMatchesDate(x,c.key));
-   const dots=ev.slice(0,3).map(x=>{const sh=eventTypeShape(x.type),unit=calendarUnitShort(x.unit),kind=calendarEventShort(x.type),label=[x.universityId||"",unit,kind].filter(Boolean).join(" ");return '<span class="day-dot-item" title="'+esc(x.university+" · "+(x.unit||"")+" · "+(sh.label||""))+'"><i class="cal-dot '+sh.cls+'" aria-hidden="true">'+sh.sym+'</i><span>'+esc(label)+'</span></span>';}).join("")+(ev.length>3?'<span class="day-more">+'+(ev.length-3).toLocaleString("bn-BD")+'</span>':"");
-   return '<div class="day'+(c.inMonth?"":" muted-day")+'"><button type="button" class="day-select" data-select-date="'+c.key+'" aria-current="'+(c.key===todayKey?"date":"false")+'" aria-pressed="'+(c.key===selected)+'" aria-label="'+esc(dateLabel(c.key))+(ev.length?", "+ev.length.toLocaleString("bn-BD")+"টি ইভেন্ট":"")+'"><span class="cal-day-num">'+c.day.toLocaleString("bn-BD")+'</span></button><div class="day-dots">'+dots+'</div></div>';
+   const dots=ev.slice(0,3).map(x=>{const sh=eventTypeShape(x.type);return '<i class="cal-dot '+sh.cls+'" aria-hidden="true">'+sh.sym+'</i>';}).join("")+(ev.length>3?'<span class="day-more">+'+(ev.length-3).toLocaleString("bn-BD")+'</span>':"");
+   const desktopEvents=ev.slice(0,2).map(x=>{const sh=eventTypeShape(x.type),unit=calendarUnitShort(x.unit);return '<button type="button" class="day-event '+sh.cls+'" data-select-date="'+c.key+'">'+esc((x.universityId||"")+(unit&&unit!=="সব"?" · "+unit:"")+" ("+calendarEventShort(x.type)+")")+'</button>';}).join("")+(ev.length>2?'<span class="day-more">+'+(ev.length-2).toLocaleString("bn-BD")+' আরও</span>':"");
+   return '<div class="day'+(c.inMonth?"":" muted-day")+'"><button type="button" class="day-select" data-select-date="'+c.key+'" aria-current="'+(c.key===todayKey?"date":"false")+'" aria-pressed="'+(c.key===selected)+'" aria-label="'+esc(dateLabel(c.key))+(ev.length?", "+ev.length.toLocaleString("bn-BD")+"টি ইভেন্ট":"")+'"><span class="cal-day-num">'+c.day.toLocaleString("bn-BD")+'</span></button><div class="day-dots">'+dots+'</div><div class="day-events">'+desktopEvents+'</div></div>';
   }).join("")+'</div></div>';
   const dayEvents=events.filter(x=>eventMatchesDate(x,selected)).sort((a,b)=>((TYPE_ORDER[a.type]??9)-(TYPE_ORDER[b.type]??9))||a.university.localeCompare(b.university,"bn"));
   return calendar+'<section class="calendar-selected selected-day-events"><h3>'+esc(dateLabel(selected))+'</h3>'+(dayEvents.length?'<div class="event-list">'+dayEvents.map(e=>renderCalEventRow(e,true)).join("")+'</div>':emptyState("এই দিনে কোনো ইভেন্ট নেই","অন্য তারিখ বেছে দেখো।"))+'</section>';
@@ -1151,7 +1042,7 @@ function renderAll(){if(state.page!=="dashboard")stopTodayTimer();
  });
  $("topTitle").textContent=PAGE_TITLES[state.page];
  const topFilter=$("calendarSelectionToggle");if(topFilter)topFilter.hidden=state.page!=="calendar"||isDesktopCal();
- renderDashboard();renderCalendar();renderUniversities();renderInfo();renderNotices();renderProfile();
+ renderDashboard();renderCalendar();renderUniversities();renderProfile();
 }
 function focusPage(){
  const page=$("page-"+state.page),heading=page&&(page.querySelector("h1")||page.querySelector("h2"));
@@ -1168,8 +1059,18 @@ function goPage(p){
 window.addEventListener("hashchange",()=>{const prevView=state.universityView,p=pageFromHash();state.page=p;renderAll();clearPageTimers();
 if(p==="universities"&&prevView==="detail"&&state.universityView==="list"){requestAnimationFrame(()=>window.scrollTo(0,state.uniScrollY||0));}else focusPage();});
 
-function showMessage(title,message){$("sourceTitle").textContent=title;$("sourceMessage").textContent=message;$("sourceModal").classList.add("open");$("closeSource").focus();}
-function showSource(){const sources=ADMISSION_SOURCES.map(x=>x.label+" — "+x.url).join("\n");showMessage("অফিসিয়াল উৎস",sources||"অফিসিয়াল উৎস এখনো যোগ করা হয়নি।");}
+function showMessage(title,message,linkUrl,linkLabel){
+ $("sourceTitle").textContent=title;
+ const box=$("sourceMessage");box.textContent="";
+ const p=document.createElement("p");p.textContent=message;box.appendChild(p);
+ const href=safeUrl(linkUrl);
+ if(href){
+  const a=document.createElement("a");a.className="btn btn-main mt-10";a.href=href;a.target="_blank";a.rel="noopener noreferrer";
+  a.textContent=linkLabel||"অফিসিয়াল সূত্র দেখো";box.appendChild(a);
+ }
+ $("sourceModal").classList.add("open");$("closeSource").focus();
+}
+function showSource(){showMessage("অফিসিয়াল উৎস","সব বিশ্ববিদ্যালয়ের যাচাইকৃত বিজ্ঞপ্তি ও সরকারি সূত্র দেখতে ভার্সিটি পাতায় 'সব বিজ্ঞপ্তি ও সরকারি সূত্র' অংশটি দেখুন।");}
 function closeModals(){document.querySelectorAll(".modal-backdrop").forEach(x=>x.classList.remove("open"));}
 function bindGlobal(){
  document.addEventListener("click",e=>{
@@ -1183,10 +1084,8 @@ function bindGlobal(){
   const ureset=e.target.closest("[data-uni-reset]");if(ureset){state.uniSearch="";state.uniGroup="all";renderUniversities();return;}
   const nk=e.target.closest("[data-notice-kind]");if(nk){state.noticeKind=nk.dataset.noticeKind;state.noticeLimit=20;renderNotices();return;}
   const nr=e.target.closest("[data-notice-reset]");if(nr){state.noticeSearch="";state.noticeKind="all";renderNotices();return;}
-  const icsOne=e.target.closest("[data-ics-id]");if(icsOne){const ev=ADMISSION_EVENTS.find(x=>x.id===icsOne.dataset.icsId);if(ev){const off=loadV2().reminders.offsetsMinutes;downloadIcsFile((ev.id||"admission")+".ics",buildIcsCalendar([ev],off));}return;}
   const more=e.target.closest("[data-show-more]");
   if(more){const w=more.dataset.showMore;if(w==="cal"){state.calLimit+=20;updateCalendarResults();}else if(w==="uni"){state.uniLimit+=20;updateUniCardsOnly();}else if(w==="notice"){state.noticeLimit+=20;renderNoticeListOnly(buildNoticeFeed(ADMISSION_CIRCULARS,ADMISSION_NOTICES,ADMISSION_SOURCES));}return;}
-  const icsBulk=e.target.closest("[data-ics-bulk]");if(icsBulk){const list=bulkIcsEvents(),st=$("icsBulkStatus");if(!list.length){if(st)st.textContent="এই মুহূর্তে রপ্তানি করার মতো আসন্ন পাকা তারিখ নেই।";return;}const off=loadV2().reminders.offsetsMinutes;downloadIcsFile("bd-admission-"+dhakaToday()+".ics",buildIcsCalendar(list,off));if(st)st.textContent=list.length.toLocaleString("bn-BD")+"টি ইভেন্টের ক্যালেন্ডার ফাইল নামানো হয়েছে।";return;}
   const day=e.target.closest("[data-select-date]");if(day){state.selectedDate=day.dataset.selectDate;renderCalendar();return;}
   const uniRow=e.target.closest("[data-uni-row]");if(uniRow&&!e.target.closest("button,a")){state.uniScrollY=window.scrollY||0;state.selectedUni=uniRow.dataset.uniRow;state.selectedUniUnit=defaultUniUnit(state.selectedUni);state.uniTab="overview";state.universityView="detail";location.hash="universities/"+encodeURIComponent(state.selectedUni)+"/overview";return;}
   const multiAction=e.target.closest("[data-multi-filter-action]");if(multiAction){const container=multiAction.closest("[data-multi-filter]");updateMultiFilterFromContainer(container,multiAction.dataset.multiFilterAction);return;}
@@ -1198,7 +1097,7 @@ function bindGlobal(){
    if(a==="favourite"){const L=state.targets.universityIds,i=L.indexOf(action.dataset.id);if(i<0)L.push(action.dataset.id);else L.splice(i,1);persistPrefs();renderAll();}
    if(a==="clear-search"){state.search="";resetMultiFilters("calendar");}
    if(a==="prev-month"||a==="next-month"){const step=a==="prev-month"?-1:1;if(state.view==="week")state.weekStart=addDaysISO(state.weekStart,step*7);else shiftMonth(step);renderCalendar();}
-   if(a==="event-detail"){const ev=ADMISSION_EVENTS.find(x=>x.id===action.dataset.id);if(ev)showMessage("ইভেন্টের বিস্তারিত",ev.university+" · "+(TYPE_LABEL[ev.type]||"ইভেন্ট")+" · "+eventDateLabel(ev)+" · "+(evTimeKnown(ev)?timeLabel(ev.time):"সময় প্রকাশিত নয়")+" · "+statusView(ev).label+(ev.sourceUrl?" · সূত্র: "+ev.sourceUrl:""));}
+   if(a==="event-detail"){const ev=ADMISSION_EVENTS.find(x=>x.id===action.dataset.id);if(ev)showMessage(ev.university,(TYPE_LABEL[ev.type]||"ইভেন্ট")+(ev.unit&&ev.unit!=="সকল ইউনিট"?" ("+unitLabel(ev.unit)+")":"")+" · "+eventDateLabel(ev)+" · "+(evTimeKnown(ev)?timeLabel(ev.time):"সময় প্রকাশিত নয়")+" · "+statusView(ev).label,ev.sourceUrl,"অফিসিয়াল সূত্র দেখো");}
   }
  });
  document.querySelectorAll(".theme-toggle").forEach(themeButton=>themeButton.addEventListener("click",()=>{
@@ -1250,9 +1149,9 @@ document.addEventListener("toggle",e=>{const details=e.target;if(details&&detail
 if(typeof window!=="undefined"&&typeof window.matchMedia==="function"){const mq=window.matchMedia("(min-width:1100px)");if(mq.addEventListener)mq.addEventListener("change",()=>{if(state.page==="calendar"){state.filterSheetOpen=false;renderCalendar();}});}
  $("mainContent").addEventListener("change",e=>{
  if(e.target.id==="infoUniversity"){state.selectedUni=e.target.value;renderInfo();return;}
- if(e.target.id==="onlyMyTargetsToggle"){state.onlyMyTargets=e.target.checked;persistPrefs();renderCalendar();return;}
- if(e.target.id==="showTentativeToggle"){state.showTentative=e.target.checked;renderCalendar();return;}
- if(e.target.id==="showPastToggle"){state.showPast=e.target.checked;renderCalendar();return;}
+ if(e.target.id==="onlyMyTargetsToggle"){state.onlyMyTargets=e.target.checked;persistPrefs();updateCalendarResults();return;}
+ if(e.target.id==="showTentativeToggle"){state.showTentative=e.target.checked;updateCalendarResults();return;}
+ if(e.target.id==="showPastToggle"){state.showPast=e.target.checked;updateCalendarResults();return;}
  const option=e.target.closest&&e.target.closest("input[data-filter-option]");
  if(option){
   const scope=option.dataset.filterScope,name=option.dataset.filterName,container=option.closest("[data-multi-filter]");

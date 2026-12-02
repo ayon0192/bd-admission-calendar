@@ -29,8 +29,7 @@ test("service worker caches the redesigned shell, AI, owner-select and release a
  const cacheVersion=build.match(/admission-calendar-v[0-9]+-[a-z0-9-]+/)?.[0];
  assert.ok(cacheVersion);
  assert.ok(sw.includes(cacheVersion));
-  assert.match(sw, /owner-select\.css/);
-  assert.match(sw, /owner-select\.js/);
+  assert.doesNotMatch(sw, /owner-select/);
 });
 
 test("release-updates uses five-minute foreground polling without a Worker WebSocket", () => {

@@ -32,7 +32,7 @@ test("typography: base hierarchy and approved compact 44px touch targets", () =>
   assert.match(shell, /h1\{font-size:24px/); assert.match(shell, /h1\{font-size:28px\}/);
   assert.match(shell, /h2\{font-size:20px/); assert.match(shell, /h3\{font-size:17px/);
   assert.match(shell, /\.btn\{min-height:48px/); assert.match(shell, /\.icon-btn\{width:48px;height:48px/);
-  assert.match(shell, /--tap:44px/); assert.match(shell, /calendar-add-btn/);
+  assert.match(shell, /--tap:44px/);
 });
 test("fonts: self-hosted fallback Hind Siliguri and Noto Sans Bengali-first stack", () => {
   const css = read("assets/css/fonts.css");

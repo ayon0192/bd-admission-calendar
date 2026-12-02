@@ -16,14 +16,13 @@ test("mobile navigation has exactly four destinations and notices are nested und
   assert.match(js, /parts\[1\]==="notices"/);
 });
 
-test("owner element selection is launched from the top-bar icon and removed from the AI panel", () => {
+test("topbar has accessible filter pill without hidden owner-select cursor", () => {
   const topbarStart = html.indexOf('<header class="topbar"');
   const topbarEnd = html.indexOf("</header>", topbarStart);
   assert.ok(topbarStart >= 0 && topbarEnd > topbarStart);
   const topbar = html.slice(topbarStart, topbarEnd);
-  assert.match(topbar, /id="ownerSelectToggle"[^>]*data-owner-select-trigger/);
+  assert.doesNotMatch(topbar, /id="ownerSelectToggle"|data-owner-select-trigger/);
   assert.match(topbar, /id="calendarSelectionToggle"/);
-  assert.doesNotMatch(topbar, /<span>নির্বাচন<\/span>/);
   assert.match(topbar, /selectionFilterCount/);
   assert.doesNotMatch(ai, /data-owner-select-trigger|bdac-ai__select|উপাদান নির্বাচন/);
 });
@@ -39,7 +38,7 @@ test("today deadline cards avoid repeated dates and keep checkboxes as inline ch
 test("calendar uses compact day cells and a collapsed legend", () => {
   assert.match(js, /class="cal-day-num"/);
   assert.match(js, /cal-legend-fold/);
-  assert.match(css, /\.day\{height:56px;min-height:56px/);
+  assert.match(css, /\.day\{height:auto;min-height:56px/);
 });
 
 test("university list is row-based and notice tab is named correctly", () => {
