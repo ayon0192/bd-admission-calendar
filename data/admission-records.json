@@ -1078,6 +1078,12 @@
             "supports": [
               "reported membership list identifies PUST among the GST cluster institutions"
             ]
+          },
+          {
+            "sourceId": "src-pust-ug-notices",
+            "supports": [
+              "official undergraduate notices page rechecked 3 Dec; only 2025–26 entries visible; PUST follows shared GST admission"
+            ]
           }
         ],
         "changeNote": "PUST participates through the GST cluster; shared test dates are listed under GST, not duplicated here."
@@ -1383,6 +1389,12 @@
             "sourceId": "src-gst-unit-times-observer",
             "supports": [
               "unit-wise date and time report following the committee meeting"
+            ]
+          },
+          {
+            "sourceId": "src-gst-admission-portal",
+            "supports": [
+              "official central portal rechecked 3 Dec 2026; no readable 2026–27 circular extracted"
             ]
           }
         ],
@@ -3956,6 +3968,12 @@
             "supports": [
               "unit-wise date and time report following the committee meeting"
             ]
+          },
+          {
+            "sourceId": "src-gst-admission-portal",
+            "supports": [
+              "official central portal rechecked 3 Dec 2026; no readable current-cycle circular extracted"
+            ]
           }
         ],
         "changeNote": "GST ভর্তি কমিটির সহ-আহ্বায়কের বক্তব্য ও ইউনিটভিত্তিক প্রকাশিত সময়সূচির সংবাদ মিলিয়ে তারিখ নির্ধারণ করা হয়েছে; আবেদন বিজ্ঞপ্তি প্রকাশিত হলে পুনরায় আপডেট হবে।"
@@ -3988,6 +4006,12 @@
             "sourceId": "src-gst-unit-times-observer",
             "supports": [
               "unit-wise date and time report following the committee meeting"
+            ]
+          },
+          {
+            "sourceId": "src-gst-admission-portal",
+            "supports": [
+              "official central portal rechecked 3 Dec 2026; no readable current-cycle circular extracted"
             ]
           }
         ],
@@ -4022,6 +4046,12 @@
             "supports": [
               "unit-wise date and time report following the committee meeting"
             ]
+          },
+          {
+            "sourceId": "src-gst-admission-portal",
+            "supports": [
+              "official central portal rechecked 3 Dec 2026; no readable current-cycle circular extracted"
+            ]
           }
         ],
         "changeNote": "GST ভর্তি কমিটির সহ-আহ্বায়কের বক্তব্য ও ইউনিটভিত্তিক প্রকাশিত সময়সূচির সংবাদ মিলিয়ে তারিখ নির্ধারণ করা হয়েছে; আবেদন বিজ্ঞপ্তি প্রকাশিত হলে পুনরায় আপডেট হবে।"
@@ -4055,6 +4085,12 @@
             "supports": [
               "unit-wise date and time report following the committee meeting"
             ]
+          },
+          {
+            "sourceId": "src-gst-admission-portal",
+            "supports": [
+              "official central portal rechecked 3 Dec 2026; no readable current-cycle circular extracted"
+            ]
           }
         ],
         "changeNote": "GST ভর্তি কমিটির সহ-আহ্বায়কের বক্তব্য ও ইউনিটভিত্তিক প্রকাশিত সময়সূচির সংবাদ মিলিয়ে তারিখ নির্ধারণ করা হয়েছে; আবেদন বিজ্ঞপ্তি প্রকাশিত হলে পুনরায় আপডেট হবে।"
@@ -4086,6 +4122,12 @@
             "sourceId": "src-gst-unit-times-observer",
             "supports": [
               "reported membership list identifies PUST among the GST cluster institutions"
+            ]
+          },
+          {
+            "sourceId": "src-pust-ug-notices",
+            "supports": [
+              "official PUST undergraduate notices page lists only 2025–26 GST admission notices; no separate 2026–27 PUST schedule"
             ]
           }
         ],
@@ -9319,6 +9361,24 @@
       "summary": "The current DGME instructions confirm application, fee payment, admit-card and test dates, but do not provide a 2026–27 BDS result/merit-list publication date, waiting-list rounds, college choice/allocation/migration or final admission/document/payment deadline. These later stages remain Pending Review until DGME publishes the relevant instructions; no dates are inferred.",
       "publishedAt": null,
       "reviewStatus": "needs_review"
+    },
+    {
+      "id": "GST-CURRENT-CYCLE-OFFICIAL-PORTAL-UNREADABLE-2026-27",
+      "cycleId": "GST-2026-27",
+      "sourceId": "src-gst-admission-portal",
+      "title": "GST 2026–27 central portal could not be read during audit",
+      "summary": "The official central admission portal was rechecked on 3 Dec 2026 but could not be fetched/read. Unit test dates remain supported by Tier-3 reporting of committee decisions only; application dates, fees, eligibility, admit-card, centres and post-test stages are Pending Review.",
+      "publishedAt": null,
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "PUST-2026-27-SHARED-GST-ROUTE-AND-GAPS",
+      "cycleId": "PUST-2026-27",
+      "sourceId": "src-pust-ug-notices",
+      "title": "PUST 2026–27 undergraduate admission is tracked through the shared GST route",
+      "summary": "PUST's official undergraduate admission page rechecked 3 Dec lists 2025–26 notices only. No separate 2026–27 PUST circular or dates were found; avoid duplicating GST dates. PUST-specific subject allocation and final reporting instructions remain Pending Review.",
+      "publishedAt": null,
+      "reviewStatus": "needs_review"
     }
   ],
   "sources": [
@@ -9921,6 +9981,22 @@
       "url": "https://www.cou.ac.bd/admission",
       "retrievedAt": "2026-12-03T01:16:00+06:00",
       "documentReference": "Official admission archive checked 3 Dec 2026: undergraduate entries visible in the archive are labelled 2025–26; no 2026–27 prospectus/fee/eligibility/admit-card/result or post-test schedule was exposed. Current 2026–27 dates remain supported by the official 24 Sep and 11 Nov press releases."
+    },
+    {
+      "id": "src-gst-admission-portal",
+      "label": "GST central admission portal — 2026–27 undergraduate admission",
+      "sourceType": "official_admission_portal",
+      "url": "https://gstadmission.ac.bd/",
+      "retrievedAt": "2026-12-03T01:16:00+06:00",
+      "documentReference": "Official GST central portal rechecked 3 Dec 2026; page could not be fetched/read in this audit. No current-cycle official circular or admission schedule was extracted; reported dates remain authority-attributed/Tier 3 and are not upgraded to officially confirmed."
+    },
+    {
+      "id": "src-pust-ug-notices",
+      "label": "PUST official undergraduate admission notices",
+      "sourceType": "official_admission_portal",
+      "url": "https://pust.ac.bd/admission/undergraduate",
+      "retrievedAt": "2026-12-03T01:16:00+06:00",
+      "documentReference": "Official PUST undergraduate admission page rechecked 3 Dec 2026; visible notices are for 2025–26, including previous GST admission and final-admission notices. No separate 2026–27 PUST admission schedule was listed; PUST's current cycle is tracked through the shared GST route."
     }
   ]
 }
