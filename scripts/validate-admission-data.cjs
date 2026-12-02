@@ -35,7 +35,10 @@ for (const detail of data.admissionDetails) {
   }
 }
 const event = id => data.events.find(x => x.id === id);
-if (!event("DU-APP-DEADLINE") || event("DU-APP-DEADLINE").startsAt !== "2026-11-28T00:00:00+06:00") throw new Error("DU extended deadline is missing or incorrect.");
+if (!event("DU-APP-DEADLINE") || event("DU-APP-DEADLINE").startsAt !== "2026-11-28T23:59:00+06:00") throw new Error("DU extended deadline must be 28 November 2026 at 23:59.");
+if (event("AFMC-APP-DEADLINE")?.dateOnly !== "2026-12-08" || event("AFMC-APP-DEADLINE")?.startsAt !== "2026-12-08T23:59:00+06:00") throw new Error("AFMC 2026–27 current-cycle application deadline must be 8 December 2026 at 23:59.");
+if (event("RU-PHOTO-SELFIE-STATUS")?.dateOnly !== "2026-12-08" || event("RU-PHOTO-SELFIE-REUPLOAD-DEADLINE")?.startsAt !== "2026-12-20T18:00:00+06:00") throw new Error("RU official photo/selfie status and correction milestones are missing.");
+if (!data.admissionDetails.some(x => x.id === "IUT-ALL-2026-27" && x.application?.status === "awaiting_official_notice")) throw new Error("IUT current-cycle awaiting-notice detail is missing.");
 if (event("RU-A-EXAM")?.dateOnly !== "2027-02-20" || event("RU-B-EXAM")?.dateOnly !== "2027-02-12" || event("RU-C-EXAM")?.dateOnly !== "2027-02-13") throw new Error("RU official unit exam dates are missing or incorrect.");
 if (["RU-A-EXAM","RU-B-EXAM","RU-C-EXAM"].some(id => event(id)?.startsAt || event(id)?.endsAt)) throw new Error("RU exam times remain unannounced.");
 if (event("JU-EXAM-WINDOW")?.verification?.status !== "tentative") throw new Error("JU's tentative exam window must remain visibly tentative.");
