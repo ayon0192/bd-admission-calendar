@@ -10,7 +10,7 @@
       "admissionWebsite": "https://admission.eis.du.ac.bd",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -31,13 +31,19 @@
       "admissionWebsite": "https://admission.ru.ac.bd",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-02T16:04:00+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process"
+            ]
+          },
+          {
+            "sourceId": "src-ru-application-portal",
+            "supports": [
+              "Official application portal independently corroborates the 2026–27 unit examination dates."
             ]
           }
         ]
@@ -814,7 +820,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -833,7 +839,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "lastVerifiedAt": "2026-12-02T16:04:00+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
@@ -870,6 +876,12 @@
             "sourceId": "src-ru-notices",
             "supports": [
               "Official notice register checked for admit-card and post-test announcements."
+            ]
+          },
+          {
+            "sourceId": "src-ru-application-portal",
+            "supports": [
+              "Official application portal independently corroborates Unit B 12 Feb, Unit C 13 Feb and Unit A 20 Feb 2027."
             ]
           }
         ],
@@ -5127,7 +5139,7 @@
       "dateOnly": "2026-11-11",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -5149,7 +5161,7 @@
       "dateOnly": "2026-11-28",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -5171,7 +5183,7 @@
       "dateOnly": "2026-12-02",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -5193,7 +5205,7 @@
       "dateOnly": "2026-12-05",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -5216,7 +5228,7 @@
       "dateOnly": "2026-12-05",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -5238,7 +5250,7 @@
       "dateOnly": "2026-12-02",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -5260,7 +5272,7 @@
       "dateOnly": "2026-12-12",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -5283,7 +5295,7 @@
       "dateOnly": "2026-12-12",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -5305,7 +5317,7 @@
       "dateOnly": "2026-12-07",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -5327,7 +5339,7 @@
       "dateOnly": "2026-12-19",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -5350,7 +5362,7 @@
       "dateOnly": "2026-12-19",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -5372,7 +5384,7 @@
       "dateOnly": "2026-12-07",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -5394,7 +5406,7 @@
       "dateOnly": "2026-12-22",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -5417,7 +5429,7 @@
       "dateOnly": "2026-12-22",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -5439,7 +5451,7 @@
       "dateOnly": "2026-12-07",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -5461,7 +5473,7 @@
       "dateOnly": "2026-12-26",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -5484,7 +5496,7 @@
       "dateOnly": "2026-12-26",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T19:45:00+06:00",
+        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -5586,7 +5598,7 @@
       "dateOnly": "2027-02-20",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "lastVerifiedAt": "2026-12-02T16:04:00+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
@@ -5600,6 +5612,12 @@
             "sourceId": "src-ru-admission-notice",
             "supports": [
               "Official admission notice confirms this unit/application milestone."
+            ]
+          },
+          {
+            "sourceId": "src-ru-application-portal",
+            "supports": [
+              "Official application portal independently confirms Unit A examination date, 20 Feb 2027."
             ]
           }
         ]
@@ -5615,7 +5633,7 @@
       "dateOnly": "2027-02-12",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "lastVerifiedAt": "2026-12-02T16:04:00+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
@@ -5629,6 +5647,12 @@
             "sourceId": "src-ru-admission-notice",
             "supports": [
               "Official admission notice confirms this unit/application milestone."
+            ]
+          },
+          {
+            "sourceId": "src-ru-application-portal",
+            "supports": [
+              "Official application portal independently confirms Unit B examination date, 12 Feb 2027."
             ]
           }
         ]
@@ -5644,7 +5668,7 @@
       "dateOnly": "2027-02-13",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "lastVerifiedAt": "2026-12-02T16:04:00+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
@@ -5658,6 +5682,12 @@
             "sourceId": "src-ru-admission-notice",
             "supports": [
               "Official admission notice confirms this unit/application milestone."
+            ]
+          },
+          {
+            "sourceId": "src-ru-application-portal",
+            "supports": [
+              "Official application portal independently confirms Unit C examination date, 13 Feb 2027."
             ]
           }
         ]
@@ -8988,8 +9018,8 @@
       "id": "RU-APPLICATION-OPEN-TIME-CONFLICT-2026-27",
       "cycleId": "RU-2026-27",
       "sourceId": "src-ru-application-guideline",
-      "title": "RU application opening minute differs across official pages",
-      "summary": "The official portal Important Dates panel says 15 Nov 2026 at 12:00 PM; the official application guideline says 12:01 PM. The opening date is confirmed, but the exact minute is not; the calendar records the date only.",
+      "title": "RU official portal views display different time/date values",
+      "summary": "The signed admission notice and official application portal confirm Unit B 12 Feb, C 13 Feb and A 20 Feb 2027, while the main admission homepage renders Feb 11/12/19 at 18:00 (a six-hour offset). The opening minute also differs: homepage 12:00 PM vs guideline 12:01 PM. Calendar dates remain from the signed notice and corroborating application portal; exact exam times and opening minute are not asserted.",
       "publishedAt": null,
       "reviewStatus": "needs_review"
     },
@@ -9134,8 +9164,8 @@
       "label": "Rajshahi University official 2026–27 admission portal",
       "sourceType": "official_admission_portal",
       "url": "https://admission.ru.ac.bd/index.php",
-      "retrievedAt": "2026-12-01T04:40:14+06:00",
-      "documentReference": "Official portal Important Dates: application 15 Nov 12:00 PM–30 Nov 23:59; admit-card download explicitly says To Be Announced; unit tests 12, 13 and 20 Feb 2027. The 12:00/12:01 opening-minute conflict is retained."
+      "retrievedAt": "2026-12-02T16:04:00+06:00",
+      "documentReference": "Official homepage rechecked 2 Dec: it renders the test dates as Feb 11/12/19 at 18:00, six hours earlier than the Dhaka dates in the signed notice and official application portal. Admit card remains To Be Announced; do not infer exam times from this shifted display."
     },
     {
       "id": "src-ju-circular",
@@ -9162,22 +9192,6 @@
       "documentReference": "Official KUET admission portal checked with the 2026–27 prospectus; application, test, merit-list and result workflow."
     },
     {
-      "id": "src-cu-portal",
-      "label": "University of Chittagong official admission portal",
-      "sourceType": "official_admission_portal",
-      "url": "https://admission.cu.ac.bd/?page_id=2",
-      "retrievedAt": "2026-11-23T20:05:00+06:00",
-      "documentReference": "Official portal page currently exposes prior-cycle dates; no 2026–27 dates verified."
-    },
-    {
-      "id": "src-ku-portal",
-      "label": "Khulna University official 2026–27 admission portal",
-      "sourceType": "official_admission_portal",
-      "url": "https://admission.ku.ac.bd/",
-      "retrievedAt": "2026-11-23T20:05:00+06:00",
-      "documentReference": "Official portal says the 2026–27 undergraduate application portal is launching soon."
-    },
-    {
       "id": "src-ruet-notices",
       "label": "RUET official admission notices archive",
       "sourceType": "official_admission_portal",
@@ -9186,44 +9200,12 @@
       "documentReference": "RUET official notices portal; a new Steering Committee date announcement (28 January 2027) is reported by BSS on 19 November."
     },
     {
-      "id": "src-mist-portal",
-      "label": "MIST official admission portal",
-      "sourceType": "official_admission_portal",
-      "url": "https://admission.mist.ac.bd/",
-      "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "Official MIST admission portal referenced by the archived 2026–27 circular; latest portal content is not fully crawl-readable."
-    },
-    {
       "id": "src-iut-notices",
       "label": "IUT official admission portal notices",
       "sourceType": "official_admission_portal",
       "url": "https://admission.iutoic-dhaka.edu/notice",
       "retrievedAt": "2026-11-30T08:56:00+06:00",
       "documentReference": "Official notice portal rechecked 30 November 2026: portal remains labelled Admission 2025–2026 and shows that cycle closed; no 2026–27 undergraduate circular or schedule is listed."
-    },
-    {
-      "id": "src-afmc-site",
-      "label": "AFMC official institutional website",
-      "sourceType": "official_admission_portal",
-      "url": "https://www.afmc.edu.bd/",
-      "retrievedAt": "2026-11-29T00:53:00+06:00",
-      "documentReference": "Institution homepage only; the current 2026–27 AFMC/Army/Navy Medical admission circular is directly recorded under src-afmc-circular. This homepage source is not used as evidence for circular dates or eligibility."
-    },
-    {
-      "id": "src-butex-portal",
-      "label": "BUTEX official admission portal",
-      "sourceType": "official_admission_portal",
-      "url": "https://admission.butex.edu.bd/",
-      "retrievedAt": "2026-11-23T20:05:00+06:00",
-      "documentReference": "The retrieved landing page lists postgraduate programmes; no 2026–27 undergraduate circular verified."
-    },
-    {
-      "id": "src-acas-portal",
-      "label": "Agricultural Cluster Admission System official portal",
-      "sourceType": "official_admission_portal",
-      "url": "https://acas.edu.bd/",
-      "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "Official application portal for the agricultural cluster; current 2026–27 circular is also listed on BAU's official notice board."
     },
     {
       "id": "src-butex-circular",
@@ -9376,14 +9358,6 @@
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2026/10/f898eda3-f7e1-44c0-8db9-bd4484f8941d.pdf",
       "retrievedAt": "2026-11-30T13:00:51+06:00",
       "documentReference": "DGME memorandum dated 25 November 2026: application 25 Nov–3 Dec, fee payment through 4 Dec, admit-card download 14–17 Dec, exam 18 Dec 10:00–11:15; application fee BDT 1,000; eligibility and seat details."
-    },
-    {
-      "id": "src-medical-latest-star",
-      "label": "The Daily Star — MBBS/BDS tests 18 December after Appellate Division order (23 November 2026)",
-      "sourceType": "third_party_discovery_only",
-      "url": "https://www.thedailystar.net/news/news/medical-dental-admission-tests-december-18-after-sc-order-4331041",
-      "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "DGME Director General confirms medical and dental tests planned for 18 December; circular expected the following day."
     },
     {
       "id": "src-cuet-official-date",
@@ -9752,6 +9726,14 @@
       "url": "https://admission.eis.du.ac.bd/en/b45de047fde973543hj88ae3cfe8e88dc06/1725304686_1",
       "retrievedAt": "2026-12-02T04:19:28+06:00",
       "documentReference": "Official DU portal page for the IBA Unit, dated 11 Nov 2026. Full guideline text/attachment is not exposed in the accessible page; exact GPA and subject criteria remain pending."
+    },
+    {
+      "id": "src-ru-application-portal",
+      "label": "Rajshahi University official 2026–27 online application portal",
+      "sourceType": "official_admission_portal",
+      "url": "https://application.ru.ac.bd/",
+      "retrievedAt": "2026-12-02T16:04:00+06:00",
+      "documentReference": "Official application portal independently confirms RU 2026–27 unit test dates: B 12 Feb, C 13 Feb and A 20 Feb 2027; exam times remain unannounced."
     }
   ]
 }
