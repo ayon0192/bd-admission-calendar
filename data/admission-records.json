@@ -31,7 +31,7 @@
       "admissionWebsite": "https://admission.ru.ac.bd",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-02T16:04:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
@@ -56,7 +56,7 @@
       "institutionGroup": "general_public_university",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -86,7 +86,7 @@
       "admissionWebsite": "https://admission.juniv.edu",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -142,7 +142,7 @@
       "institutionGroup": "general_public_university",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-reschedule-bss",
@@ -170,7 +170,7 @@
       "institutionGroup": "general_public_university",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-sust-reschedule",
@@ -224,7 +224,7 @@
       "institutionGroup": "general_public_university",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-dates-observer",
@@ -263,7 +263,7 @@
       "institutionGroup": "engineering_university",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-buet-admission-portal",
@@ -296,7 +296,7 @@
       "institutionGroup": "engineering_university",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-cuet-official-date",
@@ -329,7 +329,7 @@
       "institutionGroup": "engineering_university",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-date-bss",
@@ -358,7 +358,7 @@
       "admissionWebsite": "https://admission.kuet.ac.bd",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-kuet-portal",
@@ -384,7 +384,7 @@
       "institutionGroup": "specialized_public_institution",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -405,7 +405,7 @@
       "institutionGroup": "specialized_public_institution",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T12:54:15+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-bau-circular",
@@ -439,7 +439,7 @@
       "institutionGroup": "medical_admission",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-medical-dgme",
@@ -471,7 +471,7 @@
       "institutionGroup": "medical_admission",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-medical-dgme",
@@ -531,7 +531,7 @@
       "institutionGroup": "specialized_public_institution",
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
@@ -581,7 +581,7 @@
       "institutionGroup": "admission_cluster",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-dates-observer",
@@ -615,7 +615,7 @@
       "admissionWebsite": "https://acas.edu.bd",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-official-circular",
@@ -845,7 +845,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-02T16:04:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
@@ -901,7 +901,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -927,7 +927,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -987,7 +987,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-reschedule-bss",
@@ -1013,7 +1013,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-sust-reschedule",
@@ -1065,7 +1065,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-dates-observer",
@@ -1096,7 +1096,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-buet-admission-portal",
@@ -1123,7 +1123,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-cuet-official-date",
@@ -1154,7 +1154,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-30T19:54:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-date-bss",
@@ -1185,7 +1185,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-kuet-portal",
@@ -1211,7 +1211,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-01T00:54:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -1238,7 +1238,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T12:54:15+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-bau-circular",
@@ -1270,7 +1270,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-medical-dgme",
@@ -1288,7 +1288,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-medical-dgme",
@@ -1332,7 +1332,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
@@ -1377,7 +1377,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-dates-observer",
@@ -1408,7 +1408,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-official-circular",
@@ -2086,7 +2086,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -2142,7 +2142,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -2195,7 +2195,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -2248,7 +2248,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -2304,7 +2304,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -2357,7 +2357,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -2413,7 +2413,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -2777,7 +2777,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-kuet-portal",
@@ -2912,7 +2912,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-01T00:54:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -2949,7 +2949,7 @@
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -2984,7 +2984,7 @@
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3019,7 +3019,7 @@
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3054,7 +3054,7 @@
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3089,7 +3089,7 @@
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3124,7 +3124,7 @@
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3159,7 +3159,7 @@
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3192,7 +3192,7 @@
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-reschedule-bss",
@@ -3225,7 +3225,7 @@
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-reschedule-bss",
@@ -3258,7 +3258,7 @@
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-reschedule-bss",
@@ -3291,7 +3291,7 @@
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-reschedule-bss",
@@ -3328,7 +3328,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-sust-reschedule",
@@ -3366,7 +3366,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-buet-admission-portal",
@@ -3404,7 +3404,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -3439,7 +3439,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -3474,7 +3474,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -3507,7 +3507,7 @@
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-date-bss",
@@ -3556,7 +3556,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-official-circular",
@@ -3622,7 +3622,7 @@
       "circularIds": [],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-bau-circular",
@@ -3700,7 +3700,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-medical-dgme",
@@ -3761,7 +3761,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-medical-dgme",
@@ -3808,7 +3808,7 @@
       "circularIds": [],
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-cuet-official-date",
@@ -3849,7 +3849,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
@@ -3885,7 +3885,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
@@ -3921,7 +3921,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
@@ -3955,7 +3955,7 @@
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-dates-observer",
@@ -3994,7 +3994,7 @@
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-dates-observer",
@@ -4033,7 +4033,7 @@
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-dates-observer",
@@ -4072,7 +4072,7 @@
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-dates-observer",
@@ -4110,7 +4110,7 @@
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-dates-observer",
@@ -9587,8 +9587,8 @@
       "label": "Directorate General of Medical Education official MBBS and BDS admission instructions, 2026–27 (25 November 2026)",
       "sourceType": "official_authority_announcement",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2026/10/f898eda3-f7e1-44c0-8db9-bd4484f8941d.pdf",
-      "retrievedAt": "2026-11-30T13:00:51+06:00",
-      "documentReference": "DGME memorandum dated 25 November 2026: application 25 Nov–3 Dec, fee payment through 4 Dec, admit-card download 14–17 Dec, exam 18 Dec 10:00–11:15; application fee BDT 1,000; eligibility and seat details."
+      "retrievedAt": "2026-12-03T01:16:00+06:00",
+      "documentReference": "DGME memorandum dated 25 Nov 2026: application 25 Nov–3 Dec, fee through 4 Dec, admit card 14–17 Dec, test 18 Dec 10:00–11:15, BDT 1,000 fee and eligibility. PDF/search rechecked 3 Dec; direct fetch failed and no result/merit/waiting-list/final-admission dates were located."
     },
     {
       "id": "src-cuet-official-date",
