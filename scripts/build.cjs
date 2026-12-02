@@ -32,7 +32,7 @@ function buildSite() {
   fs.copyFileSync(path.join(ROOT, "data", "admission-records.json"), dataOut);
   const htmlPath = path.join(DIST, "index.html");
   let htmlWithReleaseClient = fs.readFileSync(htmlPath, "utf8");
-  const releaseCssLink = '<link rel="stylesheet" href="assets/css/release-updates.css?v=20261128-polling-1">';
+  const releaseCssLink = '<link rel="stylesheet" href="assets/css/release-updates.css?v=20261202-step1-ui-cleanup-1">';
   const releaseJsTag = '<script src="assets/js/release-updates.js?v=20261128-polling-1" defer></script>';
   if (!htmlWithReleaseClient.includes("release-updates.css")) {
     if (!htmlWithReleaseClient.includes("</head>")) throw new Error("Could not add release update stylesheet to production HTML.");
@@ -44,7 +44,7 @@ function buildSite() {
   }
   fs.writeFileSync(htmlPath, htmlWithReleaseClient, "utf8");
 
-  const assetVersion = "20261202-medical-fee-deadline-1";
+  const assetVersion = "20261202-step1-ui-cleanup-1";
   const updatedHtml = fs.readFileSync(htmlPath, "utf8")
     .replace(/assets\/js\/main-shell\.js\?v=[^"]+/g, "assets/js/main-shell.js?v=" + assetVersion)
     .replace(/assets\/css\/main-shell\.css\?v=[^"]+/g, "assets/css/main-shell.css?v=" + assetVersion);
@@ -52,7 +52,7 @@ function buildSite() {
   const workerPath = path.join(DIST, "sw.js");
   if (fs.existsSync(workerPath)) {
     const worker = fs.readFileSync(workerPath, "utf8")
-      .replace(/CACHE_NAME\s*=\s*["\'][^"\']+["\']/, 'CACHE_NAME = "admission-calendar-v38-medical-fee-deadline-1"')
+      .replace(/CACHE_NAME\s*=\s*["\'][^"\']+["\']/, 'CACHE_NAME = "admission-calendar-v39-step1-ui-cleanup-1"')
       .replace(/assets\/js\/main-shell\.js\?v=[^"\']+/g, "assets/js/main-shell.js?v=" + assetVersion)
       .replace(/assets\/css\/main-shell\.css\?v=[^"\']+/g, "assets/css/main-shell.css?v=" + assetVersion);
     fs.writeFileSync(workerPath, worker, "utf8");

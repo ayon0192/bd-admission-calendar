@@ -8,37 +8,37 @@ const app = fs.readFileSync(path.join(root, "assets/js/main-shell.js"), "utf8");
 const core = require(path.join(root, "assets/js/admission-core.js"));
 const dataset = JSON.parse(fs.readFileSync(path.join(root, "data/admission-records.json"), "utf8"));
 
-test("Me page (#page-profile) exists in shell and uses four reminder time toggles and an accessible phone-calendar action", () => {
+test("Me page exists and the reminder section has no ICS export or offset controls", () => {
   assert.ok(html.includes('id="page-profile"'));
   assert.ok(html.includes('data-page="profile"'));
-  for (const m of [10080, 4320, 1440, 180]) {
-    assert.ok(app.includes("[" + m + ","), "missing offset " + m);
-  }
-  assert.match(app, /data-ics-bulk="1"/);
-  assert.match(app, /aria-label="ফোনের ক্যালেন্ডারে যোগ করো"/);
+  const start = app.indexOf("function remindersHtml(){");
+  const end = app.indexOf("\nfunction dataHtml(){", start);
+  assert.ok(start >= 0 && end > start);
+  const reminder = app.slice(start, end);
+  assert.match(reminder, /ব্যক্তিগত রিমাইন্ডার চালু নেই/);
+  assert.doesNotMatch(reminder, /checkbox|data-offset|\.ics|data-ics-/i);
+  assert.doesNotMatch(app, /data-ics-|icsButtonHtml|downloadIcsFile/);
 });
 
-test("empty reminder filters match all eligible confirmed/announced non-range events in core", () => {
-  const allEligible = core.getReminderEventsForFilters(dataset, {});
-  assert.ok(allEligible.length > 0);
-  for (const ev of allEligible) {
-    assert.ok(["officially_confirmed", "authority_announced"].includes(ev.verification.status));
-    assert.ok(!ev.dateRange);
+test("empty reminder filters in the data layer still match eligible confirmed/announced non-range events", () => {
+  const eligible = core.getReminderEventsForFilters(dataset, {});
+  assert.ok(eligible.length > 0);
+  for (const event of eligible) {
+    assert.ok(["officially_confirmed", "authority_announced"].includes(event.verification.status));
+    assert.ok(!event.dateRange);
   }
 });
 
-test("notifications remain off by default without requesting permission automatically", () => {
+test("push notifications remain disabled by default and never request browser permission automatically", () => {
   assert.match(app, /push:\{enabled:false\}/);
-  assert.match(app, /নোটিফিকেশন এখন বন্ধ আছে/);
-  assert.doesNotMatch(app, /Notification\.requestPermission\(/);
+  assert.doesNotMatch(app, /new Notification\(|Notification\.requestPermission\(/);
 });
 
-test("preferences persist locally in v2 store with v1 migration, wizard, export/import, and reset", () => {
+test("local preferences retain wizard and reset but expose no export/import controls", () => {
   assert.match(app, /bdac\.preferences\.v2/);
   assert.match(app, /migrateV1/);
   assert.match(app, /data-pf="wizard"/);
-  assert.match(app, /data-pf="export"/);
-  assert.match(app, /data-pf="import"/);
+  assert.match(app, /data-pf="reset-ask"/);
   assert.match(app, /data-pf="reset-yes"/);
-  assert.match(app, /তোমার পছন্দ শুধু এই ফোনের ব্রাউজারে থাকে। কোনো লগইন নেই।/);
+  assert.doesNotMatch(app, /data-pf="export"|data-pf="import"|downloadPrefs|importPrefs|importFile/);
 });

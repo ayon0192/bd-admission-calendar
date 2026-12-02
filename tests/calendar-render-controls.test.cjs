@@ -71,3 +71,17 @@ test("calendar search debounces input and view switcher persists view choice", (
   assert.match(app, /setTimeout\(updateCalendarResults,150\)/);
   assert.match(app, /state\.view=view\.dataset\.view;persistPrefs\(\)/);
 });
+
+test("calendar option toggles update results without replacing the focused controls", () => {
+  const start = app.indexOf('$("mainContent").addEventListener("change"');
+  const end = app.indexOf('const option=e.target.closest&&e.target.closest("input[data-filter-option]")', start);
+  assert.ok(start >= 0 && end > start);
+  const handlers = app.slice(start, end);
+  for (const id of ["onlyMyTargetsToggle","showTentativeToggle","showPastToggle"]) {
+    const line = handlers.split("\n").find(value => value.includes('id==="'+id+'"'));
+    assert.ok(line, "missing change handler for " + id);
+    assert.match(line, /updateCalendarResults\(\)/);
+    assert.doesNotMatch(line, /renderCalendar\(\)/);
+  }
+  assert.match(app, /const badge=\$\("selectionFilterCount"\)/);
+});
