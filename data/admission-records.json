@@ -1299,7 +1299,7 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "officially_confirmed",
+        "status": "pending_review",
         "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
@@ -4141,7 +4141,7 @@
         "AFMC-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "officially_confirmed",
+        "status": "pending_review",
         "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
@@ -4165,7 +4165,8 @@
               "written-test marking and merit calculation"
             ]
           }
-        ]
+        ],
+        "changeNote": "The current-cycle section of the detailed instructions says applications close 8 Dec 2026, while the separately recorded official circular source says 4 Jan 2027. The same instructions PDF also contains a prior-cycle 2025–26 date paragraph. Keep the application deadline Pending Review until the issuing authority resolves the official-document conflict; do not treat either deadline as fully reconciled."
       }
     },
     {
@@ -7474,19 +7475,19 @@
       "startsAt": "2026-12-08T23:59:00+06:00",
       "dateOnly": "2026-12-08",
       "verification": {
-        "status": "officially_confirmed",
+        "status": "pending_review",
         "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-afmc-circular",
             "supports": [
-              "official admission circular schedule"
+              "original official circular source records 4 January 2027 as the application deadline"
             ]
           },
           {
             "sourceId": "src-afmc-instructions-2026-27",
             "supports": [
-              "current-cycle 2026–27 application, admit-card or examination instruction"
+              "detailed instructions current-cycle summary states 8 December 2026 at 23:59; a later paragraph repeats 4 January 2026 from the prior cycle"
             ]
           }
         ]
@@ -8946,9 +8947,9 @@
       "cycleId": "AFMC-2026-27",
       "sourceId": "src-afmc-instructions-2026-27",
       "title": "AFMC, Army Medical Colleges ও Navy Medical College ২০২৬–২৭ MBBS ভর্তি বিজ্ঞপ্তি",
-      "summary": "Current-cycle section of the official instructions states application 29 Nov–8 Dec 2026, fee BDT 1,000 payable within 24 hours, admit card 12–15 Jan 2027 and test 15 Jan 10:00–11:15. A later paragraph in the same PDF still prints 29 Nov 2025–4 Jan 2026; that stale prior-cycle text is separately flagged and is not used for the 2026–27 deadline.",
+      "summary": "Official documents conflict on the current application deadline: the original circular source records 4 Jan 2027, while the current-cycle summary in the detailed instructions states 8 Dec 2026 23:59; a later paragraph in that PDF repeats the prior-cycle 4 Jan 2026 date. The application deadline remains Pending Review pending authority clarification. The admit-card window and 15 Jan 10:00–11:15 test are stated in the detailed instructions.",
       "publishedAt": null,
-      "reviewStatus": "reviewed"
+      "reviewStatus": "needs_review"
     },
     {
       "id": "BUP-NOTICE-2026-27",
