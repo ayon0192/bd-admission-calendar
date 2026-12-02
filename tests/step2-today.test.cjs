@@ -91,3 +91,14 @@ test("page source: forbidden words are absent from the Today copy", () => {
   const today = js.slice(js.indexOf("/* ==== TODAY-PAGE"), js.indexOf("function bindToday"));
   for (const bad of ["সর্বনাশ", "দেরি হয়ে গেল", "শেষ সুযোগ", "আসসালামু", "নমস্কার"]) assert.ok(!today.includes(bad), bad);
 });
+
+test("checklist includes a polite completion message and guards a missing live region", () => {
+  const start = js.indexOf("function checklistHtml(e){");
+  const end = js.indexOf("\nfunction deadlineCard(e)", start);
+  assert.ok(start >= 0 && end > start);
+  assert.match(js.slice(start, end), /data-cheer aria-live="polite"/);
+  const bindStart = js.indexOf("function bindToday(){");
+  const bindEnd = js.indexOf("\nfunction safeFilterIds", bindStart);
+  assert.ok(bindStart >= 0 && bindEnd > bindStart);
+  assert.match(js.slice(bindStart, bindEnd), /if\(note\)\{/);
+});

@@ -303,10 +303,9 @@ test("calendar has university, unit and event type as independent multi-select f
  assert.match(app,/data-multi-filter-action="all"/);
  assert.match(app,/data-multi-filter-reset="calendar"/);
 });
-test("reminder preferences are four time toggles saved locally; notifications stay off",()=>{
- assert.match(app,/o\.reminders\.offsetsMinutes=ALLOWED_OFFSETS/);
- assert.match(app,/localStorage\.setItem\(V2_KEY/);
- assert.match(app,/নোটিফিকেশন এখন বন্ধ আছে/);
+test("legacy ICS reminder offsets and export controls are absent",()=>{
+ assert.doesNotMatch(app,/offsetsMinutes|ALLOWED_OFFSETS|OFFSET_CHOICES|data-offset|data-ics-|buildIcsCalendar|downloadIcsFile/);
+ assert.match(app,/push:\{enabled:false\}/);
  assert.doesNotMatch(app,/new Notification\(|Notification\.requestPermission\(/);
 });
 test("multi-select filter matching combines categories and preserves cycle-wide events",()=>{
@@ -327,22 +326,22 @@ test("Bengali numerals use a clean Noto Sans Bengali-first font stack",()=>{
  assert.match(tokens,/--font-sans:\s*"Noto Sans Bengali",\s*"Noto Sans"/);
 });
 
-test("owner selection and calendar filters have separate icon-only top-bar controls",()=>{
+test("topbar keeps mobile branding, visible theme control and a named funnel filter",()=>{
  const start=html.indexOf('<header class="topbar"');
  const end=html.indexOf("</header>",start);
- assert.ok(start>=0&&end>start,"topbar should exist");
+ assert.ok(start>=0&&end>start);
  const topbar=html.slice(start,end);
  const theme=topbar.indexOf('id="themeToggle"');
- const owner=topbar.indexOf('id="ownerSelectToggle"');
- const filters=topbar.indexOf('id="calendarSelectionToggle"');
- assert.ok(theme>=0&&owner>theme&&filters>owner,"owner selector and calendar filters should follow the theme toggle");
- assert.match(topbar,/aria-label="নির্বাচন মোড চালু করতে ৭ বার চাপুন"/);
- assert.match(topbar,/aria-label="ক্যালেন্ডার ফিল্টার খোলো"/);
+ const filter=topbar.indexOf('id="calendarSelectionToggle"');
+ assert.ok(theme>=0&&filter>theme);
+ assert.match(topbar,/ভর্তি সহায়িকা · ২০২৬–২৭/);
+ assert.match(topbar,/aria-label="ফিল্টার"/);
+ assert.match(topbar,/<span class="filter-label">ফিল্টার<\/span>/);
+ assert.match(topbar,/M4 5h16/);
  assert.match(topbar,/id="selectionFilterCount"/);
- assert.match(topbar,/M5 3l14 10/);
- assert.match(topbar,/M12 19h9/);
- assert.doesNotMatch(topbar,/উপাদান নির্বাচন/);
+ assert.doesNotMatch(topbar,/ownerSelectToggle|data-owner-select-trigger/);
  assert.doesNotMatch(app,/id="calFilterOpenBtn"/);
- assert.match(app,/calendarSelectionToggle/);
+ assert.doesNotMatch(css,/topbar \.theme-toggle\{display:none\}/);
  assert.match(app,/selectionFilterCount/);
 });
+

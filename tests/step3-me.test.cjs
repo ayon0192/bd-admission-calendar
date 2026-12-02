@@ -48,9 +48,10 @@ test("import validation: accepts v2, upgrades v1, rejects everything else", () =
   assert.equal(S.validateStore(null, ctx), null); assert.equal(S.validateStore([], ctx), null);
   assert.equal(S.validateStore({ version: 9 }, ctx), null); assert.equal(S.validateStore({ nonsense: 1 }, ctx), null);
   assert.equal(S.validateStore({ version: 1, favouriteUniversity: "DU" }, ctx).migratedFrom, 1);
-  const o = J(S.validateStore({ version: 2, theme: "purple", calendar: { view: "evil" }, reminders: { offsetsMinutes: [180, 5, 10080] }, checklist: { k: { form: true, fee: "yes", extra: 1 }, bad: 5 }, targets: { universityIds: ["DU", 7, "x".repeat(200)] } }, ctx));
+  const o = J(S.validateStore({ version: 2, theme: "purple", calendar: { view: "evil" }, reminders: {}, checklist: { k: { form: true, fee: "yes", extra: 1 }, bad: 5 }, targets: { universityIds: ["DU", 7, "x".repeat(200)] } }, ctx));
   assert.equal(o.theme, "light"); assert.equal(o.calendar.view, "list");
-  assert.deepEqual(o.reminders.offsetsMinutes, [10080, 180]);               // only allowed offsets, fixed order
+  assert.equal("offsetsMinutes" in o.reminders, false);
+  assert.equal(o.reminders.push.enabled, false);
   assert.deepEqual(o.checklist, { k: { form: true } });
   assert.deepEqual(o.targets.universityIds, ["DU"]);
 });
@@ -58,9 +59,13 @@ test("import validation: scripts and prototype pollution never reach the store",
   const o = J(S.validateStore(JSON.parse('{"version":2,"__proto__":{"x":1},"checklist":{"__proto__":{"form":true},"<script>":{"form":true}}}'), ctx));
   assert.equal(({}).x, undefined); assert.equal(Object.keys(o.checklist).includes("__proto__"), false);
 });
-test("page source: storage, wizard, export/import/reset and privacy copy are wired", () => {
+test("page source: storage, wizard, reset-only data controls and privacy copy are wired", () => {
   assert.match(js, /localStorage\.setItem\(V2_KEY/); assert.match(js, /localStorage\.removeItem\("bdac\.preferences\.v1"\)/);
-  assert.match(js, /bd-admission-preferences-/); assert.match(js, /file\.size>51200/);
+  assert.doesNotMatch(js, /downloadPrefs|importPrefs|importFile|data-pf="export"|data-pf="import"/);
+  const dataStart = js.indexOf("function dataHtml(){");
+  const dataEnd = js.indexOf("\\nfunction renderProfile()", dataStart);
+  assert.ok(dataStart >= 0 && dataEnd > dataStart);
+  assert.match(js.slice(dataStart, dataEnd), /data-pf="reset-ask"/);
   assert.match(js, /সব পছন্দ মুছো/); assert.match(js, /নিশ্চিত\?/); assert.match(js, /পরে করব/);
   assert.match(js, /তোমার পছন্দ শুধু এই ফোনের ব্রাউজারে থাকে। কোনো লগইন নেই।/);
   assert.match(js, /showStorageNote/); assert.match(js, /pagehide/);
