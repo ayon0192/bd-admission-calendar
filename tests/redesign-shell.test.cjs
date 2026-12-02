@@ -303,10 +303,8 @@ test("calendar has university, unit and event type as independent multi-select f
  assert.match(app,/data-multi-filter-action="all"/);
  assert.match(app,/data-multi-filter-reset="calendar"/);
 });
-test("reminder preferences are four time toggles saved locally; notifications stay off",()=>{
- assert.match(app,/o\.reminders\.offsetsMinutes=ALLOWED_OFFSETS/);
+test("notifications stay disabled without automatic permission requests",()=>{
  assert.match(app,/localStorage\.setItem\(V2_KEY/);
- assert.match(app,/নোটিফিকেশন এখন বন্ধ আছে/);
  assert.doesNotMatch(app,/new Notification\(|Notification\.requestPermission\(/);
 });
 test("multi-select filter matching combines categories and preserves cycle-wide events",()=>{
@@ -327,22 +325,15 @@ test("Bengali numerals use a clean Noto Sans Bengali-first font stack",()=>{
  assert.match(tokens,/--font-sans:\s*"Noto Sans Bengali",\s*"Noto Sans"/);
 });
 
-test("owner selection and calendar filters have separate icon-only top-bar controls",()=>{
+test("topbar keeps clean theme toggle and calendar filter trigger",()=>{
  const start=html.indexOf('<header class="topbar"');
  const end=html.indexOf("</header>",start);
  assert.ok(start>=0&&end>start,"topbar should exist");
  const topbar=html.slice(start,end);
  const theme=topbar.indexOf('id="themeToggle"');
- const owner=topbar.indexOf('id="ownerSelectToggle"');
  const filters=topbar.indexOf('id="calendarSelectionToggle"');
- assert.ok(theme>=0&&owner>theme&&filters>owner,"owner selector and calendar filters should follow the theme toggle");
- assert.match(topbar,/aria-label="নির্বাচন মোড চালু করতে ৭ বার চাপুন"/);
+ assert.ok(filters>=0&&theme>filters,"theme toggle and calendar filter should be present in topbar");
+ assert.doesNotMatch(topbar,/id="ownerSelectToggle"|M5 3l14 10/);
  assert.match(topbar,/aria-label="ক্যালেন্ডার ফিল্টার খোলো"/);
  assert.match(topbar,/id="selectionFilterCount"/);
- assert.match(topbar,/M5 3l14 10/);
- assert.match(topbar,/M12 19h9/);
- assert.doesNotMatch(topbar,/উপাদান নির্বাচন/);
- assert.doesNotMatch(app,/id="calFilterOpenBtn"/);
- assert.match(app,/calendarSelectionToggle/);
- assert.match(app,/selectionFilterCount/);
 });

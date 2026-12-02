@@ -12,8 +12,6 @@ const EXPECTED = [
   "assets/css/release-updates.css",
   "assets/js/ai-assistant.js",
   "assets/css/ai-assistant.css",
-  "assets/css/owner-select.css",
-  "assets/js/owner-select.js",
   "data/admission-records.json",
   "assets/js/theme-init.js",
   "_headers", "assets/css/main-shell.css", "assets/favicon.svg", "assets/js/main-shell.js",
@@ -47,8 +45,7 @@ function smokeTest() {
   const sw = fs.readFileSync(path.join(DIST, "sw.js"), "utf8");
   if (!html.includes("assets/js/release-updates.js") || !html.includes("assets/css/release-updates.css")) throw new Error("Release update assets are not linked from the production page.");
   if (!html.includes("assets/js/ai-assistant.js") || !html.includes("assets/css/ai-assistant.css") || !ai.includes("ASSISTANT_API_URL")) throw new Error("AI assistant assets are not linked or built.");
-  const ownerSelect = fs.readFileSync(path.join(DIST, "assets/js/owner-select.js"), "utf8");
-  if (!html.includes("assets/js/owner-select.js") || !html.includes("assets/css/owner-select.css") || !ownerSelect.includes("function explainLocally") || !ownerSelect.includes("function buildChatGptPrompt")) throw new Error("Owner select assets are not linked or built.");
+  if (html.includes("owner-select") || html.includes("ownerSelectToggle")) throw new Error("Owner select UI must not ship in public HTML.");
   const releaseClient = fs.readFileSync(path.join(DIST, "assets/js/release-updates.js"), "utf8");
   if (!releaseClient.includes("/release.json") || !releaseClient.includes('cache: "no-store"') || !releaseClient.includes("const CHECK_INTERVAL_MS = 300_000") || !releaseClient.includes("window.setInterval(checkReleaseManifest, CHECK_INTERVAL_MS)") || !releaseClient.includes("window.location.reload()") || /WebSocket|connectRealtime|scheduleReconnect/.test(releaseClient)) throw new Error("Five-minute foreground-only release polling is missing or a backend socket remains enabled.");
   const requiredPages = ["page-dashboard", "page-calendar", "page-universities", "page-info", "page-notices", "page-profile"];
@@ -64,10 +61,9 @@ function smokeTest() {
   if ((html.match(/data-page="(?:dashboard|calendar|universities|profile)"/g) || []).length !== 8 || html.includes("data-page=\"notices\"")) throw new Error("The mobile and desktop navigation must expose exactly four destinations.");
   if (!app.includes("রাত") || !app.includes("ভোর") || !app.includes("দুপুর") || !app.includes("বিকাল") || !app.includes("সন্ধ্যা")) throw new Error("Bangla 12-hour Dhaka time labels are missing.");
   if (!app.includes("function renderNotices()") || !app.includes("universities/notices") || !app.includes("উৎস ও বিজ্ঞপ্তি")) throw new Error("Embedded university notices route or tab is missing.");
-  if (!app.includes("cal-day-num") || !css.includes(".day{height:56px;min-height:56px")) throw new Error("Compact calendar day-number layout is missing.");
+  if (!app.includes("cal-day-num") || !css.includes(".day-events")) throw new Error("Responsive calendar day-number layout is missing.");
   if (css.includes("grid-template-columns:repeat(5,minmax(0,1fr))")) throw new Error("Five-tab mobile navigation remains.");
-  if (!html.includes('id="ownerSelectToggle"') || !html.includes("data-owner-select-trigger")) throw new Error("The owner selection trigger must remain available in the top bar.");
-  if (ai.includes("data-owner-select-trigger") || ai.includes("bdac-ai__select")) throw new Error("The AI panel must not contain the Owner Select trigger.");
+    if (ai.includes("data-owner-select-trigger") || ai.includes("bdac-ai__select")) throw new Error("The AI panel must not contain the Owner Select trigger.");
   if (/<script\b(?![^>]*\bsrc=)/i.test(html) || /<style\b/i.test(html) || /\sstyle\s*=/i.test(html)) throw new Error("Inline script/style markup is not allowed by the production CSP.");
   if (!app.includes('navigator.serviceWorker.register("sw.js"')) throw new Error("Offline app-shell registration is missing.");
   if (/WebSocket|connectRealtime|scheduleRealtimeReconnect|\/api\/updates\/socket/.test(app)) throw new Error("An unavailable realtime backend must not be referenced by the application shell.");
@@ -79,7 +75,7 @@ function smokeTest() {
     if (index < 0) return "";
     return html.slice(index + marker.length).split(/[\\"']/)[0];
   };
-  for (const file of ["assets/css/main-shell.css","assets/js/main-shell.js","assets/css/ai-assistant.css","assets/js/ai-assistant.js","assets/css/owner-select.css","assets/js/owner-select.js","assets/css/release-updates.css","assets/js/release-updates.js"]) {
+  for (const file of ["assets/css/main-shell.css","assets/js/main-shell.js","assets/css/ai-assistant.css","assets/js/ai-assistant.js","assets/css/release-updates.css","assets/js/release-updates.js"]) {
     const version = assetVersion(file);
     if (!version || !sw.includes(file + "?v=" + version)) throw new Error("Service worker must precache the current asset version: " + file);
   }

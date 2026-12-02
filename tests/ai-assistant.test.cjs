@@ -460,8 +460,7 @@ test("static build, CSP, Wrangler identity and offline shell include assistant a
   const endpointUrl = new URL(endpoint[1]);
   assert.match(builder, /assets\/css\/ai-assistant\.css/);
   assert.match(builder, /assets\/js\/ai-assistant\.js/);
-  assert.match(builder, /assets\/css\/owner-select\.css/);
-  assert.match(builder, /assets\/js\/owner-select\.js/);
+  assert.doesNotMatch(builder, /owner-select/);
   assert.match(headers, /script-src 'self'; style-src 'self'/);
   assert.doesNotMatch(headers, /script-src[^\n]*(?:unsafe-inline|unsafe-eval)|style-src[^\n]*unsafe-inline/);
   const cspWorkerHost = headers.match(/connect-src 'self' (https:\/\/[^\s;]+)/);
@@ -469,8 +468,7 @@ test("static build, CSP, Wrangler identity and offline shell include assistant a
   assert.equal(new URL(cspWorkerHost[1]).hostname, endpointUrl.hostname);
   assert.match(sw, /ai-assistant\.css/);
   assert.match(sw, /ai-assistant\.js/);
-  assert.match(sw, /owner-select\.css/);
-  assert.match(sw, /owner-select\.js/);
+  assert.doesNotMatch(sw, /owner-select/);
   assert.match(sw, /const CACHE_NAME = "admission-calendar-v[0-9]+-[a-z0-9-]+";/);
   assert.match(wrangler, /main\s*=\s*"\.\/workers\/assistant\.mjs"/);
   assert.match(wrangler, /name\s*=\s*"bdac"/);

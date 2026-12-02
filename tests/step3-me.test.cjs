@@ -58,9 +58,9 @@ test("import validation: scripts and prototype pollution never reach the store",
   const o = J(S.validateStore(JSON.parse('{"version":2,"__proto__":{"x":1},"checklist":{"__proto__":{"form":true},"<script>":{"form":true}}}'), ctx));
   assert.equal(({}).x, undefined); assert.equal(Object.keys(o.checklist).includes("__proto__"), false);
 });
-test("page source: storage, wizard, export/import/reset and privacy copy are wired", () => {
+test("page source: storage, wizard, reset and privacy copy are wired (export/import removed)", () => {
   assert.match(js, /localStorage\.setItem\(V2_KEY/); assert.match(js, /localStorage\.removeItem\("bdac\.preferences\.v1"\)/);
-  assert.match(js, /bd-admission-preferences-/); assert.match(js, /file\.size>51200/);
+  assert.doesNotMatch(js, /data-pf="export"|data-pf="import"|function downloadPrefs|function importPrefs/);
   assert.match(js, /সব পছন্দ মুছো/); assert.match(js, /নিশ্চিত\?/); assert.match(js, /পরে করব/);
   assert.match(js, /তোমার পছন্দ শুধু এই ফোনের ব্রাউজারে থাকে। কোনো লগইন নেই।/);
   assert.match(js, /showStorageNote/); assert.match(js, /pagehide/);

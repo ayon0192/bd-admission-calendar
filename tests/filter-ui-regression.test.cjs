@@ -38,10 +38,9 @@ test("checkbox change handler records and restores the list scroll position",()=
  assert.ok(listener.includes("restoreMultiFilterScroll(key,scrollTop);"));
 });
 test("filter scroll position is restored immediately and on the next animation frame",()=>{const f=fixture("reminder",0);f.api.restoreMultiFilterScroll("reminder:universityIds",156);assert.equal(f.list.scrollTop,156);f.list.scrollTop=0;assert.equal(f.frames.length,1);f.frames[0]();assert.equal(f.list.scrollTop,156);});
-test("Me page replaces the old reminder filter grid with four time toggles",()=>{
+test("Me page removes old reminder filter grid and .ics controls",()=>{
  assert.ok(!shell.includes('renderMultiFilter("reminder"'));
- for(const m of ["10080","4320","1440","180"])assert.ok(shell.includes("["+m+","),"missing reminder offset "+m);
- assert.ok(shell.includes('data-offset="'));
+ assert.ok(!shell.includes('data-ics-'));
 });
 test("filter CSS targets the actual generated details/list classes",()=>{assert.ok(build.includes(".multi-filter-group{"));assert.ok(build.includes(".multi-filter-summary{"));assert.ok(build.includes(".multi-filter-list{"));assert.ok(build.includes("overflow-y:auto"));});
 test("light palette tokens: paper-green surfaces and distinct status colours",()=>{for(const v of ["--bg: #F6F8F4","--card: #FFFFFF","--ok-fg: #256A45","--info-fg: #1F5F99","--maybe-fg: #55429A","--done-fg: #3C5D4A","--now-fg:  #A12A2A"])assert.ok(tokens.includes(v),v);assert.ok(!/gradient|backdrop-filter/.test(tokens));});

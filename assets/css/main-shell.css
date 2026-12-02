@@ -655,82 +655,64 @@ a.btn-main:hover{text-decoration:none}
 
 .cal-event-foot .btn{min-height:44px}
 
-/* Owner-select: show compact university, unit and event labels beside month markers. */
-.day{height:auto;min-height:56px;grid-template-rows:32px auto;align-content:start}
-.day-dots{height:auto;min-height:12px;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:1px;width:100%;overflow:hidden}
-.day-dot-item{display:flex;align-items:center;justify-content:center;gap:2px;min-width:0;max-width:100%;font-size:8px;line-height:1.15;white-space:nowrap;overflow:hidden}
-.day-dot-item .cal-dot{flex:none;min-width:7px;width:7px;height:9px;font-size:7px;line-height:9px}
-.day-dot-item>span{min-width:0;overflow:hidden;text-overflow:ellipsis}
-@media(min-width:1100px){.day{height:auto;min-height:56px;grid-template-rows:32px auto}.day-dots{display:flex}}
+/* ===== Visual Cognitive Load Reduction (Step 1) ===== */
+body{overflow-wrap:break-word}
+.topbar{min-height:54px;height:auto;padding:8px var(--gutter)}
+.topbar-brand{display:grid;gap:1px;min-width:0}
+.topbar-kicker{font-size:12px;line-height:1.2;color:var(--text-2);font-weight:600}
+.topbar-title{font-size:17px;line-height:1.25}
+@media(min-width:701px){
+  .topbar-kicker{display:none}
+  .topbar .theme-toggle{display:grid!important}
+}
 
-/* Compact calendar selection control in the sticky title bar. */
-.calendar-selection-toggle{position:relative;display:none;align-items:center;justify-content:center;width:44px;min-width:44px;height:44px;padding:0;border:1px solid var(--border);border-radius:10px;background:var(--card);color:var(--text);font:inherit;font-size:14px;font-weight:600}
-.calendar-selection-toggle svg{width:20px;height:20px;flex:0 0 20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.icon-btn.owner-select-trigger{width:44px;height:44px;min-width:44px;min-height:44px;flex:0 0 44px;padding:0;border-radius:10px}
-.icon-btn.owner-select-trigger svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.calendar-selection-toggle .badge{position:absolute;top:-6px;right:-6px;min-width:19px;height:19px;padding:1px 4px;font-size:11px;line-height:17px;border:2px solid var(--card);border-radius:999px}
+.calendar-selection-toggle{position:relative;display:none;align-items:center;justify-content:center;width:auto;min-width:44px;height:40px;min-height:40px;padding:0 12px;gap:6px;border:1px solid var(--primary);border-radius:999px;background:var(--primary-soft);color:var(--primary-strong);font:inherit;font-size:14px;font-weight:600}
+.calendar-selection-toggle svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.calendar-selection-toggle .badge{position:static;border:0;min-width:20px;height:20px;line-height:18px;padding:1px 6px;border-radius:999px;font-size:12px}
 @media(max-width:1099px){.calendar-selection-toggle:not([hidden]){display:flex}}
 
-/* ==== Calendar UX v3 upgrade ==== */
-.cal-filter-btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:6px 12px;border:1px solid var(--border-strong);border-radius:10px;background:var(--card);color:var(--text);font-size:14px;font-weight:600;white-space:nowrap}
-.cal-filter-btn svg{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.cal-filter-pill{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 5px;border-radius:var(--r-pill);background:var(--primary);color:var(--on-primary);font-size:12px;line-height:1}
-@media(min-width:1100px){.cal-filter-btn{display:none}}
+.today{gap:16px}
+.today-main,.today-rail{gap:14px}
+.today .deadline-card{padding:14px 16px;gap:11px;border-radius:16px;box-shadow:var(--shadow-card)}
+.deadline-top{gap:12px;align-items:flex-start}
+.dl-date{width:52px;min-height:56px;height:auto;padding:6px 4px;border-radius:12px}
+.dl-date strong{font-size:22px;font-weight:700}
+.deadline-heading{gap:4px}
+.deadline-title-line h3{font-size:16px;line-height:1.35}
+.deadline-actions .btn-main{min-height:44px;font-size:14px}
+.checklist{gap:8px;padding-top:8px;border-top:1px solid var(--border)}
+.check-chip,.check-chip span{min-height:40px;font-size:13px}
+.cheer{margin:0;width:100%;font-size:13px;color:var(--ok-fg)}
+.cheer:empty{display:none}
 
+.event-list{gap:10px}
+.cal-event-row{gap:6px;padding:13px 15px;border:1px solid var(--border);border-radius:14px;background:var(--card);box-shadow:var(--shadow-card)}
+.cal-event-foot{margin-top:4px}
+.cal-date-sticky{padding:8px 2px;background:var(--bg)}
+.uni-grid{gap:10px}
+.uni-row{padding:11px 14px;border:1px solid var(--border);border-radius:14px;background:var(--card);box-shadow:var(--shadow-card)}
 
-.cal-quick-strip{display:flex;gap:7px;overflow-x:auto;padding:2px 0 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-.cal-quick-strip::-webkit-scrollbar{display:none}
-.cal-quick-chip{flex:none;min-height:44px;padding:6px 12px;border:1px solid var(--border);border-radius:var(--r-pill);background:var(--card);color:var(--text);font-size:13px;font-weight:600;white-space:nowrap}
-.cal-quick-chip:hover{background:var(--soft)}
-.cal-quick-chip.active{background:var(--primary-soft);border-color:var(--primary);color:var(--primary-strong)}
-
-
-.cal-live-fold{border:1px solid var(--border);border-radius:var(--r-card);background:var(--card);padding:10px 12px;display:grid;gap:8px}
-.cal-live-fold>summary{min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:15px;font-weight:600;color:var(--text);cursor:pointer;list-style:none}
-.cal-live-fold>summary::-webkit-details-marker{display:none}
-.cal-live-list{display:grid;gap:8px;padding-top:4px;border-top:1px solid var(--border)}
-.cal-live-card{display:grid;gap:6px;padding:10px 12px;border:1px solid var(--border);border-radius:12px;background:var(--soft)}
-.cal-live-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
-.cal-live-top strong{font-size:15px;line-height:1.35;color:var(--text)}
-.cal-live-meta{font-size:13px;color:var(--text-2);line-height:1.4}
-.cal-live-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
-.cal-live-actions .btn{min-height:44px;font-size:13px;padding:6px 11px}
-
-
-.cal-past-fold{margin-top:8px;border:1px dashed var(--border-strong);border-radius:12px;padding:8px 12px;background:var(--card)}
-.cal-past-fold>summary{min-height:44px;display:flex;align-items:center;font-size:14px;font-weight:600;color:var(--text-2);cursor:pointer}
-
-
-/* Fix unreadable 8px mobile text in month cells; restore clean dots on mobile & readable labels on desktop */
-.day{height:56px;min-height:56px;padding:2px 0;grid-template-rows:32px 14px;align-content:center}
-.day-dots{height:14px;min-height:14px;flex-direction:row;align-items:center;justify-content:center;gap:3px;width:100%;overflow:hidden}
-.day-dots .cal-dot{width:auto;min-width:8px;height:10px;font-size:9px;line-height:10px}
-.day-more{font-size:11px;line-height:1;color:var(--text-2)}
+.calendar-wrap{border:1px solid var(--line);border-radius:15px;overflow:hidden;background:var(--surface)}
+.day{height:auto;min-height:56px;padding:4px 2px;border:0;border-top:1px solid var(--border);border-right:1px solid color-mix(in srgb,var(--border) 50%,transparent);display:grid;grid-template-rows:32px auto;justify-items:center;align-content:start;gap:3px}
+.day:nth-child(7n){border-right:0}
+.day-dots{display:flex!important;flex-direction:row!important;flex-wrap:wrap;align-items:center;justify-content:center;gap:3px;min-height:14px;width:auto}
+.day-dots .cal-dot{font-size:9px;min-width:9px;height:10px;line-height:10px}
 .day-events{display:none}
+
 @media(min-width:1100px){
- .day{height:auto;min-height:112px;padding:6px;grid-template-rows:34px auto;align-content:start}
- .day-dots{display:none}
- .day-events{display:grid;gap:3px;width:100%}
- .day-event{display:block;width:100%;min-height:30px;margin-top:0;border:0;text-align:left;border-radius:6px;padding:4px 6px;font-size:12px;line-height:1.3;font-weight:600;overflow-wrap:anywhere}
- .day-event.open{background:var(--ok-bg);color:var(--ok-fg)}
- .day-event.deadline{background:var(--near-bg);color:var(--near-fg)}
- .day-event.admit{background:var(--done-bg);color:var(--done-fg)}
- .day-event.exam{background:var(--info-bg);color:var(--info-fg)}
- .day-event.result{background:var(--maybe-bg);color:var(--maybe-fg)}
- .day-event.other{background:var(--soft);color:var(--text)}
+  .today{grid-template-columns:minmax(0,13fr) minmax(0,7fr);align-items:start;gap:24px}
+  .today-rail{position:sticky;top:68px}
+  .cal-layout{display:grid;grid-template-columns:290px minmax(0,1fr);align-items:start;gap:24px}
+  .cal-filter-host.is-rail{position:sticky;top:68px}
+  .uni-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .day{min-height:104px;padding:6px;justify-items:stretch}
+  .day-select{justify-self:start}
+  .day-dots{display:none!important}
+  .day-events{display:grid;gap:4px;margin-top:2px}
+  .day-event{min-height:auto;padding:4px 6px;border-radius:6px;font-size:12px;line-height:1.3;font-weight:600}
+  .day-event.open{background:var(--ok-bg);color:var(--ok-fg)}
+  .day-event.deadline{background:var(--near-bg);color:var(--near-fg)}
+  .day-event.admit{background:var(--done-bg);color:var(--done-fg)}
+  .day-event.exam{background:var(--info-bg);color:var(--info-fg)}
+  .day-event.result{background:var(--maybe-bg);color:var(--maybe-fg)}
 }
-
-
-/* Smooth single scroll in mobile filter bottom-sheet */
-@media(max-width:1099px){
- .cal-filter-host.is-sheet .cal-filter-card{gap:10px}
- .cal-filter-host.is-sheet .multi-filter-panel{max-height:none}
-}
-
-
-/* Rich actionable event detail modal */
-.cal-detail-body{display:grid;gap:10px}
-.cal-detail-meta{display:grid;gap:4px;font-size:14px;color:var(--text)}
-.cal-detail-note{padding:10px 12px;border-radius:10px;background:var(--soft);font-size:14px;line-height:1.5;color:var(--text)}
-.cal-detail-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
-.cal-detail-actions .btn{min-height:44px;font-size:14px}

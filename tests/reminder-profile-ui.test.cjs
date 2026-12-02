@@ -8,14 +8,10 @@ const app = fs.readFileSync(path.join(root, "assets/js/main-shell.js"), "utf8");
 const core = require(path.join(root, "assets/js/admission-core.js"));
 const dataset = JSON.parse(fs.readFileSync(path.join(root, "data/admission-records.json"), "utf8"));
 
-test("Me page (#page-profile) exists in shell and uses four reminder time toggles and an accessible phone-calendar action", () => {
+test("Me page (#page-profile) exists without .ics or reminder toggle clutter", () => {
   assert.ok(html.includes('id="page-profile"'));
   assert.ok(html.includes('data-page="profile"'));
-  for (const m of [10080, 4320, 1440, 180]) {
-    assert.ok(app.includes("[" + m + ","), "missing offset " + m);
-  }
-  assert.match(app, /data-ics-bulk="1"/);
-  assert.match(app, /aria-label="ফোনের ক্যালেন্ডারে যোগ করো"/);
+  assert.doesNotMatch(app, /data-ics-bulk=|function remindersHtml/);
 });
 
 test("empty reminder filters match all eligible confirmed/announced non-range events in core", () => {
@@ -27,18 +23,16 @@ test("empty reminder filters match all eligible confirmed/announced non-range ev
   }
 });
 
-test("notifications remain off by default without requesting permission automatically", () => {
+test("notifications remain off without requesting permission automatically", () => {
   assert.match(app, /push:\{enabled:false\}/);
-  assert.match(app, /নোটিফিকেশন এখন বন্ধ আছে/);
   assert.doesNotMatch(app, /Notification\.requestPermission\(/);
 });
 
-test("preferences persist locally in v2 store with v1 migration, wizard, export/import, and reset", () => {
+test("preferences persist locally in v2 store with v1 migration, wizard, and reset (without export/import)", () => {
   assert.match(app, /bdac\.preferences\.v2/);
   assert.match(app, /migrateV1/);
   assert.match(app, /data-pf="wizard"/);
-  assert.match(app, /data-pf="export"/);
-  assert.match(app, /data-pf="import"/);
+  assert.doesNotMatch(app, /data-pf="export"|data-pf="import"/);
   assert.match(app, /data-pf="reset-yes"/);
   assert.match(app, /তোমার পছন্দ শুধু এই ফোনের ব্রাউজারে থাকে। কোনো লগইন নেই।/);
 });
