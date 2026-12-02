@@ -4120,7 +4120,7 @@
         "notes": [
           "২০২৫ বা ২০২৬ সালের HSC/সমমান; SSC ২০২৩ সালের আগে হলে অযোগ্য। SSC ও HSC উভয় পরীক্ষায় বিজ্ঞান বিভাগ; HSC-তে Biology, Physics ও Chemistry থাকতে হবে। সাধারণ প্রার্থীর SSC+HSC GPA কমপক্ষে ৮.৫০ এবং HSC Biology GPA কমপক্ষে ৩.৫০; নির্দিষ্ট পশ্চাৎপদ জনগোষ্ঠীর জন্য পৃথক GPA শর্ত আছে।",
           "AFMC-এর শারীরিক শর্তে বয়স ১ জুলাই ২০২৬ তারিখে সর্বোচ্চ ২০ বছর, স্বাভাবিক উচ্চতা, BMI-ভিত্তিক ওজন, negative eye test, 6/6 দৃষ্টিশক্তি (চশমা/সিলিন্ডার সীমাসহ), colour blindness অযোগ্যতা ও অন্যান্য শারীরিক মানদণ্ড রয়েছে।",
-          "৫টি Army Medical College-এর প্রার্থীদের মেডিকেল বোর্ডে স্বাস্থ্য পরীক্ষায় যোগ্য হতে হবে এবং সংশ্লিষ্ট কলেজের তত্ত্বাবধানে dope test negative হতে হবে।",
+          "AFMC-এর শারীরিক শর্তে বয়স ১ জুলাই ২০২৬ তারিখে সর্বোচ্চ ২০ বছর; উচ্চতা বয়স-উপযোগী, BMI অনুযায়ী ওজন, negative eye test, 6/6 দৃষ্টিশক্তি (চশমা সর্বোচ্চ +0.5 D এবং cylindrical power +1.5 D সীমার মধ্যে), colour blindness অযোগ্যতা এবং অন্যান্য শারীরিক মানদণ্ড রয়েছে।",
           "ভুল উত্তরে ০.২৫ নম্বর কর্তন; লিখিত পরীক্ষায় ৪০/১০০-এর কম পেলে মেধাতালিকায় অন্তর্ভুক্ত করা হবে না। মূল্যায়ন: SSC GPA×8 (সর্বোচ্চ ৪০), HSC GPA×12 (সর্বোচ্চ ৬০), MCQ ১০০; ২০২৫ HSC প্রার্থীর মোট নম্বর থেকে ৩ নম্বর কর্তন।"
         ]
       },
@@ -7448,12 +7448,18 @@
       "dateOnly": "2026-11-29",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-afmc-circular",
             "supports": [
               "official admission circular schedule"
+            ]
+          },
+          {
+            "sourceId": "src-afmc-instructions-2026-27",
+            "supports": [
+              "current-cycle 2026–27 application, admit-card or examination instruction"
             ]
           }
         ]
@@ -7476,6 +7482,12 @@
             "supports": [
               "official admission circular schedule"
             ]
+          },
+          {
+            "sourceId": "src-afmc-instructions-2026-27",
+            "supports": [
+              "current-cycle 2026–27 application, admit-card or examination instruction"
+            ]
           }
         ]
       }
@@ -7493,7 +7505,7 @@
       },
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-afmc-circular",
@@ -7521,12 +7533,18 @@
       "dateOnly": "2027-01-15",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-afmc-circular",
             "supports": [
               "official admission circular schedule"
+            ]
+          },
+          {
+            "sourceId": "src-afmc-instructions-2026-27",
+            "supports": [
+              "current-cycle 2026–27 application, admit-card or examination instruction"
             ]
           }
         ]
@@ -9280,6 +9298,24 @@
       "sourceId": "src-medical-dgme",
       "title": "MBBS/BDS result, merit, waiting-list and final admission stages",
       "summary": "The current DGME instructions confirm application, fee payment, admit-card and test dates, but do not provide a 2026–27 result/merit-list publication date, waiting-list rounds, college choice/allocation/migration or final admission/document/payment deadline. These later stages remain Pending Review until DGME publishes the relevant instructions; no dates are inferred.",
+      "publishedAt": null,
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "AFMC-POST-TEST-STAGES-2026-27",
+      "cycleId": "AFMC-2026-27",
+      "sourceId": "src-afmc-instructions-2026-27",
+      "title": "AFMC/Army Medical Colleges result and final admission sequence",
+      "summary": "Official instructions say AFMC written-test results will be published on the AFMC/Teletalk websites and notice board and sent by SMS; results for the five Army Medical Colleges will be communicated later under their applicable policy. No result publication date, college-wise merit/waiting-list rounds, document-verification appointment or final fee-payment deadline is specified. These dates remain Pending Review.",
+      "publishedAt": null,
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "BDS-POST-TEST-STAGES-2026-27",
+      "cycleId": "BDS-2026-27",
+      "sourceId": "src-medical-dgme",
+      "title": "BDS result, merit, waiting-list and final admission stages",
+      "summary": "The current DGME instructions confirm application, fee payment, admit-card and test dates, but do not provide a 2026–27 BDS result/merit-list publication date, waiting-list rounds, college choice/allocation/migration or final admission/document/payment deadline. These later stages remain Pending Review until DGME publishes the relevant instructions; no dates are inferred.",
       "publishedAt": null,
       "reviewStatus": "needs_review"
     }
