@@ -1841,7 +1841,7 @@
         "durationMinutes": 60,
         "format": "MCQ; 80 questions; 100 marks; 0.25 negative mark per wrong answer; pass mark 40.",
         "venue": "Rajshahi, Dhaka, Chattogram, Khulna, Rangpur, Sylhet, Mymensingh and Barishal regional centres.",
-        "note": "Unit A test: 20 Feb 2027, two shifts 11:00–12:00 and 14:00–15:00. Choose one exam zone during application; selected zone cannot be changed. Department-specific subject conditions remain in the official PDF."
+        "note": "Unit A test: 20 Feb 2027, two shifts 11:00–12:00 and 14:00–15:00. Choose one exam zone during application; selected zone cannot be changed. Department-specific subject conditions remain in the official PDF. Photo/selfie Accept/Reject status publishes 8 Dec 2026. Rejected photo/selfie must be corrected by 20 Dec 18:00 without penalty; after that, a later correction window will be announced with BDT 220 penalty. Rejected status prevents admit-card issuance."
       },
       "circularIds": [
         "RU-CIRCULAR-2026-27"
@@ -1921,7 +1921,7 @@
         "durationMinutes": 60,
         "format": "MCQ; 80 questions; 100 marks; 0.25 negative mark per wrong answer; pass mark 40.",
         "venue": "Rajshahi, Dhaka, Chattogram, Khulna, Rangpur, Sylhet, Mymensingh and Barishal regional centres.",
-        "note": "Unit B test: 12 Feb 2027, two shifts 11:00–12:00 and 15:00–16:00. Choose one exam zone during application; selected zone cannot be changed. IBA has an additional written stage for the shortlisted 500."
+        "note": "Unit B test: 12 Feb 2027, two shifts 11:00–12:00 and 15:00–16:00. Choose one exam zone during application; selected zone cannot be changed. IBA has an additional written stage for the shortlisted 500. Photo/selfie Accept/Reject status publishes 8 Dec 2026. Rejected photo/selfie must be corrected by 20 Dec 18:00 without penalty; after that, a later correction window will be announced with BDT 220 penalty. Rejected status prevents admit-card issuance."
       },
       "circularIds": [
         "RU-CIRCULAR-2026-27"
@@ -2001,7 +2001,7 @@
         "durationMinutes": 60,
         "format": "MCQ; 80 questions; 100 marks; 0.25 negative mark per wrong answer; pass mark 40.",
         "venue": "Rajshahi, Dhaka, Chattogram, Khulna, Rangpur, Sylhet, Mymensingh and Barishal regional centres.",
-        "note": "Unit C test: 13 Feb 2027, two shifts 11:00–12:00 and 14:00–15:00. Choose one exam zone during application; selected zone cannot be changed. Department-specific subject conditions remain in the official PDF."
+        "note": "Unit C test: 13 Feb 2027, two shifts 11:00–12:00 and 14:00–15:00. Choose one exam zone during application; selected zone cannot be changed. Department-specific subject conditions remain in the official PDF. Photo/selfie Accept/Reject status publishes 8 Dec 2026. Rejected photo/selfie must be corrected by 20 Dec 18:00 without penalty; after that, a later correction window will be announced with BDT 220 penalty. Rejected status prevents admit-card issuance."
       },
       "circularIds": [
         "RU-CIRCULAR-2026-27"
@@ -9322,7 +9322,7 @@
       "cycleId": "RU-2026-27",
       "sourceId": "src-ru-portal",
       "title": "RU photo/selfie status and correction window",
-      "summary": "Official admission portal states photo/selfie Accept/Reject status will be published on 8 Dec 2026. Rejected applicants may replace the photo/selfie without penalty from 8 Dec through 20 Dec 2026 at 18:00. This is an additional pre-exam application-processing milestone.",
+      "summary": "Official admission portal states photo/selfie Accept/Reject status will be published on 8 Dec 2026. Rejected applicants may replace the photo/selfie without penalty through 20 Dec 2026 at 18:00. After that, a further correction window will be announced with BDT 220 penalty; a rejected photo/selfie prevents admit-card issuance. No later correction date has been invented.",
       "publishedAt": null,
       "reviewStatus": "reviewed"
     },
@@ -9396,7 +9396,7 @@
       "sourceType": "official_admission_portal",
       "url": "https://admission.ru.ac.bd/index.php",
       "retrievedAt": "2026-12-03T01:16:00+06:00",
-      "documentReference": "Official RU portal rechecked 3 Dec: admit card To Be Announced; tests 12/13/20 Feb; photo/selfie status 8 Dec and rejected-photo corrections through 20 Dec 18:00. Homepage time-shift conflict with signed notice remains unresolved."
+      "documentReference": "Official RU portal rechecked 3 Dec: admit card To Be Announced; tests 12/13/20 Feb; photo/selfie status 8 Dec, free correction through 20 Dec 18:00, then later BDT 220 correction window. Rejected photo/selfie blocks admit-card issuance."
     },
     {
       "id": "src-ju-circular",
