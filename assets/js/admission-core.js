@@ -306,7 +306,7 @@
   }
   const VALID_STATUSES=new Set(["officially_confirmed","authority_announced","tentative","awaiting_official_notice","changed","updated","pending_review"]);
   const VALID_SOURCE_TYPES=new Set(["official_admission_portal","official_university_notice","official_notice_board","official_authority_announcement","third_party_discovery_only"]);
-  const VALID_EVENT_TYPES=new Set(["application_open","application_deadline","admit_card_open","admit_card_deadline","admission_test","result_publication","other"]);
+  const VALID_EVENT_TYPES=new Set(["application_open","application_deadline","fee_payment_deadline","admit_card_open","admit_card_deadline","admission_test","result_publication","other"]);
   const DATE_TIME_RE=/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})$/;
   function isTentativeStatus(status){return status==="tentative"||!VALID_STATUSES.has(status);}
   function getEventCountdown(event,todayKey){
@@ -326,7 +326,7 @@
     else if(days===1)label="আগামীকাল";
     else label=days.toLocaleString("bn-BD")+" দিন বাকি";
     if(isApproximate)label="আনুমানিক · "+label;
-    const isDeadline=event&&["application_deadline","admit_card_deadline"].includes(event.type);
+    const isDeadline=event&&["application_deadline","fee_payment_deadline","admit_card_deadline"].includes(event.type);
     return {days:days,label:label,isApproximate:isApproximate,
       isUrgent:!event.dateRange&&status==="officially_confirmed"&&isDeadline&&days>=0&&days<=7};
   }
@@ -348,7 +348,7 @@
 
   function getApplicationWindowsForEvent(event,dataset){
     const empty={windows:[],detailCount:0,coveredDetailCount:0};
-    if(!event||!dataset||!["application_open","application_deadline"].includes(event.type))return empty;
+    if(!event||!dataset||!["application_open","application_deadline","fee_payment_deadline"].includes(event.type))return empty;
     const all=Array.isArray(dataset.admissionDetails)?dataset.admissionDetails:[];
     let records=[];
     if(event.admissionDetailId){
@@ -574,7 +574,7 @@
     return errors;
   }
   const STATUS={officially_confirmed:"অফিসিয়ালি নিশ্চিত",authority_announced:"কর্তৃপক্ষ-ঘোষিত",tentative:"সম্ভাব্য",awaiting_official_notice:"অফিসিয়াল বিজ্ঞপ্তির অপেক্ষায়",changed:"পরিবর্তিত",updated:"হালনাগাদ",pending_review:"Pending..."};
-  const EVENT={application_open:"আবেদন শুরু",application_deadline:"আবেদনের শেষ সময়",admit_card_open:"অ্যাডমিট কার্ড",admit_card_deadline:"অ্যাডমিট কার্ডের শেষ সময়",admission_test:"ভর্তি পরীক্ষা",result_publication:"ফলাফল প্রকাশ",other:"অন্যান্য"};
+  const EVENT={application_open:"আবেদন শুরু",application_deadline:"আবেদনের শেষ সময়",fee_payment_deadline:"ফি জমার শেষ সময়",admit_card_open:"অ্যাডমিট কার্ড",admit_card_deadline:"অ্যাডমিট কার্ডের শেষ সময়",admission_test:"ভর্তি পরীক্ষা",result_publication:"ফলাফল প্রকাশ",other:"অন্যান্য"};
   const SOURCE={official_admission_portal:"অফিসিয়াল ভর্তি পোর্টাল",official_university_notice:"বিশ্ববিদ্যালয়ের বিজ্ঞপ্তি",official_notice_board:"বিশ্ববিদ্যালয়ের নোটিশ বোর্ড",official_authority_announcement:"কর্তৃপক্ষের ঘোষণা",third_party_discovery_only:"সংবাদমাধ্যম / তৃতীয় পক্ষের সূত্র"};
   return Object.freeze({COLLECTIONS,OFFICIAL_SOURCE_TYPES:OFFICIAL,asDate,dhakaDateParts,getDhakaDateKey,parseDateKey,formatDateKey,formatDateTime,formatTime,getMonthLabel,getCalendarCells,getWeekKeys,getDateKeyForEvent,getReminderEvents,getReminderEventsForSelection,getReminderEventsForFilters,getCalendarFilterOptionScope,getReminderFilterOptionScope,createReminderSchedule,getEventCountdown,getApplicationWindowsForEvent,isTentativeStatus,filterEvents,getVisibleUniversities,validateDataset,getSourceTypeLabel:t=>SOURCE[t]||"সূত্র",getStatusLabel:s=>STATUS[s]||"যাচাইয়ের তথ্য নেই",getEventTypeLabel:t=>EVENT[t]||"ভর্তি কার্যক্রম"});
 });
