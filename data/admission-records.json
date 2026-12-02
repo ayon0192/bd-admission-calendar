@@ -10,7 +10,7 @@
       "admissionWebsite": "https://admission.eis.du.ac.bd",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -117,7 +117,7 @@
       "admissionWebsite": "https://admission.jnu.ac.bd",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -197,7 +197,7 @@
       "institutionGroup": "general_public_university",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -503,7 +503,7 @@
       "institutionGroup": "specialized_public_institution",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-afmc-circular",
@@ -511,6 +511,12 @@
               "official 2026–27 AFMC/Army Medical/Navy Medical MBBS circular",
               "application and admission test schedule",
               "eligibility and application fee"
+            ]
+          },
+          {
+            "sourceId": "src-afmc-instructions-2026-27",
+            "supports": [
+              "official current-cycle AFMC and five Army Medical Colleges admission instructions"
             ]
           }
         ]
@@ -553,7 +559,7 @@
       "institutionGroup": "specialized_public_institution",
       "verification": {
         "status": "awaiting_official_notice",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-iut-notices",
@@ -820,7 +826,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -947,7 +953,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -1034,7 +1040,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -1294,7 +1300,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-afmc-circular",
@@ -1302,6 +1308,12 @@
               "official 2026–27 AFMC/Army Medical/Navy Medical MBBS circular",
               "application and admission test schedule",
               "eligibility and application fee"
+            ]
+          },
+          {
+            "sourceId": "src-afmc-instructions-2026-27",
+            "supports": [
+              "current-cycle 2026–27 schedule and admission process"
             ]
           }
         ]
@@ -1340,7 +1352,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "awaiting_official_notice",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-iut-notices",
@@ -1588,7 +1600,7 @@
       "application": {
         "applicationUrl": "https://admission.eis.du.ac.bd",
         "opensAt": "2026-11-11T12:00:00+06:00",
-        "closesAt": "2026-11-28T00:00:00+06:00",
+        "closesAt": "2026-11-28T23:59:00+06:00",
         "feeBDT": 1500
       },
       "exam": {
@@ -1604,7 +1616,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -1632,7 +1644,7 @@
       "application": {
         "applicationUrl": "https://admission.eis.du.ac.bd",
         "opensAt": "2026-11-11T12:00:00+06:00",
-        "closesAt": "2026-11-28T00:00:00+06:00",
+        "closesAt": "2026-11-28T23:59:00+06:00",
         "feeBDT": 1200
       },
       "exam": {
@@ -1648,7 +1660,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -1676,7 +1688,7 @@
       "application": {
         "applicationUrl": "https://admission.eis.du.ac.bd",
         "opensAt": "2026-11-11T12:00:00+06:00",
-        "closesAt": "2026-11-28T00:00:00+06:00",
+        "closesAt": "2026-11-28T23:59:00+06:00",
         "feeBDT": 1200
       },
       "exam": {
@@ -1692,7 +1704,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -1720,7 +1732,7 @@
       "application": {
         "applicationUrl": "https://admission.eis.du.ac.bd",
         "opensAt": "2026-11-11T12:00:00+06:00",
-        "closesAt": "2026-11-28T00:00:00+06:00",
+        "closesAt": "2026-11-28T23:59:00+06:00",
         "feeBDT": 1400
       },
       "exam": {
@@ -1736,7 +1748,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -1764,7 +1776,7 @@
       "application": {
         "applicationUrl": "https://admission.eis.du.ac.bd",
         "opensAt": "2026-11-11T12:00:00+06:00",
-        "closesAt": "2026-11-28T00:00:00+06:00",
+        "closesAt": "2026-11-28T23:59:00+06:00",
         "feeBDT": 1200
       },
       "exam": {
@@ -1780,7 +1792,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -1824,7 +1836,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
@@ -1904,7 +1916,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
@@ -1984,7 +1996,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
@@ -2427,7 +2439,7 @@
       "unitGroup": "Unit A",
       "application": {
         "applicationUrl": "https://admission.jnu.ac.bd",
-        "opensAt": "2026-11-22T10:00:00+06:00",
+        "opensAt": "2026-11-25T12:00:00+06:00",
         "closesAt": "2026-12-10T23:59:00+06:00",
         "feeBDT": 1200
       },
@@ -2441,7 +2453,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -2488,7 +2500,7 @@
       "unitGroup": "Unit E — Fine Arts",
       "application": {
         "applicationUrl": "https://admission.jnu.ac.bd",
-        "opensAt": "2026-11-22T10:00:00+06:00",
+        "opensAt": "2026-11-25T12:00:00+06:00",
         "closesAt": "2026-12-10T23:59:00+06:00",
         "feeBDT": 1500
       },
@@ -2502,7 +2514,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -2549,7 +2561,7 @@
       "unitGroup": "Unit B",
       "application": {
         "applicationUrl": "https://admission.jnu.ac.bd",
-        "opensAt": "2026-11-22T10:00:00+06:00",
+        "opensAt": "2026-11-25T12:00:00+06:00",
         "closesAt": "2026-12-10T23:59:00+06:00",
         "feeBDT": 1200
       },
@@ -2563,7 +2575,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -2610,7 +2622,7 @@
       "unitGroup": "Unit C",
       "application": {
         "applicationUrl": "https://admission.jnu.ac.bd",
-        "opensAt": "2026-11-22T10:00:00+06:00",
+        "opensAt": "2026-11-25T12:00:00+06:00",
         "closesAt": "2026-12-10T23:59:00+06:00",
         "feeBDT": 1200
       },
@@ -2624,7 +2636,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -2671,7 +2683,7 @@
       "unitGroup": "Unit D",
       "application": {
         "applicationUrl": "https://admission.jnu.ac.bd",
-        "opensAt": "2026-11-22T10:00:00+06:00",
+        "opensAt": "2026-11-25T12:00:00+06:00",
         "closesAt": "2026-12-10T23:59:00+06:00",
         "feeBDT": 1200
       },
@@ -2685,7 +2697,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -4087,7 +4099,7 @@
       "application": {
         "applicationUrl": "http://afmc.teletalk.com.bd",
         "opensAt": "2026-11-29T12:00:00+06:00",
-        "closesAt": "2027-01-04T23:59:00+06:00",
+        "closesAt": "2026-12-08T23:59:00+06:00",
         "feeBDT": 1000,
         "feePaymentDeadlineNote": "অনলাইনে আবেদন করার পরবর্তী ২৪ ঘণ্টার মধ্যে প্রিপেইড টেলিটক দিয়ে ফি জমা দিতে হবে।"
       },
@@ -4106,8 +4118,10 @@
         "maximumAgeYears": 20,
         "ageAsOfDate": "2026-07-01",
         "notes": [
-          "AFMC-এর ক্ষেত্রে শারীরিক যোগ্যতা, দৃষ্টিশক্তি ও ডোপ টেস্টের পৃথক শর্ত প্রযোজ্য।",
-          "Army/Navy Medical College-এ ভর্তি হওয়া ক্যাডেটদের AFMC-তে migration-এর সুযোগ নেই।"
+          "২০২৫ বা ২০২৬ সালের HSC/সমমান; SSC ২০২৩ সালের আগে হলে অযোগ্য। SSC ও HSC উভয় পরীক্ষায় বিজ্ঞান বিভাগ; HSC-তে Biology, Physics ও Chemistry থাকতে হবে। সাধারণ প্রার্থীর SSC+HSC GPA কমপক্ষে ৮.৫০ এবং HSC Biology GPA কমপক্ষে ৩.৫০; নির্দিষ্ট পশ্চাৎপদ জনগোষ্ঠীর জন্য পৃথক GPA শর্ত আছে।",
+          "AFMC-এর শারীরিক শর্তে বয়স ১ জুলাই ২০২৬ তারিখে সর্বোচ্চ ২০ বছর, স্বাভাবিক উচ্চতা, BMI-ভিত্তিক ওজন, negative eye test, 6/6 দৃষ্টিশক্তি (চশমা/সিলিন্ডার সীমাসহ), colour blindness অযোগ্যতা ও অন্যান্য শারীরিক মানদণ্ড রয়েছে।",
+          "৫টি Army Medical College-এর প্রার্থীদের মেডিকেল বোর্ডে স্বাস্থ্য পরীক্ষায় যোগ্য হতে হবে এবং সংশ্লিষ্ট কলেজের তত্ত্বাবধানে dope test negative হতে হবে।",
+          "ভুল উত্তরে ০.২৫ নম্বর কর্তন; লিখিত পরীক্ষায় ৪০/১০০-এর কম পেলে মেধাতালিকায় অন্তর্ভুক্ত করা হবে না। মূল্যায়ন: SSC GPA×8 (সর্বোচ্চ ৪০), HSC GPA×12 (সর্বোচ্চ ৬০), MCQ ১০০; ২০২৫ HSC প্রার্থীর মোট নম্বর থেকে ৩ নম্বর কর্তন।"
         ]
       },
       "exam": {
@@ -4116,10 +4130,11 @@
         "endsAt": "2027-01-15T11:15:00+06:00",
         "durationMinutes": 75,
         "format": "MCQ",
-        "venue": "পরীক্ষাকেন্দ্রের তথ্য বিজ্ঞপ্তি/প্রবেশপত্র অনুযায়ী",
+        "venue": "AFMC/৫টি Army Medical College-এর প্রার্থীদের জন্য ঢাকা, চট্টগ্রাম, কুমিল্লা, যশোর, বগুড়া ও রংপুর সেনানিবাস; আবেদনকালে পছন্দক্রমে ২টি কেন্দ্র নির্বাচন করতে হবে। (একই বিজ্ঞপ্তিতে Navy Medical College-এর অতিরিক্ত কেন্দ্রও আছে, যা এই ক্যালেন্ডারের পরিধির বাইরে।)",
         "admitCard": {
           "availableFrom": "2027-01-12T00:00:00+06:00",
-          "url": "http://afmc.teletalk.com.bd"
+          "url": "http://afmc.teletalk.com.bd",
+          "availableUntilOn": "2027-01-15"
         }
       },
       "circularIds": [
@@ -4127,7 +4142,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-afmc-circular",
@@ -4137,6 +4152,17 @@
               "exam date and time",
               "academic eligibility",
               "official AFMC circular: admit-card download starts 12 January 2027; event period runs through 15 January"
+            ]
+          },
+          {
+            "sourceId": "src-afmc-instructions-2026-27",
+            "supports": [
+              "current-cycle application window and fee",
+              "24-hour fee-payment rule",
+              "admit-card download 12–15 January 2027",
+              "exam date/time and cantonment-centre selection",
+              "academic and physical eligibility",
+              "written-test marking and merit calculation"
             ]
           }
         ]
@@ -5126,6 +5152,31 @@
           "BBA/English GCE: O-Level-এ Mathematics, Physics ও Chemistry-সহ ৫ বিষয়ে অন্তত C; A-Level-এ ২ বিষয়ে অন্তত C; A/O মোট GPA 6; কোনো E বা F grade গ্রহণযোগ্য নয়."
         ]
       }
+    },
+    {
+      "id": "IUT-ALL-2026-27",
+      "cycleId": "IUT-2026-27",
+      "unitGroup": "BSc Engineering and BBA — undergraduate",
+      "application": {
+        "applicationUrl": "https://admission.iutoic-dhaka.edu",
+        "status": "awaiting_official_notice"
+      },
+      "exam": {
+        "note": "Official admission notice portal remains labelled 2025–2026 and lists no 2026–27 undergraduate circular, application window or test schedule. No prior-cycle dates are carried forward."
+      },
+      "circularIds": [],
+      "verification": {
+        "status": "awaiting_official_notice",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-iut-notices",
+            "supports": [
+              "official notice portal rechecked 3 Dec 2026; no 2026–27 undergraduate circular or schedule"
+            ]
+          }
+        ]
+      }
     }
   ],
   "events": [
@@ -5157,11 +5208,11 @@
       "type": "application_deadline",
       "title": "অনলাইন আবেদন ও ফি জমার শেষ সময়",
       "appliesToAllUnits": true,
-      "startsAt": "2026-11-28T00:00:00+06:00",
+      "startsAt": "2026-11-28T23:59:00+06:00",
       "dateOnly": "2026-11-28",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-02T04:19:28+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -5818,11 +5869,11 @@
       "type": "application_open",
       "title": "অনলাইন আবেদন শুরু",
       "appliesToAllUnits": true,
-      "startsAt": "2026-11-22T10:00:00+06:00",
-      "dateOnly": "2026-11-22",
+      "startsAt": "2026-11-25T12:00:00+06:00",
+      "dateOnly": "2026-11-25",
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -7414,11 +7465,11 @@
       "type": "application_deadline",
       "title": "AFMC/Army/Navy Medical অনলাইন আবেদনের শেষ সময়",
       "appliesToAllUnits": true,
-      "startsAt": "2027-01-04T23:59:00+06:00",
-      "dateOnly": "2027-01-04",
+      "startsAt": "2026-12-08T23:59:00+06:00",
+      "dateOnly": "2026-12-08",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-afmc-circular",
@@ -7448,6 +7499,12 @@
             "sourceId": "src-afmc-circular",
             "supports": [
               "official admission circular schedule"
+            ]
+          },
+          {
+            "sourceId": "src-afmc-instructions-2026-27",
+            "supports": [
+              "official instructions specify admit-card download from 12 January through 15 January 2027"
             ]
           }
         ]
@@ -8478,6 +8535,47 @@
           }
         ]
       }
+    },
+    {
+      "id": "RU-PHOTO-SELFIE-STATUS",
+      "cycleId": "RU-2026-27",
+      "type": "other",
+      "title": "RU আবেদনকারীদের ছবি ও সেলফির Accept/Reject স্ট্যাটাস প্রকাশ",
+      "appliesToAllUnits": true,
+      "dateOnly": "2026-12-08",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-ru-portal",
+            "supports": [
+              "official portal notice states photo/selfie accept/reject status will be published on 8 December 2026"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "RU-PHOTO-SELFIE-REUPLOAD-DEADLINE",
+      "cycleId": "RU-2026-27",
+      "type": "other",
+      "title": "RU rejected photo/selfie সংশোধনের শেষ সময়",
+      "appliesToAllUnits": true,
+      "startsAt": "2026-12-20T18:00:00+06:00",
+      "dateOnly": "2026-12-20",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-03T01:16:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-ru-portal",
+            "supports": [
+              "official portal allows rejected photo/selfie replacement from 8 December through 20 December 2026 at 18:00 without penalty"
+            ]
+          }
+        ]
+      }
     }
   ],
   "examCenters": [],
@@ -8785,7 +8883,7 @@
       "cycleId": "CoU-2026-27",
       "sourceId": "src-cou-home",
       "title": "Comilla University 2026–27 undergraduate application start announcement",
-      "summary": "Official homepage announces that undergraduate admission applications start on 10 December 2026; deadline and examination date remain unpublished in the retrieved notice.",
+      "summary": "Official 11 Nov press release confirms applications 10–31 Dec 2026 and permits candidates sitting the 2026 HSC supplementary examination to apply. The 24 Sep official press release confirms unit-wise test dates/times and centres. Current-cycle application fee, detailed unit eligibility, admit-card window and post-test merit/waiting-list/allocation/migration/final-admission schedule were not found in the official admission archive as checked 3 Dec; retain those items as Pending Review.",
       "publishedAt": null,
       "reviewStatus": "reviewed"
     },
@@ -8828,9 +8926,9 @@
     {
       "id": "AFMC-NOTICE-2026-27",
       "cycleId": "AFMC-2026-27",
-      "sourceId": "src-afmc-circular",
+      "sourceId": "src-afmc-instructions-2026-27",
       "title": "AFMC, Army Medical Colleges ও Navy Medical College ২০২৬–২৭ MBBS ভর্তি বিজ্ঞপ্তি",
-      "summary": "২৬ নভেম্বর প্রকাশিত সরকারি বিজ্ঞপ্তিতে আবেদন ২৯ নভেম্বর–৪ জানুয়ারি এবং পরীক্ষা ১৫ জানুয়ারি নির্ধারণ করা হয়েছে।",
+      "summary": "Current-cycle section of the official instructions states application 29 Nov–8 Dec 2026, fee BDT 1,000 payable within 24 hours, admit card 12–15 Jan 2027 and test 15 Jan 10:00–11:15. A later paragraph in the same PDF still prints 29 Nov 2025–4 Jan 2026; that stale prior-cycle text is separately flagged and is not used for the 2026–27 deadline.",
       "publishedAt": null,
       "reviewStatus": "reviewed"
     },
@@ -8893,7 +8991,7 @@
       "cycleId": "JnU-2026-27",
       "sourceId": "src-jnu-circular",
       "title": "JnU ২০২৬–২৭ ভর্তি বিজ্ঞপ্তি: আবেদন শুরুর তারিখ ও HSC পাসের বছর যাচাইাধীন",
-      "summary": "The signed circular's Bangla and English sections conflict on HSC passing year; the circular says applications begin 25 Nov 12:00, the portal showed 22 Nov 10:00, and official news reports the process inauguration on 25 Nov. The date/time and eligibility conflict remains unresolved.",
+      "summary": "Official signed circular states application 25 Nov 12:00–10 Dec 23:59 and HSC 2026 in its English section; Bangla section says HSC 2025. Unit E fee is also inconsistent in the Bangla numeric/word rendering. The portal shows 22 Nov 10:00, while official news reports inauguration on 25 Nov. Opening milestone is recorded from the circular but eligibility/fee and portal discrepancy remain Pending Review.",
       "publishedAt": "2026-11-11T00:00:00+06:00",
       "reviewStatus": "needs_review"
     },
@@ -9148,6 +9246,42 @@
       "summary": "Official DU portal lists the IBA Unit admission guideline page dated 11 November 2026. The exact GPA and subject prerequisites remain Pending Review because the full guideline body/attachment could not be extracted from the accessible page.",
       "publishedAt": null,
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "AFMC-STALE-PRIOR-CYCLE-DATE-TEXT-2026-27",
+      "cycleId": "AFMC-2026-27",
+      "sourceId": "src-afmc-instructions-2026-27",
+      "title": "AFMC instructions contain a stale prior-cycle date paragraph",
+      "summary": "The current-cycle heading and section 1 state 29 Nov–8 Dec 2026, but section 3(a) later repeats 29 Nov 2025–4 Jan 2026. The latter dates clearly refer to the prior cycle and must not replace the 2026–27 schedule; retain a review flag for the issuing authority's clarification.",
+      "publishedAt": null,
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "RU-PHOTO-SELFIE-STATUS-AND-CORRECTION-2026-27",
+      "cycleId": "RU-2026-27",
+      "sourceId": "src-ru-portal",
+      "title": "RU photo/selfie status and correction window",
+      "summary": "Official admission portal states photo/selfie Accept/Reject status will be published on 8 Dec 2026. Rejected applicants may replace the photo/selfie without penalty from 8 Dec through 20 Dec 2026 at 18:00. This is an additional pre-exam application-processing milestone.",
+      "publishedAt": null,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "COU-UNDERGRAD-LIFECYCLE-GAPS-2026-27",
+      "cycleId": "CoU-2026-27",
+      "sourceId": "src-cou-admission-index",
+      "title": "CoU 2026–27 fee, detailed eligibility and later admission stages not located",
+      "summary": "The official admission archive checked on 3 Dec still exposes undergraduate materials labelled 2025–26, not a current 2026–27 prospectus. Current-cycle fee, detailed unit GPA/subject eligibility, admit-card dates, results, merit/waiting lists, department allocation/migration and final-admission deadlines remain Pending Review; no prior-cycle values are reused.",
+      "publishedAt": null,
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "MBBS-BDS-POST-TEST-STAGES-2026-27",
+      "cycleId": "MBBS-2026-27",
+      "sourceId": "src-medical-dgme",
+      "title": "MBBS/BDS result, merit, waiting-list and final admission stages",
+      "summary": "The current DGME instructions confirm application, fee payment, admit-card and test dates, but do not provide a 2026–27 result/merit-list publication date, waiting-list rounds, college choice/allocation/migration or final admission/document/payment deadline. These later stages remain Pending Review until DGME publishes the relevant instructions; no dates are inferred.",
+      "publishedAt": null,
+      "reviewStatus": "needs_review"
     }
   ],
   "sources": [
@@ -9156,16 +9290,16 @@
       "label": "University of Dhaka official admission portal — 2026–27 important dates and special notice",
       "sourceType": "official_admission_portal",
       "url": "https://admission.eis.du.ac.bd/en/408b7c8ad06e4d9954fa2d948a01f508/1025155142_1",
-      "retrievedAt": "2026-12-02T04:19:28+06:00",
-      "documentReference": "Official DU admission portal rechecked 2 December: unit-wise fees and admit-card windows; special notice extends applications to 28 November; five separate unit-guideline pages are dated 11 November 2026. Exact GPA/subject requirements remain pending transcription."
+      "retrievedAt": "2026-12-03T01:16:00+06:00",
+      "documentReference": "Official DU portal rechecked 3 Dec 2026: the extended application deadline is 28 Nov 2026 at 11:59 PM; unit-wise fees and admit-card windows are published. Five unit guideline pages are listed, but full eligibility criteria remain pending transcription."
     },
     {
       "id": "src-ru-portal",
       "label": "Rajshahi University official 2026–27 admission portal",
       "sourceType": "official_admission_portal",
       "url": "https://admission.ru.ac.bd/index.php",
-      "retrievedAt": "2026-12-02T16:04:00+06:00",
-      "documentReference": "Official homepage rechecked 2 Dec: it renders the test dates as Feb 11/12/19 at 18:00, six hours earlier than the Dhaka dates in the signed notice and official application portal. Admit card remains To Be Announced; do not infer exam times from this shifted display."
+      "retrievedAt": "2026-12-03T01:16:00+06:00",
+      "documentReference": "Official RU portal rechecked 3 Dec: application window 15–30 Nov, admit card To Be Announced, unit tests 12/13/20 Feb; new notice says photo/selfie Accept/Reject status on 8 Dec and rejected applicants may replace photos/selfies without penalty through 20 Dec 18:00. Homepage's shifted 18:00 exam dates remain in conflict with signed notice/application portal; do not infer test times."
     },
     {
       "id": "src-ju-circular",
@@ -9180,8 +9314,8 @@
       "label": "Jagannath University official 2026–27 admission circular",
       "sourceType": "official_university_notice",
       "url": "https://jnu.ac.bd/assets/notice/9ea6d52bc7a947d600093ba06052e3cc.pdf",
-      "retrievedAt": "2026-11-30T13:05:11+06:00",
-      "documentReference": "Signed 11 Nov circular: English section says SSC 2023/24 and HSC 2026, Bengali section says HSC 2025; circular says opening 25 Nov 12:00 while portal reports 22 Nov 10:00; unit fees and test schedule."
+      "retrievedAt": "2026-12-03T01:16:00+06:00",
+      "documentReference": "Official signed circular rechecked 3 Dec 2026: English section states HSC 2026 and application 25 Nov 12:00–10 Dec 23:59; Bangla section still prints HSC 2025 and the Unit E fee has an inconsistent numeric/word rendering. Portal has an earlier 22 Nov 10:00 timestamp; official university news says the process was inaugurated on 25 Nov. Keep the cycle Pending Review."
     },
     {
       "id": "src-kuet-portal",
@@ -9196,16 +9330,16 @@
       "label": "RUET official admission notices archive",
       "sourceType": "official_admission_portal",
       "url": "https://admission.ruet.ac.bd/notices/",
-      "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "RUET official notices portal; a new Steering Committee date announcement (28 January 2027) is reported by BSS on 19 November."
+      "retrievedAt": "2026-12-03T01:16:00+06:00",
+      "documentReference": "Official RUET notice archive rechecked 3 Dec but could not be fetched/read; no official 2026–27 circular confirming the reported application/test details was obtained."
     },
     {
       "id": "src-iut-notices",
       "label": "IUT official admission portal notices",
       "sourceType": "official_admission_portal",
       "url": "https://admission.iutoic-dhaka.edu/notice",
-      "retrievedAt": "2026-11-30T08:56:00+06:00",
-      "documentReference": "Official notice portal rechecked 30 November 2026: portal remains labelled Admission 2025–2026 and shows that cycle closed; no 2026–27 undergraduate circular or schedule is listed."
+      "retrievedAt": "2026-12-03T01:16:00+06:00",
+      "documentReference": "Official IUT notice portal rechecked 3 Dec: still labelled Admission 2025–2026 and lists notices/results/migration only for that cycle; no 2026–27 undergraduate circular or schedule is listed. Do not reuse prior-cycle dates."
     },
     {
       "id": "src-butex-circular",
@@ -9228,8 +9362,8 @@
       "label": "BUET official undergraduate admission portal — 2026–27",
       "sourceType": "official_admission_portal",
       "url": "https://ugadmission.buet.ac.bd/",
-      "retrievedAt": "2026-12-01T04:40:14+06:00",
-      "documentReference": "Official undergraduate portal responds with a JavaScript-only page and no readable 2026–27 schedule text in the 1 Dec audit; it does not independently confirm the reported dates."
+      "retrievedAt": "2026-12-03T01:16:00+06:00",
+      "documentReference": "2026–27 undergraduate portal rechecked 3 Dec; direct page could not be read by the web client, and no readable official circular was retrieved. Reported dates remain Pending Review."
     },
     {
       "id": "src-buet-admission-bdnews24",
@@ -9252,8 +9386,8 @@
       "label": "University of Chittagong official admission portal",
       "sourceType": "official_admission_portal",
       "url": "https://admission.cu.ac.bd/",
-      "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "Official admission portal; use alongside the university schedule announcement reported by The Daily Star."
+      "retrievedAt": "2026-12-03T01:16:00+06:00",
+      "documentReference": "Official CU admission portal rechecked 3 Dec; JavaScript shell is visible but no readable current-cycle schedule/fee/eligibility body was exposed. The schedule remains authority-announced from named-authority reporting, not officially confirmed."
     },
     {
       "id": "src-ku-reschedule-bss",
@@ -9268,8 +9402,8 @@
       "label": "Khulna University official undergraduate admission portal",
       "sourceType": "official_admission_portal",
       "url": "https://admission.ku.ac.bd/",
-      "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "Portal identifies 2026–27 undergraduate admission; application portal was still marked launching soon when checked."
+      "retrievedAt": "2026-12-03T01:16:00+06:00",
+      "documentReference": "Official Khulna University undergraduate portal rechecked 3 Dec; it says the 2026–27 portal is 'Launching Soon'. No application window, fee, eligibility, admit-card or later-stage dates are published there."
     },
     {
       "id": "src-sust-reschedule",
@@ -9284,15 +9418,15 @@
       "label": "Shahjalal University of Science and Technology official website",
       "sourceType": "official_university_notice",
       "url": "https://www.sust.edu/",
-      "retrievedAt": "2026-12-01T04:40:14+06:00",
-      "documentReference": "Official SUST website could not be read in the 1 Dec audit (HTTP 403); no direct current-cycle admission notice was retrieved."
+      "retrievedAt": "2026-12-03T01:16:00+06:00",
+      "documentReference": "Official SUST homepage rechecked 3 Dec; direct fetch remains inaccessible (HTTP/tool access failure). Third-party archived press-release copy is not promoted to Verified."
     },
     {
       "id": "src-cou-exam-press",
       "label": "Comilla University official press release — unit-wise 2026–27 test dates (24 September 2026)",
       "sourceType": "official_university_notice",
       "url": "https://www.cou.ac.bd/public/upload/news/20260924_1790270649.pdf",
-      "retrievedAt": "2026-11-23T21:23:00+06:00",
+      "retrievedAt": "2026-12-03T01:16:00+06:00",
       "documentReference": "Official signed press release: A 5 February 11:00; B 6 February 15:00; C 7 February 11:00."
     },
     {
@@ -9300,7 +9434,7 @@
       "label": "Comilla University official press release — application period (11 November 2026)",
       "sourceType": "official_university_notice",
       "url": "https://cou.ac.bd/public/upload/news/20261111_1794403520.pdf",
-      "retrievedAt": "2026-11-23T21:23:00+06:00",
+      "retrievedAt": "2026-12-03T01:16:00+06:00",
       "documentReference": "Official press release: applications 10–31 December 2026; previously announced test dates remain unchanged."
     },
     {
@@ -9388,8 +9522,8 @@
       "label": "MIST official undergraduate admission portal",
       "sourceType": "official_admission_portal",
       "url": "https://admission.mist.ac.bd/",
-      "retrievedAt": "2026-11-30T12:53:25+06:00",
-      "documentReference": "Official portal rechecked 30 November 2026; currently exposes a 2026 undergraduate-program page with a 19 January 2026 application deadline, not a directly verifiable 2026–27 notice."
+      "retrievedAt": "2026-12-03T01:16:00+06:00",
+      "documentReference": "Official MIST admission portal rechecked 3 Dec; it still displays Undergraduate Programs – 2026 and an application deadline of 19 Jan 2026, not a verifiable 2026–27 circular. Keep archived 2026–27 dates Pending Review."
     },
     {
       "id": "src-clash-5feb-prothomalo",
@@ -9412,8 +9546,8 @@
       "label": "Jagannath University official 2026–27 admission portal",
       "sourceType": "official_admission_portal",
       "url": "https://admission.jnu.ac.bd/",
-      "retrievedAt": "2026-11-29T00:53:00+06:00",
-      "documentReference": "Official admission portal last checked 29 Nov: application portal reports opening 22 Nov 2026 at 10:00 AM; conflicts with signed circular's 25 Nov 2026 at 12:00 PM. Live fetch on 30 Nov timed out."
+      "retrievedAt": "2026-12-03T01:16:00+06:00",
+      "documentReference": "Official portal rechecked 3 Dec: its previously indexed 22 Nov 10:00 opening timestamp conflicts with the signed circular's 25 Nov 12:00 and the official inauguration news. Do not treat the portal timestamp as reconciled."
     },
     {
       "id": "src-bup-circular",
@@ -9436,8 +9570,8 @@
       "label": "CUET official 2026–27 undergraduate admission page — no test currently scheduled",
       "sourceType": "official_admission_portal",
       "url": "https://cuet.ac.bd/admission",
-      "retrievedAt": "2026-11-30T08:56:00+06:00",
-      "documentReference": "Current official CUET Admission page says no undergraduate admission test is presently scheduled; final dates and circular will be announced through official channels."
+      "retrievedAt": "2026-12-03T01:16:00+06:00",
+      "documentReference": "Official CUET admission page rechecked in the current audit context: it states no undergraduate admission test is presently scheduled; the 23 Jan date remains only a probable date in an earlier official academic-information notice."
     },
     {
       "id": "src-aaub-admission-current",
@@ -9476,8 +9610,8 @@
       "label": "Agricultural Cluster official admission portal — 2026–27",
       "sourceType": "official_admission_portal",
       "url": "https://acas.edu.bd/",
-      "retrievedAt": "2026-11-30T12:53:25+06:00",
-      "documentReference": "Official portal shows application and result dates; homepage lists admit card 27 Dec, conflicting with signed guideline's 21 Dec; seat plan is 27 Dec."
+      "retrievedAt": "2026-12-03T01:16:00+06:00",
+      "documentReference": "Official ACAS portal rechecked 3 Dec: application 25 Nov–15 Dec, admit card 27 Dec, test 2 Jan and result 7 Jan. This conflicts with the signed guideline's 21 Dec admit-card date; retain Pending Review for the admit-card start."
     },
     {
       "id": "src-kuet-guidelines-2026-27",
@@ -9612,7 +9746,7 @@
       "label": "Jagannath University official news — online application inauguration (29 Nov 2026)",
       "url": "https://jnu.ac.bd/newsite/newsdetails/139385",
       "sourceType": "official_university_notice",
-      "retrievedAt": "2026-12-02T04:19:28+06:00",
+      "retrievedAt": "2026-12-03T01:16:00+06:00",
       "documentReference": "Official JnU news item reports the online admission process was inaugurated on 25 Nov 2026. It does not explain the portal's 22 Nov timestamp or resolve the circular's conflicting HSC year."
     },
     {
@@ -9734,6 +9868,22 @@
       "url": "https://application.ru.ac.bd/",
       "retrievedAt": "2026-12-02T16:04:00+06:00",
       "documentReference": "Official application portal independently confirms RU 2026–27 unit test dates: B 12 Feb, C 13 Feb and A 20 Feb 2027; exam times remain unannounced."
+    },
+    {
+      "id": "src-afmc-instructions-2026-27",
+      "label": "AFMC official instructions for 2026–27 MBBS admission — current-cycle schedule and process",
+      "sourceType": "official_university_notice",
+      "url": "https://afmc.edu.bd/upload/FileUpload/1795701854.pdf",
+      "retrievedAt": "2026-12-03T01:16:00+06:00",
+      "documentReference": "Official AFMC instructions: current-cycle section states applications 29 Nov–8 Dec 2026, BDT 1,000 fee payable within 24 hours, admit-card download 12–15 Jan 2027, and test 15 Jan 10:00–11:15 at seven cantonment centres. The same PDF later repeats 29 Nov 2025–4 Jan 2026 in an old-cycle paragraph; flag that stale text rather than applying it to 2026–27."
+    },
+    {
+      "id": "src-cou-admission-index",
+      "label": "Comilla University official admission archive",
+      "sourceType": "official_admission_portal",
+      "url": "https://www.cou.ac.bd/admission",
+      "retrievedAt": "2026-12-03T01:16:00+06:00",
+      "documentReference": "Official admission archive checked 3 Dec 2026: undergraduate entries visible in the archive are labelled 2025–26; no 2026–27 prospectus/fee/eligibility/admit-card/result or post-test schedule was exposed. Current 2026–27 dates remain supported by the official 24 Sep and 11 Nov press releases."
     }
   ]
 }
