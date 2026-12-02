@@ -1,5 +1,5 @@
 /* Floating site assistant. All colors use the existing theme tokens. */
-.bdac-ai{position:relative;z-index:900}
+.bdac-ai{position:relative;z-index:70}
 .bdac-ai__launcher{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:calc(var(--bottom-nav-h,64px) + env(safe-area-inset-bottom,0px) + 16px);display:flex;align-items:center;justify-content:center;gap:6px;min-width:58px;min-height:54px;padding:9px 13px;border:1px solid var(--border-strong);border-radius:999px;background:var(--primary);color:var(--on-primary);box-shadow:var(--shadow-card);font:600 15px/1.2 var(--font-sans);cursor:pointer}
 .bdac-ai__launcher svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .bdac-ai__launcher:focus-visible,.bdac-ai__close:focus-visible,.bdac-ai__send:focus-visible,.bdac-ai__form textarea:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
