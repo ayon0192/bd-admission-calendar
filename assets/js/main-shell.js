@@ -492,10 +492,10 @@ function bindProfile(){
   const next=emptyTargets();
   if(s==="science")next.groupIds=["engineering_university","medical_admission","general_public_university","specialized_public_institution","admission_cluster"];
   else next.universityIds=["DU","RU","CU","JU","JnU","KU","CoU","PUST","GST","BUP"].filter(id=>UNIVERSITIES.some(u=>u.id===id));
-  state.targets=cleanTargets(next,storeCtx()).targets;state.onboarding={done:true,step:3};state.pruned=0;persistPrefs();flushV2();renderAll();
+  state.targets=cleanTargets(next,storeCtx()).targets;state.onboarding={done:true,step:3};state.pruned=0;persistPrefs();flushV2();if(loadV2().reminders?.push?.enabled)syncPushSubscription(true);renderAll();
  });
  document.addEventListener("wizsave",()=>{
-  state.targets=cleanTargets(state.draft,storeCtx()).targets;state.onboarding={done:true,step:3};state.pruned=0;state.wizard=0;persistPrefs();flushV2();renderAll();focusEl("page-profile");
+  state.targets=cleanTargets(state.draft,storeCtx()).targets;state.onboarding={done:true,step:3};state.pruned=0;state.wizard=0;persistPrefs();flushV2();if(loadV2().reminders?.push?.enabled)syncPushSubscription(true);renderAll();focusEl("page-profile");
  });
  document.addEventListener("change",ev=>{
   const t=ev.target;
@@ -1276,14 +1276,32 @@ function bindOwnerUrlMode(){
  btn.addEventListener("click",launch);
  actions.prepend(btn);
 }
+function b64UrlToUint8(b64){const s=b64.replace(/-/g,"+").replace(/_/g,"/"),p=s+"=".repeat((4-s.length%4)%4),bin=atob(p),a=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);return a;}
+async function syncPushSubscription(enable){
+ try{
+  if(!("serviceWorker" in navigator)||!("PushManager" in window))return;
+  const reg=await navigator.serviceWorker.ready;
+  const existing=await reg.pushManager.getSubscription();
+  if(!enable){
+   if(existing){await fetch("/api/push/unsubscribe",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({endpoint:existing.endpoint})}).catch(()=>{});await existing.unsubscribe().catch(()=>{});}
+   return;
+  }
+  const kr=await fetch("/api/push/public-key",{cache:"no-store"});
+  if(!kr.ok)return;
+  const cfg=await kr.json();
+  if(!cfg||!cfg.configured||!cfg.publicKey)return;
+  const sub=existing||(await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64UrlToUint8(cfg.publicKey)}));
+  await fetch("/api/push/subscribe",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({subscription:sub.toJSON(),targets:state.targets})});
+ }catch(_){}
+}
 async function toggleBrowserNotify(){
  if(typeof Notification==="undefined"||!("serviceWorker" in navigator))return;
  const o=loadV2();
- if(o.reminders.push.enabled&&Notification.permission==="granted"){o.reminders.push.enabled=false;saveV2();renderProfile();return;}
+ if(o.reminders.push.enabled&&Notification.permission==="granted"){o.reminders.push.enabled=false;saveV2();await syncPushSubscription(false);renderProfile();return;}
  const perm=await Notification.requestPermission();
  o.reminders.push.enabled=(perm==="granted");
  saveV2();renderProfile();
- if(perm==="granted")maybeNotifyUrgentDeadlines(true);
+ if(perm==="granted"){await syncPushSubscription(true);maybeNotifyUrgentDeadlines(true);}
 }
 async function maybeNotifyUrgentDeadlines(force){
  try{
