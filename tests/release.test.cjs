@@ -19,8 +19,8 @@ test("the production build publishes the redesigned shell, local assistant and o
   assert.ok(build.FILES.includes("assets/js/main-shell.js"));
   assert.ok(build.FILES.includes("assets/css/ai-assistant.css"));
   assert.ok(build.FILES.includes("assets/js/ai-assistant.js"));
-  assert.ok(!build.FILES.includes("assets/css/owner-select.css"));
-  assert.ok(!build.FILES.includes("assets/js/owner-select.js"));
+  assert.ok(build.FILES.includes("assets/css/owner-select.css"));
+  assert.ok(build.FILES.includes("assets/js/owner-select.js"));
   assert.ok(!build.FILES.includes("assets/css/calendar-only.css"));
   assert.ok(!build.FILES.includes("assets/js/app.js"));
   assert.ok(!build.FILES.some(file => file.startsWith("backups/")));

@@ -460,7 +460,8 @@ test("static build, CSP, Wrangler identity and offline shell include assistant a
   const endpointUrl = new URL(endpoint[1]);
   assert.match(builder, /assets\/css\/ai-assistant\.css/);
   assert.match(builder, /assets\/js\/ai-assistant\.js/);
-  assert.doesNotMatch(builder, /owner-select/);
+  assert.match(builder, /assets\/css\/owner-select\.css/);
+  assert.match(builder, /assets\/js\/owner-select\.js/);
   assert.match(headers, /script-src 'self'; style-src 'self'/);
   assert.doesNotMatch(headers, /script-src[^\n]*(?:unsafe-inline|unsafe-eval)|style-src[^\n]*unsafe-inline/);
   const cspWorkerHost = headers.match(/connect-src 'self' (https:\/\/[^\s;]+)/);

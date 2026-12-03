@@ -492,7 +492,7 @@
     else if (action === "inner") goInner();
     else if (action === "next") goNextSibling();
     else if (action === "explain" && selectedInfo) setOutput(explainLocally(selectedInfo));
-    else if (action === "ai") explainWithAI();
+    else if (action === "ai") setOutput("নিরাপত্তার জন্য সার্ভার AI ব্যাখ্যা বন্ধ আছে; এটার বদলে \"এটা কী?\" বা \"বদলাতে চাই\" ব্যবহার করুন।");
     else if (action === "change" && selectedInfo) {
       promptPanel.hidden = false;
       output.hidden = true;
@@ -512,6 +512,7 @@
     else if (action === "close") disable();
   });
 
+  document.addEventListener("bdac-owner-enable", enable);
   triggers.forEach((trigger) => {
     trigger.addEventListener("click", handleLogoActivation);
     trigger.addEventListener("keydown", (event) => {

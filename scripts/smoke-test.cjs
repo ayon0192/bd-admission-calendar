@@ -12,6 +12,8 @@ const EXPECTED = [
   "assets/css/release-updates.css",
   "assets/js/ai-assistant.js",
   "assets/css/ai-assistant.css",
+  "assets/css/owner-select.css",
+  "assets/js/owner-select.js",
   "data/admission-records.json",
   "assets/js/theme-init.js",
   "_headers", "assets/css/main-shell.css", "assets/favicon.svg", "assets/js/main-shell.js",

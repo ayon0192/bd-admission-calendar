@@ -733,9 +733,19 @@ function renderCalendarView(events){
  if(state.view==="month"){
   const grid=monthGridCells(state.year,state.month,CALENDAR_WEEK_START);
   const selected=state.selectedDate||state.year+"-"+String(state.month).padStart(2,"0")+"-01";
-  const calendar='<div class="calendar-wrap"><div class="calendar-head">'+weekDayHeaders(CALENDAR_WEEK_START).map(x=>'<span>'+x+'</span>').join("")+'</div><div class="calendar-days">'+grid.cells.map(c=>{
+  const monthPrefix=state.year+"-"+String(state.month).padStart(2,"0");
+  const hasInMonth=events.some(x=>x.date.slice(0,7)<=monthPrefix&&(x.dateEnd||x.date).slice(0,7)>=monthPrefix);
+  let jumpBanner="";
+  if(!hasInMonth&&events.length){
+   const byMonth=new Map();
+   events.forEach(x=>{const ym=x.date.slice(0,7);byMonth.set(ym,(byMonth.get(ym)||0)+1);});
+   const chips=Array.from(byMonth.entries()).sort((a,b)=>a[0].localeCompare(b[0])).slice(0,6).map(([ym,cnt])=>'<button type="button" class="cal-month-chip" data-jump-month="'+ym+'">'+esc(monthLabel(Number(ym.slice(5,7)),Number(ym.slice(0,4))))+' ('+cnt.toLocaleString("bn-BD")+') →</button>').join("");
+   jumpBanner='<div class="cal-month-jump" role="status"><p>'+esc(monthLabel(state.month,state.year))+'-এ কোনো ইভেন্ট নেই। আপনার খোঁজা <strong>'+events.length.toLocaleString("bn-BD")+'টি ইভেন্ট</strong> রয়েছে:</p><div class="cal-month-chips">'+chips+'</div></div>';
+  }
+  const shortCode=x=>x.universityId==="BAUST-KHULNA"?"BAUST-K":(x.universityId||"ইভেন্ট");
+  const calendar=jumpBanner+'<div class="calendar-wrap"><div class="calendar-head">'+weekDayHeaders(CALENDAR_WEEK_START).map(x=>'<span>'+x+'</span>').join("")+'</div><div class="calendar-days">'+grid.cells.map(c=>{
    const ev=events.filter(x=>eventMatchesDate(x,c.key));
-   const dots=ev.slice(0,3).map(x=>{const sh=eventTypeShape(x.type);return '<i class="cal-dot '+sh.cls+'" aria-hidden="true">'+sh.sym+'</i>';}).join("")+(ev.length>3?'<span class="day-more">+'+(ev.length-3).toLocaleString("bn-BD")+'</span>':"");
+   const dots=ev.slice(0,2).map(x=>{const sh=eventTypeShape(x.type);return '<span class="day-pill '+sh.cls+'" title="'+esc(x.university+" · "+(TYPE_LABEL[x.type]||""))+'">'+esc(shortCode(x))+'</span>';}).join("")+(ev.length>2?'<span class="day-more">+'+(ev.length-2).toLocaleString("bn-BD")+'</span>':"");
    const desktopEvents=ev.slice(0,2).map(x=>{const sh=eventTypeShape(x.type),unit=calendarUnitShort(x.unit);return '<button type="button" class="day-event '+sh.cls+'" data-select-date="'+c.key+'">'+esc((x.universityId||"")+(unit&&unit!=="সব"?" · "+unit:"")+" ("+calendarEventShort(x.type)+")")+'</button>';}).join("")+(ev.length>2?'<span class="day-more">+'+(ev.length-2).toLocaleString("bn-BD")+' আরও</span>':"");
    return '<div class="day'+(c.inMonth?"":" muted-day")+'"><button type="button" class="day-select" data-select-date="'+c.key+'" aria-current="'+(c.key===todayKey?"date":"false")+'" aria-pressed="'+(c.key===selected)+'" aria-label="'+esc(dateLabel(c.key))+(ev.length?", "+ev.length.toLocaleString("bn-BD")+"টি ইভেন্ট":"")+'"><span class="cal-day-num">'+c.day.toLocaleString("bn-BD")+'</span></button><div class="day-dots">'+dots+'</div><div class="day-events">'+desktopEvents+'</div></div>';
   }).join("")+'</div></div>';
@@ -1086,6 +1096,7 @@ function bindGlobal(){
   const nr=e.target.closest("[data-notice-reset]");if(nr){state.noticeSearch="";state.noticeKind="all";renderNotices();return;}
   const more=e.target.closest("[data-show-more]");
   if(more){const w=more.dataset.showMore;if(w==="cal"){state.calLimit+=20;updateCalendarResults();}else if(w==="uni"){state.uniLimit+=20;updateUniCardsOnly();}else if(w==="notice"){state.noticeLimit+=20;renderNoticeListOnly(buildNoticeFeed(ADMISSION_CIRCULARS,ADMISSION_NOTICES,ADMISSION_SOURCES));}return;}
+  const jm=e.target.closest("[data-jump-month]");if(jm){const [jy,jmo]=jm.dataset.jumpMonth.split("-").map(Number);if(jy&&jmo){state.year=jy;state.month=jmo;const firstMatch=filteredCalendarEvents().find(x=>x.date.startsWith(jm.dataset.jumpMonth));state.selectedDate=firstMatch?firstMatch.date:(jm.dataset.jumpMonth+"-01");renderCalendar();}return;}
   const day=e.target.closest("[data-select-date]");if(day){state.selectedDate=day.dataset.selectDate;renderCalendar();return;}
   const uniRow=e.target.closest("[data-uni-row]");if(uniRow&&!e.target.closest("button,a")){state.uniScrollY=window.scrollY||0;state.selectedUni=uniRow.dataset.uniRow;state.selectedUniUnit=defaultUniUnit(state.selectedUni);state.uniTab="overview";state.universityView="detail";location.hash="universities/"+encodeURIComponent(state.selectedUni)+"/overview";return;}
   const multiAction=e.target.closest("[data-multi-filter-action]");if(multiAction){const container=multiAction.closest("[data-multi-filter]");updateMultiFilterFromContainer(container,multiAction.dataset.multiFilterAction);return;}
@@ -1191,7 +1202,24 @@ function init(){
  state.page=pageFromHash();
  bindGlobal();renderAll();registerAppShell();
 }
-init();
+function bindOwnerUrlMode(){
+ const params=new URLSearchParams(location.search||"");
+ const hasHashOwner=String(location.hash||"").includes("owner=1");
+ if(params.get("owner")!=="1"&&!hasHashOwner)return;
+ const actions=document.querySelector(".topbar-actions");if(!actions)return;
+ let loaded=false;
+ const launch=()=>{
+  if(loaded){document.dispatchEvent(new CustomEvent("bdac-owner-enable"));return;}
+  loaded=true;
+  if(!document.querySelector('link[href*="owner-select.css"]')){const l=document.createElement("link");l.rel="stylesheet";l.href="assets/css/owner-select.css";document.head.appendChild(l);}
+  if(!document.querySelector('script[src*="owner-select.js"]')){const s=document.createElement("script");s.src="assets/js/owner-select.js";s.onload=()=>document.dispatchEvent(new CustomEvent("bdac-owner-enable"));document.head.appendChild(s);}
+ };
+ const btn=document.createElement("button");
+ btn.type="button";btn.className="btn small";btn.textContent="বাছাই";btn.setAttribute("aria-label","উপাদান নির্বাচন মোড চালু করো");
+ btn.addEventListener("click",launch);
+ actions.prepend(btn);
+}
+init();bindOwnerUrlMode();
 
 
 // Offline shell support; release changes are checked by release-updates.js.
