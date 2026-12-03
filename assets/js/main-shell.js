@@ -289,11 +289,18 @@ function dataUpdatedLabel(){
 }
 function renderDashboard(){
  const root=$("page-dashboard"),now=Date.now();
- const top=pickTop3(ADMISSION_EVENTS,{now,hasTarget:!targetsEmpty(state.targets),targetScore:preferenceGroup,isDone:isAppDone});
+ const hasTarget=!targetsEmpty(state.targets);
+ const top=pickTop3(ADMISSION_EVENTS,{now,hasTarget,targetScore:preferenceGroup,isDone:isAppDone});
+ const activePool=ADMISSION_EVENTS.filter(e=>DEADLINE_TYPES.includes(e.type)&&e.verified&&!e.conflict&&(e.status==="officially_confirmed"||e.status==="authority_announced")&&evEndMs(e)>=now&&(!hasTarget||preferenceGroup(e)<2));
+ const seenDone=new Set();
+ const doneList=activePool.filter(e=>{if(!isAppDone(e))return false;const k=appKey(e);if(seenDone.has(k))return false;seenDone.add(k);return true;});
+ const totalTracked=new Set(activePool.map(appKey)).size;
+ const progressHtml=doneList.length&&totalTracked?'<p class="today-progress">অগ্রগতি: '+totalTracked.toLocaleString("bn-BD")+'টি পরীক্ষার মধ্যে '+doneList.length.toLocaleString("bn-BD")+'টির ধাপ সম্পন্ন</p>':"";
+ const doneFold=doneList.length?'<details class="fold"><summary>সম্পন্ন হয়েছে ('+doneList.length.toLocaleString("bn-BD")+')</summary><div class="stack-sm">'+doneList.map(deadlineCard).join("")+'</div></details>':"";
  const updated=dataUpdatedLabel();
- root.innerHTML='<div class="today"><div class="today-main"><header class="today-head"><h1>'+esc(greetingText())+'</h1></header>'+goalHtml()+
+ root.innerHTML='<div class="today"><div class="today-main"><header class="today-head"><h1>'+esc(greetingText())+'</h1></header>'+goalHtml()+progressHtml+
   '<section class="stack-sm today-deadlines" aria-labelledby="nearTitle"><h2 id="nearTitle">কাছের ৩টি ডেডলাইন</h2>'+(top.length?top.map(deadlineCard).join(""):emptyState("এই মুহূর্তে কোনো পাকা ডেডলাইন নেই","সম্ভাব্য তারিখ দেখো বা ফিল্টার বদলাও।",'<button class="btn" type="button" data-page="calendar">ক্যালেন্ডার দেখো</button>'))+'</section>'+
-  '<p><button class="text-button" type="button" data-page="calendar">সব ডেডলাইন দেখো</button></p></div>'+
+  '<p><button class="text-button" type="button" data-page="calendar">সব ডেডলাইন দেখো</button></p>'+doneFold+'</div>'+
   '<aside class="today-rail" aria-label="আরও তথ্য">'+possibleHtml()+newNoticesHtml()+'</aside></div>'+
   '<p class="micro today-foot">তথ্য হালনাগাদ: '+(updated?esc(updated):"প্রকাশিত হয়নি")+' · সিদ্ধান্তের আগে অফিসিয়াল সাইটে মিলিয়ে নাও।</p>';
  startTodayTimer();
@@ -353,6 +360,7 @@ function validateStore(raw,ctx){
  }
  if(raw.reminders&&typeof raw.reminders==="object"){
   if(Array.isArray(raw.reminders.offsetsMinutes))o.reminders.offsetsMinutes=ALLOWED_OFFSETS.filter(n=>raw.reminders.offsetsMinutes.includes(n));
+  if(raw.reminders.push&&typeof raw.reminders.push==="object")o.reminders.push={enabled:raw.reminders.push.enabled===true};
   const f=raw.reminders.filters;if(f&&typeof f==="object")for(const k of Object.keys(o.reminders.filters))o.reminders.filters[k]=cleanIds(f[k],null).ids;
  }
  if(raw.checklist&&typeof raw.checklist==="object"&&!Array.isArray(raw.checklist)){
@@ -408,7 +416,7 @@ function targetSummary(t){
 function preferenceGroup(e){return matchesTargets(e,state.targets,unitOwners())?0:2;}
 function prunedNote(){return state.pruned?'<p class="notice-line" role="status">তোমার লক্ষ্য থেকে '+state.pruned.toLocaleString("bn-BD")+'টি প্রতিষ্ঠান বা ইউনিট বাদ দিয়েছি, কারণ ডেটায় সেগুলো আর নেই।</p>':"";}
 function goalHtml(){
- if(targetsEmpty(state.targets))return prunedNote()+'<button class="goal-prompt" type="button" data-pf="wizard">লক্ষ্য বেছে নাও <span aria-hidden="true">→</span></button>';
+ if(targetsEmpty(state.targets))return prunedNote()+'<section class="quick-onboard" aria-label="বিভাগ বাছাই"><h2>তুমি কোন বিভাগের পরীক্ষা দেবে?</h2><p class="micro">১ ক্লিকেই শুধু তোমার পরীক্ষাগুলো সামনে চলে আসবে।</p><div class="stream-chips"><button type="button" class="stream-chip" data-quick-stream="science">বিজ্ঞান</button><button type="button" class="stream-chip" data-quick-stream="humanities">মানবিক</button><button type="button" class="stream-chip" data-quick-stream="business">ব্যবসায় শিক্ষা</button></div><button class="text-button" type="button" data-pf="wizard">অথবা নিজের মতো ভার্সিটি বাছো →</button></section>';
  return prunedNote()+'<div class="goal-chip"><span>তোমার লক্ষ্য: <strong>'+esc(targetSummary(state.targets))+'</strong></span><button class="text-button" type="button" data-pf="wizard">বদলাও</button></div>';
 }
 function chipHtml(name,value,label,on){return '<label class="chip"><input type="checkbox" data-wiz="'+name+'" value="'+esc(value)+'"'+(on?" checked":"")+'><span>'+esc(label)+'</span></label>';}
@@ -434,6 +442,13 @@ function applicationsHtml(){
  });
  return '<section class="rail-card"><h2>আমার আবেদন</h2>'+(rows.length?'<ul class="app-list">'+rows.join("")+'</ul>':'<p class="micro">এখনো কোনো আবেদনে চেকলিস্ট শুরু করোনি। "আজ" পেজের কার্ডে টিক দিলে এখানে দেখা যাবে।</p>')+'</section>';
 }
+function notifyHtml(){
+ const supported=typeof Notification!=="undefined"&&"serviceWorker" in navigator;
+ const on=loadV2().reminders?.push?.enabled===true&&supported&&Notification.permission==="granted";
+ const denied=supported&&Notification.permission==="denied";
+ const btn=!supported?'<p class="micro">এই ব্রাউজারে নোটিফিকেশন সমর্থন করে না।</p>':(denied?'<p class="micro">ব্রাউজার সেটিংস থেকে নোটিফিকেশন ব্লক করা আছে।</p>':'<button class="btn'+(on?"":" btn-main")+'" type="button" data-pf="notify-toggle">'+(on?"রিমাইন্ডার বন্ধ করো":"রিমাইন্ডার চালু করো")+'</button>');
+ return '<section class="rail-card"><h2>ব্রাউজার রিমাইন্ডার</h2><p class="micro">সাইট বা হোম-স্ক্রিন অ্যাপ খুললে আজ ও আগামীকালের জরুরি ডেডলাইন মনে করিয়ে দেবে। (ব্যাকগ্রাউন্ড রিমাইন্ডারের জন্য পরীক্ষার বিস্তারিত থেকে Google Calendar ব্যবহার করো।)</p>'+btn+'</section>';
+}
 function dataHtml(){
  return '<section class="rail-card"><h2>ডেটা নিয়ন্ত্রণ</h2><p class="micro">লক্ষ্য ও আবেদনের টিক শুধু আপনার ফোনের ব্রাউজারেই থাকে।</p><div class="stack-sm">'+
   (state.resetAsk?'<div class="confirm-box" role="alertdialog" aria-labelledby="resetTitle"><p id="resetTitle"><strong>নিশ্চিত?</strong> পছন্দ, লক্ষ্য আর চেকলিস্ট সব মুছে যাবে। এটা ফেরানো যাবে না।</p><div class="wiz-actions"><button class="btn" type="button" data-pf="reset-no">না, থাক</button><button class="btn btn-main" type="button" data-pf="reset-yes">হ্যাঁ, সব মুছো</button></div></div>':'<button class="btn" type="button" data-pf="reset-ask">সব পছন্দ মুছো</button>')+
@@ -445,7 +460,7 @@ function renderProfile(){
  const summary=targetSummary(state.targets),updated=dataUpdatedLabel();
  root.innerHTML='<header class="today-head"><h1>আমি</h1><p class="subtext">তোমার পছন্দ শুধু এই ফোনের ব্রাউজারে থাকে। কোনো লগইন নেই।</p></header>'+prunedNote()+
   '<div class="me"><div class="me-col"><section class="rail-card"><h2>আমার লক্ষ্য</h2>'+(summary?'<p>'+esc(summary)+'</p>':'<p class="micro">এখনো লক্ষ্য ঠিক করা হয়নি।</p>')+'<button class="btn" type="button" data-pf="wizard">'+(summary?"বদলাও":"লক্ষ্য ঠিক করো")+'</button></section>'+applicationsHtml()+'</div>'+
-  '<div class="me-col">'+dataHtml()+'</div></div>'+
+  '<div class="me-col">'+notifyHtml()+dataHtml()+'</div></div>'+
   '<p class="micro today-foot">তথ্য হালনাগাদ: '+(updated?esc(updated):"প্রকাশিত হয়নি")+' · '+UNIVERSITIES.length.toLocaleString("bn-BD")+'টি প্রতিষ্ঠান · '+ADMISSION_EVENTS.length.toLocaleString("bn-BD")+'টি ইভেন্ট।</p>';
 }
 function focusEl(id){const el=$(id);if(el){el.setAttribute("tabindex","-1");el.focus();}}
@@ -468,7 +483,16 @@ function bindProfile(){
   else if(a==="theme"){state.theme=state.theme==="dark"?"light":"dark";persistPrefs();applyTheme();renderProfile();const t=document.querySelector('[data-pf="theme"]');if(t)t.focus();}
   else if(a==="reset-ask"){state.resetAsk=true;renderProfile();}
   else if(a==="reset-no"){state.resetAsk=false;renderProfile();}
+  else if(a==="notify-toggle"){toggleBrowserNotify();return;}
   else if(a==="reset-yes"){clearTimeout(v2Timer);v2Timer=0;v2Memory=null;try{localStorage.removeItem(V2_KEY);localStorage.removeItem("bdac.preferences.v1");}catch(err){}location.reload();}
+ });
+ document.addEventListener("click",ev=>{
+  const qs=ev.target.closest&&ev.target.closest("[data-quick-stream]");if(!qs)return;
+  const s=qs.dataset.quickStream;
+  const next=emptyTargets();
+  if(s==="science")next.groupIds=["engineering_university","medical_admission","general_public_university","specialized_public_institution","admission_cluster"];
+  else next.universityIds=["DU","RU","CU","JU","JnU","KU","CoU","PUST","GST","BUP"].filter(id=>UNIVERSITIES.some(u=>u.id===id));
+  state.targets=cleanTargets(next,storeCtx()).targets;state.onboarding={done:true,step:3};state.pruned=0;persistPrefs();flushV2();renderAll();
  });
  document.addEventListener("wizsave",()=>{
   state.targets=cleanTargets(state.draft,storeCtx()).targets;state.onboarding={done:true,step:3};state.pruned=0;state.wizard=0;persistPrefs();flushV2();renderAll();focusEl("page-profile");
@@ -649,14 +673,24 @@ function renderCalChipsHtml(){
  if(!chips.length)return "";
  return '<div class="cal-chips" role="list" aria-label="সক্রিয় ফিল্টার">'+chips.map(c=>'<button type="button" class="cal-chip" data-remove-cal-filter="'+esc(c.kind)+'" data-remove-cal-value="'+esc(c.value)+'" aria-label="'+esc(c.removeAria)+'"><span>'+esc(c.label)+'</span><span aria-hidden="true">✕</span></button>').join("")+'<button type="button" class="text-button" data-multi-filter-reset="calendar">সব মুছো</button></div>';
 }
+function buildClashDates(){
+ const map=new Map(),today=dhakaToday();
+ ADMISSION_EVENTS.filter(e=>e.type==="admission_test"&&!e.conflict&&(e.status==="officially_confirmed"||e.status==="authority_announced")&&e.date>=today).forEach(e=>{
+  if(!map.has(e.date))map.set(e.date,new Set());
+  map.get(e.date).add(e.universityId||e.university);
+ });
+ return map;
+}
 function renderCalEventRow(e,compactDate=false){
  const sv=statusView(e),sh=eventTypeShape(e.type),c=countdownInfo(e),known=evTimeKnown(e);
  const dateText=e.dateEnd?dateLabel(e.date)+" – "+dateLabel(e.dateEnd):dateLabel(e.date);
  const timeText=known?timeLabel(e.time):"সময় প্রকাশিত নয়";
  const urgentChip=c.urgency==="past"?'<span class="count-chip">শেষ হয়েছে</span>':'<span class="count-chip" data-urgency="'+c.urgency+'">'+esc(c.text)+'</span>';
+ const clashes=e.type==="admission_test"?buildClashDates().get(e.date):null;
+ const clashBadge=clashes&&clashes.size>=2?'<span class="badge cal-clash-badge">একই দিনে '+clashes.size.toLocaleString("bn-BD")+'টি পরীক্ষা</span>':"";
  const status=sv.key==="confirmed"?'<span class="verified-mark" role="img" aria-label="অফিসিয়াল সূত্রে নিশ্চিত" title="অফিসিয়াল সূত্রে নিশ্চিত"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 9 4-1 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>':badgeHtml(sv);
  return '<article class="cal-event-row" data-status="'+sv.key+'" data-urgency="'+c.urgency+'">'+
-  '<div class="cal-event-top"><span class="cal-type-badge" data-kind="'+sh.cls+'"><span aria-hidden="true">'+sh.sym+'</span> '+esc(TYPE_LABEL[e.type]||sh.label)+'</span>'+status+'</div>'+
+  '<div class="cal-event-top"><span class="cal-type-badge" data-kind="'+sh.cls+'"><span aria-hidden="true">'+sh.sym+'</span> '+esc(TYPE_LABEL[e.type]||sh.label)+'</span>'+clashBadge+status+'</div>'+
   '<h4 class="cal-event-uni">'+esc(e.university)+'</h4>'+
   '<p class="dl-meta">'+esc(eventSubtitle(e))+'</p>'+
   '<p class="dl-meta cal-event-time">'+(compactDate?esc(timeText):esc(dateText)+" · "+esc(timeText))+'</p>'+
@@ -1071,7 +1105,22 @@ function goPage(p){
 window.addEventListener("hashchange",()=>{const prevView=state.universityView,p=pageFromHash();state.page=p;renderAll();clearPageTimers();
 if(p==="universities"&&prevView==="detail"&&state.universityView==="list"){requestAnimationFrame(()=>window.scrollTo(0,state.uniScrollY||0));}else focusPage();});
 
-function showMessage(title,message,linkUrl,linkLabel){
+function googleCalendarUrl(e){
+ const title=(e.university||"")+" — "+eventSubtitle(e);
+ const known=evTimeKnown(e);
+ let dates="";
+ if(known){
+  const s=new Date(Date.parse(e.date+"T"+e.time+":00+06:00"));
+  const end=new Date(s.getTime()+3600000);
+  const fmt=d=>d.toISOString().replace(/[-:]/g,"").replace(/\.\d{3}/,"");
+  dates=fmt(s)+"/"+fmt(end);
+ }else{
+  dates=e.date.replace(/-/g,"")+"/"+addDaysISO(e.dateEnd||e.date,1).replace(/-/g,"");
+ }
+ const details=(known?"":"সময় প্রকাশিত নয়; অফিসিয়াল সাইটে যাচাই করুন।\n")+(e.sourceUrl?"সূত্র: "+e.sourceUrl:"");
+ return "https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(title)+"&dates="+encodeURIComponent(dates)+"&details="+encodeURIComponent(details);
+}
+function showMessage(title,message,linkUrl,linkLabel,calUrl){
  $("sourceTitle").textContent=title;
  const box=$("sourceMessage");box.textContent="";
  const p=document.createElement("p");p.textContent=message;box.appendChild(p);
@@ -1079,6 +1128,11 @@ function showMessage(title,message,linkUrl,linkLabel){
  if(href){
   const a=document.createElement("a");a.className="btn btn-main mt-10";a.href=href;a.target="_blank";a.rel="noopener noreferrer";
   a.textContent=linkLabel||"অফিসিয়াল সূত্র দেখো";box.appendChild(a);
+ }
+ const chref=safeUrl(calUrl);
+ if(chref){
+  const ca=document.createElement("a");ca.className="btn mt-10";ca.href=chref;ca.target="_blank";ca.rel="noopener noreferrer";
+  ca.textContent="Google Calendar-এ রিমাইন্ডার সেভ করো";box.appendChild(ca);
  }
  $("sourceModal").classList.add("open");$("closeSource").focus();
 }
@@ -1111,7 +1165,7 @@ function bindGlobal(){
    if(a==="favourite"){const L=state.targets.universityIds,i=L.indexOf(action.dataset.id);if(i<0)L.push(action.dataset.id);else L.splice(i,1);persistPrefs();renderAll();}
    if(a==="clear-search"){state.search="";resetMultiFilters("calendar");}
    if(a==="prev-month"||a==="next-month"){const step=a==="prev-month"?-1:1;if(state.view==="week")state.weekStart=addDaysISO(state.weekStart,step*7);else shiftMonth(step);renderCalendar();}
-   if(a==="event-detail"){const ev=ADMISSION_EVENTS.find(x=>x.id===action.dataset.id);if(ev)showMessage(ev.university,(TYPE_LABEL[ev.type]||"ইভেন্ট")+(ev.unit&&ev.unit!=="সকল ইউনিট"?" ("+unitLabel(ev.unit)+")":"")+" · "+eventDateLabel(ev)+" · "+(evTimeKnown(ev)?timeLabel(ev.time):"সময় প্রকাশিত নয়")+" · "+statusView(ev).label,ev.sourceUrl,"অফিসিয়াল সূত্র দেখো");}
+   if(a==="event-detail"){const ev=ADMISSION_EVENTS.find(x=>x.id===action.dataset.id);if(ev)showMessage(ev.university,(TYPE_LABEL[ev.type]||"ইভেন্ট")+(ev.unit&&ev.unit!=="সকল ইউনিট"?" ("+unitLabel(ev.unit)+")":"")+" · "+eventDateLabel(ev)+" · "+(evTimeKnown(ev)?timeLabel(ev.time):"সময় প্রকাশিত নয়")+" · "+statusView(ev).label,ev.sourceUrl,"অফিসিয়াল সূত্র দেখো",googleCalendarUrl(ev));}
   }
  });
  document.querySelectorAll(".theme-toggle").forEach(themeButton=>themeButton.addEventListener("click",()=>{
@@ -1222,7 +1276,31 @@ function bindOwnerUrlMode(){
  btn.addEventListener("click",launch);
  actions.prepend(btn);
 }
-init();bindOwnerUrlMode();
+async function toggleBrowserNotify(){
+ if(typeof Notification==="undefined"||!("serviceWorker" in navigator))return;
+ const o=loadV2();
+ if(o.reminders.push.enabled&&Notification.permission==="granted"){o.reminders.push.enabled=false;saveV2();renderProfile();return;}
+ const perm=await Notification.requestPermission();
+ o.reminders.push.enabled=(perm==="granted");
+ saveV2();renderProfile();
+ if(perm==="granted")maybeNotifyUrgentDeadlines(true);
+}
+async function maybeNotifyUrgentDeadlines(force){
+ try{
+  if(typeof Notification==="undefined"||!("serviceWorker" in navigator)||Notification.permission!=="granted")return;
+  if(loadV2().reminders?.push?.enabled!==true)return;
+  const today=dhakaToday();
+  if(!force&&localStorage.getItem("bdac.lastNotifiedDay")===today)return;
+  const hasTarget=!targetsEmpty(state.targets);
+  const urgent=ADMISSION_EVENTS.filter(e=>!e.conflict&&e.verified&&DEADLINE_TYPES.includes(e.type)&&(!hasTarget||preferenceGroup(e)<2)&&dayDiff(today,e.date)>=0&&dayDiff(today,e.date)<=1);
+  if(!urgent.length){if(force){const reg=await navigator.serviceWorker.ready;await reg.showNotification("ভর্তি সহায়িকা রিমাইন্ডার চালু হয়েছে",{body:"আজ বা আগামীকাল কোনো জরুরি ডেডলাইন নেই।",tag:"bdac-notify-ready"});}return;}
+  localStorage.setItem("bdac.lastNotifiedDay",today);
+  const first=urgent[0];
+  const reg=await navigator.serviceWorker.ready;
+  await reg.showNotification("ভর্তি ডেডলাইন মনে করিয়ে দেওয়া",{body:first.university+" — "+countdownInfo(first).text+(urgent.length>1?" (আরও "+(urgent.length-1).toLocaleString("bn-BD")+"টি)":""),tag:"bdac-daily-"+today});
+ }catch(_){}
+}
+init();bindOwnerUrlMode();maybeNotifyUrgentDeadlines(false);
 
 
 // Offline shell support; release changes are checked by release-updates.js.

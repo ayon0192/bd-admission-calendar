@@ -730,3 +730,12 @@ body{overflow-wrap:break-word}
   .day-event.exam{background:var(--info-bg);color:var(--info-fg)}
   .day-event.result{background:var(--maybe-bg);color:var(--maybe-fg)}
 }
+
+/* ===== Step 3: Quick Onboarding, Retention, Clash Badge ===== */
+.quick-onboard{display:grid;gap:10px;padding:14px 16px;border:1px solid var(--border);border-radius:16px;background:var(--primary-soft)}
+.quick-onboard h2{font-size:17px;margin:0}
+.stream-chips{display:flex;flex-wrap:wrap;gap:8px}
+.stream-chip{min-height:44px;padding:8px 14px;border:1px solid var(--primary);border-radius:999px;background:var(--card);color:var(--primary-strong);font-size:14px;font-weight:600}
+.stream-chip:hover{background:var(--soft)}
+.today-progress{padding:8px 12px;border-radius:10px;background:var(--ok-bg);color:var(--ok-fg);font-size:14px;font-weight:600}
+.cal-clash-badge{background:var(--soon-bg);color:var(--soon-fg)}

@@ -16,7 +16,7 @@ const EXPECTED = [
   "data/admission-records.json",
   "assets/js/theme-init.js",
   "_headers", "assets/css/main-shell.css", "assets/favicon.svg", "assets/js/main-shell.js",
-  "index.html", "release.json", "robots.txt", "sw.js"
+  "index.html", "manifest.webmanifest", "release.json", "robots.txt", "sw.js"
 ].sort();
 function walk(directory, prefix = "") {
   return fs.readdirSync(directory, { withFileTypes: true }).flatMap(entry => {

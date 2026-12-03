@@ -305,7 +305,8 @@ test("calendar has university, unit and event type as independent multi-select f
 });
 test("notifications stay disabled without automatic permission requests",()=>{
  assert.match(app,/localStorage\.setItem\(V2_KEY/);
- assert.doesNotMatch(app,/new Notification\(|Notification\.requestPermission\(/);
+ assert.doesNotMatch(app,/new Notification\(/);
+ assert.match(app,/serviceWorker\.ready/);
 });
 test("multi-select filter matching combines categories and preserves cycle-wide events",()=>{
  const start=app.indexOf("function matchesAdmissionFilters(");

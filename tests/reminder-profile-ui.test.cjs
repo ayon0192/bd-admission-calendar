@@ -25,7 +25,8 @@ test("empty reminder filters match all eligible confirmed/announced non-range ev
 
 test("notifications remain off without requesting permission automatically", () => {
   assert.match(app, /push:\{enabled:false\}/);
-  assert.doesNotMatch(app, /Notification\.requestPermission\(/);
+  assert.match(app, /data-pf="notify-toggle"/);
+  assert.doesNotMatch(app.slice(app.indexOf("function init()"), app.indexOf("bindOwnerUrlMode")), /Notification\.requestPermission/);
 });
 
 test("preferences persist locally in v2 store with v1 migration, wizard, and reset (without export/import)", () => {

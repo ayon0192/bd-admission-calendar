@@ -1,5 +1,5 @@
 "use strict";
-const CACHE_NAME = "admission-calendar-v42-step2-security-sw";
+const CACHE_NAME = "admission-calendar-v43-step3-pwa";
 const DATA_CACHE = "admission-data-v1";
 const APP_SHELL = [
   "./", "./index.html",
@@ -11,7 +11,8 @@ const APP_SHELL = [
   "./assets/js/release-updates.js?v=20261128-polling-1",
   "./assets/js/theme-init.js",
   "./assets/fonts/tiro-bangla-400.woff2",
-  "./assets/favicon.svg"
+  "./assets/favicon.svg",
+  "./manifest.webmanifest"
 ];
 self.addEventListener("install", event => event.waitUntil((async () => {
   const cache = await caches.open(CACHE_NAME);
