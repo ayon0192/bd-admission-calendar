@@ -1,5 +1,5 @@
 "use strict";
-const CACHE_NAME = "admission-calendar-v40-step1b-month-ux";
+const CACHE_NAME = "admission-calendar-v41-tiro-bangla";
 const DATA_CACHE = "admission-data-v1";
 const APP_SHELL = [
   "./", "./index.html",
@@ -10,8 +10,7 @@ const APP_SHELL = [
   "./assets/css/release-updates.css?v=20261128-polling-1",
   "./assets/js/release-updates.js?v=20261128-polling-1",
   "./assets/js/theme-init.js",
-  "./assets/fonts/hind-siliguri-400.woff2",
-  "./assets/fonts/hind-siliguri-600.woff2",
+  "./assets/fonts/tiro-bangla-400.woff2",
   "./assets/favicon.svg"
 ];
 self.addEventListener("install", event => event.waitUntil((async () => {

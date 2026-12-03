@@ -10,7 +10,7 @@ const sw = fs.readFileSync(path.join(root, "sw.js"), "utf8");
 const build = fs.readFileSync(path.join(root, "scripts/build.cjs"), "utf8");
 
 test("index.html preloads only 400 font, provides skeleton and noscript fallback, and marks hidden pages inert", () => {
- assert.match(html, /<link rel="preload" href="assets\/fonts\/hind-siliguri-400\.woff2"/);
+ assert.match(html, /<link rel="preload" href="assets\/fonts\/tiro-bangla-400\.woff2"/);
  assert.doesNotMatch(html, /preload[^>]*600/);
  assert.match(html, /<noscript>/);
  assert.match(html, /class="skeleton sk-block"/);

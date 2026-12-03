@@ -320,9 +320,9 @@ test("multi-select filter matching combines categories and preserves cycle-wide 
  assert.match(matcher,/event\.appliesToAllUnits===true/);
 });
 
-test("Bengali numerals use a clean Noto Sans Bengali-first font stack",()=>{
+test("Bengali numerals use a clean Tiro Bangla font stack",()=>{
  const tokens=fs.readFileSync(path.join(root,"assets/css/tokens.css"),"utf8");
- assert.match(tokens,/--font-sans:\s*"Noto Sans Bengali",\s*"Noto Sans"/);
+ assert.match(tokens,/--font-sans:\s*"Tiro Bangla"/);
 });
 
 test("topbar keeps clean theme toggle and calendar filter trigger",()=>{

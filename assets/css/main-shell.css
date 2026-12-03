@@ -696,7 +696,7 @@ body{overflow-wrap:break-word}
 .day{height:auto;min-height:64px;padding:4px 2px;border:0;border-top:1px solid var(--border);border-right:1px solid color-mix(in srgb,var(--border) 50%,transparent);display:grid;grid-template-rows:36px auto;justify-items:stretch;align-content:start;gap:4px}
 .day:nth-child(7n){border-right:0}
 .day-select{justify-self:center}
-.cal-day-num,.day-select span{font-family:system-ui,-apple-system,var(--font-sans);font-variant-numeric:normal;font-feature-settings:normal;font-weight:400}
+.cal-day-num,.day-select span{font-family:var(--font-sans);font-variant-numeric:normal;font-feature-settings:normal;font-weight:400}
 .day-dots{display:grid!important;height:auto!important;gap:3px;min-height:16px;width:100%;align-content:start}
 .day-pill{display:block;width:100%;padding:2px 3px;border-radius:4px;font-size:10px;line-height:1.15;font-weight:700;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:var(--soft);color:var(--text)}
 .day-pill.open{background:var(--ok-bg);color:var(--ok-fg)}
