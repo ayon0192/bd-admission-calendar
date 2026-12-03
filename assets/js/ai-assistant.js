@@ -19,6 +19,7 @@
     <section class="bdac-ai__panel" id="bdacAiPanel" role="dialog" aria-label="ভর্তি সহায়িকা এআই" aria-modal="false" hidden>
       <header class="bdac-ai__header">
         <div><strong>ভর্তি সহায়িকা এআই</strong><small>শুধু সাইটের তথ্য থেকে উত্তর</small></div>
+        <button class="bdac-ai__clear" type="button" aria-label="নতুন চ্যাট শুরু করো" title="নতুন চ্যাট">মুছো</button>
         <button class="bdac-ai__close" type="button" aria-label="চ্যাট বন্ধ করো">×</button>
       </header>
       <div class="bdac-ai__messages" role="log" aria-live="polite" aria-relevant="additions text"></div>
@@ -35,6 +36,7 @@
 
   const launcher = root.querySelector(".bdac-ai__launcher");
   const panel = root.querySelector(".bdac-ai__panel");
+  const clearButton = root.querySelector(".bdac-ai__clear");
   const closeButton = root.querySelector(".bdac-ai__close");
   const messages = root.querySelector(".bdac-ai__messages");
   const form = root.querySelector(".bdac-ai__form");
@@ -90,13 +92,15 @@
   }
 
   launcher.addEventListener("click", () => panel.hidden ? openPanel() : closePanel());
+  clearButton.addEventListener("click", () => { conversationHistory.length = 0; messages.textContent = ""; addMessage(INITIAL_MESSAGE, "assistant"); input.focus(); });
   closeButton.addEventListener("click", closePanel);
   addMessage(INITIAL_MESSAGE, "assistant");
 
   function currentPage() {
-    const hash = (window.location.hash || "#today").replace(/^#/, "");
+    const parts = (window.location.hash || "#today").replace(/^#\/?/, "").split("/").filter(Boolean);
+    if (parts[0] === "universities" && parts[1] === "notices") return "notices";
     const pages = { today: "dashboard", dashboard: "dashboard", calendar: "calendar", universities: "universities", info: "info", notices: "notices", me: "profile", profile: "profile" };
-    return pages[hash] || "dashboard";
+    return pages[parts[0]] || "dashboard";
   }
 
   async function submitQuestion(event) {

@@ -166,10 +166,17 @@ async function interpretQuestion(env, data, question, history) {
 
 function safeModelAnswer(value, context) {
   if (typeof value !== "string") return FALLBACK_ANSWER;
-  const answer = value.replace(/<[^>]*>/g, "").replace(/\u0000/g, "").trim();
-  if (!answer || answer.length > 320 || /https?:\/\/|www\.|\[[^\]]+\]\(/i.test(answer)) return FALLBACK_ANSWER;
+  let answer = value.replace(/<[^>]*>/g, "").replace(/\u0000/g, "").trim();
+  answer = answer.replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/gi, "$1 ($2)");
+  if (!answer) return FALLBACK_ANSWER;
+  if (answer.length > 700) answer = answer.slice(0, 697).trimEnd() + "…";
+  const urls = answer.match(/https?:\/\/[^\s)>]+/gi) || [];
+  for (const rawUrl of urls) {
+    const clean = rawUrl.replace(/[),.;।]+$/u, "");
+    if (!context.includes(clean)) answer = answer.replace(rawUrl, "").replace(/\s{2,}/g, " ").trim();
+  }
   if (/ওয়েবসাইট|ওয়েবসাইট|ইন্টারনেট|গুগল|সার্চ|search|পরামর্শ|যাচাই করতে হবে/i.test(answer) && !/ওয়েবসাইট|ওয়েবসাইট|ইন্টারনেট|গুগল|সার্চ|search|পরামর্শ|যাচাই করতে হবে/i.test(context)) return FALLBACK_ANSWER;
-  return answer;
+  return answer || FALLBACK_ANSWER;
 }
 
 async function readBoundedJson(request, maxBytes = 6000) {
@@ -260,10 +267,30 @@ export async function handleChat(request, env) {
   if (!question) return respond(400, { message: "আগে একটি প্রশ্ন লিখুন।" });
   if (question.length > MAX_QUESTION_CHARS) return respond(413, { message: "প্রশ্ন সর্বোচ্চ ৫০০ অক্ষরের মধ্যে লিখুন।" });
 
+  if (env.RATE_LIMITER && typeof env.RATE_LIMITER.idFromName === "function") {
+    try {
+      const rawIp = request.headers.get("CF-Connecting-IP") || "unknown";
+      const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(rawIp));
+      const ipKey = Array.from(new Uint8Array(digest)).slice(0, 8).map((b) => b.toString(16).padStart(2, "0")).join("");
+      const stub = env.RATE_LIMITER.get(env.RATE_LIMITER.idFromName("global"));
+      const rlRes = await stub.fetch("https://limiter.internal/check", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ key: ipKey })
+      });
+      if (rlRes.status === 429) {
+        return respond(429, { message: "অতিরিক্ত অনুরোধের কারণে সাময়িকভাবে সীমিত করা হয়েছে। এক মিনিট পর আবার চেষ্টা করো।" });
+      }
+    } catch (_) { /* fail open if DO unavailable */ }
+  }
+
   const smallTalkAnswer = resolveSmallTalkAnswer(question);
   if (smallTalkAnswer) return respond(200, { answer: smallTalkAnswer });
 
   if (body.mode === "owner-explain") {
+    return respond(403, { message: "এই সেবাটি পাবলিক সাইটে বন্ধ রাখা হয়েছে।" });
+  }
+  if (false) {
     const ownerContext = ownerElementContext(body.element);
     if (!ownerContext) return respond(400, { message: "নির্বাচিত উপাদানের তথ্য পাওয়া যায়নি। আবার নির্বাচন করুন।" });
     try {
@@ -352,10 +379,27 @@ export async function handleChat(request, env) {
 // Kept only for compatibility with the already-deployed Durable Object binding and migration.
 // It performs no counting, hashing, storage access, or usage rejection.
 export class AssistantRateLimiter {
-  constructor(_ctx) {}
+  constructor(ctx) {
+    this.ctx = ctx;
+  }
 
   async fetch(request) {
     if (request.method !== "POST") return new Response("Method not allowed", { status: 405 });
+    const storage = this.ctx && this.ctx.storage;
+    if (!storage) return Response.json({ allowed: true });
+    let payload = {};
+    try { payload = await request.json(); } catch (_) {}
+    const key = typeof payload.key === "string" && payload.key ? payload.key.slice(0, 32) : "anon";
+    const now = Date.now();
+    const minuteKey = "m:" + key + ":" + Math.floor(now / 60000);
+    const dayKey = "d:" + key + ":" + new Date(now).toISOString().slice(0, 10);
+    const minuteCount = (await storage.get(minuteKey)) || 0;
+    const dayCount = (await storage.get(dayKey)) || 0;
+    if (minuteCount >= 20 || dayCount >= 250) {
+      return Response.json({ allowed: false }, { status: 429 });
+    }
+    await storage.put(minuteKey, minuteCount + 1);
+    await storage.put(dayKey, dayCount + 1);
     return Response.json({ allowed: true });
   }
 }

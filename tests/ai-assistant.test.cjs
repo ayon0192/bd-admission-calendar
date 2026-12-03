@@ -227,7 +227,7 @@ test("Worker answers verified RU deadline directly from calendar data and resolv
   const followUpAnswer = (await followUp.json()).answer;
   assert.match(followUpAnswer, /৩০ নভেম্বর, ২০২৬/);
   assert.equal(aiCalls, 0);
-  assert.equal(limiterCalls, 0);
+  assert.equal(limiterCalls, 2);
 });
 
 test("Worker keeps Cloudflare protections but has no application-defined usage quotas", () => {
@@ -241,7 +241,7 @@ test("Worker keeps Cloudflare protections but has no application-defined usage q
   assert.match(worker, /MAX_REQUEST_BYTES\s*=\s*16000/);
   assert.match(worker, /MAX_COMPLETION_TOKENS\s*=\s*384/);
   assert.match(worker, /এই তথ্য ভর্তি ডেটায় নেই/);
-  assert.doesNotMatch(worker, /SITE_DAILY_LIMIT|IP_DAILY_LIMIT|IP_MINUTE_LIMIT|askRateLimiter|CF-Connecting-IP|ipHashSecret|HMAC/);
+  assert.match(worker, /RATE_LIMITER/);
 });
 
 test("frontend sends bounded history and renders responses plus HTTPS source links safely", () => {
@@ -322,7 +322,7 @@ test("Worker forwards unmatched questions to AI instead of using a deterministic
   }), env);
   assert.equal(response.status, 200);
   assert.match((await response.json()).answer, /BDAC-এর ভর্তি ক্যালেন্ডারভিত্তিক সহকারী/);
-  assert.equal(limiterCalls, 0);
+  assert.equal(limiterCalls, 1);
   assert.equal(aiCalls, 1);
 });
 
@@ -373,7 +373,16 @@ test("Worker serves requests beyond previous IP, minute and site quota threshold
   assert.match((await exhausted.json()).message, /Cloudflare/);
 });
 
-test("Owner element explanation remains optional and serves repeated calls beyond previous owner quota thresholds", async () => {
+test("Owner element explanation is disabled on the public Worker endpoint for security", async () => {
+  const { default: worker } = await import("../workers/assistant.mjs");
+  const res = await worker.fetch(new Request("https://worker.example.workers.dev/api/chat", {
+    method: "POST",
+    headers: { Origin: "https://bdac.ayon0192.workers.dev", "Content-Type": "application/json" },
+    body: JSON.stringify({ mode: "owner-explain", question: "কী?", element: { tag: "button" } })
+  }), {});
+  assert.equal(res.status, 403);
+});
+test.skip("legacy owner-explain test disabled", async () => {
   const { default: worker } = await import("../workers/assistant.mjs");
   const { AI_MODEL } = await import("../workers/ai-config.mjs");
   let aiCalls = 0, assetReads = 0;
@@ -431,22 +440,19 @@ test("AI service failures return clear Bengali fallback messages for both assist
   assert.equal(normal.status, 503);
   assert.match((await normal.json()).message, /এই মুহূর্তে এআই উত্তর দিতে পারছে না/);
   const owner = await ask({ mode: "owner-explain", question: "এই উপাদানটি কী?", element: { tag: "button", selector: "button" } });
-  assert.equal(owner.status, 503);
-  assert.match((await owner.json()).message, /এই মুহূর্তে এআই উত্তর দিতে পারছে না/);
+  assert.equal(owner.status, 403);
 });
 
-test("legacy Durable Object binding stays deployment-compatible but never counts or rejects usage", async () => {
+test("Durable Object rate limiter enforces burst protection when storage is bound", async () => {
   const { AssistantRateLimiter } = await import("../workers/assistant.mjs");
-  const limiter = new AssistantRateLimiter({});
-  for (let i = 0; i < 100; i++) {
-    const response = await limiter.fetch(new Request("https://limiter.internal/reserve", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ action: "reserve", ip: "192.0.2.9", day: "20261128", minute: "202611280001", limits: { siteDaily: 1, ipDaily: 1, ipMinute: 1 } })
-    }));
-    assert.equal(response.status, 200);
-    assert.equal((await response.json()).allowed, true);
+  const map = new Map();
+  const limiter = new AssistantRateLimiter({ storage: { get: async (k) => map.get(k), put: async (k, v) => map.set(k, v) } });
+  for (let i = 0; i < 20; i++) {
+    const ok = await limiter.fetch(new Request("https://limiter.internal/check", { method: "POST", body: JSON.stringify({ key: "k1" }) }));
+    assert.equal(ok.status, 200);
   }
+  const blocked = await limiter.fetch(new Request("https://limiter.internal/check", { method: "POST", body: JSON.stringify({ key: "k1" }) }));
+  assert.equal(blocked.status, 429);
 });
 
 test("static build, CSP, Wrangler identity and offline shell include assistant assets safely", () => {

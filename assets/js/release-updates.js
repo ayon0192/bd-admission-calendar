@@ -90,13 +90,7 @@
     if (notice) notice.hidden = false;
     const idleFor = now - lastActivityAt;
     const noticeAge = now - releaseDetectedAt;
-    if (idleFor < IDLE_BEFORE_RELOAD_MS || noticeAge < MIN_NOTICE_VISIBLE_MS) {
-      const idleRemaining = Math.max(0, IDLE_BEFORE_RELOAD_MS - idleFor);
-      const noticeRemaining = Math.max(0, MIN_NOTICE_VISIBLE_MS - noticeAge);
-      autoReloadTimer = window.setTimeout(scheduleAutoReload, Math.max(500, idleRemaining, noticeRemaining));
-      return;
-    }
-    reloadToLatest();
+    if (notice) notice.hidden = false;
   }
 
   function acceptRelease(releaseId) {
