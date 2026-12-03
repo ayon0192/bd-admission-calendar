@@ -6,8 +6,7 @@ const ROOT = path.resolve(__dirname, "..");
 const DIST = path.join(ROOT, "dist");
 const EXPECTED = [
   "assets/fonts/OFL.txt",
-  "assets/fonts/hind-siliguri-400.woff2",
-  "assets/fonts/hind-siliguri-600.woff2",
+  "assets/fonts/tiro-bangla-400.woff2",
   "assets/js/release-updates.js",
   "assets/css/release-updates.css",
   "assets/js/ai-assistant.js",
