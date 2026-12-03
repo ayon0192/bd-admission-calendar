@@ -8,6 +8,7 @@
 .bdac-ai__header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex:none;padding:12px 14px;border-bottom:1px solid var(--border);background:var(--soft)}
 .bdac-ai__header strong{display:block;font-size:16px;line-height:1.35}
 .bdac-ai__header small{display:block;margin-top:2px;color:var(--text-2);font-size:12px}
+.bdac-ai__clear{min-height:36px;padding:4px 9px;border:1px solid var(--border-strong);border-radius:9px;background:var(--card);color:var(--text);font:600 12px/1.2 var(--font-sans);cursor:pointer;margin-left:auto}
 .bdac-ai__close{width:40px;height:40px;flex:none;border:0;border-radius:10px;background:transparent;color:var(--text);font:400 27px/1 var(--font-sans);cursor:pointer}
 .bdac-ai__messages{display:flex;flex:1;flex-direction:column;gap:9px;min-height:0;overflow:auto;padding:13px;background:var(--bg);overscroll-behavior:contain}
 .bdac-ai__message{max-width:90%;padding:9px 11px;border:1px solid var(--border);border-radius:13px;background:var(--card);color:var(--text);font-size:14px;line-height:1.55;overflow-wrap:anywhere;white-space:pre-wrap}

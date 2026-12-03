@@ -698,13 +698,15 @@ body{overflow-wrap:break-word}
 .day-select{justify-self:center}
 .cal-day-num,.day-select span{font-family:var(--font-sans);font-variant-numeric:normal;font-feature-settings:normal;font-weight:400}
 .day-dots{display:grid!important;height:auto!important;gap:3px;min-height:16px;width:100%;align-content:start}
-.day-pill{display:block;width:100%;padding:2px 3px;border-radius:4px;font-size:10px;line-height:1.15;font-weight:700;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:var(--soft);color:var(--text)}
+.day-pill{display:grid;gap:1px;width:100%;padding:3px 2px;border-radius:5px;text-align:center;background:var(--soft);color:var(--text)}
+.dp-code{font-size:10px;line-height:1.15;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dp-kind{font-size:9px;line-height:1.1;font-weight:400;opacity:.92;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .day-pill.open{background:var(--ok-bg);color:var(--ok-fg)}
 .day-pill.deadline{background:var(--near-bg);color:var(--near-fg)}
 .day-pill.admit{background:var(--done-bg);color:var(--done-fg)}
 .day-pill.exam{background:var(--info-bg);color:var(--info-fg)}
 .day-pill.result{background:var(--maybe-bg);color:var(--maybe-fg)}
-.day-more{font-size:10px;line-height:1.1;text-align:center;color:var(--text-2);font-weight:600}
+.day-more{display:inline-flex;align-items:center;justify-content:center;width:100%;min-height:24px;padding:2px 4px;border:1px solid var(--border);border-radius:999px;background:var(--soft);color:var(--primary-strong);font-size:10px;line-height:1.1;font-weight:700}
 .day-events{display:none}
 .cal-month-jump{display:grid;gap:8px;padding:12px 14px;border:1px solid var(--border);border-radius:14px;background:var(--soft);margin-bottom:8px}
 .cal-month-jump p{margin:0;font-size:14px;color:var(--text)}

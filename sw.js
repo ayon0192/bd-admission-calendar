@@ -1,5 +1,5 @@
 "use strict";
-const CACHE_NAME = "admission-calendar-v41-tiro-bangla";
+const CACHE_NAME = "admission-calendar-v42-step2-security-sw";
 const DATA_CACHE = "admission-data-v1";
 const APP_SHELL = [
   "./", "./index.html",
@@ -49,7 +49,20 @@ self.addEventListener("fetch", event => {
   if (!isShell && request.mode !== "navigate") return;
   event.respondWith((async () => {
     const cache = await caches.open(CACHE_NAME);
+    const isNav = request.mode === "navigate" || url.pathname === "/" || url.pathname.endsWith("/index.html");
     const cached = await cache.match(request, { ignoreSearch: isShell });
+    if (isNav) {
+      try {
+        const network = await fetch(request);
+        if (network && network.ok) await cache.put(request, network.clone());
+        return network;
+      } catch (_) {
+        if (cached) return cached;
+        const fallback = await cache.match("./index.html");
+        if (fallback) return fallback;
+        return Response.error();
+      }
+    }
     const networkPromise = fetch(request).then(async network => {
       if (network && network.ok) await cache.put(request, network.clone());
       return network;
@@ -59,12 +72,7 @@ self.addEventListener("fetch", event => {
       return cached;
     }
     const network = await networkPromise;
-    if (network) return network;
-    if (request.mode === "navigate") {
-      const fallback = await cache.match("./index.html");
-      if (fallback) return fallback;
-    }
-    return Response.error();
+    return network || Response.error();
   })());
 });
 

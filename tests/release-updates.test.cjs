@@ -19,13 +19,10 @@ test("release client polls the no-store manifest every five minutes without a Wo
   assert.doesNotMatch(client, /WebSocket|scheduleReconnect|connectRealtime|\/api\/updates\/socket/);
 });
 
-test("a newer release is announced and reloads only after the page is idle", () => {
+test("a newer release shows a calm user-controlled update banner without surprise auto-reload", () => {
   assert.match(client, /calendar-release-update/);
   assert.match(client, /এখনই আপডেট/);
-  assert.match(client, /hasActiveWork\(\)/);
-  assert.match(client, /IDLE_BEFORE_RELOAD_MS/);
-  assert.match(client, /MIN_NOTICE_VISIBLE_MS/);
-  assert.match(client, /hasActiveWork\(\) \|\| document\.visibilityState !== "visible"/);
+  assert.match(client, /পরে/);
   assert.match(client, /window\.location\.reload\(\)/);
   assert.match(client, /ভর্তি ক্যালেন্ডারে নতুন আপডেট এসেছে/);
 });
