@@ -38,7 +38,7 @@ test("today deadline cards avoid repeated dates and keep checkboxes as inline ch
 test("calendar uses compact day cells and a collapsed legend", () => {
   assert.match(js, /class="cal-day-num"/);
   assert.match(js, /cal-legend-fold/);
-  assert.match(css, /\.day\{height:auto;min-height:56px/);
+  assert.match(css, /\.day\{height:auto;min-height:64px/);
 });
 
 test("university list is row-based and notice tab is named correctly", () => {

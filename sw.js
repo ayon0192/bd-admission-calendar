@@ -1,5 +1,5 @@
 "use strict";
-const CACHE_NAME = "admission-calendar-v39-step1-calm";
+const CACHE_NAME = "admission-calendar-v40-step1b-month-ux";
 const DATA_CACHE = "admission-data-v1";
 const APP_SHELL = [
   "./", "./index.html",

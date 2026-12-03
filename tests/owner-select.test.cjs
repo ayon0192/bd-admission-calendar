@@ -6,13 +6,15 @@ const path = require("node:path");
 const ROOT = path.resolve(__dirname, "..");
 function read(relative) { return fs.readFileSync(path.join(ROOT, relative), "utf8"); }
 
-test("owner-select dev inspector is excluded from public HTML, build output and SW cache", () => {
+test("owner-select is hidden from public HTML/SW and loads on-demand via ?owner=1", () => {
   const html = read("index.html");
   const sw = read("sw.js");
+  const js = read("assets/js/main-shell.js");
+  const os = read("assets/js/owner-select.js");
   const builder = read("scripts/build-redesigned.cjs");
-  const ai = read("assets/js/ai-assistant.js");
   assert.doesNotMatch(html, /owner-select|ownerSelectToggle|data-owner-select-trigger/);
   assert.doesNotMatch(sw, /owner-select/);
-  assert.doesNotMatch(builder, /owner-select/);
-  assert.doesNotMatch(ai, /bdac-ai__select|data-owner-select-trigger|উপাদান নির্বাচন/);
+  assert.match(js, /bindOwnerUrlMode/);
+  assert.match(os, /bdac-owner-enable/);
+  assert.match(builder, /assets\/js\/owner-select\.js/);
 });
