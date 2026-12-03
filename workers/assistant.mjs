@@ -1,4 +1,5 @@
 import { AI_MODEL } from "./ai-config.mjs";
+import { isAllowedPushEndpoint, sendWebPush } from "./web-push.mjs";
 import { buildRelevantContext, resolveDeterministicCalendarAnswer, resolveFollowUpAnswer, resolveSmallTalkAnswer } from "./assistant-context.mjs";
 
 const ALLOWED_ORIGINS = new Set([
@@ -52,7 +53,7 @@ function jsonResponse(status, payload, origin = null) {
   });
   if (isAllowedOrigin(origin)) {
     headers.set("Access-Control-Allow-Origin", origin);
-    headers.set("Access-Control-Allow-Methods", "POST, OPTIONS");
+    headers.set("Access-Control-Allow-Methods", "GET, POST, OPTIONS");
     headers.set("Access-Control-Allow-Headers", "Content-Type");
     headers.set("Access-Control-Max-Age", "86400");
   }
@@ -66,7 +67,7 @@ function corsPreflight(request) {
     status: 204,
     headers: {
       "Access-Control-Allow-Origin": origin,
-      "Access-Control-Allow-Methods": "POST, OPTIONS",
+      "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
       "Access-Control-Allow-Headers": "Content-Type",
       "Access-Control-Max-Age": "86400",
       "Vary": "Origin",
@@ -404,12 +405,153 @@ export class AssistantRateLimiter {
   }
 }
 
+function cleanPushTargets(t) {
+  const src = t && typeof t === "object" ? t : {};
+  const pick = (arr) => Array.isArray(arr) ? Array.from(new Set(arr.filter((x) => typeof x === "string" && x.length <= 64))).slice(0, 60) : [];
+  return { groupIds: pick(src.groupIds), universityIds: pick(src.universityIds) };
+}
+
+async function handlePushPublicKey(request, env) {
+  const origin = request.headers.get("Origin");
+  if (origin && !isAllowedOrigin(origin)) return jsonResponse(403, { message: "Forbidden" }, null);
+  const key = typeof env.VAPID_PUBLIC_KEY === "string" ? env.VAPID_PUBLIC_KEY.trim() : "";
+  return jsonResponse(200, { configured: Boolean(key), publicKey: key }, origin);
+}
+
+async function handlePushSub(request, env, remove) {
+  const origin = request.headers.get("Origin");
+  if (!isAllowedOrigin(origin)) return jsonResponse(403, { message: "Forbidden" }, null);
+  if (request.method === "OPTIONS") return corsPreflight(request);
+  if (request.method !== "POST") return jsonResponse(405, { message: "Method not allowed" }, origin);
+  if (!env.PUSH_STORE) return jsonResponse(503, { message: "Push storage unavailable" }, origin);
+  const parsed = await readBoundedJson(request, 8192);
+  const body = parsed.value;
+  if (!body || typeof body !== "object") return jsonResponse(400, { message: "Invalid payload" }, origin);
+  const sub = remove ? { endpoint: body.endpoint } : body.subscription;
+  if (!sub || !isAllowedPushEndpoint(sub.endpoint)) return jsonResponse(400, { message: "Invalid push endpoint" }, origin);
+  const stub = env.PUSH_STORE.get(env.PUSH_STORE.idFromName("global"));
+  if (remove) {
+    await stub.fetch("https://push.internal/unsubscribe", { method: "POST", body: JSON.stringify({ endpoint: sub.endpoint }) });
+    return jsonResponse(200, { ok: true }, origin);
+  }
+  const p256dh = sub.keys?.p256dh, auth = sub.keys?.auth;
+  if (typeof p256dh !== "string" || typeof auth !== "string" || p256dh.length < 40 || auth.length < 16) {
+    return jsonResponse(400, { message: "Invalid subscription keys" }, origin);
+  }
+  await stub.fetch("https://push.internal/subscribe", {
+    method: "POST",
+    body: JSON.stringify({ endpoint: sub.endpoint, p256dh, auth, targets: cleanPushTargets(body.targets) })
+  });
+  return jsonResponse(200, { ok: true }, origin);
+}
+
+function dhakaDateKey(ms = Date.now()) {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Dhaka", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(ms));
+}
+
+function addDaysKey(key, days) {
+  const d = new Date(key + "T00:00:00Z");
+  d.setUTCDate(d.getUTCDate() + days);
+  return d.toISOString().slice(0, 10);
+}
+
+export async function runScheduledPush(env) {
+  const publicKey = typeof env.VAPID_PUBLIC_KEY === "string" ? env.VAPID_PUBLIC_KEY.trim() : "";
+  const privateKey = typeof env.VAPID_PRIVATE_KEY === "string" ? env.VAPID_PRIVATE_KEY.trim() : "";
+  if (!publicKey || !privateKey || !env.PUSH_STORE || !env.ASSETS) return { sent: 0, skipped: "unconfigured" };
+  const dataRes = await env.ASSETS.fetch(new Request("https://bdac.ayon0192.workers.dev/data/admission-records.json"));
+  if (!dataRes.ok) return { sent: 0, skipped: "no-data" };
+  const data = await dataRes.json();
+  const today = dhakaDateKey();
+  const tomorrow = addDaysKey(today, 1);
+  const cycles = new Map((data.admissionCycles || []).map((c) => [c.id, c]));
+  const unis = new Map((data.universities || []).map((u) => [u.id, u]));
+  const urgent = (data.events || []).filter((e) => {
+    const st = e.verification?.status;
+    if (st !== "officially_confirmed" && st !== "authority_announced") return false;
+    if (!["application_deadline", "admit_card_deadline", "admission_test"].includes(e.type)) return false;
+    const dk = e.dateOnly || (typeof e.startsAt === "string" ? dhakaDateKey(Date.parse(e.startsAt)) : "");
+    return dk === today || dk === tomorrow;
+  }).map((e) => {
+    const c = cycles.get(e.cycleId), u = c ? unis.get(c.universityId) : null;
+    const dk = e.dateOnly || dhakaDateKey(Date.parse(e.startsAt));
+    return { id: e.id, universityId: u?.id || "", group: u?.institutionGroup || "", uniName: u?.name || e.title, type: e.type, when: dk === today ? "আজ" : "আগামীকাল" };
+  });
+  if (!urgent.length) return { sent: 0, skipped: "no-urgent-events" };
+
+  const stub = env.PUSH_STORE.get(env.PUSH_STORE.idFromName("global"));
+  const listRes = await stub.fetch("https://push.internal/list", { method: "POST" });
+  const subs = await listRes.json();
+  let sent = 0;
+  for (const sub of subs) {
+    if (sub.lastSentDay === today) continue;
+    const hasT = (sub.targets?.universityIds?.length || 0) + (sub.targets?.groupIds?.length || 0) > 0;
+    const matched = hasT ? urgent.filter((e) => sub.targets.universityIds.includes(e.universityId) || sub.targets.groupIds.includes(e.group)) : urgent;
+    if (!matched.length) continue;
+    const first = matched[0];
+    const kind = first.type === "admission_test" ? "ভর্তি পরীক্ষা" : "শেষ সময়";
+    const payload = {
+      type: "admission-reminder",
+      title: "ভর্তি সহায়িকা · " + first.when + " " + kind,
+      body: first.uniName + (matched.length > 1 ? " (আরও " + (matched.length - 1) + "টি)" : ""),
+      tag: "bdac-push-" + today
+    };
+    const res = await sendWebPush(sub, payload, { publicKey, privateKey, subject: env.VAPID_SUBJECT });
+    if (res.expired) {
+      await stub.fetch("https://push.internal/unsubscribe", { method: "POST", body: JSON.stringify({ endpoint: sub.endpoint }) });
+    } else if (res.ok) {
+      sent++;
+      await stub.fetch("https://push.internal/mark-sent", { method: "POST", body: JSON.stringify({ endpoint: sub.endpoint, day: today }) });
+    }
+  }
+  return { sent };
+}
+
+export class PushSubscriptionStore {
+  constructor(ctx) { this.ctx = ctx; }
+  async fetch(request) {
+    if (request.method !== "POST") return new Response("Method not allowed", { status: 405 });
+    const storage = this.ctx?.storage;
+    if (!storage) return Response.json([]);
+    const path = new URL(request.url).pathname;
+    if (path === "/list") {
+      const map = await storage.list({ prefix: "sub:" });
+      return Response.json(Array.from(map.values()));
+    }
+    let body = {};
+    try { body = await request.json(); } catch (_) {}
+    if (!body.endpoint) return Response.json({ ok: false }, { status: 400 });
+    const key = "sub:" + body.endpoint;
+    if (path === "/subscribe") {
+      const prev = (await storage.get(key)) || {};
+      await storage.put(key, { endpoint: body.endpoint, p256dh: body.p256dh, auth: body.auth, targets: body.targets || {}, lastSentDay: prev.lastSentDay || "" });
+      return Response.json({ ok: true });
+    }
+    if (path === "/unsubscribe") {
+      await storage.delete(key);
+      return Response.json({ ok: true });
+    }
+    if (path === "/mark-sent") {
+      const prev = await storage.get(key);
+      if (prev) await storage.put(key, { ...prev, lastSentDay: body.day || "" });
+      return Response.json({ ok: true });
+    }
+    return Response.json({ ok: false }, { status: 404 });
+  }
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === "/api/chat") return handleChat(request, env);
+    if (url.pathname === "/api/push/public-key") return handlePushPublicKey(request, env);
+    if (url.pathname === "/api/push/subscribe") return handlePushSub(request, env, false);
+    if (url.pathname === "/api/push/unsubscribe") return handlePushSub(request, env, true);
     if (url.pathname.startsWith("/api/")) return jsonResponse(404, { message: "এই সেবা পাওয়া যায়নি।" }, null);
     if (env.ASSETS && typeof env.ASSETS.fetch === "function") return env.ASSETS.fetch(request);
     return new Response("Not found", { status: 404 });
+  },
+  async scheduled(_event, env, ctx) {
+    ctx.waitUntil(runScheduledPush(env));
   }
 };

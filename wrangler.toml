@@ -19,3 +19,14 @@ class_name = "AssistantRateLimiter"
 [[migrations]]
 tag = "v1"
 new_sqlite_classes = ["AssistantRateLimiter"]
+
+[[durable_objects.bindings]]
+name = "PUSH_STORE"
+class_name = "PushSubscriptionStore"
+
+[[migrations]]
+tag = "v2"
+new_sqlite_classes = ["PushSubscriptionStore"]
+
+[triggers]
+crons = ["0 3 * * *"]
