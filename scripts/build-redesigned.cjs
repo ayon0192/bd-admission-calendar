@@ -7,7 +7,7 @@ const ROOT = path.resolve(__dirname, "..");
 const OUTPUT = path.join(ROOT, "dist");
 const RELEASE_META = '<meta name="calendar-release" content="__CALENDAR_RELEASE_ID__">';
 const FILES = [
-  "index.html", "_headers", "robots.txt", "sw.js",
+  "index.html", "manifest.webmanifest", "_headers", "robots.txt", "sw.js",
   "assets/css/main-shell.css", "assets/js/main-shell.js", "assets/favicon.svg",
   "assets/css/ai-assistant.css", "assets/js/ai-assistant.js",
   "assets/css/owner-select.css", "assets/js/owner-select.js"
