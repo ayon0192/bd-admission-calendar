@@ -443,11 +443,13 @@ function applicationsHtml(){
  return '<section class="rail-card"><h2>আমার আবেদন</h2>'+(rows.length?'<ul class="app-list">'+rows.join("")+'</ul>':'<p class="micro">এখনো কোনো আবেদনে চেকলিস্ট শুরু করোনি। "আজ" পেজের কার্ডে টিক দিলে এখানে দেখা যাবে।</p>')+'</section>';
 }
 function notifyHtml(){
+ const o=loadV2(),onOffsets=o.reminders?.offsetsMinutes||ALLOWED_OFFSETS;
  const supported=typeof Notification!=="undefined"&&"serviceWorker" in navigator;
- const on=loadV2().reminders?.push?.enabled===true&&supported&&Notification.permission==="granted";
+ const on=o.reminders?.push?.enabled===true&&supported&&Notification.permission==="granted";
  const denied=supported&&Notification.permission==="denied";
+ const checks='<fieldset class="checklist"><legend>কখন মনে করিয়ে দেব?</legend>'+OFFSET_CHOICES.map(x=>'<div class="check-row"><input type="checkbox" id="off-'+x[0]+'" data-offset="'+x[0]+'"'+(onOffsets.includes(x[0])?" checked":"")+'><label for="off-'+x[0]+'">'+x[1]+'</label></div>').join("")+'</fieldset>';
  const btn=!supported?'<p class="micro">এই ব্রাউজারে নোটিফিকেশন সমর্থন করে না।</p>':(denied?'<p class="micro">ব্রাউজার সেটিংস থেকে নোটিফিকেশন ব্লক করা আছে।</p>':'<button class="btn'+(on?"":" btn-main")+'" type="button" data-pf="notify-toggle">'+(on?"রিমাইন্ডার বন্ধ করো":"রিমাইন্ডার চালু করো")+'</button>');
- return '<section class="rail-card"><h2>ব্রাউজার রিমাইন্ডার</h2><p class="micro">সাইট বা হোম-স্ক্রিন অ্যাপ খুললে আজ ও আগামীকালের জরুরি ডেডলাইন মনে করিয়ে দেবে। (ব্যাকগ্রাউন্ড রিমাইন্ডারের জন্য পরীক্ষার বিস্তারিত থেকে Google Calendar ব্যবহার করো।)</p>'+btn+'</section>';
+ return '<section class="rail-card"><h2>নোটিফিকেশন রিমাইন্ডার</h2><p class="micro">চালু করলে বাছা সময়গুলোতে এবং নতুন কোনো তথ্য এলে সাথে সাথেই ফোনে নোটিফিকেশন যাবে (ব্রাউজার বন্ধ থাকলেও)।</p>'+checks+btn+'</section>';
 }
 function dataHtml(){
  return '<section class="rail-card"><h2>ডেটা নিয়ন্ত্রণ</h2><p class="micro">লক্ষ্য ও আবেদনের টিক শুধু আপনার ফোনের ব্রাউজারেই থাকে।</p><div class="stack-sm">'+
@@ -500,6 +502,7 @@ function bindProfile(){
  document.addEventListener("change",ev=>{
   const t=ev.target;
   if(t.dataset&&t.dataset.wiz){const list=state.draft[t.dataset.wiz],i=list.indexOf(t.value);if(t.checked&&i<0)list.push(t.value);if(!t.checked&&i>=0)list.splice(i,1);}
+  else if(t.dataset&&t.dataset.offset){const o=loadV2(),n=Number(t.dataset.offset);o.reminders.offsetsMinutes=ALLOWED_OFFSETS.filter(x=>x===n?t.checked:o.reminders.offsetsMinutes.includes(x));saveV2();if(o.reminders?.push?.enabled)syncPushSubscription(true);}
  });
 }
 function tickCountdowns(){
@@ -1291,7 +1294,8 @@ async function syncPushSubscription(enable){
   const cfg=await kr.json();
   if(!cfg||!cfg.configured||!cfg.publicKey)return;
   const sub=existing||(await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64UrlToUint8(cfg.publicKey)}));
-  await fetch("/api/push/subscribe",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({subscription:sub.toJSON(),targets:state.targets})});
+  const offsetsMinutes=loadV2().reminders?.offsetsMinutes||ALLOWED_OFFSETS;
+  await fetch("/api/push/subscribe",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({subscription:sub.toJSON(),targets:state.targets,offsetsMinutes})});
  }catch(_){}
 }
 async function toggleBrowserNotify(){

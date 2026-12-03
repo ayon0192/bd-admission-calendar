@@ -405,10 +405,18 @@ export class AssistantRateLimiter {
   }
 }
 
+const ALLOWED_PUSH_OFFSETS = new Set([10080, 4320, 1440, 180]);
+const OFFSET_LABELS = { 10080: "৭ দিন বাকি", 4320: "৩ দিন বাকি", 1440: "আগামীকাল", 180: "আর মাত্র ৩ ঘণ্টা" };
+
 function cleanPushTargets(t) {
   const src = t && typeof t === "object" ? t : {};
   const pick = (arr) => Array.isArray(arr) ? Array.from(new Set(arr.filter((x) => typeof x === "string" && x.length <= 64))).slice(0, 60) : [];
   return { groupIds: pick(src.groupIds), universityIds: pick(src.universityIds) };
+}
+
+function cleanOffsets(arr) {
+  if (!Array.isArray(arr)) return [10080, 4320, 1440, 180];
+  return Array.from(new Set(arr.map(Number).filter((n) => ALLOWED_PUSH_OFFSETS.has(n))));
 }
 
 async function handlePushPublicKey(request, env) {
@@ -440,7 +448,13 @@ async function handlePushSub(request, env, remove) {
   }
   await stub.fetch("https://push.internal/subscribe", {
     method: "POST",
-    body: JSON.stringify({ endpoint: sub.endpoint, p256dh, auth, targets: cleanPushTargets(body.targets) })
+    body: JSON.stringify({
+      endpoint: sub.endpoint,
+      p256dh,
+      auth,
+      targets: cleanPushTargets(body.targets),
+      offsetsMinutes: cleanOffsets(body.offsetsMinutes)
+    })
   });
   return jsonResponse(200, { ok: true }, origin);
 }
@@ -449,62 +463,163 @@ function dhakaDateKey(ms = Date.now()) {
   return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Dhaka", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(ms));
 }
 
-function addDaysKey(key, days) {
-  const d = new Date(key + "T00:00:00Z");
-  d.setUTCDate(d.getUTCDate() + days);
-  return d.toISOString().slice(0, 10);
+function dhakaHour(ms = Date.now()) {
+  return Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Dhaka", hour: "2-digit", hour12: false }).format(new Date(ms)));
 }
 
-export async function runScheduledPush(env) {
+function dayDiffKeys(fromKey, toKey) {
+  const p = (k) => { const [y, m, d] = k.split("-").map(Number); return Date.UTC(y, m - 1, d); };
+  return Math.round((p(toKey) - p(fromKey)) / 86400000);
+}
+
+function buildSnapshot(releaseId, data, cycles, unis, today) {
+  const eventSig = {};
+  const eventMeta = {};
+  for (const e of (data.events || [])) {
+    const st = e.verification?.status || "";
+    const dk = e.dateOnly || (typeof e.startsAt === "string" ? dhakaDateKey(Date.parse(e.startsAt)) : "");
+    if (!dk || dk < today) continue;
+    if (st !== "officially_confirmed" && st !== "authority_announced") continue;
+    eventSig[e.id] = [dk, e.startsAt || "", e.dateRange?.startsOn || "", e.dateRange?.endsOn || "", st].join("|");
+    const c = cycles.get(e.cycleId), u = c ? unis.get(c.universityId) : null;
+    eventMeta[e.id] = { universityId: u?.id || "", group: u?.institutionGroup || "", label: (u?.name || "") + " — " + (e.title || "নতুন তারিখ") };
+  }
+  const noticeIds = (data.notices || []).filter((n) => n.reviewStatus === "reviewed").map((n) => n.id);
+  return { releaseId, eventSig, noticeIds, eventMeta };
+}
+
+export async function runScheduledPush(env, now = Date.now()) {
   const publicKey = typeof env.VAPID_PUBLIC_KEY === "string" ? env.VAPID_PUBLIC_KEY.trim() : "";
   const privateKey = typeof env.VAPID_PRIVATE_KEY === "string" ? env.VAPID_PRIVATE_KEY.trim() : "";
   if (!publicKey || !privateKey || !env.PUSH_STORE || !env.ASSETS) return { sent: 0, skipped: "unconfigured" };
+
   const dataRes = await env.ASSETS.fetch(new Request("https://bdac.ayon0192.workers.dev/data/admission-records.json"));
   if (!dataRes.ok) return { sent: 0, skipped: "no-data" };
   const data = await dataRes.json();
-  const today = dhakaDateKey();
-  const tomorrow = addDaysKey(today, 1);
+  let releaseId = "";
+  try {
+    const relRes = await env.ASSETS.fetch(new Request("https://bdac.ayon0192.workers.dev/release.json"));
+    if (relRes.ok) releaseId = String((await relRes.json())?.id || "");
+  } catch (_) {}
+
+  const today = dhakaDateKey(now);
+  const hour = dhakaHour(now);
   const cycles = new Map((data.admissionCycles || []).map((c) => [c.id, c]));
   const unis = new Map((data.universities || []).map((u) => [u.id, u]));
-  const urgent = (data.events || []).filter((e) => {
-    const st = e.verification?.status;
-    if (st !== "officially_confirmed" && st !== "authority_announced") return false;
-    if (!["application_deadline", "admit_card_deadline", "admission_test"].includes(e.type)) return false;
-    const dk = e.dateOnly || (typeof e.startsAt === "string" ? dhakaDateKey(Date.parse(e.startsAt)) : "");
-    return dk === today || dk === tomorrow;
-  }).map((e) => {
-    const c = cycles.get(e.cycleId), u = c ? unis.get(c.universityId) : null;
-    const dk = e.dateOnly || dhakaDateKey(Date.parse(e.startsAt));
-    return { id: e.id, universityId: u?.id || "", group: u?.institutionGroup || "", uniName: u?.name || e.title, type: e.type, when: dk === today ? "আজ" : "আগামীকাল" };
-  });
-  if (!urgent.length) return { sent: 0, skipped: "no-urgent-events" };
-
   const stub = env.PUSH_STORE.get(env.PUSH_STORE.idFromName("global"));
+
+  // A. Detect upcoming verified updates & reviewed notices (any time of day!)
+  const curSnap = buildSnapshot(releaseId, data, cycles, unis, today);
+  const prevSnapRes = await stub.fetch("https://push.internal/get-snapshot", { method: "POST" });
+  const prevSnap = await prevSnapRes.json();
+  const updates = [];
+  if (prevSnap && prevSnap.eventSig && prevSnap.releaseId !== releaseId) {
+    const prevNotices = new Set(prevSnap.noticeIds || []);
+    for (const n of (data.notices || [])) {
+      if (n.reviewStatus === "reviewed" && !prevNotices.has(n.id)) {
+        const c = cycles.get(n.cycleId), u = c ? unis.get(c.universityId) : null;
+        updates.push({ universityId: u?.id || "", group: u?.institutionGroup || "", text: (u?.name ? u.name + ": " : "") + (n.title || "নতুন বিজ্ঞপ্তি") });
+      }
+    }
+    for (const [eid, sig] of Object.entries(curSnap.eventSig)) {
+      if (prevSnap.eventSig[eid] !== sig) {
+        const meta = curSnap.eventMeta[eid];
+        if (meta) updates.push({ universityId: meta.universityId, group: meta.group, text: meta.label });
+      }
+    }
+  }
+  if (!prevSnap || prevSnap.releaseId !== releaseId) {
+    await stub.fetch("https://push.internal/set-snapshot", {
+      method: "POST",
+      body: JSON.stringify({ releaseId: curSnap.releaseId, eventSig: curSnap.eventSig, noticeIds: curSnap.noticeIds })
+    });
+  }
+
+  // B. Active reminder candidates (7d / 3d / 24h / 3h — strictly no invented unknown times)
+  const candidates = [];
+  for (const e of (data.events || [])) {
+    const st = e.verification?.status;
+    if (st !== "officially_confirmed" && st !== "authority_announced") continue;
+    if (!["application_deadline", "admit_card_deadline", "admission_test", "application_open"].includes(e.type)) continue;
+    const dk = e.dateOnly || (typeof e.startsAt === "string" ? dhakaDateKey(Date.parse(e.startsAt)) : "");
+    if (!dk) continue;
+    const days = dayDiffKeys(today, dk);
+    const hasTime = typeof e.startsAt === "string" && !/T00:00:00/.test(e.startsAt);
+    const evMs = hasTime ? Date.parse(e.startsAt) : Date.parse(dk + "T23:59:59+06:00");
+    const msLeft = evMs - now;
+    if (msLeft <= 0) continue;
+
+    let offset = 0;
+    let whenLabel = "";
+    if (hasTime && msLeft <= 3 * 3600000 + 300000) { offset = 180; whenLabel = OFFSET_LABELS[180]; }
+    else if (!hasTime && days === 0 && hour >= 8) { offset = 180; whenLabel = "আজকের মধ্যে"; }
+    else if (days === 1 && hour >= 8) { offset = 1440; whenLabel = OFFSET_LABELS[1440]; }
+    else if (days === 3 && hour >= 8) { offset = 4320; whenLabel = OFFSET_LABELS[4320]; }
+    else if (days === 7 && hour >= 8) { offset = 10080; whenLabel = OFFSET_LABELS[10080]; }
+    if (!offset) continue;
+
+    const c = cycles.get(e.cycleId), u = c ? unis.get(c.universityId) : null;
+    candidates.push({
+      key: e.id + ":" + offset,
+      offset,
+      universityId: u?.id || "",
+      group: u?.institutionGroup || "",
+      uniName: u?.name || e.title,
+      title: e.title || "",
+      whenLabel
+    });
+  }
+
   const listRes = await stub.fetch("https://push.internal/list", { method: "POST" });
   const subs = await listRes.json();
   let sent = 0;
+
   for (const sub of subs) {
-    if (sub.lastSentDay === today) continue;
     const hasT = (sub.targets?.universityIds?.length || 0) + (sub.targets?.groupIds?.length || 0) > 0;
-    const matched = hasT ? urgent.filter((e) => sub.targets.universityIds.includes(e.universityId) || sub.targets.groupIds.includes(e.group)) : urgent;
-    if (!matched.length) continue;
-    const first = matched[0];
-    const kind = first.type === "admission_test" ? "ভর্তি পরীক্ষা" : "শেষ সময়";
-    const payload = {
+    const matchesTarget = (item) => !hasT || sub.targets.universityIds.includes(item.universityId) || sub.targets.groupIds.includes(item.group);
+
+    if (updates.length) {
+      const matchedUp = updates.filter(matchesTarget);
+      if (matchedUp.length) {
+        const res = await sendWebPush(sub, {
+          type: "release-update",
+          release: releaseId,
+          title: "ভর্তি সহায়িকা · নতুন আপডেট এসেছে",
+          body: matchedUp[0].text + (matchedUp.length > 1 ? " (এবং আরও " + (matchedUp.length - 1) + "টি)" : ""),
+          tag: "bdac-update-" + (releaseId || now)
+        }, { publicKey, privateKey, subject: env.VAPID_SUBJECT });
+        if (res.expired) {
+          await stub.fetch("https://push.internal/unsubscribe", { method: "POST", body: JSON.stringify({ endpoint: sub.endpoint }) });
+          continue;
+        }
+        if (res.ok) sent++;
+      }
+    }
+
+    const userOffsets = new Set(Array.isArray(sub.offsetsMinutes) && sub.offsetsMinutes.length ? sub.offsetsMinutes : [10080, 4320, 1440, 180]);
+    const sentLog = sub.sentLog || {};
+    const due = candidates.filter((c) => userOffsets.has(c.offset) && !sentLog[c.key] && matchesTarget(c));
+    if (!due.length) continue;
+
+    const first = due[0];
+    const res = await sendWebPush(sub, {
       type: "admission-reminder",
-      title: "ভর্তি সহায়িকা · " + first.when + " " + kind,
-      body: first.uniName + (matched.length > 1 ? " (আরও " + (matched.length - 1) + "টি)" : ""),
-      tag: "bdac-push-" + today
-    };
-    const res = await sendWebPush(sub, payload, { publicKey, privateKey, subject: env.VAPID_SUBJECT });
+      title: first.uniName + " · " + first.whenLabel,
+      body: first.title + (due.length > 1 ? " (আরও " + (due.length - 1) + "টি রিমাইন্ডার)" : ""),
+      tag: "bdac-rem-" + first.key
+    }, { publicKey, privateKey, subject: env.VAPID_SUBJECT });
+
     if (res.expired) {
       await stub.fetch("https://push.internal/unsubscribe", { method: "POST", body: JSON.stringify({ endpoint: sub.endpoint }) });
     } else if (res.ok) {
       sent++;
-      await stub.fetch("https://push.internal/mark-sent", { method: "POST", body: JSON.stringify({ endpoint: sub.endpoint, day: today }) });
+      await stub.fetch("https://push.internal/mark-keys", {
+        method: "POST",
+        body: JSON.stringify({ endpoint: sub.endpoint, keys: due.map((d) => d.key), now })
+      });
     }
   }
-  return { sent };
+  return { sent, updates: updates.length };
 }
 
 export class PushSubscriptionStore {
@@ -518,22 +633,44 @@ export class PushSubscriptionStore {
       const map = await storage.list({ prefix: "sub:" });
       return Response.json(Array.from(map.values()));
     }
+    if (path === "/get-snapshot") {
+      return Response.json((await storage.get("meta:snapshot")) || null);
+    }
     let body = {};
     try { body = await request.json(); } catch (_) {}
+    if (path === "/set-snapshot") {
+      await storage.put("meta:snapshot", body);
+      return Response.json({ ok: true });
+    }
     if (!body.endpoint) return Response.json({ ok: false }, { status: 400 });
     const key = "sub:" + body.endpoint;
     if (path === "/subscribe") {
       const prev = (await storage.get(key)) || {};
-      await storage.put(key, { endpoint: body.endpoint, p256dh: body.p256dh, auth: body.auth, targets: body.targets || {}, lastSentDay: prev.lastSentDay || "" });
+      await storage.put(key, {
+        endpoint: body.endpoint,
+        p256dh: body.p256dh,
+        auth: body.auth,
+        targets: body.targets || {},
+        offsetsMinutes: Array.isArray(body.offsetsMinutes) ? body.offsetsMinutes : (prev.offsetsMinutes || [10080, 4320, 1440, 180]),
+        sentLog: prev.sentLog || {}
+      });
       return Response.json({ ok: true });
     }
     if (path === "/unsubscribe") {
       await storage.delete(key);
       return Response.json({ ok: true });
     }
-    if (path === "/mark-sent") {
+    if (path === "/mark-keys") {
       const prev = await storage.get(key);
-      if (prev) await storage.put(key, { ...prev, lastSentDay: body.day || "" });
+      if (prev) {
+        const now = Number(body.now) || Date.now();
+        const log = {};
+        for (const [k, ts] of Object.entries(prev.sentLog || {})) {
+          if (now - ts < 14 * 86400000) log[k] = ts;
+        }
+        for (const k of (Array.isArray(body.keys) ? body.keys : [])) log[k] = now;
+        await storage.put(key, { ...prev, sentLog: log });
+      }
       return Response.json({ ok: true });
     }
     return Response.json({ ok: false }, { status: 404 });

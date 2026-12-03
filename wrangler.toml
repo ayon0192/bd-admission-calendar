@@ -29,4 +29,4 @@ tag = "v2"
 new_sqlite_classes = ["PushSubscriptionStore"]
 
 [triggers]
-crons = ["0 3 * * *"]
+crons = ["*/5 * * * *"]
