@@ -529,7 +529,7 @@ export function resolveFollowUpAnswer(data, question, history = []) {
 
 export function resolveDeterministicCalendarAnswer(data, question, history = []) {
   if (!data || typeof data !== "object" || typeof question !== "string") return null;
-  const effectiveQuestion = questionWithHistory(question, history);
+  const effectiveQuestion = questionWithHistory(question, history, data);
   const asksDeadline = /(last\s*date|deadline|abedon|application|আবেদন|শেষ\s*সময়|শেষ\s*তারিখ|জমার\s*শেষ)/iu.test(effectiveQuestion);
   const asksDate = asksDeadline || /\bdate\b|tarikh|তারিখ|কবে|\bkob(?:e|ey)\b|schedule|routine|\b(?:xm|exm|exam|xam)\b|এক্সএম|ভর্তি\s*পরীক্ষা|পরিক্ষা|পরীক্ষা/iu.test(effectiveQuestion);
   if (!asksDate) return null;
