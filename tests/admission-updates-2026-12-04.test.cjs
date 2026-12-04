@@ -18,17 +18,25 @@ test("SAU gets its own confirmed 2026–27 route without cross-cycle circular li
  assert.equal(detail("BAU-AGRI-2026-27").application.feeBDT,1600);
 });
 
-test("BUET reported schedule is represented but never over-verified from a third-party mirror",()=>{
- assert.equal(by("admissionCycles","BUET-2026-27").verification.status,"pending_review");
+test("BUET's 5 December notice confirms the revised exam date while further milestones stay pending",()=>{
+ assert.equal(by("admissionCycles","BUET-2026-27").verification.status,"authority_announced");
+ assert.equal(detail("BUET-ALL-2026-27").verification.status,"pending_review");
  assert.equal(detail("BUET-ALL-2026-27").seats,1309);
- assert.equal(detail("BUET-ALL-2026-27").exam.format.length<120,true);
+ assert.equal(detail("BUET-ALL-2026-27").exam.dateOnly,"2027-01-16");
  assert.equal(event("BUET-APP-OPEN").startsAt,"2026-12-01T10:00:00+06:00");
+ assert.equal(event("BUET-APP-OPEN").verification.status,"authority_announced");
+ assert.equal(event("BUET-APP-DEADLINE").verification.status,"pending_review");
  assert.equal(event("BUET-FEE-DEADLINE").startsAt,"2027-01-08T15:00:00+06:00");
- assert.equal(event("BUET-EXAM").dateOnly,"2027-02-01");
- assert.equal(by("notices","BUET-OFFICIAL-CONFIRMATION-2026-12-01").reviewStatus,"needs_review");
+ assert.equal(event("BUET-FEE-DEADLINE").verification.status,"pending_review");
+ assert.equal(event("BUET-EXAM").dateOnly,"2027-01-16");
+ assert.equal(event("BUET-EXAM").verification.status,"authority_announced");
+ assert.equal(event("BUET-EXAM").startsAt,undefined);
+ assert.equal(event("BUET-SHORTLIST"),undefined);
+ assert.equal(event("BUET-RESULT"),undefined);
+ assert.equal(by("notices","BUET-EXAM-DATE-NOTICE-2026-12-05").reviewStatus,"reviewed");
 });
 
-test("RUET 3 December schedule records all milestones while keeping authority-announced status",()=>{
+test("RUET 3 December signed circular report records milestones at authority-announced level",()=>{
  assert.equal(by("admissionCycles","RUET-2026-27").verification.status,"authority_announced");
  assert.equal(detail("RUET-ALL-2026-27").seats,1235);
  assert.equal(event("RUET-APP-OPEN").startsAt,"2026-12-12T10:00:00+06:00");
@@ -40,13 +48,16 @@ test("RUET 3 December schedule records all milestones while keeping authority-an
  assert.equal(event("RUET-RESULT").dateOnly,"2027-02-08");
 });
 
-test("MIST revised Unit D is added without treating an unconfirmed mirror as official publication",()=>{
+test("MIST revised Registrar-signed schedule is authority-announced but not officially confirmed",()=>{
  assert.equal(detail("MIST-D-2026-27").seats,240);
  assert.equal(detail("MIST-D-2026-27").programmes.reduce((n,p)=>n+p.seats,0),240);
  assert.equal(event("MIST-D-EXAM").startsAt,"2027-02-06T09:00:00+06:00");
- assert.equal(by("admissionCycles","MIST-2026-27").verification.status,"pending_review");
+ assert.equal(by("admissionCycles","MIST-2026-27").verification.status,"authority_announced");
+ assert.equal(detail("MIST-D-2026-27").verification.status,"authority_announced");
  assert.equal(detail("MIST-D-2026-27").exam.format.length<120,true);
+ assert.ok(data.sources.some(x=>x.id==="src-mist-the-daily-campus-revised"));
  for(const id of ["MIST-A-2026-27","MIST-B-2026-27","MIST-C-2026-27"])assert.deepEqual(detail(id).circularIds,["MIST-CIRCULAR-2026-27"]);
+ assert.ok(data.events.filter(x=>x.cycleId==="MIST-2026-27").every(x=>x.verification.status==="authority_announced"));
 });
 
 test("DU five official unit guidelines have complete seats, passing years, GPA and exam formats",()=>{
