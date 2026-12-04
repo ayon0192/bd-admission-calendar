@@ -202,6 +202,8 @@ if (bauetLifecycle?.application?.status !== "pending_review" ||
 }
 
 const requiredDetail = id => data.admissionDetails.find(x=>x.id===id);
+const kuet = requiredDetail("KUET-ALL-2026-27");
+const butex = requiredDetail("BUTEX-ALL-2026-27");
 const requiredNotice = id => data.notices.find(x=>x.id===id);
 const requiredSource = id => data.sources.find(x=>x.id===id);
 if (!data.universities.find(x=>x.id==="SAU") || data.universities.find(x=>x.id==="SAU").institutionGroup!=="specialized_public_institution" ||
