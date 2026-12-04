@@ -9474,60 +9474,6 @@
       }
     },
     {
-      "id": "BUET-SHORTLIST",
-      "cycleId": "BUET-2026-27",
-      "type": "other",
-      "title": "BUET preliminary eligible-candidate list (date unannounced)",
-      "appliesToAllUnits": true,
-      "description": "The 5 December BUET notice did not publish the eligible-candidate list date; an earlier reported date is no longer relied on.",
-      "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
-        "sources": [
-          {
-            "sourceId": "src-buet-official-date-notice-2026-12-05",
-            "supports": [
-              "latest notice does not specify preliminary list date"
-            ]
-          },
-          {
-            "sourceId": "src-buet-circular-report",
-            "supports": [
-              "earlier reported list date; superseded pending latest notice"
-            ]
-          }
-        ],
-        "changeNote": "The latest BUET notice confirms only the exam date and says the application deadline and other details will follow. The eligible-list date is therefore unannounced; do not retain the earlier 16 Jan tentative date."
-      }
-    },
-    {
-      "id": "BUET-RESULT",
-      "cycleId": "BUET-2026-27",
-      "type": "result_publication",
-      "title": "BUET merit-list publication (date unannounced)",
-      "appliesToAllUnits": true,
-      "description": "The latest BUET notice does not publish a merit-list date. The earlier 28 February estimate was associated with the superseded 1 February test schedule and is no longer relied on.",
-      "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
-        "sources": [
-          {
-            "sourceId": "src-buet-official-date-notice-2026-12-05",
-            "supports": [
-              "latest notice gives no result date; application deadline and further details to follow"
-            ]
-          },
-          {
-            "sourceId": "src-buet-circular-report",
-            "supports": [
-              "earlier reported 28 Feb estimate tied to previous schedule"
-            ]
-          }
-        ],
-        "changeNote": "পরীক্ষার তারিখ ১ ফেব্রুয়ারি থেকে ১৬ জানুয়ারি হয়েছে বলে ৫ ডিসেম্বরের নতুন BUET notice-এ জানানো হয়েছে। আগের ২৮ ফেব্রুয়ারির ফলপ্রকাশের অনুমানটি পুরোনো সময়সূচির সঙ্গে যুক্ত; নতুন notice-এ ফলের তারিখ নেই, তাই তারিখ বাদ দিয়ে Pending Review করা হয়েছে।"
-      }
-    },
-    {
       "id": "RUET-FEE-DEADLINE",
       "cycleId": "RUET-2026-27",
       "type": "fee_payment_deadline",
