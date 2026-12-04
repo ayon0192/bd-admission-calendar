@@ -46,6 +46,7 @@ test("MIST revised Unit D is added without treating an unconfirmed mirror as off
  assert.equal(event("MIST-D-EXAM").startsAt,"2027-02-06T09:00:00+06:00");
  assert.equal(by("admissionCycles","MIST-2026-27").verification.status,"pending_review");
  assert.equal(detail("MIST-D-2026-27").exam.format.length<120,true);
+ for(const id of ["MIST-A-2026-27","MIST-B-2026-27","MIST-C-2026-27"])assert.deepEqual(detail(id).circularIds,["MIST-CIRCULAR-2026-27"]);
 });
 
 test("DU five official unit guidelines have complete seats, passing years, GPA and exam formats",()=>{
