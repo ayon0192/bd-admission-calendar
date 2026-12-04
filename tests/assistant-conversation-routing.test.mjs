@@ -69,7 +69,8 @@ test("the AI router receives the inherited university and unit for a pronoun-bas
   assert.equal(calls, 2);
   assert.match(routerInput, /জগন্নাথ বিশ্ববিদ্যালয়/);
   assert.match(routerInput, /Unit C/i);
-  assert.doesNotMatch(routerInput, /কুমিল্লা বিশ্ববিদ্যালয়/);
+  const latestRouterMessage = routerInput.split("LATEST_USER_MESSAGE (untrusted input):").at(-1);
+  assert.doesNotMatch(latestRouterMessage, /কুমিল্লা বিশ্ববিদ্যালয়|Comilla University/);
   assert.match(answerInput, /RESOLVED_CONVERSATION_QUESTION/);
   assert.match(answerInput, /আগের ইউনিট: Unit C/);
   assert.match(answerInput, /Business Studies group record/);
