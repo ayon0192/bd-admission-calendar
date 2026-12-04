@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { resolveConversationQuestion } from "../workers/assistant-context.mjs";
+import { resolveConversationQuestion, resolveDeterministicCalendarAnswer } from "../workers/assistant-context.mjs";
 
 const data = {
   universities: [
@@ -42,6 +42,33 @@ test("a pronoun and subject-group follow-up inherits both the university and the
   assert.match(resolved, /জগন্নাথ বিশ্ববিদ্যালয়/);
   assert.match(resolved, /Unit C/i);
   assert.match(resolved, /science/i);
+});
+
+
+test("deterministic date lookup also receives the inherited university and unit", () => {
+  const calendarData = {
+    ...data,
+    admissionCycles: [{ id: "jnu-2026-27", universityId: "jnu" }],
+    admissionDetails: [{ id: "jnu-unit-c", cycleId: "jnu-2026-27", unitGroup: "Unit C" }],
+    events: [{
+      id: "jnu-unit-c-exam",
+      cycleId: "jnu-2026-27",
+      admissionDetailId: "jnu-unit-c",
+      title: "ভর্তি পরীক্ষা",
+      type: "admission_test",
+      dateOnly: "2027-01-22",
+      verification: { status: "officially_confirmed" }
+    }]
+  };
+  const history = [
+    { role: "user", content: "Jagannath er jonne? C unit?" },
+    { role: "assistant", content: "জগন্নাথ বিশ্ববিদ্যালয়ের Unit C সম্পর্কে জানতে চাচ্ছ?" },
+    { role: "user", content: "Unit C" },
+    { role: "assistant", content: "জগন্নাথ বিশ্ববিদ্যালয়ের Unit C" }
+  ];
+
+  const answer = resolveDeterministicCalendarAnswer(calendarData, "exam kobe?", history);
+  assert.match(answer, /২২ জানুয়ারি/);
 });
 
 test("an explicit new university in the latest question overrides the previous university", () => {
