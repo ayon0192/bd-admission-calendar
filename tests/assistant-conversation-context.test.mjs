@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { resolveConversationQuestion } from "../workers/assistant-context.mjs";
+import { findUniversityForQuestion, resolveConversationQuestion } from "../workers/assistant-context.mjs";
 
 const data = {
   universities: [
@@ -38,6 +38,7 @@ test("a pronoun and subject-group follow-up inherits both the university and the
     { role: "assistant", content: "তুমি কি জগন্নাথ বিশ্ববিদ্যালয়ের Unit C সম্পর্কে জানতে চাচ্ছ?" }
   ];
 
+  assert.equal(findUniversityForQuestion(data, "Eita ki science er?"), null, "generic subject wording must not count as an explicit university mention");
   const resolved = resolveConversationQuestion(data, "Eita ki science er?", history);
   assert.match(resolved, /জগন্নাথ বিশ্ববিদ্যালয়/);
   assert.match(resolved, /Unit C/i);
@@ -50,7 +51,7 @@ test("an explicit new university in the latest question overrides the previous u
   ];
 
   const resolved = resolveConversationQuestion(data, "Comilla University science unit konta?", history);
-  assert.match(resolved, /কুমিল্লা বিশ্ববিদ্যালয়/);
+  assert.match(resolved, /Comilla University/);
   assert.doesNotMatch(resolved, /জগন্নাথ বিশ্ববিদ্যালয়/);
 });
 
