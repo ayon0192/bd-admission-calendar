@@ -839,7 +839,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-02T16:04:00+06:00",
+        "lastVerifiedAt": "2026-12-03T03:00:56+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
@@ -882,6 +882,12 @@
             "sourceId": "src-ru-application-portal",
             "supports": [
               "Official application portal independently corroborates Unit B 12 Feb, Unit C 13 Feb and Unit A 20 Feb 2027."
+            ]
+          },
+          {
+            "sourceId": "src-ru-photo-selfie-status",
+            "supports": [
+              "Official portal's new photo/selfie verification and correction milestone"
             ]
           }
         ],
@@ -8478,6 +8484,27 @@
           }
         ]
       }
+    },
+    {
+      "id": "RU-PHOTO-SELFIE-STATUS-2026-27",
+      "cycleId": "RU-2026-27",
+      "type": "other",
+      "title": "RU আবেদনকারীদের ছবি/সেলফির Accept/Reject স্ট্যাটাস প্রকাশ",
+      "dateOnly": "2026-12-08",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-03T03:00:56+06:00",
+        "sources": [
+          {
+            "sourceId": "src-ru-photo-selfie-status",
+            "supports": [
+              "Official portal states photo/selfie Accept/Reject status will be published on 8 Dec 2026.",
+              "Rejected photo/selfie may block admit-card issuance."
+            ]
+          }
+        ]
+      },
+      "description": "Rejected ছবি/সেলফি ৮–২০ ডিসেম্বর ২০২৬ সন্ধ্যা ৬টার মধ্যে জরিমানা ছাড়া সংশোধন করা যাবে। এরপর ২২০ টাকা জরিমানাসহ সংশোধনের পরবর্তী সময়সীমা পরে জানানো হবে। Rejected অবস্থায় থাকলে প্রবেশপত্র দেওয়া হবে না।"
     }
   ],
   "examCenters": [],
@@ -9148,6 +9175,15 @@
       "summary": "Official DU portal lists the IBA Unit admission guideline page dated 11 November 2026. The exact GPA and subject prerequisites remain Pending Review because the full guideline body/attachment could not be extracted from the accessible page.",
       "publishedAt": null,
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "RU-PHOTO-SELFIE-VERIFICATION-2026-27",
+      "cycleId": "RU-2026-27",
+      "sourceId": "src-ru-photo-selfie-status",
+      "title": "RU photo/selfie verification and correction window",
+      "summary": "The official portal says applicant photo/selfie Accept/Reject status will be published on 8 Dec 2026. Rejected uploads may be corrected without penalty from 8 Dec through 20 Dec 2026, 6:00 PM; after that, a BDT 220 late-correction charge and later deadline will apply. An applicant whose photo/selfie remains rejected will not receive an admit card. The later penalized correction deadline is not yet specified.",
+      "publishedAt": null,
+      "reviewStatus": "reviewed"
     }
   ],
   "sources": [
@@ -9734,6 +9770,14 @@
       "url": "https://application.ru.ac.bd/",
       "retrievedAt": "2026-12-02T16:04:00+06:00",
       "documentReference": "Official application portal independently confirms RU 2026–27 unit test dates: B 12 Feb, C 13 Feb and A 20 Feb 2027; exam times remain unannounced."
+    },
+    {
+      "id": "src-ru-photo-selfie-status",
+      "label": "Rajshahi University official admission portal — applicant photo/selfie verification notice",
+      "sourceType": "official_admission_portal",
+      "url": "https://admission.ru.ac.bd/index.php",
+      "retrievedAt": "2026-12-03T03:00:56+06:00",
+      "documentReference": "Official 2026–27 portal states that photo/selfie Accept/Reject status will be published 8 Dec 2026; rejected uploads may be corrected without penalty 8–20 Dec, 6:00 PM. It warns that rejected photo/selfie status prevents admit-card issuance. The portal does not state the publication date of this notice."
     }
   ]
 }
