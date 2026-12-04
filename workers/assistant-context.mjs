@@ -299,7 +299,7 @@ function extractUnitLabel(value) {
     text.match(/\b([a-z0-9]+)\s*unit\b/i) ||
     text.match(/ইউনিট\s*([a-z0-9]+)/i);
   const label = match ? (match[1] || match[2] || match[3]) : "";
-  return label ? \`Unit \${label.toLocaleUpperCase("en")}\` : "";
+  return label ? "Unit " + label.toLocaleUpperCase("en") : "";
 }
 
 function isContextualFollowUp(question) {
@@ -345,17 +345,18 @@ export function resolveConversationQuestion(data, question, history = []) {
   const inheritedUnit = currentUnit ? "" : latestUnitFromHistory(history);
   const anchors = [];
   if (inheritedUniversity) {
-    anchors.push(\`বিশ্ববিদ্যালয়: \${safeString(inheritedUniversity.name || inheritedUniversity.id, 120)} (\${safeString(inheritedUniversity.shortName || inheritedUniversity.id, 60)})\`);
+    anchors.push("বিশ্ববিদ্যালয়: " + safeString(inheritedUniversity.name || inheritedUniversity.id, 120) +
+      " (" + safeString(inheritedUniversity.shortName || inheritedUniversity.id, 60) + ")");
   }
-  if (inheritedUnit) anchors.push(\`আগের ইউনিট: \${inheritedUnit}\`);
-  return anchors.length ? \`\${anchors.join("\\n")}\\nসর্বশেষ প্রশ্ন: \${cleanQuestion}\` : cleanQuestion;
+  if (inheritedUnit) anchors.push("আগের ইউনিট: " + inheritedUnit);
+  return anchors.length ? anchors.join("\n") + "\nসর্বশেষ প্রশ্ন: " + cleanQuestion : cleanQuestion;
 }
 
 function questionWithHistory(question, history, data) {
   const resolved = resolveConversationQuestion(data, question, history);
   if (resolved !== question) return resolved;
   const previous = latestTopicQuestion(history);
-  return previous && FOLLOW_UP_PATTERN.test(question) ? \`\${previous} \${question}\` : question;
+  return previous && FOLLOW_UP_PATTERN.test(question) ? previous + " " + question : question;
 }
 
 export function findUniversityForQuestion(data, question) {
