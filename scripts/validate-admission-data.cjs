@@ -216,7 +216,7 @@ if (!data.universities.find(x=>x.id==="SAU") || data.universities.find(x=>x.id==
 if (JSON.stringify(requiredDetail("BAU-AGRI-2026-27")?.circularIds)!=="[]") throw new Error("BAU agricultural shared-cluster detail must not link the AGRI-cycle circular.");
 if (requiredDetail("BUET-ALL-2026-27")?.seats!==1309 || requiredDetail("BUET-ALL-2026-27")?.exam?.format?.length>=120 ||
     byEventId("BUET-FEE-DEADLINE")?.startsAt!=="2027-01-08T15:00:00+06:00" ||
-    byEventId("BUET-SHORTLIST")?.dateOnly || byEventId("BUET-SHORTLIST")?.verification?.status!=="pending_review" || byEventId("BUET-RESULT")?.dateOnly!=="2027-02-28") throw new Error("BUET 2026–27 reported seat, payment, shortlist or result details are incomplete.");
+    byEventId("BUET-SHORTLIST")?.dateOnly || byEventId("BUET-SHORTLIST")?.verification?.status!=="pending_review" || byEventId("BUET-RESULT")?.dateOnly || byEventId("BUET-RESULT")?.verification?.status!=="pending_review") throw new Error("BUET 2026–27 reported seat, payment, shortlist or result details are incomplete.");
 if (data.admissionCycles.find(x=>x.id==="RUET-2026-27")?.verification?.status!=="authority_announced" ||
     requiredDetail("RUET-ALL-2026-27")?.seats!==1235 ||
     byEventId("RUET-FEE-DEADLINE")?.startsAt!=="2027-01-10T12:00:00+06:00" ||
