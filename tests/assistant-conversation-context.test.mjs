@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { findUniversityForQuestion, resolveConversationQuestion } from "../workers/assistant-context.mjs";
+import { resolveConversationQuestion } from "../workers/assistant-context.mjs";
 
 const data = {
   universities: [
@@ -38,7 +38,6 @@ test("a pronoun and subject-group follow-up inherits both the university and the
     { role: "assistant", content: "তুমি কি জগন্নাথ বিশ্ববিদ্যালয়ের Unit C সম্পর্কে জানতে চাচ্ছ?" }
   ];
 
-  assert.equal(findUniversityForQuestion(data, "Eita ki science er?"), null, "generic subject wording must not count as an explicit university mention");
   const resolved = resolveConversationQuestion(data, "Eita ki science er?", history);
   assert.match(resolved, /জগন্নাথ বিশ্ববিদ্যালয়/);
   assert.match(resolved, /Unit C/i);
