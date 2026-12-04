@@ -4722,7 +4722,7 @@
       "unitGroup": "GST গুচ্ছের মাধ্যমে ভর্তি (PUST)",
       "application": {
         "applicationUrl": "https://gstadmission.ac.bd/",
-        "status": "authority_announced",
+        "status": "awaiting_official_notice",
         "opensOn": "2026-12-09",
         "closesOn": "2026-12-30"
       },

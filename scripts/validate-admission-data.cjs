@@ -56,8 +56,8 @@ if (event("KU-A-EXAM")?.dateOnly !== "2027-02-04" || event("KU-D-EXAM")?.dateOnl
 if (event("SUST-EXAM-DAY-1")?.dateOnly !== "2027-01-17" || event("SUST-EXAM-DAY-2")?.dateOnly !== "2027-01-18") throw new Error("SUST revised exam dates are missing.");
 if (event("RUET-EXAM")?.dateOnly !== "2027-01-28" || event("AGRI-EXAM")?.dateOnly !== "2027-01-02") throw new Error("RUET or Agricultural Cluster test dates are missing.");
 const ruetDetail = data.admissionDetails.find(x => x.id === "RUET-ALL-2026-27");
-if (ruetDetail?.application?.opensOn !== "2026-12-12" || ruetDetail?.application?.closesOn !== "2027-01-07" ||
-    event("RUET-APP-OPEN")?.dateOnly !== "2026-12-12" || event("RUET-APP-DEADLINE")?.dateOnly !== "2027-01-07") {
+if (ruetDetail?.application?.opensAt !== "2026-12-12T10:00:00+06:00" || ruetDetail?.application?.closesAt !== "2027-01-07T17:00:00+06:00" ||
+    event("RUET-APP-OPEN")?.startsAt !== "2026-12-12T10:00:00+06:00" || event("RUET-APP-DEADLINE")?.startsAt !== "2027-01-07T17:00:00+06:00") {
   throw new Error("RUET announced application window is missing or incorrect.");
 }
 if (event("MBBS-EXAM")?.dateOnly !== "2026-12-18" || event("BDS-EXAM")?.dateOnly !== "2026-12-18") throw new Error("Medical/dental test date announcement is missing.");
