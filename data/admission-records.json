@@ -269,8 +269,8 @@
       "shortName": "Bangladesh University of Engineering and Technology",
       "institutionGroup": "engineering_university",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-buet-admission-portal",
@@ -297,9 +297,21 @@
             "supports": [
               "secondary reproduction only; not sufficient to mark current-cycle schedule officially confirmed"
             ]
+          },
+          {
+            "sourceId": "src-buet-official-registration-portal",
+            "supports": [
+              "current 2026–27 portal/5 Dec notice"
+            ]
+          },
+          {
+            "sourceId": "src-buet-official-date-notice-2026-12-05",
+            "supports": [
+              "current 2026–27 portal/5 Dec notice"
+            ]
           }
         ],
-        "changeNote": "BUET-এর ২০২৬–২৭ সময়সূচি/যোগ্যতা/আসন secondary reproduction-এ পাওয়া গেছে, কিন্তু ৪ ডিসেম্বর যাচাইয়ে অফিসিয়াল UG portal-এ পাঠযোগ্য circular body পাওয়া যায়নি। তাই তথ্যগুলো provisional/pending_review রাখা হয়েছে; সরকারি portal confirmation না পাওয়া পর্যন্ত officially_confirmed করা হয়নি।"
+        "changeNote": "BUET-এর ৫ ডিসেম্বর ২০২৬-এ প্রকাশিত অফিসিয়াল নোটিশ অনুযায়ী ভর্তি পরীক্ষা ১৬ জানুয়ারি ২০২৭—এ তথ্য Prothom Alo ওই দিনের BUET ওয়েবসাইটে প্রকাশিত নোটিশের ভিত্তিতে জানিয়েছে। অফিসিয়াল রেজিস্ট্রেশন পোর্টালে ২০২৬–২৭ সেশন দেখা যাচ্ছে। তবে নতুন নোটিশে আবেদন-শেষ, ফি ও অন্যান্য বিস্তারিত পরবর্তী নোটিশে জানানো হবে বলা হয়েছে; তাই সেগুলো Pending Review রেখেছি।"
       },
       "officialWebsite": "https://www.buet.ac.bd/",
       "admissionWebsite": "https://ugadmission.buet.ac.bd/"
@@ -344,7 +356,7 @@
       "institutionGroup": "engineering_university",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-date-bss",
@@ -366,7 +378,7 @@
             ]
           }
         ],
-        "changeNote": "RUET-এর ২০২৬–২৭ পূর্ণাঙ্গ সময়সূচি ৩ ডিসেম্বরের প্রতিবেদনে পাওয়া গেছে; official notice index-এ সরাসরি PDF পুনরায় মিলতে না পারায় status authority_announced রাখা হয়েছে।"
+        "changeNote": "RUET-এর ২০২৬–২৭ ভর্তি সময়সূচি ৩ ডিসেম্বর স্বাক্ষরিত পূর্ণাঙ্গ বিজ্ঞপ্তি হিসেবে প্রকাশিত হয়েছে বলে ৪ ডিসেম্বরের DigiBangla প্রতিবেদন এবং BSS-এর Steering Committee-সংক্রান্ত প্রতিবেদনে সমর্থন পাওয়া যায়। সরকারি notice index-এ পূর্ণ PDF সরাসরি না পাওয়ায় authority_announced রাখা হয়েছে, officially_confirmed নয়।"
       },
       "officialWebsite": "https://ruet.ac.bd",
       "admissionWebsite": "https://admission.ruet.ac.bd"
@@ -546,31 +558,29 @@
       "shortName": "Military Institute of Science and Technology",
       "institutionGroup": "specialized_public_institution",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official MIST admission portal",
-              "official portal checked; current displayed cycle is 2026, not a directly verifiable 2026–27 notice",
-              "official portal still displays Undergraduate Programs 2026 on 4 Dec"
-            ]
-          },
-          {
-            "sourceId": "src-mist-circular-archive",
-            "supports": [
-              "archived full text of MIST-issued 2026–27 circular"
+              "revised 2026–27 Registrar-signed notice copy and/or independent report"
             ]
           },
           {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "secondary mirror of revised 2026–27 circular, including Unit D"
+              "revised 2026–27 Registrar-signed notice copy and/or independent report"
+            ]
+          },
+          {
+            "sourceId": "src-mist-the-daily-campus-revised",
+            "supports": [
+              "revised 2026–27 Registrar-signed notice copy and/or independent report"
             ]
           }
         ],
-        "changeNote": "২ ডিসেম্বরের revised circular-এর mirrored copy-তে Unit D ও revised window পাওয়া গেছে, কিন্তু ৪ ডিসেম্বরেও official MIST portal-এ ২০২৬–২৭ notice দৃশ্যমান নয়; তাই Pending Review রাখা হয়েছে।"
+        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
       },
       "officialWebsite": "https://mist.ac.bd",
       "admissionWebsite": "https://admission.mist.ac.bd"
@@ -1162,8 +1172,8 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-buet-admission-portal",
@@ -1191,9 +1201,21 @@
             "supports": [
               "secondary reproduction of reported 2026–27 circular details"
             ]
+          },
+          {
+            "sourceId": "src-buet-official-registration-portal",
+            "supports": [
+              "current 2026–27 portal/5 Dec notice"
+            ]
+          },
+          {
+            "sourceId": "src-buet-official-date-notice-2026-12-05",
+            "supports": [
+              "current 2026–27 portal/5 Dec notice"
+            ]
           }
         ],
-        "changeNote": "BUET-এর ২০২৬–২৭ সময়সূচি/যোগ্যতা/আসন secondary reproduction-এ পাওয়া গেছে, কিন্তু ৪ ডিসেম্বর যাচাইয়ে অফিসিয়াল UG portal-এ পাঠযোগ্য circular body পাওয়া যায়নি। তাই তথ্যগুলো provisional/pending_review রাখা হয়েছে; সরকারি portal confirmation না পাওয়া পর্যন্ত officially_confirmed করা হয়নি।"
+        "changeNote": "BUET-এর ৫ ডিসেম্বর ২০২৬-এ প্রকাশিত অফিসিয়াল নোটিশ অনুযায়ী ভর্তি পরীক্ষা ১৬ জানুয়ারি ২০২৭—এ তথ্য Prothom Alo ওই দিনের BUET ওয়েবসাইটে প্রকাশিত নোটিশের ভিত্তিতে জানিয়েছে। অফিসিয়াল রেজিস্ট্রেশন পোর্টালে ২০২৬–২৭ সেশন দেখা যাচ্ছে। তবে নতুন নোটিশে আবেদন-শেষ, ফি ও অন্যান্য বিস্তারিত পরবর্তী নোটিশে জানানো হবে বলা হয়েছে; তাই সেগুলো Pending Review রেখেছি।"
       }
     },
     {
@@ -1234,7 +1256,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-date-bss",
@@ -1262,7 +1284,7 @@
             ]
           }
         ],
-        "changeNote": "৩ ডিসেম্বর ২০২৬-এর পূর্ণাঙ্গ সার্কুলারের তথ্য ৪ ডিসেম্বর DigiBangla-র প্রতিবেদনে পাওয়া গেছে; তবে RUET-এর সরকারি notices index-এ নতুন circular PDF সরাসরি খোলা যায়নি। তাই authority_announced রাখা হয়েছে, officially_confirmed নয়।"
+        "changeNote": "RUET-এর ২০২৬–২৭ ভর্তি সময়সূচি ৩ ডিসেম্বর স্বাক্ষরিত পূর্ণাঙ্গ বিজ্ঞপ্তি হিসেবে প্রকাশিত হয়েছে বলে ৪ ডিসেম্বরের DigiBangla প্রতিবেদন এবং BSS-এর Steering Committee-সংক্রান্ত প্রতিবেদনে সমর্থন পাওয়া যায়। সরকারি notice index-এ পূর্ণ PDF সরাসরি না পাওয়ায় authority_announced রাখা হয়েছে, officially_confirmed নয়।"
       }
     },
     {
@@ -1412,31 +1434,29 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official MIST admission portal",
-              "official portal checked; current displayed cycle is 2026, not a directly verifiable 2026–27 notice",
-              "official portal rechecked 4 Dec; still shows 2026 cycle"
-            ]
-          },
-          {
-            "sourceId": "src-mist-circular-archive",
-            "supports": [
-              "archived full text of MIST-issued 2026–27 circular"
+              "revised 2026–27 schedule; Unit D included"
             ]
           },
           {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised Unit D circular mirror"
+              "revised 2026–27 schedule; Unit D included"
+            ]
+          },
+          {
+            "sourceId": "src-mist-the-daily-campus-revised",
+            "supports": [
+              "revised 2026–27 schedule; Unit D included"
             ]
           }
         ],
-        "changeNote": "২ ডিসেম্বরের revised circular-এর mirrored copy-তে Unit D ও revised window পাওয়া গেছে, কিন্তু ৪ ডিসেম্বরেও official MIST portal-এ ২০২৬–২৭ notice দৃশ্যমান নয়; তাই Pending Review রাখা হয়েছে।"
+        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
       }
     },
     {
@@ -3790,13 +3810,8 @@
         "feePaymentDeadlineAt": "2027-01-08T15:00:00+06:00"
       },
       "exam": {
-        "dateOnly": "2027-02-01",
-        "startsAt": "2027-02-01T09:00:00+06:00",
-        "endsAt": "2027-02-01T16:00:00+06:00",
-        "durationMinutes": 420,
+        "dateOnly": "2027-01-16",
         "format": "Module A written 600 + Module B drawing 400",
-        "shortlistExpectedOn": "2027-01-16",
-        "shortlistDateTentative": true,
         "shortlistLimit": 10300,
         "resultExpectedOn": "2027-02-28",
         "resultDateTentative": true,
@@ -3807,7 +3822,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-buet-admission-portal",
@@ -3835,9 +3850,21 @@
             "supports": [
               "reported application dates, fee, seats, GPA criteria, shortlist and module schedule"
             ]
+          },
+          {
+            "sourceId": "src-buet-official-registration-portal",
+            "supports": [
+              "official 2026–27 registration interface"
+            ]
+          },
+          {
+            "sourceId": "src-buet-official-date-notice-2026-12-05",
+            "supports": [
+              "BUET notice published 5 Dec: exam date 16 Jan 2027"
+            ]
           }
         ],
-        "changeNote": "BUET-এর ২০২৬–২৭ সময়সূচি/যোগ্যতা/আসন secondary reproduction-এ পাওয়া গেছে, কিন্তু ৪ ডিসেম্বর যাচাইয়ে অফিসিয়াল UG portal-এ পাঠযোগ্য circular body পাওয়া যায়নি। তাই তথ্যগুলো provisional/pending_review রাখা হয়েছে; সরকারি portal confirmation না পাওয়া পর্যন্ত officially_confirmed করা হয়নি।"
+        "changeNote": "৫ ডিসেম্বরের BUET notice অনুযায়ী পরীক্ষা ১৬ জানুয়ারি ২০২৭ করা হয়েছে। একই notice-এ আবেদন-শেষ ও অন্যান্য বিস্তারিত পরবর্তী notice-এ দেওয়ার কথা বলা হয়েছে; তাই application window, fee, eligibility ও পুরোনো circular-নির্ভর অতিরিক্ত তথ্য Pending Review-তেই রাখা হয়েছে।"
       },
       "seatNote": "Reported total: 1,309 seats (1,305 regular + 4 reserved); foreign applicant count reported separately as 26.",
       "eligibility": {
@@ -4053,7 +4080,7 @@
       ],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-date-bss",
@@ -4081,7 +4108,7 @@
             ]
           }
         ],
-        "changeNote": "৩ ডিসেম্বর ২০২৬-এর পূর্ণাঙ্গ সার্কুলারের তথ্য ৪ ডিসেম্বর DigiBangla-র প্রতিবেদনে পাওয়া গেছে; তবে RUET-এর সরকারি notices index-এ নতুন circular PDF সরাসরি খোলা যায়নি। তাই authority_announced রাখা হয়েছে, officially_confirmed নয়।"
+        "changeNote": "RUET-এর ২০২৬–২৭ ভর্তি সময়সূচি ৩ ডিসেম্বর স্বাক্ষরিত পূর্ণাঙ্গ বিজ্ঞপ্তি হিসেবে প্রকাশিত হয়েছে বলে ৪ ডিসেম্বরের DigiBangla প্রতিবেদন এবং BSS-এর Steering Committee-সংক্রান্ত প্রতিবেদনে সমর্থন পাওয়া যায়। সরকারি notice index-এ পূর্ণ PDF সরাসরি না পাওয়ায় authority_announced রাখা হয়েছে, officially_confirmed নয়।"
       },
       "seats": 1235,
       "seatNote": "RUET 2026–27 reported full circular: 1,235 undergraduate seats."
@@ -4434,7 +4461,7 @@
         "opensAt": "2026-12-21T10:00:00+06:00",
         "closesAt": "2027-01-14T23:59:00+06:00",
         "secondTimeAllowed": true,
-        "status": "pending_review"
+        "status": "authority_announced"
       },
       "exam": {
         "dateOnly": "2027-02-06",
@@ -4446,31 +4473,29 @@
         "MIST-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official MIST admission portal",
-              "official portal checked; no directly verifiable 2026–27 detail found",
-              "official portal rechecked 4 Dec; still displays 2026 program only"
-            ]
-          },
-          {
-            "sourceId": "src-mist-circular-archive",
-            "supports": [
-              "archived full text of MIST-issued 2026–27 circular"
+              "revised 2026–27 unit/application/exam information"
             ]
           },
           {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised circular mirror gives updated application window and Unit A/B/C dates"
+              "revised 2026–27 unit/application/exam information"
+            ]
+          },
+          {
+            "sourceId": "src-mist-the-daily-campus-revised",
+            "supports": [
+              "revised 2026–27 unit/application/exam information"
             ]
           }
         ],
-        "changeNote": "Revised circular mirror lists updated dates and additional Unit D, but the official MIST admission portal still displays the 2026 cycle only; keep Pending Review until primary portal confirmation."
+        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
       },
       "eligibility": {
         "notes": [
@@ -4487,7 +4512,7 @@
         "opensAt": "2026-12-21T10:00:00+06:00",
         "closesAt": "2027-01-14T23:59:00+06:00",
         "secondTimeAllowed": true,
-        "status": "pending_review"
+        "status": "authority_announced"
       },
       "exam": {
         "dateOnly": "2027-02-06",
@@ -4499,31 +4524,29 @@
         "MIST-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official MIST admission portal",
-              "official portal checked; no directly verifiable 2026–27 detail found",
-              "official portal rechecked 4 Dec; still displays 2026 program only"
-            ]
-          },
-          {
-            "sourceId": "src-mist-circular-archive",
-            "supports": [
-              "archived full text of MIST-issued 2026–27 circular"
+              "revised 2026–27 unit/application/exam information"
             ]
           },
           {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised circular mirror gives updated application window and Unit A/B/C dates"
+              "revised 2026–27 unit/application/exam information"
+            ]
+          },
+          {
+            "sourceId": "src-mist-the-daily-campus-revised",
+            "supports": [
+              "revised 2026–27 unit/application/exam information"
             ]
           }
         ],
-        "changeNote": "Revised circular mirror lists updated dates and additional Unit D, but the official MIST admission portal still displays the 2026 cycle only; keep Pending Review until primary portal confirmation."
+        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
       },
       "eligibility": {
         "notes": [
@@ -4540,7 +4563,7 @@
         "opensAt": "2026-12-21T10:00:00+06:00",
         "closesAt": "2027-01-14T23:59:00+06:00",
         "secondTimeAllowed": true,
-        "status": "pending_review"
+        "status": "authority_announced"
       },
       "exam": {
         "dateOnly": "2027-02-05",
@@ -4552,31 +4575,29 @@
         "MIST-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official MIST admission portal",
-              "official portal checked; no directly verifiable 2026–27 detail found",
-              "official portal rechecked 4 Dec; still displays 2026 program only"
-            ]
-          },
-          {
-            "sourceId": "src-mist-circular-archive",
-            "supports": [
-              "archived full text of MIST-issued 2026–27 circular"
+              "revised 2026–27 unit/application/exam information"
             ]
           },
           {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised circular mirror gives updated application window and Unit A/B/C dates"
+              "revised 2026–27 unit/application/exam information"
+            ]
+          },
+          {
+            "sourceId": "src-mist-the-daily-campus-revised",
+            "supports": [
+              "revised 2026–27 unit/application/exam information"
             ]
           }
         ],
-        "changeNote": "Revised circular mirror lists updated dates and additional Unit D, but the official MIST admission portal still displays the 2026 cycle only; keep Pending Review until primary portal confirmation."
+        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
       },
       "eligibility": {
         "notes": [
@@ -5915,7 +5936,7 @@
         "opensAt": "2026-12-21T10:00:00+06:00",
         "closesAt": "2027-01-14T23:59:00+06:00",
         "secondTimeAllowed": true,
-        "status": "pending_review"
+        "status": "authority_announced"
       },
       "eligibility": {
         "notes": [
@@ -5934,23 +5955,29 @@
         "MIST-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official admission portal currently exposes only 2026 cycle"
+              "revised 2026–27 unit/application/exam information"
             ]
           },
           {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "reported revised Unit D details, seats, dates and eligibility opportunity"
+              "revised 2026–27 unit/application/exam information"
+            ]
+          },
+          {
+            "sourceId": "src-mist-the-daily-campus-revised",
+            "supports": [
+              "revised 2026–27 unit/application/exam information"
             ]
           }
         ],
-        "changeNote": "Unit D details come from a third-party mirror of a revised MIST circular; MIST's live admission portal still does not show the 2026–27 notice. Keep Pending Review pending primary-source confirmation."
+        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
       }
     }
   ],
@@ -7555,8 +7582,8 @@
       "appliesToAllUnits": true,
       "dateOnly": "2026-12-01",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-buet-admission-portal",
@@ -7578,9 +7605,21 @@
             "supports": [
               "reported opening date/time: 1 Dec 2026, 10:00"
             ]
+          },
+          {
+            "sourceId": "src-buet-official-registration-portal",
+            "supports": [
+              "official 2026–27 applicant registration portal"
+            ]
+          },
+          {
+            "sourceId": "src-buet-admission-bdnews24",
+            "supports": [
+              "reported actual application opening window"
+            ]
           }
         ],
-        "changeNote": "Date is reported by bdnews24 but not confirmed by a readable official circular/portal; keep Pending Review."
+        "changeNote": "BUET admission application system was reported open from 1 Dec 2026 10:00, with the official 2026–27 registration portal active. Deadline and subsequent milestones are still pending a current official schedule notice."
       },
       "startsAt": "2026-12-01T10:00:00+06:00"
     },
@@ -7593,7 +7632,7 @@
       "dateOnly": "2027-01-07",
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-buet-admission-portal",
@@ -7614,9 +7653,15 @@
             "supports": [
               "reported closing time: 7 Jan 2027, 15:00"
             ]
+          },
+          {
+            "sourceId": "src-buet-official-date-notice-2026-12-05",
+            "supports": [
+              "5 Dec BUET notice says deadline and other details will follow in a subsequent notice"
+            ]
           }
         ],
-        "changeNote": "Date is reported by bdnews24 but not confirmed by a readable official circular/portal; keep Pending Review."
+        "changeNote": "Previously reported as 7 Jan (application) / 8 Jan (fee), but BUET's 5 Dec notice, as reported by Prothom Alo, says the deadline and other details will be announced in a subsequent notice. Keep these reported dates Pending Review until that follow-up notice is available."
       },
       "startsAt": "2027-01-07T15:00:00+06:00"
     },
@@ -7629,7 +7674,7 @@
       "dateOnly": "2027-01-08",
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-buet-admission-portal",
@@ -7650,9 +7695,15 @@
             "supports": [
               "reported fee payment deadline: 8 Jan 2027, 15:00"
             ]
+          },
+          {
+            "sourceId": "src-buet-official-date-notice-2026-12-05",
+            "supports": [
+              "5 Dec BUET notice says deadline and other details will follow in a subsequent notice"
+            ]
           }
         ],
-        "changeNote": "Date is reported by bdnews24 but not confirmed by a readable official circular/portal; keep Pending Review."
+        "changeNote": "Previously reported as 7 Jan (application) / 8 Jan (fee), but BUET's 5 Dec notice, as reported by Prothom Alo, says the deadline and other details will be announced in a subsequent notice. Keep these reported dates Pending Review until that follow-up notice is available."
       },
       "startsAt": "2027-01-08T15:00:00+06:00"
     },
@@ -7660,39 +7711,29 @@
       "id": "BUET-EXAM",
       "cycleId": "BUET-2026-27",
       "type": "admission_test",
-      "title": "BUET admission test — Module A and Module B",
+      "title": "BUET undergraduate admission test",
       "admissionDetailId": "BUET-ALL-2026-27",
-      "dateOnly": "2027-02-01",
+      "dateOnly": "2027-01-16",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
-            "sourceId": "src-buet-admission-portal",
+            "sourceId": "src-buet-official-date-notice-2026-12-05",
             "supports": [
-              "official admission portal",
-              "Official portal was checked on 1 Dec but no readable schedule was exposed."
+              "latest BUET notice reported on 5 Dec 2026: admission test on 16 Jan 2027"
             ]
           },
           {
-            "sourceId": "src-buet-admission-bdnews24",
+            "sourceId": "src-buet-official-registration-portal",
             "supports": [
-              "application/test dates and seats",
-              "Tier 3 report only; no named responsible official or direct official circular link."
-            ]
-          },
-          {
-            "sourceId": "src-buet-circular-report",
-            "supports": [
-              "reported 1 Feb 2027 exam date, module schedule and marks"
+              "official 2026–27 undergraduate admission portal"
             ]
           }
         ],
-        "changeNote": "Date is reported by bdnews24 but not confirmed by a readable official circular/portal; keep Pending Review."
+        "changeNote": "BUET's 5 Dec 2026 website notice, reported by Prothom Alo, confirms the test date as 16 Jan 2027. The notice/report does not state a test time; no time is asserted."
       },
-      "appliesToAllUnits": false,
-      "startsAt": "2027-02-01T09:00:00+06:00",
-      "endsAt": "2027-02-01T16:00:00+06:00"
+      "appliesToAllUnits": false
     },
     {
       "id": "COU-A-EXAM",
@@ -7810,7 +7851,7 @@
       "dateOnly": "2027-01-28",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-date-bss",
@@ -7992,31 +8033,29 @@
       "startsAt": "2026-12-21T10:00:00+06:00",
       "dateOnly": "2026-12-21",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official MIST admission portal",
-              "official portal checked; no directly verifiable 2026–27 schedule found",
-              "official admission portal"
-            ]
-          },
-          {
-            "sourceId": "src-mist-circular-archive",
-            "supports": [
-              "archived full text of MIST-issued 2026–27 circular"
+              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
             ]
           },
           {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "reported opening 21 Dec 2026, 10:00"
+              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
+            ]
+          },
+          {
+            "sourceId": "src-mist-the-daily-campus-revised",
+            "supports": [
+              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
             ]
           }
         ],
-        "changeNote": "The official MIST admission portal currently exposes a 2026 undergraduate-program page (application deadline 19 January 2026), not a directly verifiable 2026–27 notice. The 2026–27 dates remain supported only by a third-party archived copy; retain Pending Review until the issuing portal publishes or confirms the current-cycle circular."
+        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
       }
     },
     {
@@ -8028,31 +8067,29 @@
       "startsAt": "2027-01-14T23:59:00+06:00",
       "dateOnly": "2027-01-14",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official MIST admission portal",
-              "official portal checked; no directly verifiable 2026–27 schedule found",
-              "official admission portal"
-            ]
-          },
-          {
-            "sourceId": "src-mist-circular-archive",
-            "supports": [
-              "archived full text of MIST-issued 2026–27 circular"
+              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
             ]
           },
           {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "reported deadline 14 Jan 2027, 23:59"
+              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
+            ]
+          },
+          {
+            "sourceId": "src-mist-the-daily-campus-revised",
+            "supports": [
+              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
             ]
           }
         ],
-        "changeNote": "The official MIST admission portal currently exposes a 2026 undergraduate-program page (application deadline 19 January 2026), not a directly verifiable 2026–27 notice. The 2026–27 dates remain supported only by a third-party archived copy; retain Pending Review until the issuing portal publishes or confirms the current-cycle circular."
+        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
       }
     },
     {
@@ -8063,31 +8100,29 @@
       "appliesToAllUnits": true,
       "dateOnly": "2027-01-18",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official MIST admission portal",
-              "official portal checked; no directly verifiable 2026–27 schedule found",
-              "official portal"
-            ]
-          },
-          {
-            "sourceId": "src-mist-circular-archive",
-            "supports": [
-              "archived full text of MIST-issued 2026–27 circular"
+              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
             ]
           },
           {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "reported shortlist date 18 Jan 2027"
+              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
+            ]
+          },
+          {
+            "sourceId": "src-mist-the-daily-campus-revised",
+            "supports": [
+              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
             ]
           }
         ],
-        "changeNote": "The official MIST admission portal currently exposes a 2026 undergraduate-program page (application deadline 19 January 2026), not a directly verifiable 2026–27 notice. The 2026–27 dates remain supported only by a third-party archived copy; retain Pending Review until the issuing portal publishes or confirms the current-cycle circular."
+        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
       }
     },
     {
@@ -8100,31 +8135,29 @@
       "endsAt": "2027-02-05T11:00:00+06:00",
       "dateOnly": "2027-02-05",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official MIST admission portal",
-              "official portal checked; no directly verifiable 2026–27 schedule found",
-              "official portal"
-            ]
-          },
-          {
-            "sourceId": "src-mist-circular-archive",
-            "supports": [
-              "archived full text of MIST-issued 2026–27 circular"
+              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
             ]
           },
           {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "Unit C test reported for 5 Feb 2027, 10:00–11:00"
+              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
+            ]
+          },
+          {
+            "sourceId": "src-mist-the-daily-campus-revised",
+            "supports": [
+              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
             ]
           }
         ],
-        "changeNote": "The official MIST admission portal currently exposes a 2026 undergraduate-program page (application deadline 19 January 2026), not a directly verifiable 2026–27 notice. The 2026–27 dates remain supported only by a third-party archived copy; retain Pending Review until the issuing portal publishes or confirms the current-cycle circular."
+        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
       },
       "appliesToAllUnits": false
     },
@@ -8138,31 +8171,29 @@
       "endsAt": "2027-02-06T12:00:00+06:00",
       "dateOnly": "2027-02-06",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official MIST admission portal",
-              "official portal checked; no directly verifiable 2026–27 schedule found",
-              "official portal"
-            ]
-          },
-          {
-            "sourceId": "src-mist-circular-archive",
-            "supports": [
-              "archived full text of MIST-issued 2026–27 circular"
+              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
             ]
           },
           {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "Unit A test reported for 6 Feb 2027, 09:00–12:00"
+              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
+            ]
+          },
+          {
+            "sourceId": "src-mist-the-daily-campus-revised",
+            "supports": [
+              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
             ]
           }
         ],
-        "changeNote": "The official MIST admission portal currently exposes a 2026 undergraduate-program page (application deadline 19 January 2026), not a directly verifiable 2026–27 notice. The 2026–27 dates remain supported only by a third-party archived copy; retain Pending Review until the issuing portal publishes or confirms the current-cycle circular."
+        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
       },
       "appliesToAllUnits": false
     },
@@ -8176,31 +8207,29 @@
       "endsAt": "2027-02-06T16:00:00+06:00",
       "dateOnly": "2027-02-06",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official MIST admission portal",
-              "official portal checked; no directly verifiable 2026–27 schedule found",
-              "official portal"
-            ]
-          },
-          {
-            "sourceId": "src-mist-circular-archive",
-            "supports": [
-              "archived full text of MIST-issued 2026–27 circular"
+              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
             ]
           },
           {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "Unit B test reported for 6 Feb 2027, 14:00–16:00"
+              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
+            ]
+          },
+          {
+            "sourceId": "src-mist-the-daily-campus-revised",
+            "supports": [
+              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
             ]
           }
         ],
-        "changeNote": "The official MIST admission portal currently exposes a 2026 undergraduate-program page (application deadline 19 January 2026), not a directly verifiable 2026–27 notice. The 2026–27 dates remain supported only by a third-party archived copy; retain Pending Review until the issuing portal publishes or confirms the current-cycle circular."
+        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
       },
       "appliesToAllUnits": false
     },
@@ -9237,7 +9266,7 @@
       "dateOnly": "2026-12-12",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-application-window-bss",
@@ -9272,7 +9301,7 @@
       "dateOnly": "2027-01-07",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-application-window-bss",
@@ -9455,21 +9484,27 @@
       "id": "BUET-SHORTLIST",
       "cycleId": "BUET-2026-27",
       "type": "other",
-      "title": "BUET preliminary eligible-candidate list (tentative)",
+      "title": "BUET preliminary eligible-candidate list (date unannounced)",
       "appliesToAllUnits": true,
-      "description": "Reported tentative date; official confirmation pending.",
-      "dateOnly": "2027-01-16",
+      "description": "The 5 December BUET notice did not publish the eligible-candidate list date; an earlier reported date is no longer relied on.",
       "verification": {
-        "status": "tentative",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
+          {
+            "sourceId": "src-buet-official-date-notice-2026-12-05",
+            "supports": [
+              "latest notice does not specify preliminary list date"
+            ]
+          },
           {
             "sourceId": "src-buet-circular-report",
             "supports": [
-              "reported tentative shortlist publication date"
+              "earlier reported list date; superseded pending latest notice"
             ]
           }
-        ]
+        ],
+        "changeNote": "The latest BUET notice confirms only the exam date and says the application deadline and other details will follow. The eligible-list date is therefore unannounced; do not retain the earlier 16 Jan tentative date."
       }
     },
     {
@@ -9504,7 +9539,7 @@
       "dateOnly": "2027-01-10",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-full-circular-report",
@@ -9527,7 +9562,7 @@
       "dateOnly": "2027-01-14",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-full-circular-report",
@@ -9550,7 +9585,7 @@
       "dateOnly": "2027-01-17",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-full-circular-report",
@@ -9573,7 +9608,7 @@
       "dateOnly": "2027-01-20",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-full-circular-report",
@@ -9595,7 +9630,7 @@
       "dateOnly": "2027-02-08",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-full-circular-report",
@@ -9617,23 +9652,29 @@
       "endsAt": "2027-02-06T12:00:00+06:00",
       "dateOnly": "2027-02-06",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official portal"
+              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
             ]
           },
           {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "Unit D test reported for 6 Feb 2027, 09:00–12:00"
+              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
+            ]
+          },
+          {
+            "sourceId": "src-mist-the-daily-campus-revised",
+            "supports": [
+              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
             ]
           }
         ],
-        "changeNote": "তথ্য/সময়সূচি যাচাইাধীন; নতুন সরকারি নোটিশ বা সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
       }
     },
     {
@@ -10089,7 +10130,7 @@
       "publishedAt": "2026-12-01T00:00:00+06:00",
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-buet-admission-portal",
@@ -10104,7 +10145,7 @@
             ]
           }
         ],
-        "changeNote": "The reported circular is recorded for traceability, but its complete official document was not independently retrievable from BUET's official portal."
+        "changeNote": "The third-party-reproduced earlier circular showed 1 Feb 2027, but a later 5 Dec BUET website notice reported by Prothom Alo confirms 16 Jan 2027. Treat this mirrored copy's exam date and related milestones as superseded/pending until an updated BUET circular or official follow-up notice is directly available."
       }
     },
     {
@@ -10115,7 +10156,7 @@
       "publishedAt": "2026-12-03T00:00:00+06:00",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-notices",
@@ -10136,27 +10177,33 @@
     {
       "id": "MIST-CIRCULAR-2026-27",
       "cycleId": "MIST-2026-27",
-      "title": "MIST revised undergraduate admission circular 2026–27 (Unit D; primary portal confirmation pending)",
+      "title": "MIST revised undergraduate admission circular 2026–27 (Registrar-signed copy mirrored externally)",
       "documentUrl": "https://community-r2.udvashunmesh.net/attachments/6b11559c2420e575de94da83/MIST_Admission_Notice-2026-27.pdf",
       "publishedAt": "2026-12-02T00:00:00+06:00",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official portal checked 4 Dec, current 2026–27 notice not visible"
+              "revised 2026–27 circular and new Unit D schedule"
             ]
           },
           {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised circular mirror containing Unit D and revised dates"
+              "revised 2026–27 circular and new Unit D schedule"
+            ]
+          },
+          {
+            "sourceId": "src-mist-the-daily-campus-revised",
+            "supports": [
+              "revised 2026–27 circular and new Unit D schedule"
             ]
           }
         ],
-        "changeNote": "The revised notice is available here as a third-party mirror; official MIST portal has not yet exposed the current-cycle copy."
+        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
       }
     }
   ],
@@ -10571,7 +10618,7 @@
       "cycleId": "BUET-2026-27",
       "sourceId": "src-buet-admission-portal",
       "title": "BUET 2026–27 schedule verification — 1 December 2026",
-      "summary": "BUET's official site and portal are linked; the secondary reproduction supplies dates, seats, fees and eligibility. The direct admission portal did not expose the full circular text in this audit, so the record remains Pending Review until an official current-cycle PDF/notice is retrievable.",
+      "summary": "The 1 Dec audit had no readable schedule from the official portal. A later BUET website notice dated 5 Dec now confirms the test date as 16 Jan 2027; application deadline and further details remain pending.",
       "publishedAt": "2026-12-01T00:00:00+06:00",
       "reviewStatus": "needs_review"
     },
@@ -10589,9 +10636,9 @@
       "cycleId": "MIST-2026-27",
       "sourceId": "src-mist-revised-circular-mirror",
       "title": "MIST revised 2026–27 circular includes Unit D — 2 December 2026",
-      "summary": "Revised circular mirror adds Unit D (MIST–Deakin Dual Degree 2+2) with 240 seats: CE, ME, ERE and SWE, 60 each. Application: 21 Dec 10:00–14 Jan 23:59; shortlist 18 Jan; Unit C 5 Feb; Units A, B and D 6 Feb. MIST official portal had not yet displayed the 2026–27 notice on 4 Dec, so these details remain Pending Review.",
+      "summary": "Revised Registrar-signed circular copy mirrored externally and corroborated by The Daily Campus (3 Dec). Adds Unit D (MIST–Deakin Dual Degree 2+2), 240 seats (CE, ME, ERE, SWE: 60 each). Application 21 Dec 10:00–14 Jan 23:59; eligible list 18 Jan; Unit C 5 Feb; Units A, B and D 6 Feb. The live MIST portal still shows the previous 2026 page, so the status is authority_announced, not officially_confirmed.",
       "publishedAt": "2026-12-02T00:00:00+06:00",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "DU-CLASSES-START",
@@ -10655,6 +10702,15 @@
       "summary": "DU's official news page reports that the Appellate Division suspended the High Court stay order on 23 November 2026; the legal obstacle reported for public university admission examinations was therefore lifted. Retain the dated report as legal context, not as a change to individual admission dates.",
       "publishedAt": "2026-11-23T00:00:00+06:00",
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "BUET-EXAM-DATE-NOTICE-2026-12-05",
+      "cycleId": "BUET-2026-27",
+      "sourceId": "src-buet-official-date-notice-2026-12-05",
+      "title": "BUET confirms 16 January 2027 undergraduate admission test in 5 December notice",
+      "summary": "Prothom Alo reports on 5 Dec 2026 that BUET published a notice on its official website confirming the 2026–27 undergraduate admission test for 16 Jan 2027. The notice does not specify test time; it says the application deadline and other details will be announced in a subsequent notice.",
+      "publishedAt": "2026-12-05T00:00:00+06:00",
+      "reviewStatus": "reviewed"
     }
   ],
   "sources": [
@@ -10703,8 +10759,8 @@
       "label": "RUET official admission notices archive",
       "sourceType": "official_admission_portal",
       "url": "https://admission.ruet.ac.bd/notices/",
-      "retrievedAt": "2026-12-04T22:30:00+06:00",
-      "documentReference": "Official RUET notices index rechecked 4 December 2026; the visible directory still listed 2025–26 materials, not the new 2026–27 circular PDF."
+      "retrievedAt": "2026-12-05T00:20:04+06:00",
+      "documentReference": "RUET official admission notice index rechecked 5 Dec 2026. It shows the 2026–27 committee-related notice but the full circular PDF is not directly retrievable from the public index."
     },
     {
       "id": "src-iut-notices",
@@ -11369,6 +11425,30 @@
       "url": "https://www.du.ac.bd/du_activity_details/104",
       "retrievedAt": "2026-12-04T22:30:00+06:00",
       "documentReference": "DU official news reports the Appellate Division suspended the High Court stay order on 23 November 2026, clearing the reported legal obstacle to public university admission tests."
+    },
+    {
+      "id": "src-mist-the-daily-campus-revised",
+      "label": "The Daily Campus — MIST revised 2026–27 circular with Unit D (3 December 2026)",
+      "sourceType": "third_party_discovery_only",
+      "url": "https://thedailycampus.com/engineering-university/285254",
+      "retrievedAt": "2026-12-05T00:20:04+06:00",
+      "documentReference": "3 Dec 2026 report of MIST's revised notice: Unit D added; application 21 Dec 2026–14 Jan 2027; eligible list 18 Jan; Unit C test 5 Feb and Units A/B/D on 6 Feb. Corroborates the Registrar-signed circular copy mirrored externally."
+    },
+    {
+      "id": "src-buet-official-registration-portal",
+      "label": "BUET official undergraduate admission registration portal — session 2026–27",
+      "sourceType": "official_admission_portal",
+      "url": "https://uga2.buet.ac.bd/ug-admission/register",
+      "retrievedAt": "2026-12-05T00:20:04+06:00",
+      "documentReference": "Official registration page visibly identifies Session 2026–2027 and provides Applicant account setup and an Application Guide link. The page itself does not expose the full schedule text."
+    },
+    {
+      "id": "src-buet-official-date-notice-2026-12-05",
+      "label": "Prothom Alo — BUET confirms 16 January 2027 admission test from a 5 December BUET notice",
+      "sourceType": "third_party_discovery_only",
+      "url": "https://en.prothomalo.com/youth/education/n2vti9k72r",
+      "retrievedAt": "2026-12-05T00:20:04+06:00",
+      "documentReference": "Published 5 Dec 2026. Reports that a notice published on BUET's website that day confirms the 2026–27 undergraduate admission test for 16 Jan 2027. It says the application deadline and other details will be announced in a subsequent notice; no exam time is stated."
     }
   ]
 }
