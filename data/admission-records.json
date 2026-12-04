@@ -562,21 +562,21 @@
         "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "revised 2026–27 Registrar-signed notice copy and/or independent report"
-            ]
-          },
-          {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised 2026–27 Registrar-signed notice copy and/or independent report"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
             ]
           },
           {
             "sourceId": "src-mist-the-daily-campus-revised",
             "supports": [
-              "revised 2026–27 Registrar-signed notice copy and/or independent report"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
+            ]
+          },
+          {
+            "sourceId": "src-mist-admission-portal",
+            "supports": [
+              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
             ]
           }
         ],
@@ -1438,21 +1438,21 @@
         "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "revised 2026–27 schedule; Unit D included"
-            ]
-          },
-          {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised 2026–27 schedule; Unit D included"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
             ]
           },
           {
             "sourceId": "src-mist-the-daily-campus-revised",
             "supports": [
-              "revised 2026–27 schedule; Unit D included"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
+            ]
+          },
+          {
+            "sourceId": "src-mist-admission-portal",
+            "supports": [
+              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
             ]
           }
         ],
@@ -4475,21 +4475,21 @@
         "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "revised 2026–27 unit/application/exam information"
-            ]
-          },
-          {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised 2026–27 unit/application/exam information"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
             ]
           },
           {
             "sourceId": "src-mist-the-daily-campus-revised",
             "supports": [
-              "revised 2026–27 unit/application/exam information"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
+            ]
+          },
+          {
+            "sourceId": "src-mist-admission-portal",
+            "supports": [
+              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
             ]
           }
         ],
@@ -4526,21 +4526,21 @@
         "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "revised 2026–27 unit/application/exam information"
-            ]
-          },
-          {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised 2026–27 unit/application/exam information"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
             ]
           },
           {
             "sourceId": "src-mist-the-daily-campus-revised",
             "supports": [
-              "revised 2026–27 unit/application/exam information"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
+            ]
+          },
+          {
+            "sourceId": "src-mist-admission-portal",
+            "supports": [
+              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
             ]
           }
         ],
@@ -4577,21 +4577,21 @@
         "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "revised 2026–27 unit/application/exam information"
-            ]
-          },
-          {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised 2026–27 unit/application/exam information"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
             ]
           },
           {
             "sourceId": "src-mist-the-daily-campus-revised",
             "supports": [
-              "revised 2026–27 unit/application/exam information"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
+            ]
+          },
+          {
+            "sourceId": "src-mist-admission-portal",
+            "supports": [
+              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
             ]
           }
         ],
@@ -5957,21 +5957,21 @@
         "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "revised 2026–27 unit/application/exam information"
-            ]
-          },
-          {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised 2026–27 unit/application/exam information"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
             ]
           },
           {
             "sourceId": "src-mist-the-daily-campus-revised",
             "supports": [
-              "revised 2026–27 unit/application/exam information"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
+            ]
+          },
+          {
+            "sourceId": "src-mist-admission-portal",
+            "supports": [
+              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
             ]
           }
         ],
@@ -7595,7 +7595,8 @@
             "sourceId": "src-buet-admission-bdnews24",
             "supports": [
               "application/test dates and seats",
-              "Tier 3 report only; no named responsible official or direct official circular link."
+              "Tier 3 report only; no named responsible official or direct official circular link.",
+              "reported actual application opening window"
             ]
           },
           {
@@ -7608,12 +7609,6 @@
             "sourceId": "src-buet-official-registration-portal",
             "supports": [
               "official 2026–27 applicant registration portal"
-            ]
-          },
-          {
-            "sourceId": "src-buet-admission-bdnews24",
-            "supports": [
-              "reported actual application opening window"
             ]
           }
         ],
@@ -8035,21 +8030,21 @@
         "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
-            ]
-          },
-          {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
             ]
           },
           {
             "sourceId": "src-mist-the-daily-campus-revised",
             "supports": [
-              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
+            ]
+          },
+          {
+            "sourceId": "src-mist-admission-portal",
+            "supports": [
+              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
             ]
           }
         ],
@@ -8069,21 +8064,21 @@
         "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
-            ]
-          },
-          {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
             ]
           },
           {
             "sourceId": "src-mist-the-daily-campus-revised",
             "supports": [
-              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
+            ]
+          },
+          {
+            "sourceId": "src-mist-admission-portal",
+            "supports": [
+              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
             ]
           }
         ],
@@ -8102,21 +8097,21 @@
         "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
-            ]
-          },
-          {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
             ]
           },
           {
             "sourceId": "src-mist-the-daily-campus-revised",
             "supports": [
-              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
+            ]
+          },
+          {
+            "sourceId": "src-mist-admission-portal",
+            "supports": [
+              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
             ]
           }
         ],
@@ -8137,21 +8132,21 @@
         "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
-            ]
-          },
-          {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
             ]
           },
           {
             "sourceId": "src-mist-the-daily-campus-revised",
             "supports": [
-              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
+            ]
+          },
+          {
+            "sourceId": "src-mist-admission-portal",
+            "supports": [
+              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
             ]
           }
         ],
@@ -8173,21 +8168,21 @@
         "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
-            ]
-          },
-          {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
             ]
           },
           {
             "sourceId": "src-mist-the-daily-campus-revised",
             "supports": [
-              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
+            ]
+          },
+          {
+            "sourceId": "src-mist-admission-portal",
+            "supports": [
+              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
             ]
           }
         ],
@@ -8209,21 +8204,21 @@
         "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
-            ]
-          },
-          {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
             ]
           },
           {
             "sourceId": "src-mist-the-daily-campus-revised",
             "supports": [
-              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
+            ]
+          },
+          {
+            "sourceId": "src-mist-admission-portal",
+            "supports": [
+              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
             ]
           }
         ],
@@ -9660,21 +9655,21 @@
         "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
-            ]
-          },
-          {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
             ]
           },
           {
             "sourceId": "src-mist-the-daily-campus-revised",
             "supports": [
-              "revised date reported in the Registrar-signed circular copy and Dec 3 press report"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
+            ]
+          },
+          {
+            "sourceId": "src-mist-admission-portal",
+            "supports": [
+              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
             ]
           }
         ],
@@ -10189,21 +10184,21 @@
         "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "revised 2026–27 circular and new Unit D schedule"
-            ]
-          },
-          {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised 2026–27 circular and new Unit D schedule"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
             ]
           },
           {
             "sourceId": "src-mist-the-daily-campus-revised",
             "supports": [
-              "revised 2026–27 circular and new Unit D schedule"
+              "revised 2026–27 Registrar-signed circular copy / independent report"
+            ]
+          },
+          {
+            "sourceId": "src-mist-admission-portal",
+            "supports": [
+              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
             ]
           }
         ],
