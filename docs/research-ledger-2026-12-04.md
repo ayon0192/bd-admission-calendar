@@ -1,10 +1,10 @@
 # BDAC 2026–27 Admission Audit — 4 December Refresh
 
-**Checkpoint date:** 4 December 2026  
-**Repository:** `ayon0192/bd-admission-calendar`  
-**Baseline:** `main` at `1d8a91b61d0c441dec7bd69053ddb6e3a0ffc4ae`  
-**Data snapshot:** `data/admission-records.json` blob `a9e495ea8f27b4445734173d6b0d91be2603d50c`  
-**Scope:** the same 22 undergraduate admission routes listed in the 3 December checkpoint.  
+**Checkpoint date:** 4 December 2026
+**Repository:** `ayon0192/bd-admission-calendar`
+**Baseline:** `main` at `1d8a91b61d0c441dec7bd69053ddb6e3a0ffc4ae`
+**Data snapshot:** `data/admission-records.json` blob `a9e495ea8f27b4445734173d6b0d91be2603d50c`
+**Scope:** the same 22 undergraduate admission routes listed in the 3 December checkpoint.
 **Audit state:** incomplete. No route or batch is marked complete.
 
 ## 1. Baseline and repository checks
