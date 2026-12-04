@@ -98,7 +98,7 @@ test("every admission route exposes official institutional and admission portal 
 test("unpublished application windows are explicitly marked independently of exam status",()=>{
  const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
  const ids=["KU-A-2026-27","KU-B-2026-27","KU-C-2026-27","KU-D-2026-27","SUST-ALL-2026-27","CUET-ALL-2026-27","GST-B-2026-27","GST-C-2026-27","GST-D-2026-27","GST-A-2026-27","PUST-GST-2026-27","AAUB-BSC-2026-27"];
- for(const id of ids)assert.equal(data.admissionDetails.find(x=>x.id===id).application.status,"awaiting_official_notice");
+ for(const id of ids){const expected=id==="AAUB-BSC-2026-27"?"pending_review":"awaiting_official_notice";assert.equal(data.admissionDetails.find(x=>x.id===id).application.status,expected,id);}
  assert.match(app,/missingFieldLabel\(a\.status\|\|d\.status,"applicable"\)/);
 });
 
@@ -120,12 +120,12 @@ test("four Army-operated private universities have separate official 2026–27 r
  assert.equal(data.admissionDetails.find(x=>x.id==="BAUST-KHULNA-ALL-2026-27").application.status,"pending_review");
 });
 
-test("source reliability, official lifecycle notices and unresolved conflicts are preserved",()=>{
+test("source reliability, confirmed DU guidelines and unresolved BUET/MIST/JnU conflicts are preserved",()=>{
  const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
  const event=id=>data.events.find(x=>x.id===id);
  const notice=id=>data.notices.find(x=>x.id===id);
  assert.equal(data.admissionCycles.find(x=>x.id==="BUET-2026-27").verification.status,"pending_review");
- assert.equal(event("BUET-APP-OPEN").startsAt,undefined);
+ assert.equal(event("BUET-APP-OPEN").startsAt,"2026-12-01T10:00:00+06:00");
  assert.equal(event("BUET-APP-OPEN").verification.status,"pending_review");
  assert.equal(data.admissionCycles.find(x=>x.id==="SUST-2026-27").verification.status,"pending_review");
  assert.ok(data.events.filter(x=>x.cycleId==="SUST-2026-27").every(x=>x.verification.status==="pending_review"));
@@ -163,8 +163,8 @@ test("latest official admission lifecycle updates are embedded in the production
  const ruet=data.admissionDetails.find(x=>x.id==="RUET-ALL-2026-27");
  const ruetOpen=embeddedEvents.find(x=>x.id==="RUET-APP-OPEN");
  const ruetClose=embeddedEvents.find(x=>x.id==="RUET-APP-DEADLINE");
- assert.equal(ruet.application.opensOn,"2026-12-12");
- assert.equal(ruet.application.closesOn,"2027-01-07");
+ assert.equal(ruet.application.opensAt,"2026-12-12T10:00:00+06:00");
+ assert.equal(ruet.application.closesAt,"2027-01-07T17:00:00+06:00");
  assert.equal(ruetOpen.date,"2026-12-12");
  assert.equal(ruetClose.date,"2027-01-07");
  assert.equal(ruetOpen.status,"authority_announced");
@@ -174,7 +174,7 @@ test("latest official admission lifecycle updates are embedded in the production
  assert.ok(embeddedEvents.some(x=>x.id==="KUET-ELIGIBLE-LIST"));
  assert.ok(embeddedEvents.some(x=>x.id==="AGRI-RESULT"));
  assert.equal(kuet.application.feeNote,data.admissionDetails.find(x=>x.id==="KUET-ALL-2026-27").application.feeNote);
- assert.equal(agri.application.feeBDT,1500);
+ assert.equal(agri.application.feeBDT,1600);
  assert.equal(embeddedDetails.find(x=>x.id==="MIST-A-2026-27").status,"pending_review");
 });
 
@@ -205,7 +205,7 @@ test("DU unit guideline publication is recorded while exact eligibility remains 
   const detail=data.admissionDetails.find(x=>x.id===detailId);
   const source=data.sources.find(x=>x.id===sourceId);
   const notice=data.notices.find(x=>x.id===noticeId);
-  assert.equal(detail.verification.status,"pending_review");
+  assert.equal(detail.verification.status,"officially_confirmed");
   assert.ok(detail.verification.sources.some(x=>x.sourceId===sourceId));
   assert.equal(source.sourceType,"official_admission_portal");
   assert.equal(notice.publishedAt,null);

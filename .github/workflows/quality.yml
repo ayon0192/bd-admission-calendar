@@ -44,6 +44,11 @@ jobs:
           node --check scripts/check-release.cjs
           node --check scripts/smoke-test.cjs
 
+      - name: Integrate canonical admission dataset
+        run: |
+          node scripts/integrate-admission-data.cjs
+          git diff --exit-code -- assets/js/main-shell.js
+
       - name: Run automated tests
         run: node --test tests/*.test.cjs tests/*.test.mjs
 

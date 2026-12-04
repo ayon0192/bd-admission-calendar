@@ -1,0 +1,126 @@
+"use strict";
+const test=require("node:test");
+const assert=require("node:assert/strict");
+const fs=require("node:fs");
+const path=require("node:path");
+const data=JSON.parse(fs.readFileSync(path.join(__dirname,"../data/admission-records.json"),"utf8"));
+const by=(collection,id)=>data[collection].find(x=>x.id===id);
+const event=id=>by("events",id);
+const detail=id=>by("admissionDetails",id);
+
+test("SAU gets its own confirmed 2026–27 route without cross-cycle circular links",()=>{
+ assert.equal(by("universities","SAU").institutionGroup,"specialized_public_institution");
+ assert.equal(by("admissionCycles","SAU-2026-27").universityId,"SAU");
+ assert.equal(detail("SAU-AGRI-2026-27").seats,705);
+ assert.equal(detail("SAU-AGRI-2026-27").application.feeBDT,1600);
+ assert.deepEqual(detail("SAU-AGRI-2026-27").circularIds,[]);
+ assert.deepEqual(detail("BAU-AGRI-2026-27").circularIds,[]);
+ assert.equal(detail("BAU-AGRI-2026-27").application.feeBDT,1600);
+});
+
+test("BUET reported schedule is represented but never over-verified from a third-party mirror",()=>{
+ assert.equal(by("admissionCycles","BUET-2026-27").verification.status,"pending_review");
+ assert.equal(detail("BUET-ALL-2026-27").seats,1309);
+ assert.equal(detail("BUET-ALL-2026-27").exam.format.length<120,true);
+ assert.equal(event("BUET-APP-OPEN").startsAt,"2026-12-01T10:00:00+06:00");
+ assert.equal(event("BUET-FEE-DEADLINE").startsAt,"2027-01-08T15:00:00+06:00");
+ assert.equal(event("BUET-EXAM").dateOnly,"2027-02-01");
+ assert.equal(by("notices","BUET-OFFICIAL-CONFIRMATION-2026-12-01").reviewStatus,"needs_review");
+});
+
+test("RUET 3 December schedule records all milestones while keeping authority-announced status",()=>{
+ assert.equal(by("admissionCycles","RUET-2026-27").verification.status,"authority_announced");
+ assert.equal(detail("RUET-ALL-2026-27").seats,1235);
+ assert.equal(event("RUET-APP-OPEN").startsAt,"2026-12-12T10:00:00+06:00");
+ assert.equal(event("RUET-FEE-DEADLINE").startsAt,"2027-01-10T12:00:00+06:00");
+ assert.equal(event("RUET-SHORTLIST").startsAt,"2027-01-14T17:00:00+06:00");
+ assert.equal(event("RUET-SEAT-PLAN").startsAt,"2027-01-17T17:00:00+06:00");
+ assert.equal(event("RUET-ADMIT-OPEN").startsAt,"2027-01-20T17:00:00+06:00");
+ assert.equal(event("RUET-EXAM").endsAt,"2027-01-28T13:15:00+06:00");
+ assert.equal(event("RUET-RESULT").dateOnly,"2027-02-08");
+});
+
+test("MIST revised Unit D is added without treating an unconfirmed mirror as official publication",()=>{
+ assert.equal(detail("MIST-D-2026-27").seats,240);
+ assert.equal(detail("MIST-D-2026-27").programmes.reduce((n,p)=>n+p.seats,0),240);
+ assert.equal(event("MIST-D-EXAM").startsAt,"2027-02-06T09:00:00+06:00");
+ assert.equal(by("admissionCycles","MIST-2026-27").verification.status,"pending_review");
+ assert.equal(detail("MIST-D-2026-27").exam.format.length<120,true);
+ for(const id of ["MIST-A-2026-27","MIST-B-2026-27","MIST-C-2026-27"])assert.deepEqual(detail(id).circularIds,["MIST-CIRCULAR-2026-27"]);
+});
+
+test("DU five official unit guidelines have complete seats, passing years, GPA and exam formats",()=>{
+ const units=data.admissionDetails.filter(x=>x.cycleId==="DU-2026-27");
+ assert.equal(units.length,5);
+ assert.equal(units.reduce((n,x)=>n+x.seats,0),6125);
+ assert.ok(units.every(x=>x.verification.status==="officially_confirmed"));
+ assert.ok(units.every(x=>JSON.stringify(x.eligibility.eligibleSscYears)==="[2021,2022,2023,2024]"));
+ assert.ok(units.every(x=>JSON.stringify(x.eligibility.eligibleHscYears)==="[2026]"));
+ assert.ok(units.every(x=>x.eligibility.secondTimeAllowed===false));
+ assert.ok(units.every(x=>x.exam.durationMinutes>0 && x.exam.format.length>0));
+ assert.equal(event("DU-CLASSES-START").dateOnly,"2027-03-28");
+});
+
+test("RU photo verification results and correction window include the late correction penalty",()=>{
+ assert.equal(event("RU-PHOTO-VERIFY-RESULT").dateOnly,"2026-12-08");
+ assert.deepEqual(event("RU-PHOTO-CORRECTION-WINDOW").dateRange,{startsOn:"2026-12-08",endsOn:"2026-12-20"});
+ assert.match(by("notices","RU-PHOTO-SELFIE-CORRECTION-2026-12-02").summary,/220/);
+});
+
+test("CoU and JnU unit seat totals and updated fee/eligibility notes are consistent",()=>{
+ assert.equal(["CoU-A-2026-27","CoU-B-2026-27","CoU-C-2026-27"].reduce((n,id)=>n+detail(id).seats,0),1070);
+ assert.ok(["CoU-A-2026-27","CoU-B-2026-27","CoU-C-2026-27"].every(id=>detail(id).application.feeBDT===1000));
+ assert.equal(["JnU-A-2026-27","JnU-E-2026-27","JnU-B-2026-27","JnU-C-2026-27","JnU-D-2026-27"].reduce((n,id)=>n+detail(id).seats,0),2957);
+ assert.equal(event("JnU-CLASSES-START").dateOnly,"2027-04-04");
+ assert.equal(by("admissionCycles","JnU-2026-27").verification.status,"pending_review");
+});
+
+test("CU's conflicting application dates are explicitly marked as changed",()=>{
+ assert.equal(event("CU-APP-OPEN").verification.status,"changed");
+ assert.match(event("CU-APP-OPEN").verification.changeNote,/10 Dec.*20 Dec|10 December.*20 December/);
+ assert.equal(by("notices","CU-APPLICATION-START-CONFLICT-2026-12-04").reviewStatus,"needs_review");
+ assert.match(detail("CU-A-2026-27").exam.venue,/University of Dhaka/);
+});
+
+test("KUET/BUTEX/GST/AGRI/medical/AFMC/AAUB updates and source review safeguards are present",()=>{
+ const k=detail("KUET-ALL-2026-27");
+ assert.equal(k.eligibility.minimumSubjectGradePointsTotal,16);
+ assert.equal(k.eligibility.minimumGradePointPerRequiredSubject,3);
+ assert.equal(k.exam.negativeMarkingPercent,25);
+ assert.equal(k.exam.shortlistExpectedOn,"2026-12-20");
+ assert.equal(k.exam.resultExpectedOn,"2027-01-21");
+ assert.deepEqual(detail("BUTEX-ALL-2026-27").eligibility.eligibleSscYears,[2023,2024]);
+ assert.deepEqual(detail("BUTEX-ALL-2026-27").eligibility.eligibleHscYears,[2026]);
+ assert.equal(event("GST-APP-OPEN").verification.status,"authority_announced");
+ assert.equal(event("GST-APP-DEADLINE").verification.status,"authority_announced");
+ assert.equal(detail("AGRI-ALL-2026-27").seats,3795);
+ assert.equal(detail("AGRI-ALL-2026-27").application.feeBDT,1600);
+ assert.equal(event("AGRI-ADMIT-OPEN").dateOnly,"2026-12-27");
+ assert.equal(event("AGRI-ADMIT-OPEN").verification.status,"pending_review");
+ assert.equal(detail("MBBS-ALL-2026-27").seats,5270);
+ assert.equal(detail("BDS-ALL-2026-27").seats,545);
+ assert.match(detail("AFMC-ALL-2026-27").application.notes.join(" "),/আসন পূর্ণ/);
+ assert.equal(detail("AAUB-BSC-2026-27").application.status,"pending_review");
+ assert.equal(by("notices","SC-STAY-VACATED-2026-11-23").reviewStatus,"reviewed");
+});
+
+test("BAUET/BMU historic guidance and superseded notices survive the 4 December update",()=>{
+ const bauet=detail("BAUET-ALL-2026-27");
+ assert.ok(bauet.eligibility.notes.some(x=>x.includes("6.50")));
+ assert.ok(bauet.eligibility.notes.some(x=>x.includes("6.00")));
+ assert.ok(bauet.exam.note.includes("waiting-list"));
+ assert.equal(by("notices","BAUET-ADMIT-CARD-PROCESS-2026-27").reviewStatus,"reviewed");
+ assert.equal(by("notices","BAUET-POST-RESULT-ADMISSION-2026-27").reviewStatus,"needs_review");
+ assert.equal(by("notices","BMU-ORIGINAL-TEST-SCHEDULE-SUPERSEDED-2026-27").reviewStatus,"reviewed");
+});
+
+test("all authority-announced and pending-review records retain a change note and source IDs",()=>{
+ for(const collection of ["universities","admissionCycles","admissionDetails","events","examCenters","circulars"]){
+  for(const item of data[collection]){
+   if(["authority_announced","pending_review"].includes(item.verification?.status)){
+    assert.ok(item.verification.changeNote?.trim(),collection+" "+item.id);
+    assert.ok(item.verification.sources?.length,collection+" "+item.id);
+   }
+  }
+ }
+});
