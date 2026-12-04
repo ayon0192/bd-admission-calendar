@@ -72,8 +72,8 @@ const kuetDetail = data.admissionDetails.find(x => x.id === "KUET-ALL-2026-27");
 if (!kuetDetail?.application?.feeNote?.includes("১,৫০০") || !kuetDetail?.application?.feeNote?.includes("১,৮০০") || kuetDetail?.seats !== 1105 || !kuetDetail?.eligibility) throw new Error("KUET center-wise fees, seats or eligibility are incomplete.");
 const agriDetail = data.admissionDetails.find(x => x.id === "AGRI-ALL-2026-27");
 const bauDetail = data.admissionDetails.find(x => x.id === "BAU-AGRI-2026-27");
-if (agriDetail?.application?.feeBDT !== 1500 || agriDetail?.seats !== 3765 || bauDetail?.application?.feeBDT !== 1500 || bauDetail?.seats !== 1066) throw new Error("Agricultural Cluster fee or seat totals are incorrect.");
-if (event("AGRI-ADMIT-OPEN")?.dateOnly !== "2026-12-21" || event("AGRI-ADMIT-OPEN")?.verification?.status !== "pending_review") throw new Error("Agricultural Cluster admit-card date conflict must remain Pending Review.");
+if (agriDetail?.application?.feeBDT !== 1600 || agriDetail?.seats !== 3795 || bauDetail?.application?.feeBDT !== 1600 || bauDetail?.seats !== 1066) throw new Error("Agricultural Cluster fee or seat totals are incorrect.");
+if (event("AGRI-ADMIT-OPEN")?.dateOnly !== "2026-12-27" || event("AGRI-ADMIT-OPEN")?.verification?.status !== "pending_review" || !event("AGRI-ADMIT-OPEN")?.verification?.changeNote?.includes("21 Dec")) throw new Error("Agricultural Cluster live admit-card date and signed-PDF conflict must remain Pending Review.");
 if (event("AGRI-SEAT-PLAN")?.dateOnly !== "2026-12-27" || event("AGRI-RESULT")?.dateOnly !== "2027-01-07") throw new Error("Agricultural Cluster seat-plan or result milestone is missing.");
 
 if (event("BUTEX-ADMIT-PERIOD")?.dateRange?.startsOn !== "2027-01-17" || event("BUTEX-ADMIT-PERIOD")?.dateRange?.endsOn !== "2027-01-24") throw new Error("BUTEX official admit-card window is missing.");
@@ -147,8 +147,8 @@ if (data.admissionDetails.find(x => x.id === "BAIUST-ALL-2026-27")?.application?
 const byEventId = id => data.events.find(x => x.id === id);
 const byNoticeId = id => data.notices.find(x => x.id === id);
 if (data.admissionCycles.find(x => x.id === "BUET-2026-27")?.verification?.status !== "pending_review" ||
-    byEventId("BUET-APP-OPEN")?.startsAt || byEventId("BUET-APP-OPEN")?.verification?.status !== "pending_review" ||
-    byNoticeId("BUET-REPORTED-SCHEDULE-PENDING-2026-27")?.reviewStatus !== "needs_review") throw new Error("BUET report-only schedule must remain Pending Review.");
+    byEventId("BUET-APP-OPEN")?.startsAt !== "2026-12-01T10:00:00+06:00" || byEventId("BUET-APP-OPEN")?.verification?.status !== "pending_review" ||
+    byNoticeId("BUET-OFFICIAL-CONFIRMATION-2026-12-01")?.reviewStatus !== "needs_review") throw new Error("BUET reported schedule details must be recorded but remain Pending Review until official portal confirmation.");
 if (data.admissionCycles.find(x => x.id === "SUST-2026-27")?.verification?.status !== "pending_review" ||
     data.events.filter(x => x.cycleId === "SUST-2026-27").some(x => x.verification?.status !== "pending_review") ||
     byNoticeId("SUST-RESCHEDULE-REPORT-ONLY-2026-27")?.reviewStatus !== "needs_review") throw new Error("SUST mirror-only schedule must remain Pending Review.");
@@ -200,4 +200,68 @@ if (bauetLifecycle?.application?.status !== "pending_review" ||
     !bauetLifecycle?.exam?.note?.includes("waiting-list")) {
   throw new Error("BAUET unpublished opening date, fee charge, direct-admission eligibility or post-result gaps are incomplete.");
 }
+
+const requiredDetail = id => data.admissionDetails.find(x=>x.id===id);
+const requiredNotice = id => data.notices.find(x=>x.id===id);
+const requiredSource = id => data.sources.find(x=>x.id===id);
+if (!data.universities.find(x=>x.id==="SAU") || data.universities.find(x=>x.id==="SAU").institutionGroup!=="specialized_public_institution" ||
+    !data.admissionCycles.find(x=>x.id==="SAU-2026-27") || requiredDetail("SAU-AGRI-2026-27")?.seats!==705 ||
+    requiredDetail("SAU-AGRI-2026-27")?.application?.feeBDT!==1600 ||
+    JSON.stringify(requiredDetail("SAU-AGRI-2026-27")?.circularIds)!=="[]") throw new Error("SAU 2026–27 specialized route, cluster unit, seats, fee or empty circularIds are incomplete.");
+if (JSON.stringify(requiredDetail("BAU-AGRI-2026-27")?.circularIds)!=="[]") throw new Error("BAU agricultural shared-cluster detail must not link the AGRI-cycle circular.");
+if (requiredDetail("BUET-ALL-2026-27")?.seats!==1309 || requiredDetail("BUET-ALL-2026-27")?.exam?.format?.length>=120 ||
+    byEventId("BUET-FEE-DEADLINE")?.startsAt!=="2027-01-08T15:00:00+06:00" ||
+    byEventId("BUET-SHORTLIST")?.dateOnly!=="2027-01-16" || byEventId("BUET-RESULT")?.dateOnly!=="2027-02-28") throw new Error("BUET 2026–27 reported seat, payment, shortlist or result details are incomplete.");
+if (data.admissionCycles.find(x=>x.id==="RUET-2026-27")?.verification?.status!=="authority_announced" ||
+    requiredDetail("RUET-ALL-2026-27")?.seats!==1235 ||
+    byEventId("RUET-FEE-DEADLINE")?.startsAt!=="2027-01-10T12:00:00+06:00" ||
+    byEventId("RUET-SHORTLIST")?.startsAt!=="2027-01-14T17:00:00+06:00" ||
+    byEventId("RUET-SEAT-PLAN")?.startsAt!=="2027-01-17T17:00:00+06:00" ||
+    byEventId("RUET-ADMIT-OPEN")?.startsAt!=="2027-01-20T17:00:00+06:00" ||
+    byEventId("RUET-RESULT")?.dateOnly!=="2027-02-08") throw new Error("RUET full circular milestones are incomplete or over-verified.");
+if (data.admissionDetails.filter(x=>x.cycleId==="MIST-2026-27").length!==4 ||
+    requiredDetail("MIST-D-2026-27")?.seats!==240 ||
+    byEventId("MIST-D-EXAM")?.startsAt!=="2027-02-06T09:00:00+06:00" ||
+    requiredDetail("MIST-D-2026-27")?.exam?.format?.length>=120 ||
+    requiredDetail("MIST-D-2026-27")?.verification?.status!=="pending_review") throw new Error("MIST Unit D or revised schedule is incomplete or over-verified.");
+const duUnits=data.admissionDetails.filter(x=>x.cycleId==="DU-2026-27");
+if(duUnits.length!==5 || duUnits.reduce((n,x)=>n+(x.seats||0),0)!==6125 ||
+   duUnits.some(x=>x.verification?.status!=="officially_confirmed" || x.eligibility?.secondTimeAllowed!==false || !x.eligibility?.eligibleHscYears?.includes(2026) || !x.exam?.durationMinutes || !x.exam?.format)) throw new Error("DU five-unit seat, eligibility or exam-format details are incomplete.");
+if(requiredNotice("DU-CLASSES-START")?.reviewStatus!=="reviewed" || byEventId("DU-CLASSES-START")?.dateOnly!=="2027-03-28") throw new Error("DU expected class start notice is missing.");
+if(byEventId("RU-PHOTO-VERIFY-RESULT")?.dateOnly!=="2026-12-08" ||
+   byEventId("RU-PHOTO-CORRECTION-WINDOW")?.dateRange?.endsOn!=="2026-12-20" ||
+   !requiredNotice("RU-PHOTO-SELFIE-CORRECTION-2026-12-02")?.summary?.includes("220")) throw new Error("RU photo/selfie verification and correction window is incomplete.");
+if(["CoU-A-2026-27","CoU-B-2026-27","CoU-C-2026-27"].reduce((n,id)=>n+(requiredDetail(id)?.seats||0),0)!==1070 ||
+   ["CoU-A-2026-27","CoU-B-2026-27","CoU-C-2026-27"].some(id=>requiredDetail(id)?.application?.feeBDT!==1000)) throw new Error("CoU revised seat allocation or application fee is incomplete.");
+if(jnuSeatCheck()!==2957 || requiredNotice("JnU-QUOTA-GUIDELINE-2026-11-29")?.reviewStatus!=="needs_review" ||
+   byEventId("JnU-CLASSES-START")?.dateOnly!=="2027-04-04") throw new Error("JnU unit seat/quota/class-start updates are incomplete.");
+function jnuSeatCheck(){return data.admissionDetails.filter(x=>x.cycleId==="JnU-2026-27").reduce((n,x)=>n+(x.seats||0),0);}
+if(byEventId("CU-APP-OPEN")?.verification?.status!=="changed" ||
+   requiredNotice("CU-APPLICATION-START-CONFLICT-2026-12-04")?.reviewStatus!=="needs_review" ||
+   !requiredDetail("CU-A-2026-27")?.exam?.venue?.includes("University of Dhaka")) throw new Error("CU application-date conflict, centres or supplementary eligibility is incomplete.");
+if(kuet.eligibility.minimumSubjectGradePointsTotal!==16 || kuet.eligibility.minimumGradePointPerRequiredSubject!==3 ||
+   kuet.exam.negativeMarkingPercent!==25 || kuet.exam.shortlistExpectedOn!=="2026-12-20" || kuet.exam.resultExpectedOn!=="2027-01-21") throw new Error("KUET updated eligibility and milestone fields are incomplete.");
+if(JSON.stringify(butex.eligibility.eligibleSscYears)!=="[2023,2024]" || JSON.stringify(butex.eligibility.eligibleHscYears)!=="[2026]" || butex.exam.shortlistLimit!==14000) throw new Error("BUTEX passing years, fee or shortlist limit are incomplete.");
+if(requiredSource("src-gst-24-varsity-window")?.sourceType!=="third_party_discovery_only" ||
+   byEventId("GST-APP-OPEN")?.verification?.status!=="authority_announced" ||
+   byEventId("GST-APP-DEADLINE")?.verification?.changeNote?.trim()==="") throw new Error("GST 24-university preliminary application window is missing.");
+if(requiredDetail("AGRI-ALL-2026-27")?.eligibility?.minimumCombinedGpa!==8 ||
+   byEventId("AGRI-ADMIT-OPEN")?.dateOnly!=="2026-12-27" ||
+   byEventId("AGRI-ADMIT-OPEN")?.verification?.status!=="pending_review") throw new Error("AGRI revised GPA/result workflow or live-vs-PDF admit-card conflict is missing.");
+if(requiredDetail("MBBS-ALL-2026-27")?.seats!==5270 || requiredDetail("MBBS-ALL-2026-27")?.exam?.totalMarks!==200 ||
+   requiredDetail("BDS-ALL-2026-27")?.seats!==545 || requiredDetail("BDS-ALL-2026-27")?.exam?.passMark!==40) throw new Error("MBBS/BDS public seats, total marks or pass mark are incomplete.");
+if(!requiredDetail("AFMC-ALL-2026-27")?.application?.notes?.some(x=>x.includes("আসন পূর্ণ"))) throw new Error("AFMC full-centre early closure rule is missing.");
+if(requiredDetail("AAUB-BSC-2026-27")?.application?.status!=="pending_review" ||
+   requiredDetail("AAUB-BSC-2026-27")?.application?.feeBDT!==1000 ||
+   requiredDetail("AAUB-BSC-2026-27")?.exam?.dateOnly!=="2027-01-30") throw new Error("AAUB live portal update and pending application window are incomplete.");
+if(requiredNotice("SC-STAY-VACATED-2026-11-23")?.reviewStatus!=="reviewed") throw new Error("Appellate Division stay-order legal update is missing.");
+for (const collection of ["universities","admissionCycles","admissionDetails","events","examCenters","circulars"]) {
+  for (const record of data[collection]) {
+    if (["authority_announced","pending_review"].includes(record.verification?.status) &&
+        (!record.verification.changeNote?.trim() || !Array.isArray(record.verification.sources) || !record.verification.sources.length)) {
+      throw new Error(collection+" "+record.id+" must retain a changeNote and source IDs while not officially confirmed.");
+    }
+  }
+}
+
 process.stdout.write("Admission data valid: " + data.universities.length + " routes, " + data.admissionDetails.length + " unit records, " + data.events.length + " events.\n");

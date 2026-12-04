@@ -120,12 +120,12 @@ test("four Army-operated private universities have separate official 2026–27 r
  assert.equal(data.admissionDetails.find(x=>x.id==="BAUST-KHULNA-ALL-2026-27").application.status,"pending_review");
 });
 
-test("source reliability, official lifecycle notices and unresolved conflicts are preserved",()=>{
+test("source reliability, confirmed DU guidelines and unresolved BUET/MIST/JnU conflicts are preserved",()=>{
  const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
  const event=id=>data.events.find(x=>x.id===id);
  const notice=id=>data.notices.find(x=>x.id===id);
  assert.equal(data.admissionCycles.find(x=>x.id==="BUET-2026-27").verification.status,"pending_review");
- assert.equal(event("BUET-APP-OPEN").startsAt,undefined);
+ assert.equal(event("BUET-APP-OPEN").startsAt,"2026-12-01T10:00:00+06:00");
  assert.equal(event("BUET-APP-OPEN").verification.status,"pending_review");
  assert.equal(data.admissionCycles.find(x=>x.id==="SUST-2026-27").verification.status,"pending_review");
  assert.ok(data.events.filter(x=>x.cycleId==="SUST-2026-27").every(x=>x.verification.status==="pending_review"));
@@ -205,7 +205,7 @@ test("DU unit guideline publication is recorded while exact eligibility remains 
   const detail=data.admissionDetails.find(x=>x.id===detailId);
   const source=data.sources.find(x=>x.id===sourceId);
   const notice=data.notices.find(x=>x.id===noticeId);
-  assert.equal(detail.verification.status,"pending_review");
+  assert.equal(detail.verification.status,"officially_confirmed");
   assert.ok(detail.verification.sources.some(x=>x.sourceId===sourceId));
   assert.equal(source.sourceType,"official_admission_portal");
   assert.equal(notice.publishedAt,null);
