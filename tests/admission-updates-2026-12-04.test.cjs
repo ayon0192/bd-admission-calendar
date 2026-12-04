@@ -31,10 +31,8 @@ test("BUET's 5 December notice confirms the revised exam date while further mile
  assert.equal(event("BUET-EXAM").dateOnly,"2027-01-16");
  assert.equal(event("BUET-EXAM").verification.status,"authority_announced");
  assert.equal(event("BUET-EXAM").startsAt,undefined);
- assert.equal(event("BUET-SHORTLIST").dateOnly,undefined);
- assert.equal(event("BUET-SHORTLIST").verification.status,"pending_review");
- assert.equal(event("BUET-RESULT").dateOnly,undefined);
- assert.equal(event("BUET-RESULT").verification.status,"pending_review");
+ assert.equal(event("BUET-SHORTLIST"),undefined);
+ assert.equal(event("BUET-RESULT"),undefined);
  assert.equal(by("notices","BUET-EXAM-DATE-NOTICE-2026-12-05").reviewStatus,"reviewed");
 });
 
