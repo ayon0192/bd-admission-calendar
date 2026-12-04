@@ -3813,8 +3813,6 @@
         "dateOnly": "2027-01-16",
         "format": "Module A written 600 + Module B drawing 400",
         "shortlistLimit": 10300,
-        "resultExpectedOn": "2027-02-28",
-        "resultDateTentative": true,
         "examFeeBDT": 1500
       },
       "circularIds": [
@@ -3864,7 +3862,7 @@
             ]
           }
         ],
-        "changeNote": "৫ ডিসেম্বরের BUET notice অনুযায়ী পরীক্ষা ১৬ জানুয়ারি ২০২৭ করা হয়েছে। একই notice-এ আবেদন-শেষ ও অন্যান্য বিস্তারিত পরবর্তী notice-এ দেওয়ার কথা বলা হয়েছে; তাই application window, fee, eligibility ও পুরোনো circular-নির্ভর অতিরিক্ত তথ্য Pending Review-তেই রাখা হয়েছে।"
+        "changeNote": "৫ ডিসেম্বরের BUET notice অনুযায়ী পরীক্ষা ১৬ জানুয়ারি ২০২৭ করা হয়েছে। একই notice-এ আবেদন-শেষ ও অন্যান্য বিস্তারিত পরবর্তী notice-এ দেওয়ার কথা বলা হয়েছে; তাই application window, fee, eligibility ও পুরোনো circular-নির্ভর অতিরিক্ত তথ্য Pending Review-তেই রাখা হয়েছে। Merit-list/result publication date is not provided in the latest notice, so the old 28 February estimate is removed."
       },
       "seatNote": "Reported total: 1,309 seats (1,305 regular + 4 reserved); foreign applicant count reported separately as 26.",
       "eligibility": {
@@ -9511,21 +9509,27 @@
       "id": "BUET-RESULT",
       "cycleId": "BUET-2026-27",
       "type": "result_publication",
-      "title": "BUET merit list (tentative)",
+      "title": "BUET merit-list publication (date unannounced)",
       "appliesToAllUnits": true,
-      "description": "Reported tentative date; official confirmation pending.",
-      "dateOnly": "2027-02-28",
+      "description": "The latest BUET notice does not publish a merit-list date. The earlier 28 February estimate was associated with the superseded 1 February test schedule and is no longer relied on.",
       "verification": {
-        "status": "tentative",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
         "sources": [
+          {
+            "sourceId": "src-buet-official-date-notice-2026-12-05",
+            "supports": [
+              "latest notice gives no result date; application deadline and further details to follow"
+            ]
+          },
           {
             "sourceId": "src-buet-circular-report",
             "supports": [
-              "reported tentative merit-list publication date"
+              "earlier reported 28 Feb estimate tied to previous schedule"
             ]
           }
-        ]
+        ],
+        "changeNote": "পরীক্ষার তারিখ ১ ফেব্রুয়ারি থেকে ১৬ জানুয়ারি হয়েছে বলে ৫ ডিসেম্বরের নতুন BUET notice-এ জানানো হয়েছে। আগের ২৮ ফেব্রুয়ারির ফলপ্রকাশের অনুমানটি পুরোনো সময়সূচির সঙ্গে যুক্ত; নতুন notice-এ ফলের তারিখ নেই, তাই তারিখ বাদ দিয়ে Pending Review করা হয়েছে।"
       }
     },
     {
