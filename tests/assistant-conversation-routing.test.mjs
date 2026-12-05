@@ -124,8 +124,9 @@ test("a unit not present in the selected university's admission data is rejected
   });
 
   assert.equal(result.response.status, 200);
-  assert.match(result.answerInput, /"unitLabel":""/);
-  assert.doesNotMatch(result.answerInput, /"unitLabel":"Unit Z"/);
+  assert.equal(result.calls, 1);
+  assert.equal((await result.response.json()).answer, "ক্যালেন্ডারে এই প্রশ্নের সঙ্গে মেলে এমন তথ্য পাওয়া যায়নি।");
+  assert.equal(result.answerInput, "");
 });
 
 test("genuinely ambiguous context remains a clarification instead of forcing an old university", async () => {
