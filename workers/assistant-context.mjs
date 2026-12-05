@@ -293,95 +293,7 @@ function latestTopicQuestion(history) {
   return "";
 }
 
-function extractUnitLabel(value) {
-  const text = normalize(value);
-  const match = text.match(/\bunit\s*([a-z0-9]+)\b/i) ||
-    text.match(/\b([a-z0-9]+)\s*unit\b/i) ||
-    text.match(/ইউনিট\s*([a-z0-9]+)/i);
-  const label = match ? (match[1] || match[2] || match[3]) : "";
-  return label ? "Unit " + label.toLocaleUpperCase("en") : "";
-}
-
-const GENERIC_UNIVERSITY_ALIASES = new Set([
-  "বিশ্ববিদ্যালয়", "বিশ্ববিদ্যাল", "university", "বাংলাদেশ", "প্রযুক্তি", "বিজ্ঞান",
-  "সাধারণ", "গুচ্ছ", "প্রকৌশল", "কৃষি", "ঢাকা", "রাজশাহী", "চট্টগ্রাম", "খুলনা", "পাবনা"
-]);
-
-function findExplicitUniversityForQuestion(data, question) {
-  const universities = Array.isArray(data?.universities) ? data.universities : [];
-  const normalized = normalize(question);
-  const tokens = normalized.match(/[\p{L}\p{M}\p{N}]+/gu) || [];
-  const matches = universities.filter((university) => {
-    const id = normalize(university.id || "");
-    const name = normalize(university.name || "");
-    const shortName = normalize(university.shortName || "");
-    if (id && tokens.includes(id)) return true;
-    if (name && normalized.includes(name)) return true;
-    if (shortName && (normalized.includes(shortName) || shortName.split(/\s+/u).some((token) => tokens.includes(token)))) return true;
-
-    const aliases = ALIASES[id] || [];
-    return aliases.some((alias) => {
-      const value = normalize(alias);
-      if (!value || GENERIC_UNIVERSITY_ALIASES.has(value) || value.length < 3) return false;
-      return /^[a-z0-9]+$/i.test(value) ? tokens.includes(value) : normalized.includes(value);
-    });
-  });
-  return matches.length === 1 ? matches[0] : null;
-}
-
-function isContextualFollowUp(question) {
-  const clean = safeString(question, 500);
-  const tokenCount = (normalize(clean).match(/[\p{L}\p{M}\p{N}]+/gu) || []).length;
-  if (!clean || tokenCount > 18) return false;
-  return FOLLOW_UP_PATTERN.test(clean) ||
-    /\bunit\s*[a-z0-9]+\b|\b[a-z0-9]+\s*unit\b|ইউনিট\s*[a-z0-9]+/i.test(clean) ||
-    /\b(?:e|eta|eita|oita|seta|this|that|it)\b|এটা|এটি|এটার|ইটা|ওটা|সেটা|এইটা|ওইটা/i.test(clean) ||
-    /\b(?:science|sci|arts?|humanities|business|commerce|group|eligibility|fee|application|deadline|exam|date)\b|বিজ্ঞান|সায়েন্স|সায়েন্স|কলা|মানবিক|ব্যবসা|বাণিজ্য|যোগ্যতা|ফি|আবেদন|পরীক্ষা|তারিখ/i.test(clean);
-}
-
-function latestUniversityFromHistory(data, history) {
-  if (!Array.isArray(history)) return null;
-  for (let index = history.length - 1; index >= 0; index--) {
-    const turn = history[index];
-    if (!turn || !["user", "assistant"].includes(turn.role) || typeof turn.content !== "string") continue;
-    const university = findUniversityForQuestion(data, safeString(turn.content, 500));
-    if (university) return university;
-  }
-  return null;
-}
-
-function latestUnitFromHistory(history) {
-  if (!Array.isArray(history)) return "";
-  for (let index = history.length - 1; index >= 0; index--) {
-    const turn = history[index];
-    if (!turn || !["user", "assistant"].includes(turn.role) || typeof turn.content !== "string") continue;
-    const unit = extractUnitLabel(turn.content);
-    if (unit) return unit;
-  }
-  return "";
-}
-
-export function resolveConversationQuestion(data, question, history = []) {
-  if (!data || typeof question !== "string") return String(question ?? "");
-  const cleanQuestion = safeString(question, 500);
-  const explicitUniversity = findExplicitUniversityForQuestion(data, cleanQuestion);
-  if (explicitUniversity || !isContextualFollowUp(cleanQuestion)) return cleanQuestion;
-
-  const inheritedUniversity = latestUniversityFromHistory(data, history);
-  const currentUnit = extractUnitLabel(cleanQuestion);
-  const inheritedUnit = currentUnit ? "" : latestUnitFromHistory(history);
-  const anchors = [];
-  if (inheritedUniversity) {
-    anchors.push("বিশ্ববিদ্যালয়: " + safeString(inheritedUniversity.name || inheritedUniversity.id, 120) +
-      " (" + safeString(inheritedUniversity.shortName || inheritedUniversity.id, 60) + ")");
-  }
-  if (inheritedUnit) anchors.push("আগের ইউনিট: " + inheritedUnit);
-  return anchors.length ? anchors.join("\n") + "\nসর্বশেষ প্রশ্ন: " + cleanQuestion : cleanQuestion;
-}
-
-function questionWithHistory(question, history, data) {
-  const resolved = resolveConversationQuestion(data, question, history);
-  if (resolved !== question) return resolved;
+function questionWithHistory(question, history) {
   const previous = latestTopicQuestion(history);
   return previous && FOLLOW_UP_PATTERN.test(question) ? previous + " " + question : question;
 }
@@ -409,7 +321,7 @@ export function findUniversityForQuestion(data, question) {
 
 export function resolveNoContextAnswer(data, question, history = []) {
   if (!data || typeof question !== "string") return "প্রশ্নটি বুঝতে পারিনি। বিশ্ববিদ্যালয়ের নাম ও কী জানতে চাও তা লিখে আবার প্রশ্ন করো।";
-  const effectiveQuestion = questionWithHistory(question, history, data);
+  const effectiveQuestion = questionWithHistory(question, history);
   if (findUniversityForQuestion(data, effectiveQuestion)) {
     return "এই বিশ্ববিদ্যালয়ের জন্য প্রশ্ন-সংশ্লিষ্ট তথ্য ভর্তি ডেটায় নেই।";
   }
