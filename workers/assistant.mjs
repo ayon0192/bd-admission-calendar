@@ -333,11 +333,11 @@ export async function handleChat(request, env) {
     return respond(503, { message: "এখন সাইটের ভর্তি তথ্য পড়া যাচ্ছে না। একটু পরে আবার চেষ্টা করুন।" });
   }
 
-  const groundedAnswer = resolveDeterministicCalendarAnswer(data, question, history);
-  if (groundedAnswer) return respond(200, { answer: groundedAnswer });
-
   const followUpAnswer = resolveFollowUpAnswer(data, question, history);
   if (followUpAnswer) return respond(200, { answer: followUpAnswer });
+
+  const groundedAnswer = resolveDeterministicCalendarAnswer(data, question, history);
+  if (groundedAnswer) return respond(200, { answer: groundedAnswer });
 
   let interpreted;
   try {
