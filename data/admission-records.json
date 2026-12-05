@@ -93,7 +93,7 @@
       "admissionWebsite": "https://admission.juniv.edu",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -108,11 +108,12 @@
               "revised 29 November 2026 official circular",
               "revised SSC/HSC passing-year eligibility and unit-wise GPA/subject-grade requirements",
               "application dates, unit fees and 1.2% service charge, admit-card start and tentative exam window",
-              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848"
+              "unit-wise seat table; headline total 1,984 conflicts with detailed table sum 1,848",
+              "Signed revised circular confirms 1,848 total seats."
             ]
           }
         ],
-        "changeNote": "Rechecked against the revised official circular dated 29 November 2026. Application dates, fees, 1.2% service charge, admit-card date and tentative exam window remain as recorded. Eligibility now explicitly permits SSC 2023 and later and HSC 2025/2026; unit-specific GPA and subject-grade requirements are recorded. The circular headline says 1,984 seats, but its detailed unit table sums to 1,848; retain this discrepancy for JU clarification and do not treat either total as reconciled."
+        "changeNote": "২৯ নভেম্বরের সংশোধিত সরকারি সার্কুলারে মোট আসন ১,৮৪৮; ইউনিট/গ্রুপভিত্তিক মোটও ১,৮৪৮। পুরোনো ১,৯৮৪ বনাম ১,৮৪৮ দ্বন্দ্ব আর নেই।"
       }
     },
     {
@@ -124,13 +125,14 @@
       "admissionWebsite": "https://admission.jnu.ac.bd",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
-              "published dates and admission process"
+              "published dates and admission process",
+              "Signed 2026–27 admission circular."
             ]
           },
           {
@@ -138,8 +140,27 @@
             "supports": [
               "official admission portal confirms application portal opening date"
             ]
+          },
+          {
+            "sourceId": "src-jnu-launch-news",
+            "supports": [
+              "Official university news confirms process inaugurated on 25 Nov."
+            ]
+          },
+          {
+            "sourceId": "src-jnu-application-start-report-2026-11-26",
+            "supports": [
+              "Applications began on 25 Nov at 12:00 and HSC 2026 is required."
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admit-card-window-report",
+            "supports": [
+              "Reported admit-card download window 18–25 Dec."
+            ]
           }
-        ]
+        ],
+        "changeNote": "২৫ নভেম্বর দুপুর ১২টায় উপাচার্য-উদ্বোধিত আবেদন শুরুর তথ্য সরকারি বিশ্ববিদ্যালয় সংবাদ ও সংবাদপত্রে মেলে; পোর্টালের ২২ নভেম্বর timestamp-কে কার্যকর শুরুর সময় হিসেবে ধরা হয়নি।"
       }
     },
     {
@@ -270,7 +291,7 @@
       "institutionGroup": "engineering_university",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-buet-admission-portal",
@@ -305,13 +326,25 @@
             ]
           },
           {
-            "sourceId": "src-buet-official-date-notice-2026-12-05",
+            "sourceId": "src-buet-reschedule-2026-11-18",
             "supports": [
-              "current 2026–27 portal/5 Dec notice"
+              "Academic Council decision: exam moved to 1 Feb 2027."
+            ]
+          },
+          {
+            "sourceId": "src-buet-application-window-2026-12-01",
+            "supports": [
+              "Application opening/closing, payment deadline, exam date and seat count."
+            ]
+          },
+          {
+            "sourceId": "src-buet-reschedule-daily-campus-2026-11-18",
+            "supports": [
+              "Independent confirmation of the revised exam date."
             ]
           }
         ],
-        "changeNote": "BUET-এর ৫ ডিসেম্বর ২০২৬-এ প্রকাশিত অফিসিয়াল নোটিশ অনুযায়ী ভর্তি পরীক্ষা ১৬ জানুয়ারি ২০২৭—এ তথ্য Prothom Alo ওই দিনের BUET ওয়েবসাইটে প্রকাশিত নোটিশের ভিত্তিতে জানিয়েছে। অফিসিয়াল রেজিস্ট্রেশন পোর্টালে ২০২৬–২৭ সেশন দেখা যাচ্ছে। তবে নতুন নোটিশে আবেদন-শেষ, ফি ও অন্যান্য বিস্তারিত পরবর্তী নোটিশে জানানো হবে বলা হয়েছে; তাই সেগুলো Pending Review রেখেছি।"
+        "changeNote": "BUET-এর প্রাথমিক ১৬ জানুয়ারির সূচি ১৮ নভেম্বরের Academic Council সিদ্ধান্তে ১ ফেব্রুয়ারি ২০২৭-এ পরিবর্তিত হয়েছে।"
       },
       "officialWebsite": "https://www.buet.ac.bd/",
       "admissionWebsite": "https://ugadmission.buet.ac.bd/"
@@ -894,7 +927,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -909,8 +942,33 @@
             "supports": [
               "DU five-unit admission guidelines and class start date"
             ]
+          },
+          {
+            "sourceId": "src-du-applicant-statistics-2026-11-29",
+            "supports": [
+              "Final applicant count 248,224 and total 6,125 seats."
+            ]
+          },
+          {
+            "sourceId": "src-du-iba-exam-report-2026-12-05",
+            "supports": [
+              "IBA test-day candidate count."
+            ]
           }
         ]
+      },
+      "applicationStats": {
+        "totalApplicants": 248224,
+        "totalSeats": 6125,
+        "unitApplicants": {
+          "science": 99889,
+          "artsLawSocialScience": 101000,
+          "businessStudies": 30801,
+          "fineArts": 5956,
+          "ibaApplications": 10578
+        },
+        "reportedOn": "2026-11-29",
+        "sourceId": "src-du-applicant-statistics-2026-11-29"
       }
     },
     {
@@ -920,7 +978,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-02T16:04:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
@@ -964,9 +1022,23 @@
             "supports": [
               "Official application portal independently corroborates Unit B 12 Feb, Unit C 13 Feb and Unit A 20 Feb 2027."
             ]
+          },
+          {
+            "sourceId": "src-ru-applicant-statistics-2026-12-01",
+            "supports": [
+              "Public Relations Office figures and unit-wise totals."
+            ]
           }
         ],
-        "changeNote": "Official portal and notices are now accessible. Unit fees/service charges, broad GPA eligibility, seat totals, test format/shifts/centres and admit-card 'To Be Announced' status are recorded. The home page says 12:00 PM while the guideline says 12:01 PM, so the opening event is date-only. Full department-specific subject conditions and post-test dates remain Pending Review."
+        "changeNote": "১ ডিসেম্বর RU Public Relations Office administrator-এর উদ্ধৃতিতে মোট ২,৭১,৪৭৪ আবেদন: A ১,২২,৯৫২; B ৩২,১৬৬; C ১,১৬,৩৫৬।"
+      },
+      "applicationStats": {
+        "totalApplications": 271474,
+        "unitA": 122952,
+        "unitB": 32166,
+        "unitC": 116356,
+        "reportedOn": "2026-12-01",
+        "sourceId": "src-ru-applicant-statistics-2026-12-01"
       }
     },
     {
@@ -1002,7 +1074,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -1014,11 +1086,12 @@
           {
             "sourceId": "src-ju-revised-circular-2026-11-29",
             "supports": [
-              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous."
+              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous.",
+              "Revised official circular confirms 1,848 seats."
             ]
           }
         ],
-        "changeNote": "Revised official circular and detailed unit/group table both confirm 1,848 seats; no seat-total discrepancy remains."
+        "changeNote": "Revised official circular confirms 1,848 seats; no seat-total discrepancy remains."
       }
     },
     {
@@ -1027,8 +1100,8 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -1036,7 +1109,8 @@
               "2026–27 admission information",
               "published dates and admission process",
               "signed circular contains HSC-year and opening-date discrepancy",
-              "signed circular year and application start information"
+              "signed circular year and application start information",
+              "Signed 2026–27 admission circular."
             ]
           },
           {
@@ -1050,7 +1124,8 @@
           {
             "sourceId": "src-jnu-launch-news",
             "supports": [
-              "Official 29 Nov news reports the online admission process was inaugurated on 25 Nov; it does not resolve the portal's 22 Nov timestamp or HSC-year conflict."
+              "Official 29 Nov news reports the online admission process was inaugurated on 25 Nov; it does not resolve the portal's 22 Nov timestamp or HSC-year conflict.",
+              "Official university news confirms process inaugurated on 25 Nov."
             ]
           },
           {
@@ -1058,9 +1133,21 @@
             "supports": [
               "29 November quota update, unit seats, GPA and service-charge details"
             ]
+          },
+          {
+            "sourceId": "src-jnu-application-start-report-2026-11-26",
+            "supports": [
+              "Applications began on 25 Nov at 12:00 and HSC 2026 is required."
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admit-card-window-report",
+            "supports": [
+              "Reported admit-card download window 18–25 Dec."
+            ]
           }
         ],
-        "changeNote": "The signed circular and portal still conflict on HSC year/application start; newer quota data is included but does not resolve those conflicts."
+        "changeNote": "২৫ নভেম্বর দুপুর ১২টায় আবেদন শুরু এবং HSC 2026 eligibility corroborated; পুরোনো ২২ নভেম্বর portal timestamp is not the actual start."
       }
     },
     {
@@ -1095,25 +1182,27 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-sust-reschedule",
             "supports": [
               "SUST press release dated 1 November 2026",
-              "Third-party mirror of a press-release copy; not a directly fetched official notice."
+              "Third-party mirror of a press-release copy; not a directly fetched official notice.",
+              "SUST press release dated 1 Nov 2026 reports 17–18 Jan 2027."
             ]
           },
           {
             "sourceId": "src-sust-official",
             "supports": [
               "issuing university",
-              "Official SUST website returned 403; no current-cycle schedule could be independently checked."
+              "Official SUST website returned 403; no current-cycle schedule could be independently checked.",
+              "Issuing university; official site was not readable during this audit."
             ]
           }
         ],
-        "changeNote": "The 17–18 Jan schedule is visible only in a third-party copy of a SUST press-release; the official SUST site returned 403 in the 1 Dec audit. Retain the dates as Pending Review until a direct official notice is accessible."
+        "changeNote": "১ নভেম্বরের SUST প্রেস বিজ্ঞপ্তির ভিত্তিতে পরীক্ষা ১৭–১৮ জানুয়ারি ২০২৭ authority-announced; পূর্ণ সার্কুলার, ইউনিটভিত্তিক বণ্টন ও আবেদনকাল এখনো প্রকাশিত নয়।"
       }
     },
     {
@@ -1148,7 +1237,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-dates-observer",
@@ -1161,9 +1250,21 @@
             "supports": [
               "reported membership list identifies PUST among the GST cluster institutions"
             ]
+          },
+          {
+            "sourceId": "src-gst-schedule-update-2026-12-05",
+            "supports": [
+              "5 Dec revised application window and unit-wise dates."
+            ]
+          },
+          {
+            "sourceId": "src-gst-schedule-satv-2026-12-05",
+            "supports": [
+              "Independent media corroboration of revised schedule."
+            ]
           }
         ],
-        "changeNote": "PUST participates through the GST cluster; shared test dates are listed under GST, not duplicated here."
+        "changeNote": "PUST গুচ্ছের মাধ্যমে ভর্তি নেয়; সর্বশেষ GST আবেদন ও পরীক্ষার সময়সূচি ৫ ডিসেম্বরের সংবাদে সংশোধিত হয়েছে।"
       }
     },
     {
@@ -1173,7 +1274,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-buet-admission-portal",
@@ -1209,13 +1310,25 @@
             ]
           },
           {
-            "sourceId": "src-buet-official-date-notice-2026-12-05",
+            "sourceId": "src-buet-reschedule-2026-11-18",
             "supports": [
-              "current 2026–27 portal/5 Dec notice"
+              "Academic Council decision: exam moved to 1 Feb 2027."
+            ]
+          },
+          {
+            "sourceId": "src-buet-application-window-2026-12-01",
+            "supports": [
+              "Application opening/closing, payment deadline, exam date and seat count."
+            ]
+          },
+          {
+            "sourceId": "src-buet-reschedule-daily-campus-2026-11-18",
+            "supports": [
+              "Independent confirmation of the revised exam date."
             ]
           }
         ],
-        "changeNote": "BUET-এর ৫ ডিসেম্বর ২০২৬-এ প্রকাশিত অফিসিয়াল নোটিশ অনুযায়ী ভর্তি পরীক্ষা ১৬ জানুয়ারি ২০২৭—এ তথ্য Prothom Alo ওই দিনের BUET ওয়েবসাইটে প্রকাশিত নোটিশের ভিত্তিতে জানিয়েছে। অফিসিয়াল রেজিস্ট্রেশন পোর্টালে ২০২৬–২৭ সেশন দেখা যাচ্ছে। তবে নতুন নোটিশে আবেদন-শেষ, ফি ও অন্যান্য বিস্তারিত পরবর্তী নোটিশে জানানো হবে বলা হয়েছে; তাই সেগুলো Pending Review রেখেছি।"
+        "changeNote": "BUET-এর প্রাথমিক ১৬ জানুয়ারির সূচি ১৮ নভেম্বরের Academic Council সিদ্ধান্তে ১ ফেব্রুয়ারি ২০২৭-এ পরিবর্তিত হয়েছে।"
       }
     },
     {
@@ -1379,15 +1492,42 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-medical-dgme",
             "supports": [
               "official DGME 2026–27 admission instructions"
             ]
+          },
+          {
+            "sourceId": "src-medical-seat-and-applicant-report-2026-12-05",
+            "supports": [
+              "93,519 paid applicants and latest public/private MBBS/BDS seat counts."
+            ]
+          },
+          {
+            "sourceId": "src-medical-test-instructions-2026-27",
+            "supports": [
+              "Official exam instructions and marks distribution."
+            ]
           }
         ]
+      },
+      "seatBreakdown": {
+        "governmentMBBS": 5270,
+        "privateMBBS": 6021,
+        "governmentBDS": 545,
+        "privateBDS": 1360,
+        "governmentPrivateTotal": 13196,
+        "armedForcesRunMedicalSeatsAdditional": 445,
+        "allSectorsIncludingArmedForcesTotal": 13641
+      },
+      "applicationStats": {
+        "paidApplicants": 93519,
+        "paymentDeadline": "2026-12-04",
+        "reportDate": "2026-12-05",
+        "sourceId": "src-medical-seat-and-applicant-report-2026-12-05"
       }
     },
     {
@@ -1397,15 +1537,42 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-medical-dgme",
             "supports": [
               "official DGME 2026–27 admission instructions"
             ]
+          },
+          {
+            "sourceId": "src-medical-seat-and-applicant-report-2026-12-05",
+            "supports": [
+              "93,519 paid applicants and latest public/private MBBS/BDS seat counts."
+            ]
+          },
+          {
+            "sourceId": "src-medical-test-instructions-2026-27",
+            "supports": [
+              "Official exam instructions and marks distribution."
+            ]
           }
         ]
+      },
+      "seatBreakdown": {
+        "governmentMBBS": 5270,
+        "privateMBBS": 6021,
+        "governmentBDS": 545,
+        "privateBDS": 1360,
+        "governmentPrivateTotal": 13196,
+        "armedForcesRunMedicalSeatsAdditional": 445,
+        "allSectorsIncludingArmedForcesTotal": 13641
+      },
+      "applicationStats": {
+        "paidApplicants": 93519,
+        "paymentDeadline": "2026-12-04",
+        "reportDate": "2026-12-05",
+        "sourceId": "src-medical-seat-and-applicant-report-2026-12-05"
       }
     },
     {
@@ -1435,18 +1602,20 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
+              "revised 2026–27 Registrar-signed circular copy / independent report",
+              "Revised notice includes Unit D, fees, eligibility and test pattern."
             ]
           },
           {
             "sourceId": "src-mist-the-daily-campus-revised",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
+              "revised 2026–27 Registrar-signed circular copy / independent report",
+              "Independent report corroborates updated circular."
             ]
           },
           {
@@ -1456,7 +1625,7 @@
             ]
           }
         ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        "changeNote": "২ ডিসেম্বরের সংশোধিত notice-এ Unit D, updated fees and revised dates included; official portal still not updated in this review."
       }
     },
     {
@@ -1485,7 +1654,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-dates-observer",
@@ -1510,9 +1679,21 @@
             "supports": [
               "1 Dec 2026 vice-chancellor meeting report: 24 universities, 9–30 Dec preliminary applications"
             ]
+          },
+          {
+            "sourceId": "src-gst-schedule-update-2026-12-05",
+            "supports": [
+              "5 Dec revised application window and unit-wise dates."
+            ]
+          },
+          {
+            "sourceId": "src-gst-schedule-satv-2026-12-05",
+            "supports": [
+              "Independent media corroboration of revised schedule."
+            ]
           }
         ],
-        "changeNote": "১ ডিসেম্বর ২০২৬-এর উপাচার্য সভার প্রতিবেদনে ২৪টি বিশ্ববিদ্যালয়ের জন্য ৯–৩০ ডিসেম্বর প্রাথমিক আবেদনের সিদ্ধান্ত জানানো হয়েছে; পূর্ণ circular প্রকাশিত হলে যাচাই করতে হবে।"
+        "changeNote": "৫ ডিসেম্বরের নতুন সূচি ১ ডিসেম্বরের ৯–৩০ ডিসেম্বর আবেদনের প্রাথমিক প্রতিবেদনের জায়গায় কার্যকর; ১০ জানুয়ারি ২০২৭ শেষ সময়।"
       }
     },
     {
@@ -1595,12 +1776,13 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
             "supports": [
-              "2026–27 undergraduate admission cycle and application process"
+              "2026–27 undergraduate admission cycle and application process",
+              "Applications start 5 Dec and close 31 Dec 2026."
             ]
           },
           {
@@ -1613,6 +1795,12 @@
             "sourceId": "src-bmu-original-date-notice",
             "supports": [
               "earlier December schedule, explicitly superseded by the revised schedule"
+            ]
+          },
+          {
+            "sourceId": "src-bmu-current-admission-page-2026-12-05",
+            "supports": [
+              "Current official BMU site."
             ]
           }
         ]
@@ -1678,14 +1866,20 @@
       "session": "2026-27",
       "cycleLabel": "Spring 2027",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-baiust-spring-2027",
             "supports": [
               "Official BAIUST notice register lists a Spring 2027 admission notice dated 12 November 2026; exact application and test dates were not transcribed.",
               "Official notice register lists ADMISSION NOTICE: SPRING 2027 dated 12 Nov 2026; content is not readable."
+            ]
+          },
+          {
+            "sourceId": "src-baiust-spring-2027-official-notice",
+            "supports": [
+              "Official Spring 2027 notice board entry."
             ]
           }
         ],
@@ -1763,12 +1957,18 @@
           "url": "https://admission.eis.du.ac.bd"
         },
         "durationMinutes": 120,
-        "format": "MCQ 70 + written 30; two-stage selection"
+        "format": "MCQ 70 + written 30; two-stage selection",
+        "applicantsReported": 10578,
+        "testParticipantsReported": 10580,
+        "applicantCountNote": "29 Nov applicant-count report lists 10,578 applications; a 5 Dec test-day report states 10,580 candidates."
       },
-      "circularIds": [],
+      "circularIds": [
+        "DU-ADMISSION-GUIDELINES-2026-27",
+        "DU-IBA-CIRCULAR-2026-27"
+      ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -1798,9 +1998,21 @@
             "supports": [
               "official IBA BBA guideline with GPA and test format"
             ]
+          },
+          {
+            "sourceId": "src-du-applicant-statistics-2026-11-29",
+            "supports": [
+              "IBA applications 10,578 against 120 seats."
+            ]
+          },
+          {
+            "sourceId": "src-du-iba-exam-report-2026-12-05",
+            "supports": [
+              "5 Dec test-day report states 10,580 candidates."
+            ]
           }
         ],
-        "changeNote": "DU official unit guideline and admission portal details were transcribed; the unit seat allocation and eligibility are recorded separately for the five units."
+        "changeNote": "IBA GPA and passing-year eligibility are transcribed. Applicant counts differ slightly by publication: 10,578 applications in the 29 Nov report and 10,580 candidates in the 5 Dec test-day report; both figures are labelled."
       },
       "seats": 120,
       "eligibility": {
@@ -1843,7 +2055,9 @@
         "durationMinutes": 90,
         "format": "MCQ + written; 100 marks"
       },
-      "circularIds": [],
+      "circularIds": [
+        "DU-ADMISSION-GUIDELINES-2026-27"
+      ],
       "verification": {
         "status": "officially_confirmed",
         "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
@@ -1915,7 +2129,9 @@
         "durationMinutes": 90,
         "format": "MCQ + written; 100 marks"
       },
-      "circularIds": [],
+      "circularIds": [
+        "DU-ADMISSION-GUIDELINES-2026-27"
+      ],
       "verification": {
         "status": "officially_confirmed",
         "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
@@ -1987,7 +2203,9 @@
         "durationMinutes": 90,
         "format": "MCQ + drawing; 100 marks"
       },
-      "circularIds": [],
+      "circularIds": [
+        "DU-ADMISSION-GUIDELINES-2026-27"
+      ],
       "verification": {
         "status": "officially_confirmed",
         "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
@@ -2059,7 +2277,9 @@
         "durationMinutes": 90,
         "format": "MCQ + written; 100 marks"
       },
-      "circularIds": [],
+      "circularIds": [
+        "DU-ADMISSION-GUIDELINES-2026-27"
+      ],
       "verification": {
         "status": "officially_confirmed",
         "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
@@ -2126,7 +2346,27 @@
         "durationMinutes": 60,
         "format": "MCQ; 80 questions; 100 marks; 0.25 negative mark per wrong answer; pass mark 40.",
         "venue": "Rajshahi, Dhaka, Chattogram, Khulna, Rangpur, Sylhet, Mymensingh and Barishal regional centres.",
-        "note": "Unit A test: 20 Feb 2027, two shifts 11:00–12:00 and 14:00–15:00. Choose one exam zone during application; selected zone cannot be changed. Department-specific subject conditions remain in the official PDF."
+        "note": "Unit A test: 20 Feb 2027, two shifts 11:00–12:00 and 14:00–15:00. Choose one exam zone during application; selected zone cannot be changed. Department-specific subject conditions remain in the official PDF. Two shifts: 11:00–12:00 and 14:00–15:00.",
+        "shifts": [
+          {
+            "startsAt": "11:00",
+            "endsAt": "12:00"
+          },
+          {
+            "startsAt": "14:00",
+            "endsAt": "15:00"
+          }
+        ],
+        "centerIds": [
+          "RU-RAJSHAHI",
+          "RU-DHAKA",
+          "RU-CHATTOGRAM",
+          "RU-KHULNA",
+          "RU-RANGPUR",
+          "RU-SYLHET",
+          "RU-MYMENSINGH",
+          "RU-BARISHAL"
+        ]
       },
       "circularIds": [
         "RU-CIRCULAR-2026-27"
@@ -2177,6 +2417,12 @@
             "sourceId": "src-ru-photo-selfie-portal",
             "supports": [
               "photo/selfie verification and correction steps on the official portal"
+            ]
+          },
+          {
+            "sourceId": "src-ru-applicant-statistics-2026-12-01",
+            "supports": [
+              "Public Relations Office figures and unit-wise totals."
             ]
           }
         ],
@@ -2213,7 +2459,27 @@
         "durationMinutes": 60,
         "format": "MCQ; 80 questions; 100 marks; 0.25 negative mark per wrong answer; pass mark 40.",
         "venue": "Rajshahi, Dhaka, Chattogram, Khulna, Rangpur, Sylhet, Mymensingh and Barishal regional centres.",
-        "note": "Unit B test: 12 Feb 2027, two shifts 11:00–12:00 and 15:00–16:00. Choose one exam zone during application; selected zone cannot be changed. IBA has an additional written stage for the shortlisted 500."
+        "note": "Unit B test: 12 Feb 2027, two shifts 11:00–12:00 and 15:00–16:00. Choose one exam zone during application; selected zone cannot be changed. IBA has an additional written stage for the shortlisted 500. Two shifts: 11:00–12:00 and 15:00–16:00.",
+        "shifts": [
+          {
+            "startsAt": "11:00",
+            "endsAt": "12:00"
+          },
+          {
+            "startsAt": "15:00",
+            "endsAt": "16:00"
+          }
+        ],
+        "centerIds": [
+          "RU-RAJSHAHI",
+          "RU-DHAKA",
+          "RU-CHATTOGRAM",
+          "RU-KHULNA",
+          "RU-RANGPUR",
+          "RU-SYLHET",
+          "RU-MYMENSINGH",
+          "RU-BARISHAL"
+        ]
       },
       "circularIds": [
         "RU-CIRCULAR-2026-27"
@@ -2264,6 +2530,12 @@
             "sourceId": "src-ru-photo-selfie-portal",
             "supports": [
               "photo/selfie verification and correction steps on the official portal"
+            ]
+          },
+          {
+            "sourceId": "src-ru-applicant-statistics-2026-12-01",
+            "supports": [
+              "Public Relations Office figures and unit-wise totals."
             ]
           }
         ],
@@ -2300,7 +2572,27 @@
         "durationMinutes": 60,
         "format": "MCQ; 80 questions; 100 marks; 0.25 negative mark per wrong answer; pass mark 40.",
         "venue": "Rajshahi, Dhaka, Chattogram, Khulna, Rangpur, Sylhet, Mymensingh and Barishal regional centres.",
-        "note": "Unit C test: 13 Feb 2027, two shifts 11:00–12:00 and 14:00–15:00. Choose one exam zone during application; selected zone cannot be changed. Department-specific subject conditions remain in the official PDF."
+        "note": "Unit C test: 13 Feb 2027, two shifts 11:00–12:00 and 14:00–15:00. Choose one exam zone during application; selected zone cannot be changed. Department-specific subject conditions remain in the official PDF. Two shifts: 11:00–12:00 and 14:00–15:00.",
+        "shifts": [
+          {
+            "startsAt": "11:00",
+            "endsAt": "12:00"
+          },
+          {
+            "startsAt": "14:00",
+            "endsAt": "15:00"
+          }
+        ],
+        "centerIds": [
+          "RU-RAJSHAHI",
+          "RU-DHAKA",
+          "RU-CHATTOGRAM",
+          "RU-KHULNA",
+          "RU-RANGPUR",
+          "RU-SYLHET",
+          "RU-MYMENSINGH",
+          "RU-BARISHAL"
+        ]
       },
       "circularIds": [
         "RU-CIRCULAR-2026-27"
@@ -2352,6 +2644,12 @@
             "supports": [
               "photo/selfie verification and correction steps on the official portal"
             ]
+          },
+          {
+            "sourceId": "src-ru-applicant-statistics-2026-12-01",
+            "supports": [
+              "Public Relations Office figures and unit-wise totals."
+            ]
           }
         ],
         "changeNote": "Published general GPA/year eligibility, unit fees including 10% service charge, unit seat totals and test format/shifts/centres are transcribed from official sources. Detailed department-level subject requirements are not fully transcribed, so the unit record remains Pending Review."
@@ -2384,14 +2682,25 @@
       "exam": {
         "admitCard": {
           "url": "https://admission.juniv.edu"
-        }
+        },
+        "format": "MCQ",
+        "questionCount": 80,
+        "totalMarks": 90,
+        "durationMinutes": 55,
+        "extraOmrMinutes": 5,
+        "negativeMarkPerWrong": 0.2,
+        "passMark": 40,
+        "venue": "Jahangirnagar University campus only",
+        "centerIds": [
+          "JU-CAMPUS"
+        ]
       },
       "circularIds": [
         "JU-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -2403,7 +2712,8 @@
           {
             "sourceId": "src-ju-revised-circular-2026-11-29",
             "supports": [
-              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous."
+              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous.",
+              "Official revised circular and unit-wise seat table."
             ]
           }
         ],
@@ -2440,14 +2750,25 @@
       "exam": {
         "admitCard": {
           "url": "https://admission.juniv.edu"
-        }
+        },
+        "format": "MCQ",
+        "questionCount": 80,
+        "totalMarks": 90,
+        "durationMinutes": 55,
+        "extraOmrMinutes": 5,
+        "negativeMarkPerWrong": 0.2,
+        "passMark": 40,
+        "venue": "Jahangirnagar University campus only",
+        "centerIds": [
+          "JU-CAMPUS"
+        ]
       },
       "circularIds": [
         "JU-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -2459,7 +2780,8 @@
           {
             "sourceId": "src-ju-revised-circular-2026-11-29",
             "supports": [
-              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous."
+              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous.",
+              "Official revised circular and unit-wise seat table."
             ]
           }
         ],
@@ -2493,14 +2815,25 @@
       "exam": {
         "admitCard": {
           "url": "https://admission.juniv.edu"
-        }
+        },
+        "format": "MCQ",
+        "questionCount": 80,
+        "totalMarks": 90,
+        "durationMinutes": 55,
+        "extraOmrMinutes": 5,
+        "negativeMarkPerWrong": 0.2,
+        "passMark": 40,
+        "venue": "Jahangirnagar University campus only",
+        "centerIds": [
+          "JU-CAMPUS"
+        ]
       },
       "circularIds": [
         "JU-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -2512,7 +2845,8 @@
           {
             "sourceId": "src-ju-revised-circular-2026-11-29",
             "supports": [
-              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous."
+              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous.",
+              "Official revised circular and unit-wise seat table."
             ]
           }
         ],
@@ -2546,14 +2880,25 @@
       "exam": {
         "admitCard": {
           "url": "https://admission.juniv.edu"
-        }
+        },
+        "format": "MCQ",
+        "questionCount": 80,
+        "totalMarks": 90,
+        "durationMinutes": 55,
+        "extraOmrMinutes": 5,
+        "negativeMarkPerWrong": 0.2,
+        "passMark": 40,
+        "venue": "Jahangirnagar University campus only",
+        "centerIds": [
+          "JU-CAMPUS"
+        ]
       },
       "circularIds": [
         "JU-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -2565,7 +2910,8 @@
           {
             "sourceId": "src-ju-revised-circular-2026-11-29",
             "supports": [
-              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous."
+              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous.",
+              "Official revised circular and unit-wise seat table."
             ]
           }
         ],
@@ -2602,14 +2948,25 @@
       "exam": {
         "admitCard": {
           "url": "https://admission.juniv.edu"
-        }
+        },
+        "format": "MCQ",
+        "questionCount": 80,
+        "totalMarks": 90,
+        "durationMinutes": 55,
+        "extraOmrMinutes": 5,
+        "negativeMarkPerWrong": 0.2,
+        "passMark": 40,
+        "venue": "Jahangirnagar University campus only",
+        "centerIds": [
+          "JU-CAMPUS"
+        ]
       },
       "circularIds": [
         "JU-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -2621,7 +2978,8 @@
           {
             "sourceId": "src-ju-revised-circular-2026-11-29",
             "supports": [
-              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous."
+              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous.",
+              "Official revised circular and unit-wise seat table."
             ]
           }
         ],
@@ -2655,14 +3013,25 @@
       "exam": {
         "admitCard": {
           "url": "https://admission.juniv.edu"
-        }
+        },
+        "format": "MCQ",
+        "questionCount": 80,
+        "totalMarks": 90,
+        "durationMinutes": 55,
+        "extraOmrMinutes": 5,
+        "negativeMarkPerWrong": 0.2,
+        "passMark": 40,
+        "venue": "Jahangirnagar University campus only",
+        "centerIds": [
+          "JU-CAMPUS"
+        ]
       },
       "circularIds": [
         "JU-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -2674,7 +3043,8 @@
           {
             "sourceId": "src-ju-revised-circular-2026-11-29",
             "supports": [
-              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous."
+              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous.",
+              "Official revised circular and unit-wise seat table."
             ]
           }
         ],
@@ -2711,14 +3081,25 @@
       "exam": {
         "admitCard": {
           "url": "https://admission.juniv.edu"
-        }
+        },
+        "format": "MCQ",
+        "questionCount": 80,
+        "totalMarks": 90,
+        "durationMinutes": 55,
+        "extraOmrMinutes": 5,
+        "negativeMarkPerWrong": 0.2,
+        "passMark": 40,
+        "venue": "Jahangirnagar University campus only",
+        "centerIds": [
+          "JU-CAMPUS"
+        ]
       },
       "circularIds": [
         "JU-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-ju-circular",
@@ -2730,7 +3111,8 @@
           {
             "sourceId": "src-ju-revised-circular-2026-11-29",
             "supports": [
-              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous."
+              "The signed revised circular prints 1,848 total seats; unit/group totals 424+396+402+316+176+64+70 also sum to 1,848, so the earlier 1,984-versus-1,848 conflict was erroneous.",
+              "Official revised circular and unit-wise seat table."
             ]
           }
         ],
@@ -2756,29 +3138,36 @@
       "unitGroup": "Unit A",
       "application": {
         "applicationUrl": "https://admission.jnu.ac.bd",
-        "opensAt": "2026-11-22T10:00:00+06:00",
+        "opensAt": "2026-11-25T12:00:00+06:00",
         "closesAt": "2026-12-10T23:59:00+06:00",
         "feeBDT": 1212,
-        "feeNote": "সার্ভিস চার্জসহ মোট আবেদন ফি 1,212 টাকা।"
+        "feeNote": "সার্ভিস চার্জসহ মোট আবেদন ফি 1,212 টাকা।",
+        "status": "officially_confirmed"
       },
       "exam": {
         "startsAt": "2027-01-01T10:00:00+06:00",
         "endsAt": "2027-01-01T11:00:00+06:00",
-        "dateOnly": "2027-01-01"
+        "dateOnly": "2027-01-01",
+        "admitCard": {
+          "availableFrom": "2026-12-18",
+          "availableUntil": "2026-12-25",
+          "url": "https://admission.jnu.ac.bd/"
+        }
       },
       "circularIds": [
         "JnU-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process",
-              "signed circular: SSC 2023/2024, English HSC 2026 / Bengali HSC 2025 discrepancy, supplementary candidate provision"
+              "signed circular: SSC 2023/2024, English HSC 2026 / Bengali HSC 2025 discrepancy, supplementary candidate provision",
+              "Signed 2026–27 admission circular."
             ]
           },
           {
@@ -2791,7 +3180,8 @@
           {
             "sourceId": "src-jnu-launch-news",
             "supports": [
-              "Official 29 Nov news reports the online admission process was inaugurated on 25 Nov; it does not resolve the portal's 22 Nov timestamp or HSC-year conflict."
+              "Official 29 Nov news reports the online admission process was inaugurated on 25 Nov; it does not resolve the portal's 22 Nov timestamp or HSC-year conflict.",
+              "Official university news confirms process inaugurated on 25 Nov."
             ]
           },
           {
@@ -2799,9 +3189,21 @@
             "supports": [
               "29 Nov 2026 quota/subject-choice update and revised unit criteria"
             ]
+          },
+          {
+            "sourceId": "src-jnu-application-start-report-2026-11-26",
+            "supports": [
+              "Applications began on 25 Nov at 12:00 and HSC 2026 is required."
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admit-card-window-report",
+            "supports": [
+              "Reported admit-card download window 18–25 Dec."
+            ]
           }
         ],
-        "changeNote": "Unit-wise seat and GPA/service-charge details from the 29 November update have been added. The signed circular's HSC passing-year and opening timestamp conflict with the live portal; keep JnU details Pending Review until the university reconciles those conflicts."
+        "changeNote": "২৫ নভেম্বর ২০২৬ দুপুর ১২টায় আবেদন শুরু; ১০ ডিসেম্বর শেষ। সংশোধিত eligibility-তে SSC 2023/2024 ও HSC 2026 রাখা হয়েছে; সাধারণ HSC 2025 second-time প্রার্থী eligible নয়। Admit-card window ১৮–২৫ ডিসেম্বর reported."
       },
       "eligibility": {
         "eligibleSscYears": [
@@ -2812,12 +3214,12 @@
           2026
         ],
         "notes": [
-          "২০২৬ সালের HSC/সমমান উত্তীর্ণদের কথা ইংরেজি বিজ্ঞপ্তিতে বলা হয়েছে; বাংলা অংশে HSC পাসের বছর ২০২৫ লেখা—কর্তৃপক্ষের স্পষ্টীকরণ প্রয়োজন।",
-          "HSC/সমমান সম্পূরক পরীক্ষা ২০২৬-এ সর্বোচ্চ ২ বিষয়ে অনুত্তীর্ণ প্রার্থীরা SSC ও সংশ্লিষ্ট ইউনিটের শর্ত সাপেক্ষে আবেদন করতে পারে; সম্পূরক ফলের পর ইউনিটের যোগ্যতা পূরণ না করলে আবেদন বাতিল হবে।",
-          "ইউনিটভিত্তিক GPA/বিষয়-শর্ত ভর্তি পোর্টালের নির্দেশিকা অনুযায়ী; এই সার্কুলারে বিস্তারিত GPA সীমা দেওয়া নেই।",
+          "SSC 2023 বা 2024 এবং HSC/সমমান 2026-এ উত্তীর্ণ প্রার্থীরা আবেদনযোগ্য; HSC 2025 পাস করা সাধারণ second-time প্রার্থী গ্রহণযোগ্য নয়।",
+          "HSC 2026-এর supplementary পরীক্ষায় সর্বোচ্চ দুই বিষয়ে অনুত্তীর্ণ প্রার্থীরা সংশ্লিষ্ট শর্তে আবেদন করতে পারে; ফল প্রকাশের পর ইউনিটের সব যোগ্যতা পূরণ না হলে আবেদন বাতিল হবে।",
           "Unit A: combined GPA 7.00, minimum 3.00 separately.",
           "Quota আবেদন subject choice-এর সময়; minimum 24/72 এবং প্রতিটি বিষয়ে অন্তত 25% pass শর্ত 29 November 2026 quota update-এ উল্লেখিত।"
-        ]
+        ],
+        "secondTimeAllowed": false
       },
       "seats": 888
     },
@@ -2827,29 +3229,36 @@
       "unitGroup": "Unit E — Fine Arts",
       "application": {
         "applicationUrl": "https://admission.jnu.ac.bd",
-        "opensAt": "2026-11-22T10:00:00+06:00",
+        "opensAt": "2026-11-25T12:00:00+06:00",
         "closesAt": "2026-12-10T23:59:00+06:00",
         "feeBDT": 1515,
-        "feeNote": "সার্ভিস চার্জসহ মোট আবেদন ফি 1,515 টাকা।"
+        "feeNote": "সার্ভিস চার্জসহ মোট আবেদন ফি 1,515 টাকা।",
+        "status": "officially_confirmed"
       },
       "exam": {
         "startsAt": "2027-01-08T10:00:00+06:00",
         "endsAt": "2027-01-08T11:30:00+06:00",
-        "dateOnly": "2027-01-08"
+        "dateOnly": "2027-01-08",
+        "admitCard": {
+          "availableFrom": "2026-12-18",
+          "availableUntil": "2026-12-25",
+          "url": "https://admission.jnu.ac.bd/"
+        }
       },
       "circularIds": [
         "JnU-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process",
-              "signed circular: SSC 2023/2024, English HSC 2026 / Bengali HSC 2025 discrepancy, supplementary candidate provision"
+              "signed circular: SSC 2023/2024, English HSC 2026 / Bengali HSC 2025 discrepancy, supplementary candidate provision",
+              "Signed 2026–27 admission circular."
             ]
           },
           {
@@ -2862,7 +3271,8 @@
           {
             "sourceId": "src-jnu-launch-news",
             "supports": [
-              "Official 29 Nov news reports the online admission process was inaugurated on 25 Nov; it does not resolve the portal's 22 Nov timestamp or HSC-year conflict."
+              "Official 29 Nov news reports the online admission process was inaugurated on 25 Nov; it does not resolve the portal's 22 Nov timestamp or HSC-year conflict.",
+              "Official university news confirms process inaugurated on 25 Nov."
             ]
           },
           {
@@ -2870,9 +3280,21 @@
             "supports": [
               "29 Nov 2026 quota/subject-choice update and revised unit criteria"
             ]
+          },
+          {
+            "sourceId": "src-jnu-application-start-report-2026-11-26",
+            "supports": [
+              "Applications began on 25 Nov at 12:00 and HSC 2026 is required."
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admit-card-window-report",
+            "supports": [
+              "Reported admit-card download window 18–25 Dec."
+            ]
           }
         ],
-        "changeNote": "Unit-wise seat and GPA/service-charge details from the 29 November update have been added. The signed circular's HSC passing-year and opening timestamp conflict with the live portal; keep JnU details Pending Review until the university reconciles those conflicts."
+        "changeNote": "২৫ নভেম্বর ২০২৬ দুপুর ১২টায় আবেদন শুরু; ১০ ডিসেম্বর শেষ। সংশোধিত eligibility-তে SSC 2023/2024 ও HSC 2026 রাখা হয়েছে; সাধারণ HSC 2025 second-time প্রার্থী eligible নয়। Admit-card window ১৮–২৫ ডিসেম্বর reported."
       },
       "eligibility": {
         "eligibleSscYears": [
@@ -2883,12 +3305,12 @@
           2026
         ],
         "notes": [
-          "২০২৬ সালের HSC/সমমান উত্তীর্ণদের কথা ইংরেজি বিজ্ঞপ্তিতে বলা হয়েছে; বাংলা অংশে HSC পাসের বছর ২০২৫ লেখা—কর্তৃপক্ষের স্পষ্টীকরণ প্রয়োজন।",
-          "HSC/সমমান সম্পূরক পরীক্ষা ২০২৬-এ সর্বোচ্চ ২ বিষয়ে অনুত্তীর্ণ প্রার্থীরা SSC ও সংশ্লিষ্ট ইউনিটের শর্ত সাপেক্ষে আবেদন করতে পারে; সম্পূরক ফলের পর ইউনিটের যোগ্যতা পূরণ না করলে আবেদন বাতিল হবে।",
-          "ইউনিটভিত্তিক GPA/বিষয়-শর্ত ভর্তি পোর্টালের নির্দেশিকা অনুযায়ী; এই সার্কুলারে বিস্তারিত GPA সীমা দেওয়া নেই।",
+          "SSC 2023 বা 2024 এবং HSC/সমমান 2026-এ উত্তীর্ণ প্রার্থীরা আবেদনযোগ্য; HSC 2025 পাস করা সাধারণ second-time প্রার্থী গ্রহণযোগ্য নয়।",
+          "HSC 2026-এর supplementary পরীক্ষায় সর্বোচ্চ দুই বিষয়ে অনুত্তীর্ণ প্রার্থীরা সংশ্লিষ্ট শর্তে আবেদন করতে পারে; ফল প্রকাশের পর ইউনিটের সব যোগ্যতা পূরণ না হলে আবেদন বাতিল হবে।",
           "Unit E: combined GPA 5.50, minimum 2.50 separately.",
           "Quota আবেদন subject choice-এর সময়; minimum 24/72 এবং প্রতিটি বিষয়ে অন্তত 25% pass শর্ত 29 November 2026 quota update-এ উল্লেখিত।"
-        ]
+        ],
+        "secondTimeAllowed": false
       },
       "seats": 63
     },
@@ -2898,29 +3320,36 @@
       "unitGroup": "Unit B",
       "application": {
         "applicationUrl": "https://admission.jnu.ac.bd",
-        "opensAt": "2026-11-22T10:00:00+06:00",
+        "opensAt": "2026-11-25T12:00:00+06:00",
         "closesAt": "2026-12-10T23:59:00+06:00",
         "feeBDT": 1212,
-        "feeNote": "সার্ভিস চার্জসহ মোট আবেদন ফি 1,212 টাকা।"
+        "feeNote": "সার্ভিস চার্জসহ মোট আবেদন ফি 1,212 টাকা।",
+        "status": "officially_confirmed"
       },
       "exam": {
         "startsAt": "2027-01-15T10:00:00+06:00",
         "endsAt": "2027-01-15T11:00:00+06:00",
-        "dateOnly": "2027-01-15"
+        "dateOnly": "2027-01-15",
+        "admitCard": {
+          "availableFrom": "2026-12-18",
+          "availableUntil": "2026-12-25",
+          "url": "https://admission.jnu.ac.bd/"
+        }
       },
       "circularIds": [
         "JnU-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process",
-              "signed circular: SSC 2023/2024, English HSC 2026 / Bengali HSC 2025 discrepancy, supplementary candidate provision"
+              "signed circular: SSC 2023/2024, English HSC 2026 / Bengali HSC 2025 discrepancy, supplementary candidate provision",
+              "Signed 2026–27 admission circular."
             ]
           },
           {
@@ -2933,7 +3362,8 @@
           {
             "sourceId": "src-jnu-launch-news",
             "supports": [
-              "Official 29 Nov news reports the online admission process was inaugurated on 25 Nov; it does not resolve the portal's 22 Nov timestamp or HSC-year conflict."
+              "Official 29 Nov news reports the online admission process was inaugurated on 25 Nov; it does not resolve the portal's 22 Nov timestamp or HSC-year conflict.",
+              "Official university news confirms process inaugurated on 25 Nov."
             ]
           },
           {
@@ -2941,9 +3371,21 @@
             "supports": [
               "29 Nov 2026 quota/subject-choice update and revised unit criteria"
             ]
+          },
+          {
+            "sourceId": "src-jnu-application-start-report-2026-11-26",
+            "supports": [
+              "Applications began on 25 Nov at 12:00 and HSC 2026 is required."
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admit-card-window-report",
+            "supports": [
+              "Reported admit-card download window 18–25 Dec."
+            ]
           }
         ],
-        "changeNote": "Unit-wise seat and GPA/service-charge details from the 29 November update have been added. The signed circular's HSC passing-year and opening timestamp conflict with the live portal; keep JnU details Pending Review until the university reconciles those conflicts."
+        "changeNote": "২৫ নভেম্বর ২০২৬ দুপুর ১২টায় আবেদন শুরু; ১০ ডিসেম্বর শেষ। সংশোধিত eligibility-তে SSC 2023/2024 ও HSC 2026 রাখা হয়েছে; সাধারণ HSC 2025 second-time প্রার্থী eligible নয়। Admit-card window ১৮–২৫ ডিসেম্বর reported."
       },
       "eligibility": {
         "eligibleSscYears": [
@@ -2954,12 +3396,12 @@
           2026
         ],
         "notes": [
-          "২০২৬ সালের HSC/সমমান উত্তীর্ণদের কথা ইংরেজি বিজ্ঞপ্তিতে বলা হয়েছে; বাংলা অংশে HSC পাসের বছর ২০২৫ লেখা—কর্তৃপক্ষের স্পষ্টীকরণ প্রয়োজন।",
-          "HSC/সমমান সম্পূরক পরীক্ষা ২০২৬-এ সর্বোচ্চ ২ বিষয়ে অনুত্তীর্ণ প্রার্থীরা SSC ও সংশ্লিষ্ট ইউনিটের শর্ত সাপেক্ষে আবেদন করতে পারে; সম্পূরক ফলের পর ইউনিটের যোগ্যতা পূরণ না করলে আবেদন বাতিল হবে।",
-          "ইউনিটভিত্তিক GPA/বিষয়-শর্ত ভর্তি পোর্টালের নির্দেশিকা অনুযায়ী; এই সার্কুলারে বিস্তারিত GPA সীমা দেওয়া নেই।",
+          "SSC 2023 বা 2024 এবং HSC/সমমান 2026-এ উত্তীর্ণ প্রার্থীরা আবেদনযোগ্য; HSC 2025 পাস করা সাধারণ second-time প্রার্থী গ্রহণযোগ্য নয়।",
+          "HSC 2026-এর supplementary পরীক্ষায় সর্বোচ্চ দুই বিষয়ে অনুত্তীর্ণ প্রার্থীরা সংশ্লিষ্ট শর্তে আবেদন করতে পারে; ফল প্রকাশের পর ইউনিটের সব যোগ্যতা পূরণ না হলে আবেদন বাতিল হবে।",
           "Unit B: combined GPA 6.00, minimum 2.75 separately.",
           "Quota আবেদন subject choice-এর সময়; minimum 24/72 এবং প্রতিটি বিষয়ে অন্তত 25% pass শর্ত 29 November 2026 quota update-এ উল্লেখিত।"
-        ]
+        ],
+        "secondTimeAllowed": false
       },
       "seats": 825
     },
@@ -2969,29 +3411,36 @@
       "unitGroup": "Unit C",
       "application": {
         "applicationUrl": "https://admission.jnu.ac.bd",
-        "opensAt": "2026-11-22T10:00:00+06:00",
+        "opensAt": "2026-11-25T12:00:00+06:00",
         "closesAt": "2026-12-10T23:59:00+06:00",
         "feeBDT": 1212,
-        "feeNote": "সার্ভিস চার্জসহ মোট আবেদন ফি 1,212 টাকা।"
+        "feeNote": "সার্ভিস চার্জসহ মোট আবেদন ফি 1,212 টাকা।",
+        "status": "officially_confirmed"
       },
       "exam": {
         "startsAt": "2027-01-22T10:00:00+06:00",
         "endsAt": "2027-01-22T11:00:00+06:00",
-        "dateOnly": "2027-01-22"
+        "dateOnly": "2027-01-22",
+        "admitCard": {
+          "availableFrom": "2026-12-18",
+          "availableUntil": "2026-12-25",
+          "url": "https://admission.jnu.ac.bd/"
+        }
       },
       "circularIds": [
         "JnU-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process",
-              "signed circular: SSC 2023/2024, English HSC 2026 / Bengali HSC 2025 discrepancy, supplementary candidate provision"
+              "signed circular: SSC 2023/2024, English HSC 2026 / Bengali HSC 2025 discrepancy, supplementary candidate provision",
+              "Signed 2026–27 admission circular."
             ]
           },
           {
@@ -3004,7 +3453,8 @@
           {
             "sourceId": "src-jnu-launch-news",
             "supports": [
-              "Official 29 Nov news reports the online admission process was inaugurated on 25 Nov; it does not resolve the portal's 22 Nov timestamp or HSC-year conflict."
+              "Official 29 Nov news reports the online admission process was inaugurated on 25 Nov; it does not resolve the portal's 22 Nov timestamp or HSC-year conflict.",
+              "Official university news confirms process inaugurated on 25 Nov."
             ]
           },
           {
@@ -3012,9 +3462,21 @@
             "supports": [
               "29 Nov 2026 quota/subject-choice update and revised unit criteria"
             ]
+          },
+          {
+            "sourceId": "src-jnu-application-start-report-2026-11-26",
+            "supports": [
+              "Applications began on 25 Nov at 12:00 and HSC 2026 is required."
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admit-card-window-report",
+            "supports": [
+              "Reported admit-card download window 18–25 Dec."
+            ]
           }
         ],
-        "changeNote": "Unit-wise seat and GPA/service-charge details from the 29 November update have been added. The signed circular's HSC passing-year and opening timestamp conflict with the live portal; keep JnU details Pending Review until the university reconciles those conflicts."
+        "changeNote": "২৫ নভেম্বর ২০২৬ দুপুর ১২টায় আবেদন শুরু; ১০ ডিসেম্বর শেষ। সংশোধিত eligibility-তে SSC 2023/2024 ও HSC 2026 রাখা হয়েছে; সাধারণ HSC 2025 second-time প্রার্থী eligible নয়। Admit-card window ১৮–২৫ ডিসেম্বর reported."
       },
       "eligibility": {
         "eligibleSscYears": [
@@ -3025,12 +3487,12 @@
           2026
         ],
         "notes": [
-          "২০২৬ সালের HSC/সমমান উত্তীর্ণদের কথা ইংরেজি বিজ্ঞপ্তিতে বলা হয়েছে; বাংলা অংশে HSC পাসের বছর ২০২৫ লেখা—কর্তৃপক্ষের স্পষ্টীকরণ প্রয়োজন।",
-          "HSC/সমমান সম্পূরক পরীক্ষা ২০২৬-এ সর্বোচ্চ ২ বিষয়ে অনুত্তীর্ণ প্রার্থীরা SSC ও সংশ্লিষ্ট ইউনিটের শর্ত সাপেক্ষে আবেদন করতে পারে; সম্পূরক ফলের পর ইউনিটের যোগ্যতা পূরণ না করলে আবেদন বাতিল হবে।",
-          "ইউনিটভিত্তিক GPA/বিষয়-শর্ত ভর্তি পোর্টালের নির্দেশিকা অনুযায়ী; এই সার্কুলারে বিস্তারিত GPA সীমা দেওয়া নেই।",
+          "SSC 2023 বা 2024 এবং HSC/সমমান 2026-এ উত্তীর্ণ প্রার্থীরা আবেদনযোগ্য; HSC 2025 পাস করা সাধারণ second-time প্রার্থী গ্রহণযোগ্য নয়।",
+          "HSC 2026-এর supplementary পরীক্ষায় সর্বোচ্চ দুই বিষয়ে অনুত্তীর্ণ প্রার্থীরা সংশ্লিষ্ট শর্তে আবেদন করতে পারে; ফল প্রকাশের পর ইউনিটের সব যোগ্যতা পূরণ না হলে আবেদন বাতিল হবে।",
           "Unit C: combined GPA 6.50, minimum 3.00 separately.",
           "Quota আবেদন subject choice-এর সময়; minimum 24/72 এবং প্রতিটি বিষয়ে অন্তত 25% pass শর্ত 29 November 2026 quota update-এ উল্লেখিত।"
-        ]
+        ],
+        "secondTimeAllowed": false
       },
       "seats": 546
     },
@@ -3040,29 +3502,36 @@
       "unitGroup": "Unit D",
       "application": {
         "applicationUrl": "https://admission.jnu.ac.bd",
-        "opensAt": "2026-11-22T10:00:00+06:00",
+        "opensAt": "2026-11-25T12:00:00+06:00",
         "closesAt": "2026-12-10T23:59:00+06:00",
         "feeBDT": 1212,
-        "feeNote": "সার্ভিস চার্জসহ মোট আবেদন ফি 1,212 টাকা।"
+        "feeNote": "সার্ভিস চার্জসহ মোট আবেদন ফি 1,212 টাকা।",
+        "status": "officially_confirmed"
       },
       "exam": {
         "startsAt": "2027-01-23T10:00:00+06:00",
         "endsAt": "2027-01-23T11:00:00+06:00",
-        "dateOnly": "2027-01-23"
+        "dateOnly": "2027-01-23",
+        "admitCard": {
+          "availableFrom": "2026-12-18",
+          "availableUntil": "2026-12-25",
+          "url": "https://admission.jnu.ac.bd/"
+        }
       },
       "circularIds": [
         "JnU-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process",
-              "signed circular: SSC 2023/2024, English HSC 2026 / Bengali HSC 2025 discrepancy, supplementary candidate provision"
+              "signed circular: SSC 2023/2024, English HSC 2026 / Bengali HSC 2025 discrepancy, supplementary candidate provision",
+              "Signed 2026–27 admission circular."
             ]
           },
           {
@@ -3075,7 +3544,8 @@
           {
             "sourceId": "src-jnu-launch-news",
             "supports": [
-              "Official 29 Nov news reports the online admission process was inaugurated on 25 Nov; it does not resolve the portal's 22 Nov timestamp or HSC-year conflict."
+              "Official 29 Nov news reports the online admission process was inaugurated on 25 Nov; it does not resolve the portal's 22 Nov timestamp or HSC-year conflict.",
+              "Official university news confirms process inaugurated on 25 Nov."
             ]
           },
           {
@@ -3083,9 +3553,21 @@
             "supports": [
               "29 Nov 2026 quota/subject-choice update and revised unit criteria"
             ]
+          },
+          {
+            "sourceId": "src-jnu-application-start-report-2026-11-26",
+            "supports": [
+              "Applications began on 25 Nov at 12:00 and HSC 2026 is required."
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admit-card-window-report",
+            "supports": [
+              "Reported admit-card download window 18–25 Dec."
+            ]
           }
         ],
-        "changeNote": "Unit-wise seat and GPA/service-charge details from the 29 November update have been added. The signed circular's HSC passing-year and opening timestamp conflict with the live portal; keep JnU details Pending Review until the university reconciles those conflicts."
+        "changeNote": "২৫ নভেম্বর ২০২৬ দুপুর ১২টায় আবেদন শুরু; ১০ ডিসেম্বর শেষ। সংশোধিত eligibility-তে SSC 2023/2024 ও HSC 2026 রাখা হয়েছে; সাধারণ HSC 2025 second-time প্রার্থী eligible নয়। Admit-card window ১৮–২৫ ডিসেম্বর reported."
       },
       "eligibility": {
         "eligibleSscYears": [
@@ -3096,12 +3578,12 @@
           2026
         ],
         "notes": [
-          "২০২৬ সালের HSC/সমমান উত্তীর্ণদের কথা ইংরেজি বিজ্ঞপ্তিতে বলা হয়েছে; বাংলা অংশে HSC পাসের বছর ২০২৫ লেখা—কর্তৃপক্ষের স্পষ্টীকরণ প্রয়োজন।",
-          "HSC/সমমান সম্পূরক পরীক্ষা ২০২৬-এ সর্বোচ্চ ২ বিষয়ে অনুত্তীর্ণ প্রার্থীরা SSC ও সংশ্লিষ্ট ইউনিটের শর্ত সাপেক্ষে আবেদন করতে পারে; সম্পূরক ফলের পর ইউনিটের যোগ্যতা পূরণ না করলে আবেদন বাতিল হবে।",
-          "ইউনিটভিত্তিক GPA/বিষয়-শর্ত ভর্তি পোর্টালের নির্দেশিকা অনুযায়ী; এই সার্কুলারে বিস্তারিত GPA সীমা দেওয়া নেই।",
+          "SSC 2023 বা 2024 এবং HSC/সমমান 2026-এ উত্তীর্ণ প্রার্থীরা আবেদনযোগ্য; HSC 2025 পাস করা সাধারণ second-time প্রার্থী গ্রহণযোগ্য নয়।",
+          "HSC 2026-এর supplementary পরীক্ষায় সর্বোচ্চ দুই বিষয়ে অনুত্তীর্ণ প্রার্থীরা সংশ্লিষ্ট শর্তে আবেদন করতে পারে; ফল প্রকাশের পর ইউনিটের সব যোগ্যতা পূরণ না হলে আবেদন বাতিল হবে।",
           "Unit D: combined GPA 6.00, minimum 2.75 separately.",
           "Quota আবেদন subject choice-এর সময়; minimum 24/72 এবং প্রতিটি বিষয়ে অন্তত 25% pass শর্ত 29 November 2026 quota update-এ উল্লেখিত।"
-        ]
+        ],
+        "secondTimeAllowed": false
       },
       "seats": 635
     },
@@ -3319,7 +3801,12 @@
       },
       "exam": {
         "dateOnly": "2027-01-30",
-        "venue": "Main-unit exam centres: University of Chittagong (CU), University of Dhaka (DU), and University of Rajshahi (RU)."
+        "venue": "Main-unit exam centres: University of Chittagong (CU), University of Dhaka (DU), and University of Rajshahi (RU).",
+        "centerIds": [
+          "CU-CAMPUS",
+          "CU-DU",
+          "CU-RU"
+        ]
       },
       "circularIds": [],
       "verification": {
@@ -3372,7 +3859,12 @@
       },
       "exam": {
         "dateOnly": "2027-02-05",
-        "venue": "Main-unit exam centres: University of Chittagong (CU), University of Dhaka (DU), and University of Rajshahi (RU)."
+        "venue": "Main-unit exam centres: University of Chittagong (CU), University of Dhaka (DU), and University of Rajshahi (RU).",
+        "centerIds": [
+          "CU-CAMPUS",
+          "CU-DU",
+          "CU-RU"
+        ]
       },
       "circularIds": [],
       "verification": {
@@ -3425,7 +3917,12 @@
       },
       "exam": {
         "dateOnly": "2027-01-29",
-        "venue": "Main-unit exam centres: University of Chittagong (CU), University of Dhaka (DU), and University of Rajshahi (RU)."
+        "venue": "Main-unit exam centres: University of Chittagong (CU), University of Dhaka (DU), and University of Rajshahi (RU).",
+        "centerIds": [
+          "CU-CAMPUS",
+          "CU-DU",
+          "CU-RU"
+        ]
       },
       "circularIds": [],
       "verification": {
@@ -3478,7 +3975,12 @@
       },
       "exam": {
         "dateOnly": "2027-02-06",
-        "venue": "Main-unit exam centres: University of Chittagong (CU), University of Dhaka (DU), and University of Rajshahi (RU)."
+        "venue": "Main-unit exam centres: University of Chittagong (CU), University of Dhaka (DU), and University of Rajshahi (RU).",
+        "centerIds": [
+          "CU-CAMPUS",
+          "CU-DU",
+          "CU-RU"
+        ]
       },
       "circularIds": [],
       "verification": {
@@ -3530,7 +4032,10 @@
         "feePaymentDeadlineOn": "2027-01-12"
       },
       "exam": {
-        "dateOnly": "2027-02-03"
+        "dateOnly": "2027-02-03",
+        "centerIds": [
+          "CU-CAMPUS"
+        ]
       },
       "circularIds": [],
       "verification": {
@@ -3565,7 +4070,10 @@
         "feePaymentDeadlineOn": "2027-01-12"
       },
       "exam": {
-        "dateOnly": "2027-02-04"
+        "dateOnly": "2027-02-04",
+        "centerIds": [
+          "CU-CAMPUS"
+        ]
       },
       "circularIds": [],
       "verification": {
@@ -3600,7 +4108,10 @@
         "feePaymentDeadlineOn": "2027-01-12"
       },
       "exam": {
-        "dateOnly": "2027-02-08"
+        "dateOnly": "2027-02-08",
+        "centerIds": [
+          "CU-CAMPUS"
+        ]
       },
       "circularIds": [],
       "verification": {
@@ -3773,25 +4284,27 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-sust-reschedule",
             "supports": [
               "SUST press release dated 1 November 2026",
-              "Third-party mirror only; not direct official confirmation."
+              "Third-party mirror only; not direct official confirmation.",
+              "SUST press release dated 1 Nov 2026 reports 17–18 Jan 2027."
             ]
           },
           {
             "sourceId": "src-sust-official",
             "supports": [
               "issuing university",
-              "Official site returned 403 in the 1 Dec audit."
+              "Official site returned 403 in the 1 Dec audit.",
+              "Issuing university; official site was not readable during this audit."
             ]
           }
         ],
-        "changeNote": "The reported 17–18 Jan dates come from a third-party press-release copy; direct official SUST confirmation was unavailable (403)."
+        "changeNote": "পরীক্ষার তারিখ ১৭–১৮ জানুয়ারি ২০২৭ হিসেবে ঘোষণা হয়েছে; unit-wise allocation and application window remain unpublished."
       }
     },
     {
@@ -3802,7 +4315,7 @@
       "application": {
         "applicationUrl": "https://ugadmission.buet.ac.bd/",
         "feePaymentDeadlineOn": "2027-01-08",
-        "status": "pending_review",
+        "status": "authority_announced",
         "opensAt": "2026-12-01T10:00:00+06:00",
         "closesAt": "2027-01-07T15:00:00+06:00",
         "feeBDT": 1500,
@@ -3810,17 +4323,17 @@
         "feePaymentDeadlineAt": "2027-01-08T15:00:00+06:00"
       },
       "exam": {
-        "dateOnly": "2027-01-16",
+        "dateOnly": "2027-02-01",
         "format": "Module A written 600 + Module B drawing 400",
-        "shortlistLimit": 10300,
-        "examFeeBDT": 1500
+        "shortlistLimit": 10000,
+        "shortlistAdditionalEnglishMediumReported": 300
       },
       "circularIds": [
         "BUET-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-buet-admission-portal",
@@ -3860,9 +4373,27 @@
             "supports": [
               "BUET notice published 5 Dec: exam date 16 Jan 2027"
             ]
+          },
+          {
+            "sourceId": "src-buet-reschedule-2026-11-18",
+            "supports": [
+              "Academic Council decision: exam moved to 1 Feb 2027."
+            ]
+          },
+          {
+            "sourceId": "src-buet-application-window-2026-12-01",
+            "supports": [
+              "Application opening/closing, payment deadline, exam date and seat count."
+            ]
+          },
+          {
+            "sourceId": "src-buet-reschedule-daily-campus-2026-11-18",
+            "supports": [
+              "Independent confirmation of the revised exam date."
+            ]
           }
         ],
-        "changeNote": "৫ ডিসেম্বরের BUET notice অনুযায়ী পরীক্ষা ১৬ জানুয়ারি ২০২৭ করা হয়েছে। একই notice-এ আবেদন-শেষ ও অন্যান্য বিস্তারিত পরবর্তী notice-এ দেওয়ার কথা বলা হয়েছে; তাই application window, fee, eligibility ও পুরোনো circular-নির্ভর অতিরিক্ত তথ্য Pending Review-তেই রাখা হয়েছে। Merit-list/result publication date is not provided in the latest notice, so the old 28 February estimate is removed."
+        "changeNote": "প্রাথমিক ১৬ জানুয়ারির তারিখ ১৮ নভেম্বর ২০২৬-এর Academic Council সিদ্ধান্তে ১ ফেব্রুয়ারি ২০২৭ করা হয়। ১ ডিসেম্বরের প্রকাশিত সূচি অনুযায়ী আবেদন ১ ডিসেম্বর ১০:০০ থেকে ৭ জানুয়ারি ১৫:০০, ফি জমা ৮ জানুয়ারি ১৫:০০। পূর্ণ BUET PDF সরাসরি যাচাই করা না যাওয়ায় authority_announced রাখা হয়েছে; পরীক্ষার ফি আলাদা করে যোগ করা হয়নি।"
       },
       "seatNote": "Reported total: 1,309 seats (1,305 regular + 4 reserved); foreign applicant count reported separately as 26.",
       "eligibility": {
@@ -3878,8 +4409,13 @@
         ],
         "minimumGradePointPerRequiredSubject": 5,
         "notes": [
-          "SSC GPA 4.00; HSC GPA 5.00 এবং উচ্চতর গণিত, পদার্থবিজ্ঞান ও রসায়নে পৃথক GP 5.00 — reported criteria, direct official circular confirmation pending.",
-          "প্রতিবেদনে ১০,০০০ প্রাথমিক + ৩০০ অপেক্ষমাণ প্রার্থী বাছাইয়ের কথা বলা হয়েছে।"
+          "SSC 2023 বা 2024; HSC/সমমান 2026.",
+          "Science background; Higher Mathematics, Physics and Chemistry are required.",
+          "Published reports describe selection of 10,000 candidates for the written test; up to 300 additional English-medium candidates are reported separately. Confirm candidate-specific rules against BUET's current official guide."
+        ],
+        "eligibleSscYears": [
+          2023,
+          2024
         ]
       }
     },
@@ -3897,37 +4433,47 @@
       "exam": {
         "dateOnly": "2027-02-05",
         "startsAt": "2027-02-05T11:00:00+06:00",
-        "venue": "Comilla University (CoU), University of Chittagong (CU), and University of Rajshahi (RU)."
+        "venue": "Comilla University (CoU), University of Chittagong (CU), and University of Rajshahi (RU).",
+        "durationMinutes": 60,
+        "endsAt": "2027-02-05T12:00:00+06:00",
+        "centerIds": [
+          "COU-CAMPUS",
+          "COU-CU",
+          "COU-RU"
+        ]
       },
       "circularIds": [
         "COU-EXAM-ANNOUNCEMENT-2026-27"
       ],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
             "supports": [
               "official unit-wise exam schedule",
-              "official unit-wise examination schedule"
+              "official unit-wise examination schedule",
+              "Official unit-wise dates and test times."
             ]
           },
           {
             "sourceId": "src-cou-application-press",
             "supports": [
               "official application window",
-              "official application period and fee"
+              "official application period and fee",
+              "Official application window."
             ]
           },
           {
             "sourceId": "src-cou-seats-gpa-update",
             "supports": [
-              "reported increase of 180 seats to 1,070 and revised unit-wise GPA criteria"
+              "reported increase of 180 seats to 1,070 and revised unit-wise GPA criteria",
+              "Reported 1,070 revised seat total and relaxed GPA requirements."
             ]
           }
         ],
-        "changeNote": "২৩ নভেম্বরের প্রকাশিত প্রতিবেদন অনুযায়ী CoU-তে ১৮০ আসন বৃদ্ধি, নতুন ইউনিটভিত্তিক আসন ও শিথিল GPA শর্ত যোগ করা হয়েছে; সরাসরি official updated circular প্রকাশিত হলে পুনরায় মিলিয়ে নিতে হবে।"
+        "changeNote": "Official press releases confirm application and unit-wise dates; unit table sums to 1,070 seats. Full revised admission circular is not directly available, so authority_announced remains."
       },
       "seats": 360,
       "eligibility": {
@@ -3936,7 +4482,8 @@
           "A Unit: minimum combined SSC+HSC GPA 6.50, with minimum 3.00 separately.",
           "HSC 2026 supplementary examination candidates may apply under the published relaxed conditions."
         ]
-      }
+      },
+      "seatNote": "কুমিল্লা বিশ্ববিদ্যালয়ের তিন ইউনিটে মোট ১,০৭০ আসন: A ৩৬০, B ৪৭০, C ২৪০।"
     },
     {
       "id": "CoU-B-2026-27",
@@ -3952,37 +4499,47 @@
       "exam": {
         "dateOnly": "2027-02-06",
         "startsAt": "2027-02-06T15:00:00+06:00",
-        "venue": "Comilla University (CoU), University of Chittagong (CU), and University of Rajshahi (RU)."
+        "venue": "Comilla University (CoU), University of Chittagong (CU), and University of Rajshahi (RU).",
+        "durationMinutes": 60,
+        "endsAt": "2027-02-06T16:00:00+06:00",
+        "centerIds": [
+          "COU-CAMPUS",
+          "COU-CU",
+          "COU-RU"
+        ]
       },
       "circularIds": [
         "COU-EXAM-ANNOUNCEMENT-2026-27"
       ],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
             "supports": [
               "official unit-wise exam schedule",
-              "official unit-wise examination schedule"
+              "official unit-wise examination schedule",
+              "Official unit-wise dates and test times."
             ]
           },
           {
             "sourceId": "src-cou-application-press",
             "supports": [
               "official application window",
-              "official application period and fee"
+              "official application period and fee",
+              "Official application window."
             ]
           },
           {
             "sourceId": "src-cou-seats-gpa-update",
             "supports": [
-              "reported increase of 180 seats to 1,070 and revised unit-wise GPA criteria"
+              "reported increase of 180 seats to 1,070 and revised unit-wise GPA criteria",
+              "Reported 1,070 revised seat total and relaxed GPA requirements."
             ]
           }
         ],
-        "changeNote": "২৩ নভেম্বরের প্রকাশিত প্রতিবেদন অনুযায়ী CoU-তে ১৮০ আসন বৃদ্ধি, নতুন ইউনিটভিত্তিক আসন ও শিথিল GPA শর্ত যোগ করা হয়েছে; সরাসরি official updated circular প্রকাশিত হলে পুনরায় মিলিয়ে নিতে হবে।"
+        "changeNote": "Official press releases confirm application and unit-wise dates; unit table sums to 1,070 seats. Full revised admission circular is not directly available, so authority_announced remains."
       },
       "seats": 470,
       "eligibility": {
@@ -3991,7 +4548,8 @@
           "B Unit: Humanities/Business combined GPA 5.50; Science combined GPA 6.00.",
           "HSC 2026 supplementary examination candidates may apply under the published relaxed conditions."
         ]
-      }
+      },
+      "seatNote": "কুমিল্লা বিশ্ববিদ্যালয়ের তিন ইউনিটে মোট ১,০৭০ আসন: A ৩৬০, B ৪৭০, C ২৪০।"
     },
     {
       "id": "CoU-C-2026-27",
@@ -4007,37 +4565,47 @@
       "exam": {
         "dateOnly": "2027-02-07",
         "startsAt": "2027-02-07T11:00:00+06:00",
-        "venue": "Comilla University (CoU), University of Chittagong (CU), and University of Rajshahi (RU)."
+        "venue": "Comilla University (CoU), University of Chittagong (CU), and University of Rajshahi (RU).",
+        "durationMinutes": 60,
+        "endsAt": "2027-02-07T12:00:00+06:00",
+        "centerIds": [
+          "COU-CAMPUS",
+          "COU-CU",
+          "COU-RU"
+        ]
       },
       "circularIds": [
         "COU-EXAM-ANNOUNCEMENT-2026-27"
       ],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
             "supports": [
               "official unit-wise exam schedule",
-              "official unit-wise examination schedule"
+              "official unit-wise examination schedule",
+              "Official unit-wise dates and test times."
             ]
           },
           {
             "sourceId": "src-cou-application-press",
             "supports": [
               "official application window",
-              "official application period and fee"
+              "official application period and fee",
+              "Official application window."
             ]
           },
           {
             "sourceId": "src-cou-seats-gpa-update",
             "supports": [
-              "reported increase of 180 seats to 1,070 and revised unit-wise GPA criteria"
+              "reported increase of 180 seats to 1,070 and revised unit-wise GPA criteria",
+              "Reported 1,070 revised seat total and relaxed GPA requirements."
             ]
           }
         ],
-        "changeNote": "২৩ নভেম্বরের প্রকাশিত প্রতিবেদন অনুযায়ী CoU-তে ১৮০ আসন বৃদ্ধি, নতুন ইউনিটভিত্তিক আসন ও শিথিল GPA শর্ত যোগ করা হয়েছে; সরাসরি official updated circular প্রকাশিত হলে পুনরায় মিলিয়ে নিতে হবে।"
+        "changeNote": "Official press releases confirm application and unit-wise dates; unit table sums to 1,070 seats. Full revised admission circular is not directly available, so authority_announced remains."
       },
       "seats": 240,
       "eligibility": {
@@ -4046,7 +4614,8 @@
           "C Unit: Humanities/Business combined GPA 5.50; Science combined GPA 6.00.",
           "HSC 2026 supplementary examination candidates may apply under the published relaxed conditions."
         ]
-      }
+      },
+      "seatNote": "কুমিল্লা বিশ্ববিদ্যালয়ের তিন ইউনিটে মোট ১,০৭০ আসন: A ৩৬০, B ৪৭০, C ২৪০।"
     },
     {
       "id": "RUET-ALL-2026-27",
@@ -4071,19 +4640,25 @@
         "seatPlanExpectedOn": "2027-01-17",
         "admitCardAvailableOn": "2027-01-20",
         "resultExpectedOn": "2027-02-08",
-        "resultDateTentative": true
+        "resultDateTentative": true,
+        "shortlistLimit": 18000,
+        "centerIds": [
+          "RUET-CAMPUS",
+          "RUET-BUET"
+        ]
       },
       "circularIds": [
         "RUET-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-date-bss",
             "supports": [
-              "Steering Committee decision and test date"
+              "Steering Committee decision and test date",
+              "Steering Committee admission test date."
             ]
           },
           {
@@ -4102,14 +4677,37 @@
           {
             "sourceId": "src-ruet-full-circular-report",
             "supports": [
-              "3 Dec report of full 2026–27 circular, seats, fees, application, milestones and exam schedule"
+              "3 Dec report of full 2026–27 circular, seats, fees, application, milestones and exam schedule",
+              "3 Dec report of full circular: SSC/HSC eligibility, 18,000 shortlist cap and exam schedule."
             ]
           }
         ],
-        "changeNote": "RUET-এর ২০২৬–২৭ ভর্তি সময়সূচি ৩ ডিসেম্বর স্বাক্ষরিত পূর্ণাঙ্গ বিজ্ঞপ্তি হিসেবে প্রকাশিত হয়েছে বলে ৪ ডিসেম্বরের DigiBangla প্রতিবেদন এবং BSS-এর Steering Committee-সংক্রান্ত প্রতিবেদনে সমর্থন পাওয়া যায়। সরকারি notice index-এ পূর্ণ PDF সরাসরি না পাওয়ায় authority_announced রাখা হয়েছে, officially_confirmed নয়।"
+        "changeNote": "৩ ডিসেম্বরের বিজ্ঞপ্তি-সংক্রান্ত রিপোর্টে SSC 2023/2024 GPA 4.00, HSC 2026-এর উচ্চতর গণিত/পদার্থ/রসায়নে মোট GP 13 এবং প্রতিটিতে 4.00; সর্বোচ্চ 18,000 জন shortlist-এর তথ্য যোগ করা হয়েছে। মূল official PDF সরাসরি পাওয়া যায়নি, তাই authority_announced."
       },
       "seats": 1235,
-      "seatNote": "RUET 2026–27 reported full circular: 1,235 undergraduate seats."
+      "seatNote": "RUET 2026–27 reported full circular: 1,235 undergraduate seats.",
+      "eligibility": {
+        "eligibleSscYears": [
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2026
+        ],
+        "minimumSscGpa": 4,
+        "requiredHscGroup": "Science",
+        "requiredHscSubjects": [
+          "Higher Mathematics",
+          "Physics",
+          "Chemistry"
+        ],
+        "minimumHscRequiredSubjectGpTotal": 13,
+        "minimumGradePointPerRequiredHscSubject": 4,
+        "notes": [
+          "SSC 2023 বা 2024 সালে বিজ্ঞান বিভাগ থেকে ন্যূনতম GPA 4.00.",
+          "HSC 2026: উচ্চতর গণিত, পদার্থবিজ্ঞান ও রসায়নে মোট GP অন্তত 13.00 এবং প্রতিটিতে ন্যূনতম GP 4.00."
+        ]
+      }
     },
     {
       "id": "AGRI-ALL-2026-27",
@@ -4129,14 +4727,18 @@
         "admitCard": {
           "url": "https://acas.edu.bd/",
           "availableFromOn": "2026-12-27"
-        }
+        },
+        "durationMinutes": 60,
+        "format": "100 MCQ, 100 marks, 60 minutes",
+        "negativeMarkPerWrong": 0.25,
+        "resultExpectedOn": "2027-01-07"
       },
       "circularIds": [
         "AGRI-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-official-circular",
@@ -4158,11 +4760,12 @@
           {
             "sourceId": "src-agri-2026-27-sau-copy",
             "supports": [
-              "signed official circular: 3,795 seats, BDT 1,600, minimum combined GPA 8, 25 Nov–15 Dec application, 2 Jan exam and 7 Jan result"
+              "signed official circular: 3,795 seats, BDT 1,600, minimum combined GPA 8, 25 Nov–15 Dec application, 2 Jan exam and 7 Jan result",
+              "Signed current guideline: application, fee, 3,795 seats, eligibility, exam and result dates."
             ]
           }
         ],
-        "changeNote": "আবেদন ফি ১,৬০০ টাকা, মোট আসন ৩,৭৯৫, ন্যূনতম combined GPA ৮, আবেদন ২৫ নভেম্বর–১৫ ডিসেম্বর, পরীক্ষা ২ জানুয়ারি ও ফল ৭ জানুয়ারি SAU-hosted signed guideline/ACAS portal-এ মিলেছে। তবে প্রবেশপত্রের তারিখে অমিল: signed PDF-এ ২১ ডিসেম্বর, live ACAS portal-এ ২৭ ডিসেম্বর; portal-এর বর্তমান ধাপ ২৭ ডিসেম্বর হিসেবে রাখা হলেও এ অংশ Pending Review।"
+        "changeNote": "25 Nov signed SAU-hosted guideline confirms 3,795 seats, BDT 1,600 fee, 100-MCQ test and 7 Jan result. Admit-card date conflict remains separately tracked."
       },
       "seats": 3795,
       "seatNote": "SAU-hosted signed Agricultural Cluster 2026–27 guideline: 9 universities, total 3,795 seats.",
@@ -4207,10 +4810,12 @@
         "startsAt": "2027-01-02T11:00:00+06:00",
         "endsAt": "2027-01-02T12:00:00+06:00"
       },
-      "circularIds": [],
+      "circularIds": [
+        "AGRI-CIRCULAR-2026-27"
+      ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-bau-circular",
@@ -4234,7 +4839,8 @@
           {
             "sourceId": "src-agri-2026-27-sau-copy",
             "supports": [
-              "updated signed 2026–27 ACAS/SAU circular: common application fee BDT 1,600 and BAU seat count"
+              "updated signed 2026–27 ACAS/SAU circular: common application fee BDT 1,600 and BAU seat count",
+              "Shared signed Agricultural Cluster eligibility and BAU seat allocation."
             ]
           }
         ],
@@ -4263,7 +4869,8 @@
         "requiredHscGroup": "Science",
         "notes": [
           "২০২৫ সালে SSC/সমমান মানোন্নয়ন পরীক্ষায় উত্তীর্ণ প্রার্থীরাও আবেদন করতে পারবেন।"
-        ]
+        ],
+        "minimumCombinedGpa": 8
       }
     },
     {
@@ -4291,14 +4898,27 @@
         "totalMarks": 200,
         "passMark": 40,
         "mcqMarks": 100,
-        "gpaMarks": 100
+        "gpaMarks": 100,
+        "attendanceSheet": {
+          "availableFrom": "2026-12-15",
+          "availableUntil": "2026-12-17",
+          "url": "https://dgme.teletalk.com.bd/"
+        },
+        "subjectMarks": {
+          "Biology": 30,
+          "Chemistry": 25,
+          "Physics": 15,
+          "English": 15,
+          "General knowledge, professional aptitude and human qualities": 15
+        },
+        "negativeMarkPerWrong": 0.25
       },
       "circularIds": [
         "MBBS-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-medical-dgme",
@@ -4316,8 +4936,21 @@
             "supports": [
               "reported public/private MBBS seat totals and college count"
             ]
+          },
+          {
+            "sourceId": "src-medical-test-instructions-2026-27",
+            "supports": [
+              "Official subject marks, negative marking and pass mark."
+            ]
+          },
+          {
+            "sourceId": "src-medical-attendance-sheet-report",
+            "supports": [
+              "Attendance sheet download 15–17 Dec."
+            ]
           }
-        ]
+        ],
+        "changeNote": "DGME official instruction PDF supplies subject-wise marks, negative marking and pass mark. Attendance sheets are downloadable 15–17 Dec; admit-card availability begins 14 Dec."
       },
       "eligibility": {
         "eligibleHscYears": [
@@ -4333,8 +4966,12 @@
           "Chemistry"
         ],
         "notes": [
-          "পার্বত্য চট্টগ্রামের উপজাতীয় ও পার্বত্য জেলার অ-উপজাতীয় প্রার্থীদের জন্য পৃথক GPA শর্ত প্রযোজ্য।"
-        ]
+          "পার্বত্য চট্টগ্রামের উপজাতীয় ও পার্বত্য জেলার অ-উপজাতীয় প্রার্থীদের জন্য পৃথক GPA শর্ত প্রযোজ্য।",
+          "HSC 2025 candidates: total merit score থেকে ৩ নম্বর কর্তন.",
+          "আগের শিক্ষাবর্ষে সরকারি মেডিকেল/ডেন্টাল কলেজ বা ইউনিটে ভর্তি থাকলে মোট merit score থেকে ৫ নম্বর কর্তন।"
+        ],
+        "secondTimeDeduction": 3,
+        "previouslyAdmittedPublicMedicalDentalDeduction": 5
       },
       "seats": 5270,
       "seatNote": "Government MBBS: 5,270 seats across 40 colleges (including 3 new colleges); private MBBS: 5,846 seats."
@@ -4364,14 +5001,27 @@
         "totalMarks": 200,
         "passMark": 40,
         "mcqMarks": 100,
-        "gpaMarks": 100
+        "gpaMarks": 100,
+        "attendanceSheet": {
+          "availableFrom": "2026-12-15",
+          "availableUntil": "2026-12-17",
+          "url": "https://dgme.teletalk.com.bd/"
+        },
+        "subjectMarks": {
+          "Biology": 30,
+          "Chemistry": 25,
+          "Physics": 15,
+          "English": 15,
+          "General knowledge, professional aptitude and human qualities": 15
+        },
+        "negativeMarkPerWrong": 0.25
       },
       "circularIds": [
         "BDS-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-medical-dgme",
@@ -4389,8 +5039,21 @@
             "supports": [
               "reported public and private BDS seat totals"
             ]
+          },
+          {
+            "sourceId": "src-medical-test-instructions-2026-27",
+            "supports": [
+              "Official subject marks, negative marking and pass mark."
+            ]
+          },
+          {
+            "sourceId": "src-medical-attendance-sheet-report",
+            "supports": [
+              "Attendance sheet download 15–17 Dec."
+            ]
           }
-        ]
+        ],
+        "changeNote": "DGME official instruction PDF supplies subject-wise marks, negative marking and pass mark. Attendance sheets are downloadable 15–17 Dec; admit-card availability begins 14 Dec."
       },
       "eligibility": {
         "eligibleHscYears": [
@@ -4406,8 +5069,12 @@
           "Chemistry"
         ],
         "notes": [
-          "পার্বত্য চট্টগ্রামের উপজাতীয় ও পার্বত্য জেলার অ-উপজাতীয় প্রার্থীদের জন্য পৃথক GPA শর্ত প্রযোজ্য।"
-        ]
+          "পার্বত্য চট্টগ্রামের উপজাতীয় ও পার্বত্য জেলার অ-উপজাতীয় প্রার্থীদের জন্য পৃথক GPA শর্ত প্রযোজ্য।",
+          "HSC 2025 candidates: total merit score থেকে ৩ নম্বর কর্তন.",
+          "আগের শিক্ষাবর্ষে সরকারি মেডিকেল/ডেন্টাল কলেজ বা ইউনিটে ভর্তি থাকলে মোট merit score থেকে ৫ নম্বর কর্তন।"
+        ],
+        "secondTimeDeduction": 3,
+        "previouslyAdmittedPublicMedicalDentalDeduction": 5
       },
       "seats": 545,
       "seatNote": "Government BDS: 545 seats; private BDS: 1,360 seats."
@@ -4459,45 +5126,103 @@
         "opensAt": "2026-12-21T10:00:00+06:00",
         "closesAt": "2027-01-14T23:59:00+06:00",
         "secondTimeAllowed": true,
-        "status": "authority_announced"
+        "status": "authority_announced",
+        "feeBDT": 1300,
+        "feeOptions": [
+          {
+            "combination": "Unit A",
+            "feeBDT": 1300
+          },
+          {
+            "combination": "Unit A+B",
+            "feeBDT": 1500
+          },
+          {
+            "combination": "Unit C",
+            "feeBDT": 1100
+          },
+          {
+            "combination": "Unit D",
+            "feeBDT": 1300
+          },
+          {
+            "combination": "Unit A+D",
+            "feeBDT": 1500
+          },
+          {
+            "combination": "Unit A+B+D",
+            "feeBDT": 1700
+          }
+        ],
+        "feeNote": "Available combinations: Unit A 1,300; A+B 1,500; C 1,100; D 1,300; A+D 1,500; A+B+D 1,700 BDT."
       },
       "exam": {
         "dateOnly": "2027-02-06",
         "startsAt": "2027-02-06T09:00:00+06:00",
         "endsAt": "2027-02-06T12:00:00+06:00",
-        "admitCard": {}
+        "admitCard": {},
+        "shortlistExpectedOn": "2027-01-18",
+        "passMarkPercent": 40,
+        "secondTimeDeductionPercent": 5,
+        "durationMinutes": 180,
+        "totalMarks": 200,
+        "format": "Written admission test; 200 marks, 3 hours",
+        "centerIds": [
+          "MIST-DHAKA"
+        ]
       },
       "circularIds": [
         "MIST-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
+              "revised 2026–27 Registrar-signed circular copy / independent report",
+              "Revised Registrar-signed notice: fees, eligibility, unit format, shortlist, second-time deduction and test schedule."
             ]
           },
           {
             "sourceId": "src-mist-the-daily-campus-revised",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
+              "revised 2026–27 Registrar-signed circular copy / independent report",
+              "Independent report on revised 2026–27 notice including Unit D."
             ]
           },
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
+              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates",
+              "Official portal still showed old cycle during the current check."
             ]
           }
         ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        "changeNote": "Revised Registrar-signed notice copy and 3 Dec report provide the revised 2026–27 rules. The official admission portal still shows the older cycle, so these details remain authority_announced, not officially_confirmed."
       },
       "eligibility": {
+        "eligibleSscYears": [
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumSscGpa": 4,
+        "minimumHscRequiredSubjectGpTotal": 12,
+        "minimumGradePointPerRequiredHscSubject": 3.5,
+        "requiredHscSubjects": [
+          "Higher Mathematics",
+          "Physics",
+          "Chemistry"
+        ],
+        "secondTimeAllowed": true,
         "notes": [
-          "Second-time applicants and HSC supplementary candidates may apply according to the revised circular; check official clarification for candidate-specific conditions."
+          "Unit A: SSC 2023/2024, Science group, GPA অন্তত 4.00 (চতুর্থ বিষয় ছাড়া); HSC 2025/2026-এ Higher Mathematics, Physics ও Chemistry-তে মোট GP অন্তত 12.00 এবং প্রতিটিতে অন্তত 3.50.",
+          "HSC 2025 পরীক্ষার্থীর written score থেকে 5% কর্তন প্রযোজ্য।"
         ]
       }
     },
@@ -4510,45 +5235,104 @@
         "opensAt": "2026-12-21T10:00:00+06:00",
         "closesAt": "2027-01-14T23:59:00+06:00",
         "secondTimeAllowed": true,
-        "status": "authority_announced"
+        "status": "authority_announced",
+        "feeBDT": 1500,
+        "feeOptions": [
+          {
+            "combination": "Unit A",
+            "feeBDT": 1300
+          },
+          {
+            "combination": "Unit A+B",
+            "feeBDT": 1500
+          },
+          {
+            "combination": "Unit C",
+            "feeBDT": 1100
+          },
+          {
+            "combination": "Unit D",
+            "feeBDT": 1300
+          },
+          {
+            "combination": "Unit A+D",
+            "feeBDT": 1500
+          },
+          {
+            "combination": "Unit A+B+D",
+            "feeBDT": 1700
+          }
+        ],
+        "feeNote": "Architecture applicants must submit Unit A+B; combined fee BDT 1,500. Other combinations: A 1,300; C 1,100; D 1,300; A+D 1,500; A+B+D 1,700."
       },
       "exam": {
         "dateOnly": "2027-02-06",
         "startsAt": "2027-02-06T14:00:00+06:00",
         "endsAt": "2027-02-06T16:00:00+06:00",
-        "admitCard": {}
+        "admitCard": {},
+        "shortlistExpectedOn": "2027-01-18",
+        "passMarkPercent": 40,
+        "secondTimeDeductionPercent": 5,
+        "durationMinutes": 120,
+        "totalMarks": 200,
+        "format": "Architecture drawing / visual-spatial written test; 200 marks, 2 hours; Unit A test is also mandatory",
+        "centerIds": [
+          "MIST-DHAKA"
+        ]
       },
       "circularIds": [
         "MIST-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
+              "revised 2026–27 Registrar-signed circular copy / independent report",
+              "Revised Registrar-signed notice: fees, eligibility, unit format, shortlist, second-time deduction and test schedule."
             ]
           },
           {
             "sourceId": "src-mist-the-daily-campus-revised",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
+              "revised 2026–27 Registrar-signed circular copy / independent report",
+              "Independent report on revised 2026–27 notice including Unit D."
             ]
           },
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
+              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates",
+              "Official portal still showed old cycle during the current check."
             ]
           }
         ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        "changeNote": "Revised Registrar-signed notice copy and 3 Dec report provide the revised 2026–27 rules. The official admission portal still shows the older cycle, so these details remain authority_announced, not officially_confirmed."
       },
       "eligibility": {
+        "eligibleSscYears": [
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumSscGpa": 4,
+        "minimumHscRequiredSubjectGpTotal": 12,
+        "minimumGradePointPerRequiredHscSubject": 3.5,
+        "requiredHscSubjects": [
+          "Higher Mathematics",
+          "Physics",
+          "Chemistry"
+        ],
+        "secondTimeAllowed": true,
         "notes": [
-          "Second-time applicants and HSC supplementary candidates may apply according to the revised circular; check official clarification for candidate-specific conditions."
+          "Unit B: SSC 2023/2024, Science group, GPA অন্তত 4.00 (চতুর্থ বিষয় ছাড়া); HSC 2025/2026-এ Higher Mathematics, Physics ও Chemistry-তে মোট GP অন্তত 12.00 এবং প্রতিটিতে অন্তত 3.50.",
+          "Architecture candidates must apply for and sit both Unit A and Unit B; Unit B drawing/visual-spatial paper is separate.",
+          "HSC 2025 পরীক্ষার্থীর written score থেকে 5% কর্তন প্রযোজ্য।"
         ]
       }
     },
@@ -4561,45 +5345,97 @@
         "opensAt": "2026-12-21T10:00:00+06:00",
         "closesAt": "2027-01-14T23:59:00+06:00",
         "secondTimeAllowed": true,
-        "status": "authority_announced"
+        "status": "authority_announced",
+        "feeBDT": 1100,
+        "feeOptions": [
+          {
+            "combination": "Unit A",
+            "feeBDT": 1300
+          },
+          {
+            "combination": "Unit A+B",
+            "feeBDT": 1500
+          },
+          {
+            "combination": "Unit C",
+            "feeBDT": 1100
+          },
+          {
+            "combination": "Unit D",
+            "feeBDT": 1300
+          },
+          {
+            "combination": "Unit A+D",
+            "feeBDT": 1500
+          },
+          {
+            "combination": "Unit A+B+D",
+            "feeBDT": 1700
+          }
+        ],
+        "feeNote": "Available combinations: Unit A 1,300; A+B 1,500; C 1,100; D 1,300; A+D 1,500; A+B+D 1,700 BDT."
       },
       "exam": {
         "dateOnly": "2027-02-05",
         "startsAt": "2027-02-05T10:00:00+06:00",
         "endsAt": "2027-02-05T11:00:00+06:00",
-        "admitCard": {}
+        "admitCard": {},
+        "shortlistExpectedOn": "2027-01-18",
+        "passMarkPercent": 40,
+        "secondTimeDeductionPercent": 5,
+        "durationMinutes": 60,
+        "totalMarks": 80,
+        "format": "MCQ; 80 marks; 60 minutes",
+        "centerIds": [
+          "MIST-DHAKA"
+        ]
       },
       "circularIds": [
         "MIST-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
+              "revised 2026–27 Registrar-signed circular copy / independent report",
+              "Revised Registrar-signed notice: fees, eligibility, unit format, shortlist, second-time deduction and test schedule."
             ]
           },
           {
             "sourceId": "src-mist-the-daily-campus-revised",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
+              "revised 2026–27 Registrar-signed circular copy / independent report",
+              "Independent report on revised 2026–27 notice including Unit D."
             ]
           },
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
+              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates",
+              "Official portal still showed old cycle during the current check."
             ]
           }
         ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        "changeNote": "Revised Registrar-signed notice copy and 3 Dec report provide the revised 2026–27 rules. The official admission portal still shows the older cycle, so these details remain authority_announced, not officially_confirmed."
       },
       "eligibility": {
+        "eligibleSscYears": [
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumSscGpa": 3.5,
+        "minimumHscGpa": 3.5,
+        "secondTimeAllowed": true,
         "notes": [
-          "Second-time applicants and HSC supplementary candidates may apply according to the revised circular; check official clarification for candidate-specific conditions."
+          "Unit C: SSC ও HSC/সমমানে পৃথকভাবে ন্যূনতম GPA 3.50; SSC 2023/2024 এবং HSC 2025/2026.",
+          "HSC 2025 পরীক্ষার্থীর written score থেকে 5% কর্তন প্রযোজ্য।"
         ]
       }
     },
@@ -4608,17 +5444,22 @@
       "cycleId": "GST-2026-27",
       "unitGroup": "Unit B — Humanities",
       "application": {
-        "status": "awaiting_official_notice"
+        "status": "authority_announced",
+        "applicationUrl": "https://gstadmission.ac.bd/",
+        "opensAt": "2026-12-09T12:00:00+06:00",
+        "closesAt": "2027-01-10T23:59:00+06:00"
       },
       "exam": {
-        "dateOnly": "2027-03-19",
-        "startsAt": "2027-03-19T11:00:00+06:00",
-        "endsAt": "2027-03-19T12:00:00+06:00"
+        "dateOnly": "2027-03-20",
+        "startsAt": "2027-03-20T11:00:00+06:00",
+        "endsAt": "2027-03-20T12:00:00+06:00",
+        "durationMinutes": 60,
+        "format": "MCQ admission test"
       },
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-dates-observer",
@@ -4631,9 +5472,36 @@
             "supports": [
               "unit-wise date and time report following the committee meeting"
             ]
+          },
+          {
+            "sourceId": "src-gst-schedule-update-2026-12-05",
+            "supports": [
+              "5 Dec revised application window and unit-wise dates."
+            ]
+          },
+          {
+            "sourceId": "src-gst-schedule-satv-2026-12-05",
+            "supports": [
+              "Independent media corroboration of revised schedule."
+            ]
           }
         ],
-        "changeNote": "GST ভর্তি কমিটির সহ-আহ্বায়কের বক্তব্য ও ইউনিটভিত্তিক প্রকাশিত সময়সূচির সংবাদ মিলিয়ে তারিখ নির্ধারণ করা হয়েছে; আবেদন বিজ্ঞপ্তি প্রকাশিত হলে পুনরায় আপডেট হবে।"
+        "changeNote": "৫ ডিসেম্বর ২০২৬-এর GST কমিটি-সংক্রান্ত নতুন বিজ্ঞপ্তির সংবাদে আবেদন ১০ জানুয়ারি ২০২৭ পর্যন্ত এবং C/B/A পরীক্ষার ক্রম যথাক্রমে ১৯/২০/২১ মার্চ করা হয়েছে। Architecture drawing ২৭ মার্চ ১৫:৩০–১৬:৩০। সরাসরি স্বাক্ষরিত PDF পাওয়া না যাওয়ায় authority_announced রাখা হয়েছে।"
+      },
+      "eligibility": {
+        "eligibleSscYears": [
+          2022,
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "notes": [
+          "SSC 2022, 2023 বা 2024 এবং HSC/সমমান 2025 বা 2026 সালে উত্তীর্ণ হতে হবে.",
+          "বিজ্ঞান বিভাগের ন্যূনতম GPA ও মানবিক/বাণিজ্য বিভাগের শর্ত ইউনিটভিত্তিক; চূড়ান্ত আবেদন পোর্টালের নির্দেশনা অনুসরণ করতে হবে।"
+        ]
       }
     },
     {
@@ -4641,17 +5509,22 @@
       "cycleId": "GST-2026-27",
       "unitGroup": "Unit C — Business Studies",
       "application": {
-        "status": "awaiting_official_notice"
+        "status": "authority_announced",
+        "applicationUrl": "https://gstadmission.ac.bd/",
+        "opensAt": "2026-12-09T12:00:00+06:00",
+        "closesAt": "2027-01-10T23:59:00+06:00"
       },
       "exam": {
-        "dateOnly": "2027-03-20",
-        "startsAt": "2027-03-20T11:00:00+06:00",
-        "endsAt": "2027-03-20T12:00:00+06:00"
+        "dateOnly": "2027-03-19",
+        "startsAt": "2027-03-19T11:00:00+06:00",
+        "endsAt": "2027-03-19T12:00:00+06:00",
+        "durationMinutes": 60,
+        "format": "MCQ admission test"
       },
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-dates-observer",
@@ -4664,9 +5537,36 @@
             "supports": [
               "unit-wise date and time report following the committee meeting"
             ]
+          },
+          {
+            "sourceId": "src-gst-schedule-update-2026-12-05",
+            "supports": [
+              "5 Dec revised application window and unit-wise dates."
+            ]
+          },
+          {
+            "sourceId": "src-gst-schedule-satv-2026-12-05",
+            "supports": [
+              "Independent media corroboration of revised schedule."
+            ]
           }
         ],
-        "changeNote": "GST ভর্তি কমিটির সহ-আহ্বায়কের বক্তব্য ও ইউনিটভিত্তিক প্রকাশিত সময়সূচির সংবাদ মিলিয়ে তারিখ নির্ধারণ করা হয়েছে; আবেদন বিজ্ঞপ্তি প্রকাশিত হলে পুনরায় আপডেট হবে।"
+        "changeNote": "৫ ডিসেম্বর ২০২৬-এর GST কমিটি-সংক্রান্ত নতুন বিজ্ঞপ্তির সংবাদে আবেদন ১০ জানুয়ারি ২০২৭ পর্যন্ত এবং C/B/A পরীক্ষার ক্রম যথাক্রমে ১৯/২০/২১ মার্চ করা হয়েছে। Architecture drawing ২৭ মার্চ ১৫:৩০–১৬:৩০। সরাসরি স্বাক্ষরিত PDF পাওয়া না যাওয়ায় authority_announced রাখা হয়েছে।"
+      },
+      "eligibility": {
+        "eligibleSscYears": [
+          2022,
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "notes": [
+          "SSC 2022, 2023 বা 2024 এবং HSC/সমমান 2025 বা 2026 সালে উত্তীর্ণ হতে হবে.",
+          "বিজ্ঞান বিভাগের ন্যূনতম GPA ও মানবিক/বাণিজ্য বিভাগের শর্ত ইউনিটভিত্তিক; চূড়ান্ত আবেদন পোর্টালের নির্দেশনা অনুসরণ করতে হবে।"
+        ]
       }
     },
     {
@@ -4674,17 +5574,22 @@
       "cycleId": "GST-2026-27",
       "unitGroup": "Unit D — Architecture",
       "application": {
-        "status": "awaiting_official_notice"
+        "status": "authority_announced",
+        "applicationUrl": "https://gstadmission.ac.bd/",
+        "opensAt": "2026-12-09T12:00:00+06:00",
+        "closesAt": "2027-01-10T23:59:00+06:00"
       },
       "exam": {
-        "dateOnly": "2027-03-20",
-        "startsAt": "2027-03-20T15:00:00+06:00",
-        "endsAt": "2027-03-20T16:00:00+06:00"
+        "dateOnly": "2027-03-27",
+        "startsAt": "2027-03-27T15:30:00+06:00",
+        "endsAt": "2027-03-27T16:30:00+06:00",
+        "durationMinutes": 60,
+        "format": "Architecture drawing practical"
       },
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-dates-observer",
@@ -4697,9 +5602,36 @@
             "supports": [
               "unit-wise date and time report following the committee meeting"
             ]
+          },
+          {
+            "sourceId": "src-gst-schedule-update-2026-12-05",
+            "supports": [
+              "5 Dec revised application window and unit-wise dates."
+            ]
+          },
+          {
+            "sourceId": "src-gst-schedule-satv-2026-12-05",
+            "supports": [
+              "Independent media corroboration of revised schedule."
+            ]
           }
         ],
-        "changeNote": "GST ভর্তি কমিটির সহ-আহ্বায়কের বক্তব্য ও ইউনিটভিত্তিক প্রকাশিত সময়সূচির সংবাদ মিলিয়ে তারিখ নির্ধারণ করা হয়েছে; আবেদন বিজ্ঞপ্তি প্রকাশিত হলে পুনরায় আপডেট হবে।"
+        "changeNote": "৫ ডিসেম্বর ২০২৬-এর GST কমিটি-সংক্রান্ত নতুন বিজ্ঞপ্তির সংবাদে আবেদন ১০ জানুয়ারি ২০২৭ পর্যন্ত এবং C/B/A পরীক্ষার ক্রম যথাক্রমে ১৯/২০/২১ মার্চ করা হয়েছে। Architecture drawing ২৭ মার্চ ১৫:৩০–১৬:৩০। সরাসরি স্বাক্ষরিত PDF পাওয়া না যাওয়ায় authority_announced রাখা হয়েছে।"
+      },
+      "eligibility": {
+        "eligibleSscYears": [
+          2022,
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "notes": [
+          "SSC 2022, 2023 বা 2024 এবং HSC/সমমান 2025 বা 2026 সালে উত্তীর্ণ হতে হবে.",
+          "বিজ্ঞান বিভাগের ন্যূনতম GPA ও মানবিক/বাণিজ্য বিভাগের শর্ত ইউনিটভিত্তিক; চূড়ান্ত আবেদন পোর্টালের নির্দেশনা অনুসরণ করতে হবে।"
+        ]
       }
     },
     {
@@ -4707,17 +5639,22 @@
       "cycleId": "GST-2026-27",
       "unitGroup": "Unit A — Science",
       "application": {
-        "status": "awaiting_official_notice"
+        "status": "authority_announced",
+        "applicationUrl": "https://gstadmission.ac.bd/",
+        "opensAt": "2026-12-09T12:00:00+06:00",
+        "closesAt": "2027-01-10T23:59:00+06:00"
       },
       "exam": {
-        "dateOnly": "2027-03-27",
-        "startsAt": "2027-03-27T11:00:00+06:00",
-        "endsAt": "2027-03-27T12:00:00+06:00"
+        "dateOnly": "2027-03-21",
+        "startsAt": "2027-03-21T11:00:00+06:00",
+        "endsAt": "2027-03-21T12:00:00+06:00",
+        "durationMinutes": 60,
+        "format": "MCQ admission test"
       },
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-dates-observer",
@@ -4730,9 +5667,36 @@
             "supports": [
               "unit-wise date and time report following the committee meeting"
             ]
+          },
+          {
+            "sourceId": "src-gst-schedule-update-2026-12-05",
+            "supports": [
+              "5 Dec revised application window and unit-wise dates."
+            ]
+          },
+          {
+            "sourceId": "src-gst-schedule-satv-2026-12-05",
+            "supports": [
+              "Independent media corroboration of revised schedule."
+            ]
           }
         ],
-        "changeNote": "GST ভর্তি কমিটির সহ-আহ্বায়কের বক্তব্য ও ইউনিটভিত্তিক প্রকাশিত সময়সূচির সংবাদ মিলিয়ে তারিখ নির্ধারণ করা হয়েছে; আবেদন বিজ্ঞপ্তি প্রকাশিত হলে পুনরায় আপডেট হবে।"
+        "changeNote": "৫ ডিসেম্বর ২০২৬-এর GST কমিটি-সংক্রান্ত নতুন বিজ্ঞপ্তির সংবাদে আবেদন ১০ জানুয়ারি ২০২৭ পর্যন্ত এবং C/B/A পরীক্ষার ক্রম যথাক্রমে ১৯/২০/২১ মার্চ করা হয়েছে। Architecture drawing ২৭ মার্চ ১৫:৩০–১৬:৩০। সরাসরি স্বাক্ষরিত PDF পাওয়া না যাওয়ায় authority_announced রাখা হয়েছে।"
+      },
+      "eligibility": {
+        "eligibleSscYears": [
+          2022,
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "notes": [
+          "SSC 2022, 2023 বা 2024 এবং HSC/সমমান 2025 বা 2026 সালে উত্তীর্ণ হতে হবে.",
+          "বিজ্ঞান বিভাগের ন্যূনতম GPA ও মানবিক/বাণিজ্য বিভাগের শর্ত ইউনিটভিত্তিক; চূড়ান্ত আবেদন পোর্টালের নির্দেশনা অনুসরণ করতে হবে।"
+        ]
       }
     },
     {
@@ -4741,9 +5705,11 @@
       "unitGroup": "GST গুচ্ছের মাধ্যমে ভর্তি (PUST)",
       "application": {
         "applicationUrl": "https://gstadmission.ac.bd/",
-        "status": "awaiting_official_notice",
+        "status": "authority_announced",
         "opensOn": "2026-12-09",
-        "closesOn": "2026-12-30"
+        "closesOn": "2027-01-10",
+        "opensAt": "2026-12-09T12:00:00+06:00",
+        "closesAt": "2027-01-10T23:59:00+06:00"
       },
       "exam": {
         "note": "Unit-wise date/time is shared under the GST route; PUST does not run a separate test in this cluster."
@@ -4751,7 +5717,7 @@
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-dates-observer",
@@ -4776,9 +5742,21 @@
             "supports": [
               "official GST application portal"
             ]
+          },
+          {
+            "sourceId": "src-gst-schedule-update-2026-12-05",
+            "supports": [
+              "5 Dec revised application window and unit-wise dates."
+            ]
+          },
+          {
+            "sourceId": "src-gst-schedule-satv-2026-12-05",
+            "supports": [
+              "Independent media corroboration of revised schedule."
+            ]
           }
         ],
-        "changeNote": "PUST participates through the GST cluster; the 9–30 December preliminary application window is reported from the 1 December VC meeting and remains authority-announced until formal circular."
+        "changeNote": "PUST-এর GST আবেদনের শেষ সময় পুরোনো ৩০ ডিসেম্বর থেকে ১০ জানুয়ারি ২০২৭ করা হয়েছে; PUST-এর নিজস্ব পৃথক পরীক্ষা নেই।"
       }
     },
     {
@@ -5314,19 +6292,24 @@
       },
       "exam": {
         "dateOnly": "2027-01-30",
-        "venue": "AAUB Lalmonirhat Campus and BAF Shaheen College, Dhaka.",
-        "feeBDT": 1000
+        "venue": "AAUB Lalmonirhat Campus and BAF Shaheen College, Dhaka",
+        "feeBDT": 1000,
+        "centerIds": [
+          "AAUB-LALMONIRHAT",
+          "AAUB-BAF-SHAHEEN-DHAKA"
+        ]
       },
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-aaub-admission-portal",
             "supports": [
               "four BSc programmes",
               "official BSc test date 30 January 2027",
-              "officially listed exam venues"
+              "officially listed exam venues",
+              "Current portal and BSc application state."
             ]
           },
           {
@@ -5344,11 +6327,12 @@
           {
             "sourceId": "src-aaub-admission-info-current",
             "supports": [
-              "current official Admission Information page lists BSc test date 30 January 2027 and two venues"
+              "current official Admission Information page lists BSc test date 30 January 2027 and two venues",
+              "Official Admission Information page lists BSc test on 30 Jan 2027 at two venues."
             ]
           }
         ],
-        "changeNote": "Current AAUB portal/admission-information pages show BSc test 30 Jan 2027 and two centres, with BDT 1,000 fee and second-time opportunity reported; however the live portal's application window remains unpublished and its earlier signed notice conflicted. Retain Pending Review until a detailed current notice resolves it."
+        "changeNote": "Official Admission Information page lists the BSc exam on 30 Jan 2027 at AAUB Lalmonirhat Campus and BAF Shaheen College, Dhaka. Application dates remain unannounced; keep the full detail pending review."
       },
       "eligibility": {
         "secondTimeAllowed": true,
@@ -5403,14 +6387,21 @@
         "endsAt": "2027-01-29T11:30:00+06:00",
         "durationMinutes": 90,
         "format": "MCQ; 100 marks; 0.25 deducted per wrong answer.",
-        "note": "Subjects: Mathematics 25, Physics 25, Chemistry 25 and Biology 25. Merit ranking is subject-wise, with a pass required in each subject."
+        "note": "Subjects: Mathematics 25, Physics 25, Chemistry 25 and Biology 25. Merit ranking is subject-wise, with a pass required in each subject.",
+        "centerIds": [
+          "BMU-DHAKA",
+          "BMU-CHATTOGRAM",
+          "BMU-KHULNA",
+          "BMU-RANGPUR",
+          "BMU-RAJSHAHI"
+        ]
       },
       "circularIds": [
         "BMU-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -5420,7 +6411,14 @@
               "application dates and BDT 1,000 faculty fee including processing",
               "admit-card download period 12–28 January 2027",
               "five examination-centre options",
-              "faculty-wise exam date and time"
+              "faculty-wise exam date and time",
+              "Official circular #68: application, fees, exam centres and faculty rules."
+            ]
+          },
+          {
+            "sourceId": "src-bmu-current-admission-page-2026-12-05",
+            "supports": [
+              "Current official portal and Apply Online route."
             ]
           }
         ]
@@ -5471,14 +6469,21 @@
         "endsAt": "2027-01-29T16:30:00+06:00",
         "durationMinutes": 90,
         "format": "MCQ; 100 marks; 0.25 deducted per wrong answer.",
-        "note": "Subjects: English 25, Mathematics 25, Physics 25 and Chemistry 25. Merit ranking is subject-wise, with a pass required in each subject."
+        "note": "Subjects: English 25, Mathematics 25, Physics 25 and Chemistry 25. Merit ranking is subject-wise, with a pass required in each subject.",
+        "centerIds": [
+          "BMU-DHAKA",
+          "BMU-CHATTOGRAM",
+          "BMU-KHULNA",
+          "BMU-RANGPUR",
+          "BMU-RAJSHAHI"
+        ]
       },
       "circularIds": [
         "BMU-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -5488,7 +6493,14 @@
               "application dates and BDT 1,000 faculty fee including processing",
               "admit-card download period 12–28 January 2027",
               "five examination-centre options",
-              "faculty-wise exam date and time"
+              "faculty-wise exam date and time",
+              "Official circular #68: application, fees, exam centres and faculty rules."
+            ]
+          },
+          {
+            "sourceId": "src-bmu-current-admission-page-2026-12-05",
+            "supports": [
+              "Current official portal and Apply Online route."
             ]
           }
         ]
@@ -5538,14 +6550,21 @@
         "endsAt": "2027-01-30T11:30:00+06:00",
         "durationMinutes": 90,
         "format": "MCQ; 100 marks; 0.25 deducted per wrong answer.",
-        "note": "Subjects: English 25, Bangla 25, General Knowledge 25, Analytical Ability and Critical Reasoning 25. Merit ranking is subject-wise, with a pass required in each subject."
+        "note": "Subjects: English 25, Bangla 25, General Knowledge 25, Analytical Ability and Critical Reasoning 25. Merit ranking is subject-wise, with a pass required in each subject.",
+        "centerIds": [
+          "BMU-DHAKA",
+          "BMU-CHATTOGRAM",
+          "BMU-KHULNA",
+          "BMU-RANGPUR",
+          "BMU-RAJSHAHI"
+        ]
       },
       "circularIds": [
         "BMU-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -5555,7 +6574,14 @@
               "application dates and BDT 1,000 faculty fee including processing",
               "admit-card download period 12–28 January 2027",
               "five examination-centre options",
-              "faculty-wise exam date and time"
+              "faculty-wise exam date and time",
+              "Official circular #68: application, fees, exam centres and faculty rules."
+            ]
+          },
+          {
+            "sourceId": "src-bmu-current-admission-page-2026-12-05",
+            "supports": [
+              "Current official portal and Apply Online route."
             ]
           }
         ]
@@ -5605,14 +6631,21 @@
         "endsAt": "2027-01-30T16:30:00+06:00",
         "durationMinutes": 90,
         "format": "MCQ; 100 marks; 0.25 deducted per wrong answer.",
-        "note": "Subjects: English 25, Mathematics (SSC syllabus) 25, General Knowledge 25, Analytical Ability and Critical Reasoning 25. Merit ranking is subject-wise, with a pass required in each subject."
+        "note": "Subjects: English 25, Mathematics (SSC syllabus) 25, General Knowledge 25, Analytical Ability and Critical Reasoning 25. Merit ranking is subject-wise, with a pass required in each subject.",
+        "centerIds": [
+          "BMU-DHAKA",
+          "BMU-CHATTOGRAM",
+          "BMU-KHULNA",
+          "BMU-RANGPUR",
+          "BMU-RAJSHAHI"
+        ]
       },
       "circularIds": [
         "BMU-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -5622,7 +6655,14 @@
               "application dates and BDT 1,000 faculty fee including processing",
               "admit-card download period 12–28 January 2027",
               "five examination-centre options",
-              "faculty-wise exam date and time"
+              "faculty-wise exam date and time",
+              "Official circular #68: application, fees, exam centres and faculty rules."
+            ]
+          },
+          {
+            "sourceId": "src-bmu-current-admission-page-2026-12-05",
+            "supports": [
+              "Current official portal and Apply Online route."
             ]
           }
         ]
@@ -5769,10 +6809,12 @@
         "note": "Official BAIUST notice register lists a Spring 2027 admission notice (12 November 2026); its accessible official portal did not expose the date schedule in the text reviewed."
       },
       "programmes": [],
-      "circularIds": [],
+      "circularIds": [
+        "BAIUST-CIRCULAR-SPRING-2027"
+      ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-baiust-spring-2027",
@@ -5780,9 +6822,15 @@
               "official BAIUST notice register and live admission portal show a Spring 2027 admission notice",
               "Official notice register confirms a Spring 2027 admission notice exists; exact undergraduate details were not retrievable."
             ]
+          },
+          {
+            "sourceId": "src-baiust-spring-2027-official-notice",
+            "supports": [
+              "Official notice exists; PDF body inaccessible, so exact dates/fees/eligibility not transcribed."
+            ]
           }
         ],
-        "changeNote": "The official notice register lists a Spring 2027 admission notice dated 12 Nov, but the notice content is not readable in this audit. Exact undergraduate application dates, fee, eligibility, admit-card/test and result stages remain Pending Review."
+        "changeNote": "Official Spring 2027 notice is listed, but its linked PDF content was not readable during this check. Dates, fee and programme-wise criteria remain pending review."
       }
     },
     {
@@ -5885,10 +6933,12 @@
         "format": "MCQ — 100 marks",
         "venue": "Agricultural Cluster designated examination centres"
       },
-      "circularIds": [],
+      "circularIds": [
+        "AGRI-CIRCULAR-2026-27"
+      ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-sau-coordinator-notice",
@@ -5899,7 +6949,8 @@
           {
             "sourceId": "src-agri-2026-27-sau-copy",
             "supports": [
-              "SAU seats, application dates, fee, eligibility and exam schedule"
+              "SAU seats, application dates, fee, eligibility and exam schedule",
+              "Signed Agricultural Cluster guideline and SAU 705 seats."
             ]
           }
         ]
@@ -5934,11 +6985,57 @@
         "opensAt": "2026-12-21T10:00:00+06:00",
         "closesAt": "2027-01-14T23:59:00+06:00",
         "secondTimeAllowed": true,
-        "status": "authority_announced"
+        "status": "authority_announced",
+        "feeBDT": 1300,
+        "feeOptions": [
+          {
+            "combination": "Unit A",
+            "feeBDT": 1300
+          },
+          {
+            "combination": "Unit A+B",
+            "feeBDT": 1500
+          },
+          {
+            "combination": "Unit C",
+            "feeBDT": 1100
+          },
+          {
+            "combination": "Unit D",
+            "feeBDT": 1300
+          },
+          {
+            "combination": "Unit A+D",
+            "feeBDT": 1500
+          },
+          {
+            "combination": "Unit A+B+D",
+            "feeBDT": 1700
+          }
+        ],
+        "feeNote": "Available combinations: Unit A 1,300; A+B 1,500; C 1,100; D 1,300; A+D 1,500; A+B+D 1,700 BDT."
       },
       "eligibility": {
+        "eligibleSscYears": [
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumSscGpa": 4,
+        "minimumHscRequiredSubjectGpTotal": 12,
+        "minimumGradePointPerRequiredHscSubject": 3.5,
+        "requiredHscSubjects": [
+          "Higher Mathematics",
+          "Physics",
+          "Chemistry"
+        ],
+        "secondTimeAllowed": true,
         "notes": [
-          "MIST–Deakin dual-degree pathway; 2+2 format. Second-time and supplementary candidates are reported eligible under revised notice, subject to official portal validation."
+          "Unit D: SSC 2023/2024, Science group, GPA অন্তত 4.00 (চতুর্থ বিষয় ছাড়া); HSC 2025/2026-এ Higher Mathematics, Physics ও Chemistry-তে মোট GP অন্তত 12.00 এবং প্রতিটিতে অন্তত 3.50.",
+          "HSC 2025 পরীক্ষার্থীর written score থেকে 5% কর্তন প্রযোজ্য।"
         ]
       },
       "exam": {
@@ -5946,36 +7043,46 @@
         "startsAt": "2027-02-06T09:00:00+06:00",
         "endsAt": "2027-02-06T12:00:00+06:00",
         "durationMinutes": 180,
-        "format": "MIST–Deakin dual-degree admission test",
-        "venue": "MIST, Dhaka"
+        "format": "Written admission test; 200 marks, 3 hours",
+        "venue": "MIST, Dhaka",
+        "shortlistExpectedOn": "2027-01-18",
+        "passMarkPercent": 40,
+        "secondTimeDeductionPercent": 5,
+        "totalMarks": 200,
+        "centerIds": [
+          "MIST-DHAKA"
+        ]
       },
       "circularIds": [
         "MIST-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
+              "revised 2026–27 Registrar-signed circular copy / independent report",
+              "Revised Registrar-signed notice: fees, eligibility, unit format, shortlist, second-time deduction and test schedule."
             ]
           },
           {
             "sourceId": "src-mist-the-daily-campus-revised",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
+              "revised 2026–27 Registrar-signed circular copy / independent report",
+              "Independent report on revised 2026–27 notice including Unit D."
             ]
           },
           {
             "sourceId": "src-mist-admission-portal",
             "supports": [
-              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
+              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates",
+              "Official portal still showed old cycle during the current check."
             ]
           }
         ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        "changeNote": "Revised Registrar-signed notice copy and 3 Dec report provide the revised 2026–27 rules. The official admission portal still shows the older cycle, so these details remain authority_announced, not officially_confirmed."
       }
     }
   ],
@@ -6449,7 +7556,7 @@
       "dateOnly": "2027-02-20",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-02T16:04:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
@@ -6470,10 +7577,16 @@
             "supports": [
               "Official application portal independently confirms Unit A examination date, 20 Feb 2027."
             ]
+          },
+          {
+            "sourceId": "src-ru-applicant-statistics-2026-12-01",
+            "supports": [
+              "Public Relations Office figures and unit-wise totals."
+            ]
           }
         ]
       },
-      "description": "20 Feb 2027; shifts 11:00–12:00 and 14:00–15:00. Eight regional centres; select a zone at application."
+      "description": "দুই শিফট: 11:00–12:00 এবং 14:00–15:00; কেন্দ্র ৮টি আঞ্চলিক শহরে।"
     },
     {
       "id": "RU-B-EXAM",
@@ -6484,7 +7597,7 @@
       "dateOnly": "2027-02-12",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-02T16:04:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
@@ -6505,10 +7618,16 @@
             "supports": [
               "Official application portal independently confirms Unit B examination date, 12 Feb 2027."
             ]
+          },
+          {
+            "sourceId": "src-ru-applicant-statistics-2026-12-01",
+            "supports": [
+              "Public Relations Office figures and unit-wise totals."
+            ]
           }
         ]
       },
-      "description": "12 Feb 2027; shifts 11:00–12:00 and 15:00–16:00. IBA has an additional written stage for the shortlisted 500."
+      "description": "দুই শিফট: 11:00–12:00 এবং 15:00–16:00; কেন্দ্র ৮টি আঞ্চলিক শহরে।"
     },
     {
       "id": "RU-C-EXAM",
@@ -6519,7 +7638,7 @@
       "dateOnly": "2027-02-13",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-02T16:04:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
@@ -6540,10 +7659,16 @@
             "supports": [
               "Official application portal independently confirms Unit C examination date, 13 Feb 2027."
             ]
+          },
+          {
+            "sourceId": "src-ru-applicant-statistics-2026-12-01",
+            "supports": [
+              "Public Relations Office figures and unit-wise totals."
+            ]
           }
         ]
       },
-      "description": "13 Feb 2027; shifts 11:00–12:00 and 14:00–15:00. Eight regional centres; select a zone at application."
+      "description": "দুই শিফট: 11:00–12:00 এবং 14:00–15:00; কেন্দ্র ৮টি আঞ্চলিক শহরে।"
     },
     {
       "id": "JU-APP-OPEN",
@@ -6669,18 +7794,19 @@
       "type": "application_open",
       "title": "অনলাইন আবেদন শুরু",
       "appliesToAllUnits": true,
-      "startsAt": "2026-11-22T10:00:00+06:00",
-      "dateOnly": "2026-11-22",
+      "startsAt": "2026-11-25T12:00:00+06:00",
+      "dateOnly": "2026-11-25",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
               "2026–27 admission information",
               "published dates and admission process",
-              "signed circular: opening 25 Nov 12:00"
+              "signed circular: opening 25 Nov 12:00",
+              "Signed 2026–27 admission circular."
             ]
           },
           {
@@ -6693,7 +7819,20 @@
           {
             "sourceId": "src-jnu-launch-news",
             "supports": [
-              "Official 29 Nov news reports the process inauguration on 25 Nov; the portal's 22 Nov 10:00 timestamp remains unexplained."
+              "Official 29 Nov news reports the process inauguration on 25 Nov; the portal's 22 Nov 10:00 timestamp remains unexplained.",
+              "Official university news confirms process inaugurated on 25 Nov."
+            ]
+          },
+          {
+            "sourceId": "src-jnu-application-start-report-2026-11-26",
+            "supports": [
+              "Applications began on 25 Nov at 12:00 and HSC 2026 is required."
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admit-card-window-report",
+            "supports": [
+              "Reported admit-card download window 18–25 Dec."
             ]
           }
         ],
@@ -7522,21 +8661,23 @@
       "admissionDetailId": "SUST-ALL-2026-27",
       "dateOnly": "2027-01-17",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-sust-reschedule",
             "supports": [
               "SUST press release dated 1 November 2026",
-              "Third-party mirror only; not direct official confirmation."
+              "Third-party mirror only; not direct official confirmation.",
+              "SUST press release dated 1 Nov 2026 reports 17–18 Jan 2027."
             ]
           },
           {
             "sourceId": "src-sust-official",
             "supports": [
               "issuing university",
-              "Official site returned 403 in the 1 Dec audit."
+              "Official site returned 403 in the 1 Dec audit.",
+              "Issuing university; official site was not readable during this audit."
             ]
           }
         ],
@@ -7551,21 +8692,23 @@
       "admissionDetailId": "SUST-ALL-2026-27",
       "dateOnly": "2027-01-18",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-sust-reschedule",
             "supports": [
               "SUST press release dated 1 November 2026",
-              "Third-party mirror only; not direct official confirmation."
+              "Third-party mirror only; not direct official confirmation.",
+              "SUST press release dated 1 Nov 2026 reports 17–18 Jan 2027."
             ]
           },
           {
             "sourceId": "src-sust-official",
             "supports": [
               "issuing university",
-              "Official site returned 403 in the 1 Dec audit."
+              "Official site returned 403 in the 1 Dec audit.",
+              "Issuing university; official site was not readable during this audit."
             ]
           }
         ],
@@ -7581,7 +8724,7 @@
       "dateOnly": "2026-12-01",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-buet-admission-portal",
@@ -7610,6 +8753,24 @@
             "supports": [
               "official 2026–27 applicant registration portal"
             ]
+          },
+          {
+            "sourceId": "src-buet-reschedule-2026-11-18",
+            "supports": [
+              "Academic Council decision: exam moved to 1 Feb 2027."
+            ]
+          },
+          {
+            "sourceId": "src-buet-application-window-2026-12-01",
+            "supports": [
+              "Application opening/closing, payment deadline, exam date and seat count."
+            ]
+          },
+          {
+            "sourceId": "src-buet-reschedule-daily-campus-2026-11-18",
+            "supports": [
+              "Independent confirmation of the revised exam date."
+            ]
           }
         ],
         "changeNote": "BUET admission application system was reported open from 1 Dec 2026 10:00, with the official 2026–27 registration portal active. Deadline and subsequent milestones are still pending a current official schedule notice."
@@ -7624,8 +8785,8 @@
       "appliesToAllUnits": true,
       "dateOnly": "2027-01-07",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-buet-admission-portal",
@@ -7652,6 +8813,24 @@
             "supports": [
               "5 Dec BUET notice says deadline and other details will follow in a subsequent notice"
             ]
+          },
+          {
+            "sourceId": "src-buet-reschedule-2026-11-18",
+            "supports": [
+              "Academic Council decision: exam moved to 1 Feb 2027."
+            ]
+          },
+          {
+            "sourceId": "src-buet-application-window-2026-12-01",
+            "supports": [
+              "Application opening/closing, payment deadline, exam date and seat count."
+            ]
+          },
+          {
+            "sourceId": "src-buet-reschedule-daily-campus-2026-11-18",
+            "supports": [
+              "Independent confirmation of the revised exam date."
+            ]
           }
         ],
         "changeNote": "Previously reported as 7 Jan (application) / 8 Jan (fee), but BUET's 5 Dec notice, as reported by Prothom Alo, says the deadline and other details will be announced in a subsequent notice. Keep these reported dates Pending Review until that follow-up notice is available."
@@ -7666,8 +8845,8 @@
       "appliesToAllUnits": true,
       "dateOnly": "2027-01-08",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-buet-admission-portal",
@@ -7694,6 +8873,24 @@
             "supports": [
               "5 Dec BUET notice says deadline and other details will follow in a subsequent notice"
             ]
+          },
+          {
+            "sourceId": "src-buet-reschedule-2026-11-18",
+            "supports": [
+              "Academic Council decision: exam moved to 1 Feb 2027."
+            ]
+          },
+          {
+            "sourceId": "src-buet-application-window-2026-12-01",
+            "supports": [
+              "Application opening/closing, payment deadline, exam date and seat count."
+            ]
+          },
+          {
+            "sourceId": "src-buet-reschedule-daily-campus-2026-11-18",
+            "supports": [
+              "Independent confirmation of the revised exam date."
+            ]
           }
         ],
         "changeNote": "Previously reported as 7 Jan (application) / 8 Jan (fee), but BUET's 5 Dec notice, as reported by Prothom Alo, says the deadline and other details will be announced in a subsequent notice. Keep these reported dates Pending Review until that follow-up notice is available."
@@ -7706,10 +8903,10 @@
       "type": "admission_test",
       "title": "BUET undergraduate admission test",
       "admissionDetailId": "BUET-ALL-2026-27",
-      "dateOnly": "2027-01-16",
+      "dateOnly": "2027-02-01",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-buet-official-date-notice-2026-12-05",
@@ -7721,6 +8918,24 @@
             "sourceId": "src-buet-official-registration-portal",
             "supports": [
               "official 2026–27 undergraduate admission portal"
+            ]
+          },
+          {
+            "sourceId": "src-buet-reschedule-2026-11-18",
+            "supports": [
+              "Academic Council decision: exam moved to 1 Feb 2027."
+            ]
+          },
+          {
+            "sourceId": "src-buet-application-window-2026-12-01",
+            "supports": [
+              "Application opening/closing, payment deadline, exam date and seat count."
+            ]
+          },
+          {
+            "sourceId": "src-buet-reschedule-daily-campus-2026-11-18",
+            "supports": [
+              "Independent confirmation of the revised exam date."
             ]
           }
         ],
@@ -8230,14 +9445,14 @@
       "id": "GST-B-EXAM",
       "cycleId": "GST-2026-27",
       "type": "admission_test",
-      "title": "GST Unit B — Humanities ভর্তি পরীক্ষা",
+      "title": "Unit B — Humanities admission test",
       "admissionDetailId": "GST-B-2026-27",
-      "dateOnly": "2027-03-19",
-      "startsAt": "2027-03-19T11:00:00+06:00",
-      "endsAt": "2027-03-19T12:00:00+06:00",
+      "dateOnly": "2027-03-20",
+      "startsAt": "2027-03-20T11:00:00+06:00",
+      "endsAt": "2027-03-20T12:00:00+06:00",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-dates-observer",
@@ -8249,6 +9464,18 @@
             "sourceId": "src-gst-unit-times-observer",
             "supports": [
               "unit-wise date and time report following the committee meeting"
+            ]
+          },
+          {
+            "sourceId": "src-gst-schedule-update-2026-12-05",
+            "supports": [
+              "5 Dec revised application window and unit-wise dates."
+            ]
+          },
+          {
+            "sourceId": "src-gst-schedule-satv-2026-12-05",
+            "supports": [
+              "Independent media corroboration of revised schedule."
             ]
           }
         ],
@@ -8259,14 +9486,14 @@
       "id": "GST-C-EXAM",
       "cycleId": "GST-2026-27",
       "type": "admission_test",
-      "title": "GST Unit C — Business Studies ভর্তি পরীক্ষা",
+      "title": "Unit C — Business Studies admission test",
       "admissionDetailId": "GST-C-2026-27",
-      "dateOnly": "2027-03-20",
-      "startsAt": "2027-03-20T11:00:00+06:00",
-      "endsAt": "2027-03-20T12:00:00+06:00",
+      "dateOnly": "2027-03-19",
+      "startsAt": "2027-03-19T11:00:00+06:00",
+      "endsAt": "2027-03-19T12:00:00+06:00",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-dates-observer",
@@ -8278,6 +9505,18 @@
             "sourceId": "src-gst-unit-times-observer",
             "supports": [
               "unit-wise date and time report following the committee meeting"
+            ]
+          },
+          {
+            "sourceId": "src-gst-schedule-update-2026-12-05",
+            "supports": [
+              "5 Dec revised application window and unit-wise dates."
+            ]
+          },
+          {
+            "sourceId": "src-gst-schedule-satv-2026-12-05",
+            "supports": [
+              "Independent media corroboration of revised schedule."
             ]
           }
         ],
@@ -8288,14 +9527,14 @@
       "id": "GST-D-EXAM",
       "cycleId": "GST-2026-27",
       "type": "admission_test",
-      "title": "GST Unit D — Architecture ভর্তি পরীক্ষা",
+      "title": "GST Architecture drawing practical",
       "admissionDetailId": "GST-D-2026-27",
-      "dateOnly": "2027-03-20",
-      "startsAt": "2027-03-20T15:00:00+06:00",
-      "endsAt": "2027-03-20T16:00:00+06:00",
+      "dateOnly": "2027-03-27",
+      "startsAt": "2027-03-27T15:30:00+06:00",
+      "endsAt": "2027-03-27T16:30:00+06:00",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-dates-observer",
@@ -8308,23 +9547,36 @@
             "supports": [
               "unit-wise date and time report following the committee meeting"
             ]
+          },
+          {
+            "sourceId": "src-gst-schedule-update-2026-12-05",
+            "supports": [
+              "5 Dec revised application window and unit-wise dates."
+            ]
+          },
+          {
+            "sourceId": "src-gst-schedule-satv-2026-12-05",
+            "supports": [
+              "Independent media corroboration of revised schedule."
+            ]
           }
         ],
         "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
-      }
+      },
+      "description": "Drawing practical: 27 March 2027, 15:30–16:30."
     },
     {
       "id": "GST-A-EXAM",
       "cycleId": "GST-2026-27",
       "type": "admission_test",
-      "title": "GST Unit A — Science ভর্তি পরীক্ষা",
+      "title": "Unit A — Science admission test",
       "admissionDetailId": "GST-A-2026-27",
-      "dateOnly": "2027-03-27",
-      "startsAt": "2027-03-27T11:00:00+06:00",
-      "endsAt": "2027-03-27T12:00:00+06:00",
+      "dateOnly": "2027-03-21",
+      "startsAt": "2027-03-21T11:00:00+06:00",
+      "endsAt": "2027-03-21T12:00:00+06:00",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-dates-observer",
@@ -8336,6 +9588,18 @@
             "sourceId": "src-gst-unit-times-observer",
             "supports": [
               "unit-wise date and time report following the committee meeting"
+            ]
+          },
+          {
+            "sourceId": "src-gst-schedule-update-2026-12-05",
+            "supports": [
+              "5 Dec revised application window and unit-wise dates."
+            ]
+          },
+          {
+            "sourceId": "src-gst-schedule-satv-2026-12-05",
+            "supports": [
+              "Independent media corroboration of revised schedule."
             ]
           }
         ],
@@ -8846,8 +10110,8 @@
       "admissionDetailId": "AAUB-BSC-2026-27",
       "dateOnly": "2027-01-30",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-aaub-admission-portal",
@@ -8872,7 +10136,8 @@
             "sourceId": "src-aaub-admission-info-current",
             "supports": [
               "current official Admission Information page lists BSc test date 30 January 2027 and two venues",
-              "current official admission information page displays 30 January 2027 and two venues"
+              "current official admission information page displays 30 January 2027 and two venues",
+              "Official AAUB Admission Information page: BSc exam 30 Jan 2027 and two venues."
             ]
           }
         ],
@@ -9745,11 +11010,11 @@
       "type": "application_open",
       "title": "GST 24-university preliminary application opens",
       "appliesToAllUnits": true,
-      "description": "২৪টি বিশ্ববিদ্যালয়ের GST গুচ্ছের প্রাথমিক আবেদন window; পূর্ণ circular প্রকাশিত হলে যাচাই করতে হবে।",
+      "description": "প্রাথমিক আবেদন শুরু: ৯ ডিসেম্বর ২০২৬ দুপুর ১২টা।",
       "dateOnly": "2026-12-09",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-official-portal",
@@ -9762,10 +11027,23 @@
             "supports": [
               "1 Dec 2026 vice-chancellor meeting report: 24 universities, 9–30 Dec preliminary applications"
             ]
+          },
+          {
+            "sourceId": "src-gst-schedule-update-2026-12-05",
+            "supports": [
+              "5 Dec revised application window and unit-wise dates."
+            ]
+          },
+          {
+            "sourceId": "src-gst-schedule-satv-2026-12-05",
+            "supports": [
+              "Independent media corroboration of revised schedule."
+            ]
           }
         ],
         "changeNote": "১ ডিসেম্বরের উপাচার্য সভার প্রতিবেদনে ৯ ডিসেম্বর থেকে প্রাথমিক আবেদন শুরুর সিদ্ধান্ত; formal circular pending."
-      }
+      },
+      "startsAt": "2026-12-09T12:00:00+06:00"
     },
     {
       "id": "GST-APP-DEADLINE",
@@ -9773,11 +11051,11 @@
       "type": "application_deadline",
       "title": "GST 24-university preliminary application closes",
       "appliesToAllUnits": true,
-      "description": "২৪টি বিশ্ববিদ্যালয়ের GST গুচ্ছের প্রাথমিক আবেদনের শেষ তারিখ; পূর্ণ circular প্রকাশিত হলে যাচাই করতে হবে।",
-      "dateOnly": "2026-12-30",
+      "description": "প্রাথমিক আবেদনের শেষ সময়: ১০ জানুয়ারি ২০২৭ রাত ১১:৫৯।",
+      "dateOnly": "2027-01-10",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-official-portal",
@@ -9790,13 +11068,373 @@
             "supports": [
               "1 Dec 2026 vice-chancellor meeting report: 24 universities, 9–30 Dec preliminary applications"
             ]
+          },
+          {
+            "sourceId": "src-gst-schedule-update-2026-12-05",
+            "supports": [
+              "5 Dec revised application window and unit-wise dates."
+            ]
+          },
+          {
+            "sourceId": "src-gst-schedule-satv-2026-12-05",
+            "supports": [
+              "Independent media corroboration of revised schedule."
+            ]
           }
         ],
         "changeNote": "১ ডিসেম্বরের উপাচার্য সভার প্রতিবেদনে ৩০ ডিসেম্বর প্রাথমিক আবেদন শেষের সিদ্ধান্ত; formal circular pending."
+      },
+      "startsAt": "2027-01-10T23:59:00+06:00"
+    },
+    {
+      "id": "JnU-ADMIT-WINDOW",
+      "cycleId": "JnU-2026-27",
+      "type": "admit_card_open",
+      "title": "জগন্নাথ বিশ্ববিদ্যালয় প্রবেশপত্র ডাউনলোড",
+      "appliesToAllUnits": true,
+      "dateOnly": "2026-12-18",
+      "dateRange": {
+        "startsOn": "2026-12-18",
+        "endsOn": "2026-12-25"
+      },
+      "description": "সব ইউনিটের প্রবেশপত্র ডাউনলোডের রিপোর্টেড সময়সীমা ১৮–২৫ ডিসেম্বর ২০২৬।",
+      "verification": {
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-jnu-admit-card-window-report",
+            "supports": [
+              "Reported admit-card window 18–25 Dec 2026."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MBBS-ATTENDANCE-SHEET",
+      "cycleId": "MBBS-2026-27",
+      "type": "other",
+      "title": "MBBS attendance sheet download",
+      "admissionDetailId": "MBBS-ALL-2026-27",
+      "appliesToAllUnits": true,
+      "dateOnly": "2026-12-15",
+      "dateRange": {
+        "startsOn": "2026-12-15",
+        "endsOn": "2026-12-17"
+      },
+      "description": "Attendance sheet download window: 15–17 December 2026.",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-medical-attendance-sheet-report",
+            "supports": [
+              "DGME attendance-sheet download window 15–17 Dec 2026."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BDS-ATTENDANCE-SHEET",
+      "cycleId": "BDS-2026-27",
+      "type": "other",
+      "title": "BDS attendance sheet download",
+      "admissionDetailId": "BDS-ALL-2026-27",
+      "appliesToAllUnits": true,
+      "dateOnly": "2026-12-15",
+      "dateRange": {
+        "startsOn": "2026-12-15",
+        "endsOn": "2026-12-17"
+      },
+      "description": "Attendance sheet download window: 15–17 December 2026.",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-medical-attendance-sheet-report",
+            "supports": [
+              "DGME attendance-sheet download window 15–17 Dec 2026."
+            ]
+          }
+        ]
       }
     }
   ],
-  "examCenters": [],
+  "examCenters": [
+    {
+      "id": "JU-CAMPUS",
+      "universityId": "JU",
+      "cycleId": "JU-2026-27",
+      "name": "Jahangirnagar University campus",
+      "city": "Savar, Dhaka",
+      "note": "JU unit tests are held on the university campus only.",
+      "sourceIds": [
+        "src-ju-revised-circular-2026-11-29"
+      ]
+    },
+    {
+      "id": "RU-RAJSHAHI",
+      "universityId": "RU",
+      "cycleId": "RU-2026-27",
+      "name": "Rajshahi regional centre",
+      "city": "Rajshahi",
+      "note": "",
+      "sourceIds": [
+        "src-ru-admission-notice"
+      ]
+    },
+    {
+      "id": "RU-DHAKA",
+      "universityId": "RU",
+      "cycleId": "RU-2026-27",
+      "name": "Dhaka regional centre",
+      "city": "Dhaka",
+      "note": "",
+      "sourceIds": [
+        "src-ru-admission-notice"
+      ]
+    },
+    {
+      "id": "RU-CHATTOGRAM",
+      "universityId": "RU",
+      "cycleId": "RU-2026-27",
+      "name": "Chattogram regional centre",
+      "city": "Chattogram",
+      "note": "",
+      "sourceIds": [
+        "src-ru-admission-notice"
+      ]
+    },
+    {
+      "id": "RU-KHULNA",
+      "universityId": "RU",
+      "cycleId": "RU-2026-27",
+      "name": "Khulna regional centre",
+      "city": "Khulna",
+      "note": "",
+      "sourceIds": [
+        "src-ru-admission-notice"
+      ]
+    },
+    {
+      "id": "RU-RANGPUR",
+      "universityId": "RU",
+      "cycleId": "RU-2026-27",
+      "name": "Rangpur regional centre",
+      "city": "Rangpur",
+      "note": "",
+      "sourceIds": [
+        "src-ru-admission-notice"
+      ]
+    },
+    {
+      "id": "RU-SYLHET",
+      "universityId": "RU",
+      "cycleId": "RU-2026-27",
+      "name": "Sylhet regional centre",
+      "city": "Sylhet",
+      "note": "",
+      "sourceIds": [
+        "src-ru-admission-notice"
+      ]
+    },
+    {
+      "id": "RU-MYMENSINGH",
+      "universityId": "RU",
+      "cycleId": "RU-2026-27",
+      "name": "Mymensingh regional centre",
+      "city": "Mymensingh",
+      "note": "",
+      "sourceIds": [
+        "src-ru-admission-notice"
+      ]
+    },
+    {
+      "id": "RU-BARISHAL",
+      "universityId": "RU",
+      "cycleId": "RU-2026-27",
+      "name": "Barishal regional centre",
+      "city": "Barishal",
+      "note": "",
+      "sourceIds": [
+        "src-ru-admission-notice"
+      ]
+    },
+    {
+      "id": "CU-CAMPUS",
+      "universityId": "CU",
+      "cycleId": "CU-2026-27",
+      "name": "University of Chittagong centre",
+      "city": "Hathazari, Chattogram",
+      "note": "Sub-unit examinations are held on the CU campus.",
+      "sourceIds": []
+    },
+    {
+      "id": "CU-DU",
+      "universityId": "CU",
+      "cycleId": "CU-2026-27",
+      "name": "University of Dhaka centre",
+      "city": "Dhaka",
+      "note": "Main-unit centre.",
+      "sourceIds": []
+    },
+    {
+      "id": "CU-RU",
+      "universityId": "CU",
+      "cycleId": "CU-2026-27",
+      "name": "University of Rajshahi centre",
+      "city": "Rajshahi",
+      "note": "Main-unit centre.",
+      "sourceIds": []
+    },
+    {
+      "id": "COU-CAMPUS",
+      "universityId": "CoU",
+      "cycleId": "CoU-2026-27",
+      "name": "Comilla University centre",
+      "city": "Cumilla",
+      "note": "",
+      "sourceIds": [
+        "src-cou-exam-press"
+      ]
+    },
+    {
+      "id": "COU-CU",
+      "universityId": "CoU",
+      "cycleId": "CoU-2026-27",
+      "name": "University of Chittagong centre",
+      "city": "Chattogram",
+      "note": "",
+      "sourceIds": [
+        "src-cou-exam-press"
+      ]
+    },
+    {
+      "id": "COU-RU",
+      "universityId": "CoU",
+      "cycleId": "CoU-2026-27",
+      "name": "University of Rajshahi centre",
+      "city": "Rajshahi",
+      "note": "",
+      "sourceIds": [
+        "src-cou-exam-press"
+      ]
+    },
+    {
+      "id": "RUET-CAMPUS",
+      "universityId": "RUET",
+      "cycleId": "RUET-2026-27",
+      "name": "RUET centre",
+      "city": "Kazla, Rajshahi",
+      "note": "",
+      "sourceIds": [
+        "src-ruet-date-bss"
+      ]
+    },
+    {
+      "id": "RUET-BUET",
+      "universityId": "RUET",
+      "cycleId": "RUET-2026-27",
+      "name": "BUET centre",
+      "city": "Dhaka",
+      "note": "",
+      "sourceIds": [
+        "src-ruet-date-bss"
+      ]
+    },
+    {
+      "id": "BMU-DHAKA",
+      "universityId": "BMU",
+      "cycleId": "BMU-2026-27",
+      "name": "Dhaka examination centre",
+      "city": "Dhaka",
+      "note": "Candidate selects one of the five published cities.",
+      "sourceIds": [
+        "src-bmu-circular"
+      ]
+    },
+    {
+      "id": "BMU-CHATTOGRAM",
+      "universityId": "BMU",
+      "cycleId": "BMU-2026-27",
+      "name": "Chattogram examination centre",
+      "city": "Chattogram",
+      "note": "Candidate selects one of the five published cities.",
+      "sourceIds": [
+        "src-bmu-circular"
+      ]
+    },
+    {
+      "id": "BMU-KHULNA",
+      "universityId": "BMU",
+      "cycleId": "BMU-2026-27",
+      "name": "Khulna examination centre",
+      "city": "Khulna",
+      "note": "Candidate selects one of the five published cities.",
+      "sourceIds": [
+        "src-bmu-circular"
+      ]
+    },
+    {
+      "id": "BMU-RANGPUR",
+      "universityId": "BMU",
+      "cycleId": "BMU-2026-27",
+      "name": "Rangpur examination centre",
+      "city": "Rangpur",
+      "note": "Candidate selects one of the five published cities.",
+      "sourceIds": [
+        "src-bmu-circular"
+      ]
+    },
+    {
+      "id": "BMU-RAJSHAHI",
+      "universityId": "BMU",
+      "cycleId": "BMU-2026-27",
+      "name": "Rajshahi examination centre",
+      "city": "Rajshahi",
+      "note": "Candidate selects one of the five published cities.",
+      "sourceIds": [
+        "src-bmu-circular"
+      ]
+    },
+    {
+      "id": "AAUB-LALMONIRHAT",
+      "universityId": "AAUB",
+      "cycleId": "AAUB-2026-27",
+      "name": "AAUB Lalmonirhat Campus",
+      "city": "Lalmonirhat",
+      "note": "Official Admission Information page lists this BSc venue.",
+      "sourceIds": [
+        "src-aaub-admission-info-current"
+      ]
+    },
+    {
+      "id": "AAUB-BAF-SHAHEEN-DHAKA",
+      "universityId": "AAUB",
+      "cycleId": "AAUB-2026-27",
+      "name": "BAF Shaheen College",
+      "city": "Dhaka",
+      "note": "Official Admission Information page lists this BSc venue.",
+      "sourceIds": [
+        "src-aaub-admission-info-current"
+      ]
+    },
+    {
+      "id": "MIST-DHAKA",
+      "universityId": "MIST",
+      "cycleId": "MIST-2026-27",
+      "name": "MIST / Dhaka examination centre",
+      "city": "Dhaka",
+      "note": "The revised notice says admission centres are in Dhaka; final centre details are to be announced.",
+      "sourceIds": [
+        "src-mist-revised-circular-mirror"
+      ]
+    }
+  ],
   "circulars": [
     {
       "id": "JU-CIRCULAR-2026-27",
@@ -9910,12 +11548,12 @@
     {
       "id": "AGRI-CIRCULAR-2026-27",
       "cycleId": "AGRI-2026-27",
-      "title": "Agricultural Cluster 2026–27 undergraduate admission guideline (19 November 2026; ACAS official portal copy)",
-      "documentUrl": "https://acas.edu.bd/api/file/download/notice/c7e7fcdb-24bb-41f6-b460-0f2a8fcb0c3e.pdf",
-      "publishedAt": "2026-11-19T00:00:00+06:00",
+      "title": "Agricultural Cluster 2026–27 official signed admission guideline (25 November 2026; SAU-hosted)",
+      "documentUrl": "https://sau.edu.bd/uploads/pdf/academic/admission/2026-11-25_6b06656924282.pdf",
+      "publishedAt": "2026-11-25T00:00:00+06:00",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-official-circular",
@@ -9929,9 +11567,15 @@
             "supports": [
               "official portal result date and current admission workflow"
             ]
+          },
+          {
+            "sourceId": "src-agri-2026-27-sau-copy",
+            "supports": [
+              "25 Nov signed guideline: 3,795 seats, BDT 1,600, dates, eligibility and 7 Jan result."
+            ]
           }
         ],
-        "changeNote": "Direct ACAS-hosted signed guideline checked; current portal independently confirms the 7 January result sequence. Admit-card date conflict is tracked separately."
+        "changeNote": "২৫ নভেম্বরের SAU-hosted signed guideline is the current authoritative version; it supersedes the older ACAS copy."
       }
     },
     {
@@ -10070,12 +11714,12 @@
     {
       "id": "BUET-CIRCULAR-2026-27",
       "cycleId": "BUET-2026-27",
-      "title": "BUET undergraduate admission 2026–27 circular (reported; confirmation pending)",
+      "title": "BUET undergraduate admission 2026–27 schedule (reported; 1 February 2027 revised test date)",
       "documentUrl": "https://students.bd/bn/notice/buet-admission-circular-2026-2027",
       "publishedAt": "2026-12-01T00:00:00+06:00",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-buet-admission-portal",
@@ -10088,9 +11732,27 @@
             "supports": [
               "reported reproduction of 2026–27 schedule and admission details"
             ]
+          },
+          {
+            "sourceId": "src-buet-reschedule-2026-11-18",
+            "supports": [
+              "Academic Council decision: exam moved to 1 Feb 2027."
+            ]
+          },
+          {
+            "sourceId": "src-buet-application-window-2026-12-01",
+            "supports": [
+              "Application opening/closing, payment deadline, exam date and seat count."
+            ]
+          },
+          {
+            "sourceId": "src-buet-reschedule-daily-campus-2026-11-18",
+            "supports": [
+              "Independent confirmation of the revised exam date."
+            ]
           }
         ],
-        "changeNote": "The third-party-reproduced earlier circular showed 1 Feb 2027, but a later 5 Dec BUET website notice reported by Prothom Alo confirms 16 Jan 2027. Treat this mirrored copy's exam date and related milestones as superseded/pending until an updated BUET circular or official follow-up notice is directly available."
+        "changeNote": "পুরোনো mirror-এ থাকা ১৬ জানুয়ারির তারিখ ১৮ নভেম্বরের সংশোধিত সিদ্ধান্তে superseded; ১ ফেব্রুয়ারি ২০২৭ বর্তমান রিপোর্টেড তারিখ।"
       }
     },
     {
@@ -10122,23 +11784,25 @@
     {
       "id": "MIST-CIRCULAR-2026-27",
       "cycleId": "MIST-2026-27",
-      "title": "MIST revised undergraduate admission circular 2026–27 (Registrar-signed copy mirrored externally)",
+      "title": "MIST revised undergraduate admission circular 2026–27 (including Unit D / Deakin pathway)",
       "documentUrl": "https://community-r2.udvashunmesh.net/attachments/6b11559c2420e575de94da83/MIST_Admission_Notice-2026-27.pdf",
       "publishedAt": "2026-12-02T00:00:00+06:00",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
             "sourceId": "src-mist-revised-circular-mirror",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
+              "revised 2026–27 Registrar-signed circular copy / independent report",
+              "Revised signed circular copy."
             ]
           },
           {
             "sourceId": "src-mist-the-daily-campus-revised",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
+              "revised 2026–27 Registrar-signed circular copy / independent report",
+              "Independent media confirmation."
             ]
           },
           {
@@ -10149,6 +11813,63 @@
           }
         ],
         "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+      }
+    },
+    {
+      "id": "DU-ADMISSION-GUIDELINES-2026-27",
+      "cycleId": "DU-2026-27",
+      "title": "University of Dhaka official 2026–27 undergraduate admission schedule and guidelines",
+      "documentUrl": "https://www.du.ac.bd/du_post_details/news/28137",
+      "publishedAt": "2026-08-02T00:00:00+06:00",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-du-official-admission-guidelines",
+            "supports": [
+              "Official DU release: five-unit admission schedule, GPA thresholds and class-start date."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "DU-IBA-CIRCULAR-2026-27",
+      "cycleId": "DU-2026-27",
+      "title": "DU IBA BBA 35th Batch 2026–27 official admission guideline",
+      "documentUrl": "https://iba-du.edu/upload_images/BBA_Ad_35th_Batch_2026_2027.pdf",
+      "publishedAt": "2026-11-11T00:00:00+06:00",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-du-iba-official-guideline",
+            "supports": [
+              "Official IBA guideline: eligibility, GPA, passing years and test format."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BAIUST-CIRCULAR-SPRING-2027",
+      "cycleId": "BAIUST-2026-27",
+      "title": "BAIUST official Spring 2027 undergraduate admission notice (12 November 2026)",
+      "documentUrl": "https://baiust.ac.bd/notices/",
+      "publishedAt": "2026-11-12T00:00:00+06:00",
+      "verification": {
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-baiust-spring-2027-official-notice",
+            "supports": [
+              "Official notice board lists Spring 2027 admission notice; PDF payload not readable in accessible page."
+            ]
+          }
+        ]
       }
     }
   ],
@@ -10181,7 +11902,7 @@
       "reviewStatus": "reviewed"
     },
     {
-      "id": "COU-APP-ANNOUNCEMENT-2026-27",
+      "id": "COU-APP-ANNOUNCEMENT-NOTICE-2026-27",
       "cycleId": "CoU-2026-27",
       "sourceId": "src-cou-home",
       "title": "Comilla University 2026–27 undergraduate application start announcement",
@@ -10292,10 +12013,10 @@
       "id": "JnU-ADMISSION-CIRCULAR-REVIEW-2026-27",
       "cycleId": "JnU-2026-27",
       "sourceId": "src-jnu-circular",
-      "title": "JnU ২০২৬–২৭ ভর্তি বিজ্ঞপ্তি: আবেদন শুরুর তারিখ ও HSC পাসের বছর যাচাইাধীন",
-      "summary": "The signed circular's Bangla and English sections conflict on HSC passing year; the circular says applications begin 25 Nov 12:00, the portal showed 22 Nov 10:00, and official news reports the process inauguration on 25 Nov. The date/time and eligibility conflict remains unresolved.",
+      "title": "JnU 2026–27 admission circular — application start and HSC year reconciled",
+      "summary": "The signed circular plus official 29 Nov university news and 26 Nov reporting identify the actual opening as 25 Nov noon and eligibility as SSC 2023/2024 with HSC 2026. Admit-card dates are tracked separately as authority-announced.",
       "publishedAt": "2026-11-11T00:00:00+06:00",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "BMU-REVISED-TEST-SCHEDULE-2026-27",
@@ -10355,10 +12076,10 @@
       "id": "JnU-APPLICATION-LAUNCH-NEWS-2026-27",
       "cycleId": "JnU-2026-27",
       "sourceId": "src-jnu-launch-news",
-      "title": "JnU online admission process inauguration reported for 25 November",
-      "summary": "Official university news dated 29 Nov reports that the online admission process was inaugurated on 25 Nov. This corroborates the circular's 25 Nov date but does not explain the portal's 22 Nov 10:00 timestamp; opening date/time remains Pending Review.",
+      "title": "JnU online admission process inaugurated on 25 November 2026",
+      "summary": "Official JnU news and signed circular corroborate application opening on 25 Nov 2026 at 12:00. The earlier 22 Nov portal timestamp is not used as the actual opening time.",
       "publishedAt": "2026-11-29T00:00:00+06:00",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "BUET-REPORTED-SCHEDULE-PENDING-2026-27",
@@ -10586,7 +12307,7 @@
       "reviewStatus": "reviewed"
     },
     {
-      "id": "DU-CLASSES-START",
+      "id": "DU-CLASSES-START-NOTICE",
       "cycleId": "DU-2026-27",
       "sourceId": "src-du-official-admission-guidelines",
       "title": "DU 2026–27 undergraduate classes start on 28 March 2027",
@@ -10654,6 +12375,15 @@
       "sourceId": "src-buet-official-date-notice-2026-12-05",
       "title": "BUET confirms 16 January 2027 undergraduate admission test in 5 December notice",
       "summary": "Prothom Alo reports on 5 Dec 2026 that BUET published a notice on its official website confirming the 2026–27 undergraduate admission test for 16 Jan 2027. The notice does not specify test time; it says the application deadline and other details will be announced in a subsequent notice.",
+      "publishedAt": "2026-12-05T00:00:00+06:00",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "GST-REVISED-SCHEDULE-2026-12-05",
+      "cycleId": "GST-2026-27",
+      "sourceId": "src-gst-schedule-update-2026-12-05",
+      "title": "GST 2026–27 revised application and unit-wise test schedule",
+      "summary": "5 Dec reports on the committee notice: applications 9 Dec 2026 noon–10 Jan 2027 23:59; C Unit 19 Mar, B Unit 20 Mar, A Unit 21 Mar, Architecture drawing practical 27 Mar 15:30–16:30. Await the signed PDF for direct primary-source verification.",
       "publishedAt": "2026-12-05T00:00:00+06:00",
       "reviewStatus": "reviewed"
     }
@@ -10845,11 +12575,11 @@
     },
     {
       "id": "src-agri-circular-copy",
-      "label": "Archived secondary Agricultural Cluster circular copy — conflicting fee/seat count; superseded by official circular",
+      "label": "Archived secondary Agricultural Cluster circular copy — outdated figures, superseded by 25 Nov signed guideline",
       "sourceType": "third_party_discovery_only",
       "url": "https://students.bd/bn/notice/agricultural-cluster-admission-circular-2026-2027",
       "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "This archived secondary copy reports BDT 1,600 and a conflicting seat total. The direct ACAS-hosted signed circular confirms BDT 1,500 excluding transaction charge and 3,765 seats; use the official source for verified values."
+      "documentReference": "Older secondary copy contains outdated 3,765-seat/BDT 1,500 figures. Do not use these. The 25 Nov SAU-hosted signed guideline confirms 3,795 seats and BDT 1,600."
     },
     {
       "id": "src-agri-official-circular",
@@ -10921,7 +12651,7 @@
       "sourceType": "official_admission_portal",
       "url": "https://admission.jnu.ac.bd/",
       "retrievedAt": "2026-11-29T00:53:00+06:00",
-      "documentReference": "Official admission portal last checked 29 Nov: application portal reports opening 22 Nov 2026 at 10:00 AM; conflicts with signed circular's 25 Nov 2026 at 12:00 PM. Live fetch on 30 Nov timed out."
+      "documentReference": "Official portal once displayed a 22 Nov 10:00 timestamp; the signed circular and official JnU news identify the operational opening as 25 Nov 2026 12:00. Treat the former portal timestamp as stale/incorrect metadata."
     },
     {
       "id": "src-bup-circular",
@@ -10949,11 +12679,11 @@
     },
     {
       "id": "src-aaub-admission-current",
-      "label": "AAUB current official 2026–27 BSc admission portal — test date not declared",
+      "label": "AAUB current official 2026–27 BSc admission portal — application dates pending; test date published elsewhere on official site",
       "sourceType": "official_admission_portal",
       "url": "https://admission.aaub.edu.bd/",
-      "retrievedAt": "2026-11-30T08:56:00+06:00",
-      "documentReference": "Current live official admission portal explicitly displays BSc application start/end dates and admission exam date as Not Declared and says the detailed admission test notice will be published soon."
+      "retrievedAt": "2026-12-05T19:10:00+06:00",
+      "documentReference": "The live portal still does not expose the full application window; the university's official Admission Information page lists the BSc test on 30 Jan 2027."
     },
     {
       "id": "src-aaub-bsc-date-notice",
@@ -11353,7 +13083,7 @@
       "sourceType": "third_party_discovery_only",
       "url": "https://www.jagonews24.com/en/education/news/99038",
       "retrievedAt": "2026-12-04T22:30:00+06:00",
-      "documentReference": "1 December 2026 report quotes a vice-chancellor: preliminary application 9–30 December for 24 universities; the formal circular is to follow."
+      "documentReference": "The 1 Dec 2026 report of a 9–30 Dec preliminary application window was superseded by the 5 Dec GST committee notice/reports, which extend applications through 10 Jan 2027. The 24-university participation count remains separately subject to final UGC approvals."
     },
     {
       "id": "src-medical-seat-report",
@@ -11389,11 +13119,143 @@
     },
     {
       "id": "src-buet-official-date-notice-2026-12-05",
-      "label": "Prothom Alo — BUET confirms 16 January 2027 admission test from a 5 December BUET notice",
+      "label": "Prothom Alo — BUET original 16 January 2027 schedule (7 November 2026; superseded)",
       "sourceType": "third_party_discovery_only",
       "url": "https://en.prothomalo.com/youth/education/n2vti9k72r",
-      "retrievedAt": "2026-12-05T00:20:04+06:00",
-      "documentReference": "Published 5 Dec 2026. Reports that a notice published on BUET's website that day confirms the 2026–27 undergraduate admission test for 16 Jan 2027. It says the application deadline and other details will be announced in a subsequent notice; no exam time is stated."
+      "retrievedAt": "2026-12-05T19:10:00+06:00",
+      "documentReference": "Initial schedule report for 16 Jan 2027. The 18 Nov 2026 Academic Council decision moved the test to 1 Feb 2027; this source is historical and must not support the current date.",
+      "publishedAt": "2026-11-07T00:00:00+06:00"
+    },
+    {
+      "id": "src-buet-reschedule-2026-11-18",
+      "label": "Prothom Alo — BUET admission test postponed to 1 February 2027 (18 November 2026)",
+      "sourceType": "third_party_discovery_only",
+      "url": "https://en.prothomalo.com/amp/story/youth/education/b0mt9pzr0p",
+      "retrievedAt": "2026-12-05T19:10:00+06:00",
+      "publishedAt": "2026-11-18T18:04:00+06:00",
+      "documentReference": "BUET Vice-Chancellor told Prothom Alo that the Academic Council decided on 18 Nov to postpone the previously announced 16 Jan 2027 admission test by two weeks to 1 Feb 2027."
+    },
+    {
+      "id": "src-buet-application-window-2026-12-01",
+      "label": "Jago News — BUET 2026–27 application window, fee deadline, exam date and seats (1 December 2026)",
+      "sourceType": "third_party_discovery_only",
+      "url": "https://www.jagonews24.com/en/education/news/99013",
+      "retrievedAt": "2026-12-05T19:10:00+06:00",
+      "publishedAt": "2026-12-01T14:25:00+06:00",
+      "documentReference": "Reports BUET application from 1 Dec 2026 10:00 to 7 Jan 2027 15:00, fee payment through 8 Jan 15:00, exam on 1 Feb 2027 and 1,309 seats (1,305 regular plus 4 reserved)."
+    },
+    {
+      "id": "src-buet-reschedule-daily-campus-2026-11-18",
+      "label": "The Daily Campus — BUET reschedules 2026–27 admission test to 1 February (18 November 2026)",
+      "sourceType": "third_party_discovery_only",
+      "url": "https://english.thedailycampus.com/university-admission/3931",
+      "retrievedAt": "2026-12-05T19:10:00+06:00",
+      "publishedAt": "2026-11-18T14:27:00+06:00",
+      "documentReference": "Independent report quoting BUET VC Prof Dr Ekramul Haque: admission test moved from 16 Jan to 1 Feb 2027."
+    },
+    {
+      "id": "src-gst-schedule-update-2026-12-05",
+      "label": "RTV — GST 2026–27 revised application and unit-wise test schedule (5 December 2026)",
+      "sourceType": "third_party_discovery_only",
+      "url": "https://rtvonline.com/education/others/419855",
+      "retrievedAt": "2026-12-05T19:10:00+06:00",
+      "publishedAt": "2026-12-05T00:00:00+06:00",
+      "documentReference": "Report on the 5 Dec GST Admission Test Committee notice: applications 9 Dec 12:00–10 Jan 23:59; C 19 Mar, B 20 Mar, A 21 Mar 2027, and Architecture drawing practical 27 Mar 15:30–16:30. Treat as authority-announced until the signed notice PDF is directly linked."
+    },
+    {
+      "id": "src-gst-schedule-satv-2026-12-05",
+      "label": "SATV — GST admission test schedule revised (5 December 2026)",
+      "sourceType": "third_party_discovery_only",
+      "url": "https://www.satv.tv/%E0%A6%97%E0%A7%81%E0%A6%9A%E0%A7%8D%E0%A6%9B-%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%AA%E0%A6%B0%E0%A7%80%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A7%9F/",
+      "retrievedAt": "2026-12-05T19:10:00+06:00",
+      "publishedAt": "2026-12-05T00:00:00+06:00",
+      "documentReference": "Independent media report corroborating the 5 Dec GST revised application window and C/B/A unit test dates."
+    },
+    {
+      "id": "src-jnu-application-start-report-2026-11-26",
+      "label": "Prothom Alo — Jagannath University application began 25 November at noon (26 November 2026)",
+      "sourceType": "third_party_discovery_only",
+      "url": "https://www.prothomalo.com/amp/story/education/admission/sq77ivjfys",
+      "retrievedAt": "2026-12-05T19:10:00+06:00",
+      "publishedAt": "2026-11-26T17:25:00+06:00",
+      "documentReference": "Reports that JnU applications started on 25 Nov 2026 at 12:00 and close on 10 Dec 2026 at 23:59; SSC 2023/2024 and HSC 2026 eligibility and unit-wise GPA requirements are listed."
+    },
+    {
+      "id": "src-jnu-admit-card-window-report",
+      "label": "Jagannath University 2026–27 admit-card download window — secondary circular transcription",
+      "sourceType": "third_party_discovery_only",
+      "url": "https://students.bd/en/notice/jnu-admission-circular-2026-2027",
+      "retrievedAt": "2026-12-05T19:10:00+06:00",
+      "documentReference": "Secondary transcription of the 2026–27 JnU circular lists admit-card download from 18–25 Dec 2026. Retained as authority-announced until the window is directly visible on the official portal."
+    },
+    {
+      "id": "src-du-applicant-statistics-2026-11-29",
+      "label": "The Daily Campus — DU received 248,224 applications for 6,125 seats (29 November 2026)",
+      "sourceType": "third_party_discovery_only",
+      "url": "https://english.thedailycampus.com/public-university/4029",
+      "retrievedAt": "2026-12-05T19:10:00+06:00",
+      "publishedAt": "2026-11-29T12:01:00+06:00",
+      "documentReference": "Reports 248,224 applicants across five DU units for 6,125 seats, with unit-wise applicant and seat counts; IBA received 10,578 applications for 120 seats."
+    },
+    {
+      "id": "src-du-iba-exam-report-2026-12-05",
+      "label": "The Business Standard — DU IBA admission test held on 5 December 2026",
+      "sourceType": "third_party_discovery_only",
+      "url": "https://www.tbsnews.net/bangladesh/education/dhaka-university-iba-admission-test-2026-27-academic-year-held-1623721",
+      "retrievedAt": "2026-12-05T19:10:00+06:00",
+      "publishedAt": "2026-12-05T00:00:00+06:00",
+      "documentReference": "Reports that the DU IBA admission test was held on 5 Dec 2026 for 10,580 candidates against 120 seats."
+    },
+    {
+      "id": "src-ru-applicant-statistics-2026-12-01",
+      "label": "The Daily Campus — Rajshahi University received 271,474 applications (1 December 2026)",
+      "sourceType": "third_party_discovery_only",
+      "url": "https://english.thedailycampus.com/university-admission/4054",
+      "retrievedAt": "2026-12-05T19:10:00+06:00",
+      "publishedAt": "2026-12-01T10:44:00+06:00",
+      "documentReference": "RU Public Relations Office administrator Professor SM Kamruzzaman confirmed 271,474 applications: A 122,952; B 32,166; C 116,356. Reports two test shifts per unit and eight regional centres."
+    },
+    {
+      "id": "src-medical-attendance-sheet-report",
+      "label": "The Daily Campus — MBBS/BDS admit card and attendance-sheet download dates (2 December 2026)",
+      "sourceType": "third_party_discovery_only",
+      "url": "https://english.thedailycampus.com/education/4065",
+      "retrievedAt": "2026-12-05T19:10:00+06:00",
+      "publishedAt": "2026-12-02T15:35:00+06:00",
+      "documentReference": "Reports DGME schedule: admit cards 14–17 Dec; attendance sheets 15–17 Dec; common MBBS/BDS admission test 18 Dec 10:00–11:15."
+    },
+    {
+      "id": "src-medical-test-instructions-2026-27",
+      "label": "DGME/Teletalk official MBBS and BDS 2026–27 instructions",
+      "sourceType": "official_admission_portal",
+      "url": "https://dgme.teletalk.com.bd/mbbs/docs/instructions.pdf",
+      "retrievedAt": "2026-12-05T19:10:00+06:00",
+      "documentReference": "Official DGME/Teletalk instruction PDF: 100 MCQ/100 marks; Biology 30, Chemistry 25, Physics 15, English 15, General Knowledge/professional aptitude/human values 15; 0.25 negative mark per wrong answer; pass mark 40."
+    },
+    {
+      "id": "src-medical-seat-and-applicant-report-2026-12-05",
+      "label": "The Daily Observer — medical and dental admission applications and seat allocation (5 December 2026)",
+      "sourceType": "third_party_discovery_only",
+      "url": "https://observerbd.com/news/611109",
+      "retrievedAt": "2026-12-05T19:10:00+06:00",
+      "publishedAt": "2026-12-05T11:01:00+06:00",
+      "documentReference": "DGME Director General quoted: 93,519 paid applicants; government MBBS 5,270, private MBBS 6,021, government BDS 545 and private BDS 1,360. Armed Forces-run colleges offer 445 additional seats."
+    },
+    {
+      "id": "src-baiust-spring-2027-official-notice",
+      "label": "BAIUST official notice board — Spring 2027 admission notice (12 November 2026)",
+      "sourceType": "official_notice_board",
+      "url": "https://baiust.ac.bd/notices/",
+      "retrievedAt": "2026-12-05T19:10:00+06:00",
+      "documentReference": "Official notice board lists ADMISSION NOTICE: SPRING 2027 dated 12 Nov 2026. The linked PDF is not readable in the accessible text; individual programme dates, fees and eligibility remain untranscribed."
+    },
+    {
+      "id": "src-bmu-current-admission-page-2026-12-05",
+      "label": "Bangladesh Maritime University official website — current admission and application portal",
+      "sourceType": "official_admission_portal",
+      "url": "https://www.bmu.edu.bd/",
+      "retrievedAt": "2026-12-05T19:10:00+06:00",
+      "documentReference": "Official BMU site links to Admission Notice and Apply Online. The 26 Nov official circular #68 already records applications 5–31 Dec 2026, faculty fee BDT 1,000 and the revised Jan 2027 schedule."
     }
   ]
 }
