@@ -21,10 +21,12 @@ const ALIASES = Object.freeze({
   "ru": ["রাজশাহী", "বিশ্ববিদ্যালয়", "রাবি"],
   "cu": ["চট্টগ্রাম", "বিশ্ববিদ্যালয়", "চবি"],
   "ju": ["জাহাঙ্গীরনগর", "বিশ্ববিদ্যালয়", "জাবি"],
-  "jnu": ["জগন্নাথ", "বিশ্ববিদ্যালয়", "জবি"],
+  "jnu": ["জগন্নাথ", "বিশ্ববিদ্যালয়", "জবি", "Jagannath"],
+  "jagannath": ["জগন্নাথ", "বিশ্ববিদ্যালয়", "JnU"],
   "ku": ["খুলনা", "বিশ্ববিদ্যালয়"],
   "sust": ["শাহজালাল", "বিজ্ঞান", "প্রযুক্তি"],
-  "cou": ["কুমিল্লা", "বিশ্ববিদ্যালয়", "কুবি"],
+  "cou": ["কুমিল্লা", "বিশ্ববিদ্যালয়", "কুবি", "Comilla"],
+  "comilla": ["কুমিল্লা", "বিশ্ববিদ্যালয়", "CoU"],
   "pust": ["পাবনা", "বিজ্ঞান", "প্রযুক্তি"],
   "cuet": ["চট্টগ্রাম", "প্রকৌশল", "প্রযুক্তি"],
   "ruet": ["রাজশাহী", "প্রকৌশল", "প্রযুক্তি"],
@@ -293,7 +295,7 @@ function latestTopicQuestion(history) {
 
 function questionWithHistory(question, history) {
   const previous = latestTopicQuestion(history);
-  return previous && FOLLOW_UP_PATTERN.test(question) ? `${previous} ${question}` : question;
+  return previous && FOLLOW_UP_PATTERN.test(question) ? previous + " " + question : question;
 }
 
 export function findUniversityForQuestion(data, question) {
@@ -439,7 +441,7 @@ export function resolveFollowUpAnswer(data, question, history = []) {
 
 export function resolveDeterministicCalendarAnswer(data, question, history = []) {
   if (!data || typeof data !== "object" || typeof question !== "string") return null;
-  const effectiveQuestion = questionWithHistory(question, history);
+  const effectiveQuestion = questionWithHistory(question, history, data);
   const asksDeadline = /(last\s*date|deadline|abedon|application|আবেদন|শেষ\s*সময়|শেষ\s*তারিখ|জমার\s*শেষ)/iu.test(effectiveQuestion);
   const asksDate = asksDeadline || /\bdate\b|tarikh|তারিখ|কবে|\bkob(?:e|ey)\b|schedule|routine|\b(?:xm|exm|exam|xam)\b|এক্সএম|ভর্তি\s*পরীক্ষা|পরিক্ষা|পরীক্ষা/iu.test(effectiveQuestion);
   if (!asksDate) return null;
@@ -516,7 +518,7 @@ export function resolveDeterministicCalendarAnswer(data, question, history = [])
 
 export function buildRelevantContext(data, question, page = "", history = []) {
   if (!data || typeof data !== "object" || typeof question !== "string") return "";
-  question = questionWithHistory(question, history);
+  question = questionWithHistory(question, history, data);
   const terms = termsFor(question);
   const scored = [];
   const university = findUniversityForQuestion(data, question);
