@@ -9278,7 +9278,7 @@
       "sourceType": "official_admission_portal",
       "url": "https://admission.jnu.ac.bd/",
       "retrievedAt": "2026-11-29T00:53:00+06:00",
-      "documentReference": "Official admission portal last checked 29 Nov: application portal reports opening 22 Nov 2026 at 10:00 AM; conflicts with signed circular's 25 Nov 2026 at 12:00 PM. Live fetch on 30 Nov timed out. Quota/subject-choice guideline dated 25 Nov 2026: minimum 24/72; at least 25% or 6 per subject; FFQ 5%; ethnic-minority and Harijan-Dalit SEQ/HDQ 1%."
+      "documentReference": "Official admission portal last checked 29 Nov: application portal reports opening 22 Nov 2026 at 10:00 AM; conflicts with signed circular's 25 Nov 2026 at 12:00 PM. Live fetch on 30 Nov timed out. Quota guideline (25 Nov): min 24/72; 25% or 6 per subject; FFQ 5%; ethnic-minority/Harijan-Dalit 1%."
     },
     {
       "id": "src-cuet-admission-page",
