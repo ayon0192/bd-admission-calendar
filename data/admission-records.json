@@ -3893,17 +3893,13 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-06T19:39:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-official-circular",
             "supports": [
-              "official circular application period and fee BDT 1,500",
-              "official total seat count of 3,765",
-              "SSC/HSC eligibility",
-              "admission test date and time",
-              "signed ACAS guideline: fee BDT 1,500, 3,765 seats, eligibility, exam and 21 December admit-card window",
-              "signed official circular: 3,795 seats, BDT 1,600, minimum combined GPA 8, 25 Nov–15 Dec application, 2 Jan exam and 7 Jan result"
+              "signed official circular: 3,795 seats, BDT 1,600, minimum combined GPA 8, application 25 November–15 December, 2 January exam and 7 January result",
+              "SSC/HSC eligibility and university-wise seat allocation"
             ]
           },
           {
@@ -3963,7 +3959,7 @@
       "circularIds": [],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-06T19:39:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-bau-circular",
@@ -3981,8 +3977,8 @@
           {
             "sourceId": "src-agri-official-circular",
             "supports": [
-              "official cluster circular: common fee, BAU seat count and eligibility",
-              "updated signed 2026–27 ACAS/SAU circular: common application fee BDT 1,600 and BAU seat count"
+              "signed 25 November 2026 official cluster circular: BDT 1,600 common application fee",
+              "official university-wise seat allocation and eligibility"
             ]
           }
         ],
@@ -4918,7 +4914,7 @@
       "circularIds": [],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-06T19:39:00+06:00",
         "sources": [
           {
             "sourceId": "src-sau-coordinator-notice",
@@ -4929,7 +4925,8 @@
           {
             "sourceId": "src-agri-official-circular",
             "supports": [
-              "SAU seats, application dates, fee, eligibility and exam schedule"
+              "signed 25 November 2026 official cluster circular: BDT 1,600 common application fee",
+              "official university-wise seat allocation and eligibility"
             ]
           }
         ]
@@ -8252,28 +8249,31 @@
     {
       "id": "AGRI-CIRCULAR-2026-27",
       "cycleId": "AGRI-2026-27",
-      "title": "Agricultural Cluster 2026–27 undergraduate admission guideline (19 November 2026; ACAS official portal copy)",
-      "documentUrl": "https://acas.edu.bd/api/file/download/notice/c7e7fcdb-24bb-41f6-b460-0f2a8fcb0c3e.pdf",
-      "publishedAt": "2026-11-19T00:00:00+06:00",
+      "title": "Agricultural Cluster 2026–27 undergraduate admission guideline (25 November 2026; SAU-hosted signed circular)",
+      "documentUrl": "https://sau.edu.bd/uploads/pdf/academic/admission/2026-11-25_6b06656924282.pdf",
+      "publishedAt": "2026-11-25T00:00:00+06:00",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "lastVerifiedAt": "2026-12-06T19:39:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-official-circular",
             "supports": [
-              "official signed 2026–27 cluster circular",
-              "official signed ACAS 2026–27 guideline"
+              "signed official 25 November 2026 circular: 3,795 seats and BDT 1,600 application fee",
+              "nine participating universities and university-wise seat allocation",
+              "SSC/HSC eligibility and application period 25 November–15 December",
+              "admission test on 2 January 2027, 11:00–12:00, and result on 7 January",
+              "signed PDF states admit-card availability from 21 December"
             ]
           },
           {
             "sourceId": "src-agri-acas-portal",
             "supports": [
-              "official portal result date and current admission workflow"
+              "live official ACAS portal displays admit-card step from 27 December and 7 January result; the 21 vs 27 December admit-card discrepancy remains under review"
             ]
           }
         ],
-        "changeNote": "Direct ACAS-hosted signed guideline checked; current portal independently confirms the 7 January result sequence. Admit-card date conflict is tracked separately."
+        "changeNote": "২৫ নভেম্বরের SAU-hosted স্বাক্ষরিত PDF-ই canonical circular হিসেবে ব্যবহৃত। ১৯ নভেম্বরের ACAS-hosted কপি এবং পুরোনো ১,৫০০ টাকা/৩,৭৬৫ আসনের তথ্য superseded; প্রবেশপত্রের ২১ বনাম ২৭ ডিসেম্বর অমিল আলাদা করে Pending Review-এ রাখা হয়েছে।"
       }
     },
     {
@@ -8487,8 +8487,8 @@
       "id": "COU-APP-START-ANNOUNCEMENT-2026-27",
       "cycleId": "CoU-2026-27",
       "sourceId": "src-cou-home",
-      "title": "Comilla University 2026–27 undergraduate application start announcement",
-      "summary": "Official homepage announces that undergraduate admission applications start on 10 December 2026; deadline and examination date remain unpublished in the retrieved notice.",
+      "title": "Comilla University 2026–27 application window and examination schedule",
+      "summary": "The 11 November official press release sets applications for 10–31 December 2026; the official unit-wise schedule sets A Unit on 5 February, B Unit on 6 February and C Unit on 7 February 2027. These dates are published and are not pending announcement.",
       "publishedAt": null,
       "reviewStatus": "reviewed"
     },
@@ -9106,7 +9106,7 @@
       "sourceType": "official_university_notice",
       "url": "https://sau.edu.bd/uploads/pdf/academic/admission/2026-11-25_6b06656924282.pdf",
       "retrievedAt": "2026-12-04T22:30:00+06:00",
-      "documentReference": "SAU-hosted signed 25 November 2026 guideline: nine universities, 3,795 seats, SAU 705 seats, application 25 November–15 December, fee BDT 1,600, exam 2 January 2027 11:00–12:00, result 7 January; admit card from 21 December."
+      "documentReference": "SAU-hosted signed 25 November 2026 guideline: nine universities, 3,795 seats, SAU 705 seats, application 25 November–15 December, fee BDT 1,600, exam 2 January 2027 11:00–12:00, result 7 January; signed PDF lists admit-card availability from 21 December."
     },
     {
       "id": "src-medical-dgme",
@@ -9554,7 +9554,7 @@
       "url": "https://jnu.ac.bd/newsite/newsdetails/139385",
       "sourceType": "official_university_notice",
       "retrievedAt": "2026-12-06T16:00:00+06:00",
-      "documentReference": "Official JnU news item reports that the Vice-Chancellor inaugurated the 2026–27 online application process on 25 November 2026. It does not explain the portal's 22 November timestamp or resolve the circular's conflicting HSC year."
+      "documentReference": "Official JnU news confirms that the Vice-Chancellor inaugurated the 2026–27 online application process on 25 November 2026. Read together with the 26 November report confirming applications opened at noon on 25 November and HSC 2026 eligibility, the older 22 November portal timestamp and conflicting HSC-year entry are superseded."
     },
     {
       "id": "src-jnu-application-guideline-confirmation-2026-11-26",
