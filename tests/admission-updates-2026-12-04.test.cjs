@@ -90,7 +90,10 @@ test("CoU and JnU unit seat totals and updated fee/eligibility notes are consist
  assert.ok(["CoU-A-2026-27","CoU-B-2026-27","CoU-C-2026-27"].every(id=>detail(id).application.feeBDT===1000));
  assert.equal(["JnU-A-2026-27","JnU-E-2026-27","JnU-B-2026-27","JnU-C-2026-27","JnU-D-2026-27"].reduce((n,id)=>n+detail(id).seats,0),2957);
  assert.equal(event("JnU-CLASSES-START").dateOnly,"2027-04-04");
- assert.equal(by("admissionCycles","JnU-2026-27").verification.status,"pending_review");
+ assert.equal(by("admissionCycles","JnU-2026-27").verification.status,"officially_confirmed");
+ assert.equal(event("JnU-APP-OPEN").startsAt,"2026-11-25T12:00:00+06:00");
+ assert.deepEqual(detail("JnU-A-2026-27").eligibility.eligibleHscYears,[2026]);
+ assert.equal(detail("JnU-A-2026-27").eligibility.secondTimeAllowed,false);
 });
 
 test("CU's conflicting application dates are explicitly marked as changed",()=>{

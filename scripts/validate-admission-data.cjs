@@ -83,9 +83,9 @@ if (["MBBS-ALL-2026-27","BDS-ALL-2026-27"].some(id=>data.admissionDetails.find(x
 if (data.admissionDetails.find(x=>x.id==="AFMC-ALL-2026-27")?.exam?.admitCard?.availableFrom!=="2027-01-12T00:00:00+06:00") throw new Error("AFMC admit-card window is missing from detail record.");
 
 if (data.admissionDetails.filter(x => x.cycleId === "BUP-2026-27").some(x => x.exam?.admitCard?.availableFrom !== "2027-01-11T00:00:00+06:00" || !x.exam?.note || !x.application?.feeNote)) throw new Error("BUP admit-card, fee or exam instruction details are incomplete.");
-if (data.admissionCycles.find(x => x.id === "JnU-2026-27")?.verification?.status !== "pending_review" || event("JnU-APP-OPEN")?.verification?.status !== "pending_review") throw new Error("JnU official-source conflicts must remain Pending Review.");
-if (data.admissionDetails.filter(x => x.cycleId === "JnU-2026-27").some(x => x.verification?.status !== "pending_review")) throw new Error("All JnU details affected by official-source conflicts must remain Pending Review.");
-if (data.notices.find(x => x.id === "JnU-ADMISSION-CIRCULAR-REVIEW-2026-27")?.reviewStatus !== "needs_review") throw new Error("JnU circular conflict notice must remain in review.");
+if (data.admissionCycles.find(x => x.id === "JnU-2026-27")?.verification?.status !== "officially_confirmed" || event("JnU-APP-OPEN")?.verification?.status !== "officially_confirmed" || event("JnU-APP-OPEN")?.startsAt !== "2026-11-25T12:00:00+06:00") throw new Error("JnU final 25 November opening schedule is missing.");
+if (data.admissionDetails.filter(x => x.cycleId === "JnU-2026-27").some(x => x.verification?.status !== "officially_confirmed" || JSON.stringify(x.eligibility?.eligibleHscYears) !== "[2026]" || x.eligibility?.secondTimeAllowed !== false || x.application?.opensAt !== "2026-11-25T12:00:00+06:00")) throw new Error("JnU final HSC 2026-only eligibility and no-second-time rule are incomplete.");
+if (data.notices.find(x => x.id === "JnU-ADMISSION-CIRCULAR-REVIEW-2026-27")?.reviewStatus !== "reviewed" || data.notices.find(x => x.id === "JnU-FINAL-GUIDELINE-ELIGIBILITY-2026-11-25")?.reviewStatus !== "reviewed") throw new Error("JnU final guideline and resolved opening/HSC eligibility notice must be recorded.");
 if (data.admissionDetails.filter(x => x.cycleId === "RU-2026-27").some(x => x.verification?.status !== "pending_review") || data.admissionDetails.filter(x => x.cycleId === "DU-2026-27").some(x => x.verification?.status !== "officially_confirmed")) throw new Error("DU unit guidelines must be confirmed, while RU department-specific conditions remain Pending Review.");
 
 
@@ -152,12 +152,13 @@ if (data.admissionCycles.find(x => x.id === "BUET-2026-27")?.verification?.statu
     byEventId("BUET-APP-DEADLINE")?.verification?.status !== "officially_confirmed" || byEventId("BUET-FEE-DEADLINE")?.verification?.status !== "officially_confirmed" ||
     byEventId("BUET-SHORTLIST") || byEventId("BUET-RESULT") ||
     byNoticeId("BUET-FINAL-CIRCULAR-2026-11-22")?.reviewStatus !== "reviewed") throw new Error("BUET final circular schedule or milestones are missing or mislabelled.");
-if (data.admissionCycles.find(x => x.id === "SUST-2026-27")?.verification?.status !== "pending_review" ||
-    data.events.filter(x => x.cycleId === "SUST-2026-27").some(x => x.verification?.status !== "pending_review") ||
-    byNoticeId("SUST-RESCHEDULE-REPORT-ONLY-2026-27")?.reviewStatus !== "needs_review") throw new Error("SUST mirror-only schedule must remain Pending Review.");
+if (data.admissionCycles.find(x => x.id === "SUST-2026-27")?.verification?.status !== "authority_announced" ||
+    data.events.filter(x => x.cycleId === "SUST-2026-27" && x.type === "admission_test").some(x => x.verification?.status !== "authority_announced") ||
+    data.admissionDetails.find(x => x.id === "SUST-ALL-2026-27")?.application?.status !== "awaiting_official_notice" ||
+    byNoticeId("SUST-RESCHEDULE-REPORT-ONLY-2026-27")?.reviewStatus !== "reviewed") throw new Error("SUST 17–18 January authority-announced schedule and unpublished application window must be preserved.");
 const juSeatTotal = data.admissionDetails.filter(x => x.cycleId === "JU-2026-27").reduce((n,x) => n + (x.seats || 0), 0);
 if (juSeatTotal !== 1848 || byNoticeId("JU-REVISED-CIRCULAR-2026-27")?.reviewStatus !== "reviewed") throw new Error("JU revised circular total must reconcile to 1,848.");
-if (!byNoticeId("JnU-APPLICATION-LAUNCH-NEWS-2026-27") || data.admissionDetails.filter(x => x.cycleId === "JnU-2026-27").some(x => x.verification?.status !== "pending_review")) throw new Error("JnU inauguration evidence must not resolve existing conflicts.");
+if (byNoticeId("JnU-APPLICATION-LAUNCH-NEWS-2026-27")?.reviewStatus !== "reviewed" || data.admissionDetails.filter(x => x.cycleId === "JnU-2026-27").some(x => x.verification?.status !== "officially_confirmed")) throw new Error("JnU official inauguration and final guideline status are incomplete.");
 const ruDetails = data.admissionDetails.filter(x => x.cycleId === "RU-2026-27").sort((a,b) => a.id.localeCompare(b.id));
 if (JSON.stringify(ruDetails.map(x => x.application?.feeBDT)) !== "[1320,1100,1320]" ||
     JSON.stringify(ruDetails.map(x => x.seats)) !== "[1876,544,1536]" ||
@@ -254,8 +255,19 @@ if(requiredSource("src-gst-24-varsity-window")?.sourceType!=="third_party_discov
 if(requiredDetail("AGRI-ALL-2026-27")?.eligibility?.minimumCombinedGpa!==8 ||
    byEventId("AGRI-ADMIT-OPEN")?.dateOnly!=="2026-12-27" ||
    byEventId("AGRI-ADMIT-OPEN")?.verification?.status!=="pending_review") throw new Error("AGRI revised GPA/result workflow or live-vs-PDF admit-card conflict is missing.");
+const duCycleStats=data.admissionCycles.find(x=>x.id==="DU-2026-27")?.applicationStats;
+if(duCycleStats?.totalApplicants!==248224 || duCycleStats?.totalSeats!==6125 || data.admissionDetails.find(x=>x.id==="DU-IBA-2026-27")?.exam?.candidatesAppeared!==10580) throw new Error("DU final application totals or completed IBA attendance count are missing.");
+const ruCycleStats=data.admissionCycles.find(x=>x.id==="RU-2026-27")?.applicationStats;
+if(ruCycleStats?.totalApplications!==271474 || JSON.stringify(ruCycleStats?.byUnit)!==JSON.stringify({A:122952,B:32166,C:116356}) || data.admissionDetails.filter(x=>x.cycleId==="RU-2026-27").some(x=>x.eligibility?.supplementaryHsc2026?.applyWithinDaysAfterResult!==7)) throw new Error("RU unit-wise application totals or seven-day supplementary/re-scrutiny rule are missing.");
+const ruetEligibility=requiredDetail("RUET-ALL-2026-27")?.eligibility;
+if(JSON.stringify(ruetEligibility?.eligibleSscYears)!=="[2023,2024]" || ruetEligibility?.minimumSscGpa!==4 || JSON.stringify(ruetEligibility?.eligibleHscYears)!=="[2026]" || ruetEligibility?.minimumSubjectGradePointsTotal!==13 || ruetEligibility?.minimumGradePointPerRequiredSubject!==4 || requiredDetail("RUET-ALL-2026-27")?.exam?.shortlistLimit!==18000) throw new Error("RUET published eligibility and top-18,000 shortlist are incomplete.");
+const juExamIds=["JU-A-2026-27","JU-B-2026-27","JU-C-2026-27","JU-C1-2026-27","JU-D-2026-27","JU-E-2026-27","JU-IBA-2026-27"];
+if(juExamIds.some(id=>{const x=requiredDetail(id)?.exam;return x?.questionCount!==80 || x?.durationMinutes!==55 || x?.omrExtraMinutes!==5 || x?.totalMarks!==90 || x?.gpaMarks!==10 || x?.negativeMarkPerWrongAnswer!==0.2 || x?.passMarks!==40 || x?.passMarksOutOf!==90 || !x?.venue?.includes("Jahangirnagar University campus");})) throw new Error("JU 80-question/90-mark/55-minute exam, GPA marks, pass mark or campus-only venue data is incomplete.");
 if(requiredDetail("MBBS-ALL-2026-27")?.seats!==5270 || requiredDetail("MBBS-ALL-2026-27")?.exam?.totalMarks!==200 ||
-   requiredDetail("BDS-ALL-2026-27")?.seats!==545 || requiredDetail("BDS-ALL-2026-27")?.exam?.passMark!==40) throw new Error("MBBS/BDS public seats, total marks or pass mark are incomplete.");
+   requiredDetail("BDS-ALL-2026-27")?.seats!==545 || requiredDetail("BDS-ALL-2026-27")?.exam?.passMark!==40 ||
+   requiredDetail("MBBS-ALL-2026-27")?.application?.combinedMbbsBdsFeePaidCandidates!==93519 ||
+   requiredDetail("BDS-ALL-2026-27")?.exam?.attendanceSheetDownload?.availableFromOn!=="2026-12-15" ||
+   requiredDetail("MBBS-ALL-2026-27")?.exam?.attendanceSheetDownload?.availableUntilOn!=="2026-12-17") throw new Error("MBBS/BDS public seats, fee-paid applicant count, attendance-sheet window or marks are incomplete.");
 if(!requiredDetail("AFMC-ALL-2026-27")?.application?.notes?.some(x=>x.includes("আসন পূর্ণ"))) throw new Error("AFMC full-centre early closure rule is missing.");
 if(requiredDetail("AAUB-BSC-2026-27")?.application?.status!=="pending_review" ||
    requiredDetail("AAUB-BSC-2026-27")?.application?.feeBDT!==1000 ||

@@ -120,7 +120,7 @@ test("four Army-operated private universities have separate official 2026–27 r
  assert.equal(data.admissionDetails.find(x=>x.id==="BAUST-KHULNA-ALL-2026-27").application.status,"pending_review");
 });
 
-test("source reliability, announced BUET/MIST schedules and unresolved JnU conflicts are preserved",()=>{
+test("source reliability and updated BUET/MIST/SUST/JnU schedules are preserved",()=>{
  const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
  const event=id=>data.events.find(x=>x.id===id);
  const notice=id=>data.notices.find(x=>x.id===id);
@@ -130,12 +130,17 @@ test("source reliability, announced BUET/MIST schedules and unresolved JnU confl
  assert.equal(event("BUET-EXAM").dateOnly,"2027-02-01");
  assert.equal(event("BUET-EXAM").verification.status,"officially_confirmed");
  assert.equal(event("BUET-APP-DEADLINE").verification.status,"officially_confirmed");
- assert.equal(data.admissionCycles.find(x=>x.id==="SUST-2026-27").verification.status,"pending_review");
- assert.ok(data.events.filter(x=>x.cycleId==="SUST-2026-27").every(x=>x.verification.status==="pending_review"));
+ assert.equal(data.admissionCycles.find(x=>x.id==="SUST-2026-27").verification.status,"authority_announced");
+ assert.ok(data.events.filter(x=>x.cycleId==="SUST-2026-27"&&x.type==="admission_test").every(x=>x.verification.status==="authority_announced"));
+ assert.equal(data.admissionDetails.find(x=>x.id==="SUST-ALL-2026-27").application.status,"awaiting_official_notice");
+ assert.equal(notice("SUST-RESCHEDULE-REPORT-ONLY-2026-27").reviewStatus,"reviewed");
  assert.equal(notice("JU-REVISED-CIRCULAR-2026-27").reviewStatus,"reviewed");
  assert.equal(data.admissionDetails.filter(x=>x.cycleId==="JU-2026-27").reduce((n,x)=>n+(x.seats||0),0),1848);
- assert.equal(notice("JnU-APPLICATION-LAUNCH-NEWS-2026-27").reviewStatus,"needs_review");
- assert.equal(event("JnU-APP-OPEN").verification.status,"pending_review");
+ assert.equal(notice("JnU-APPLICATION-LAUNCH-NEWS-2026-27").reviewStatus,"reviewed");
+ assert.equal(event("JnU-APP-OPEN").dateOnly,"2026-11-25");
+ assert.equal(event("JnU-APP-OPEN").startsAt,"2026-11-25T12:00:00+06:00");
+ assert.equal(event("JnU-APP-OPEN").verification.status,"officially_confirmed");
+ assert.ok(data.admissionDetails.filter(x=>x.cycleId==="JnU-2026-27").every(x=>x.verification.status==="officially_confirmed"&&x.eligibility.secondTimeAllowed===false&&JSON.stringify(x.eligibility.eligibleHscYears)==="[2026]"));
  const ru=data.admissionDetails.filter(x=>x.cycleId==="RU-2026-27").sort((a,b)=>a.id.localeCompare(b.id));
  assert.deepEqual(ru.map(x=>x.application.feeBDT),[1320,1100,1320]);
  assert.deepEqual(ru.map(x=>x.seats),[1876,544,1536]);
@@ -241,12 +246,12 @@ test("official DU fees, BUTEX admit-card period and medical admit-card dates are
 });
 
 
-test("BUP admit-card, fee and exam instructions plus JnU conflicting eligibility data are rendered",()=>{
+test("BUP admit-card, fee and exam instructions plus JnU final eligibility data are rendered",()=>{
  const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
  assert.ok(data.admissionDetails.filter(x=>x.cycleId==="BUP-2026-27").every(x=>x.exam.admitCard.availableFrom==="2027-01-11T00:00:00+06:00" && x.exam.note && x.application.feeNote));
  assert.ok(data.admissionDetails.filter(x=>x.cycleId==="BUP-2026-27").some(x=>x.eligibility.groupSpecificRequirements?.length));
- assert.ok(data.admissionDetails.filter(x=>x.cycleId==="JnU-2026-27").every(x=>x.verification.status==="pending_review"));
- assert.equal(data.events.find(x=>x.id==="JnU-APP-OPEN").verification.status,"pending_review");
+ assert.ok(data.admissionDetails.filter(x=>x.cycleId==="JnU-2026-27").every(x=>x.verification.status==="officially_confirmed"&&x.eligibility.secondTimeAllowed===false));
+ assert.equal(data.events.find(x=>x.id==="JnU-APP-OPEN").verification.status,"officially_confirmed");
  assert.match(app,/g\.groupSpecificRequirements/);
 });
 
