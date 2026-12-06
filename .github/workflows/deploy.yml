@@ -132,15 +132,31 @@ jobs:
             const deployRuns = mainRuns.filter(
               (r) => r.name === 'Deploy to Cloudflare Workers' && r.id !== context.runId
             );
-            const alreadyDeployed = deployRuns.some(
-              (r) => r.status === 'completed' && r.conclusion === 'success'
-            );
-            const earlierDeployActive = deployRuns.some(
-              (r) => r.status !== 'completed' && r.id < context.runId
-            );
+            let alreadyDeployed = false;
+            let earlierDeployActive = false;
+
+            for (const run of deployRuns) {
+              const { data: jobData } = await github.rest.actions.listJobsForWorkflowRun({
+                owner,
+                repo,
+                run_id: run.id,
+                per_page: 100,
+              });
+              const deployJob = jobData.jobs.find(
+                (job) => job.name === 'Build, deploy & verify production'
+              );
+              if (!deployJob) continue;
+              if (deployJob.conclusion === 'success') {
+                alreadyDeployed = true;
+                break;
+              }
+              if (run.id < context.runId && deployJob.status !== 'completed') {
+                earlierDeployActive = true;
+              }
+            }
 
             if (alreadyDeployed || earlierDeployActive) {
-              core.info(`Deployment for verified commit ${targetSha} is already completed or in progress.`);
+              core.info(`A successful production deployment for verified commit ${targetSha} already exists or is in progress.`);
               core.setOutput('should_deploy', 'false');
               return;
             }
