@@ -63,7 +63,7 @@
       "institutionGroup": "general_public_university",
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-06T21:46:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -77,9 +77,18 @@
             "supports": [
               "official admission portal"
             ]
+          },
+          {
+            "sourceId": "src-cu-gpa-update-2026-12-06",
+            "supports": [
+              "৬ ডিসেম্বরের প্রতিবেদনে প্রকাশিত ইউনিটভিত্তিক GPA যোগ্যতা",
+              "পোষ্য কোটা বহাল থাকার তথ্য",
+              "৮ ডিসেম্বরের সভায় আসনসংখ্যা চূড়ান্ত হওয়ার কথা",
+              "আবেদন শুরুর তারিখ এখনো অমীমাংসিত"
+            ]
           }
         ],
-        "changeNote": "প্রদত্ত ৫ ডিসেম্বরের আপডেট অনুযায়ী আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর বনাম ২০ ডিসেম্বর প্রতিবেদনগত অমিল রয়েছে এবং অফিসিয়াল পোর্টাল maintenance-এ। প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা যোগ করা হয়েছে; পূর্ণাঙ্গ unit-wise GPA/বিষয়ভিত্তিক যোগ্যতা এখনো JSON-এ যুক্ত করা হয়নি। আবেদন শুরুর তারিখ Pending Review।"
+        "changeNote": "৬ ডিসেম্বর ২০২৬-এর প্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত এবং ডিন ও সহ-উপাচার্যের নিশ্চিতকরণ অনুযায়ী A/B/C/D, B-1/B-2 ও D-1 ইউনিটের GPA যোগ্যতা যুক্ত করা হয়েছে। পোষ্য কোটা বহাল। আসনসংখ্যা ৮ ডিসেম্বরের সভায় চূড়ান্ত হবে—তাই এখনো নির্ধারিত নয়। আবেদন শুরুর তারিখ ১০ বনাম ২০ ডিসেম্বরের প্রতিবেদনগত অমিল ও অফিসিয়াল পোর্টালের maintenance-এর কারণে Pending Review রাখা হয়েছে।"
       },
       "officialWebsite": "https://cu.ac.bd",
       "admissionWebsite": "https://admission.cu.ac.bd"
@@ -735,7 +744,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-06T21:46:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -749,9 +758,18 @@
             "supports": [
               "official admission portal"
             ]
+          },
+          {
+            "sourceId": "src-cu-gpa-update-2026-12-06",
+            "supports": [
+              "৬ ডিসেম্বরের প্রতিবেদনে প্রকাশিত ইউনিটভিত্তিক GPA যোগ্যতা",
+              "পোষ্য কোটা বহাল থাকার তথ্য",
+              "৮ ডিসেম্বরের সভায় আসনসংখ্যা চূড়ান্ত হওয়ার কথা",
+              "আবেদন শুরুর তারিখ এখনো অমীমাংসিত"
+            ]
           }
         ],
-        "changeNote": "প্রদত্ত ৫ ডিসেম্বরের আপডেট অনুযায়ী আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর বনাম ২০ ডিসেম্বর প্রতিবেদনগত অমিল রয়েছে এবং অফিসিয়াল পোর্টাল maintenance-এ। প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা যোগ করা হয়েছে; পূর্ণাঙ্গ unit-wise GPA/বিষয়ভিত্তিক যোগ্যতা এখনো JSON-এ যুক্ত করা হয়নি। আবেদন শুরুর তারিখ Pending Review।"
+        "changeNote": "৬ ডিসেম্বর ২০২৬-এর প্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত এবং ডিন ও সহ-উপাচার্যের নিশ্চিতকরণ অনুযায়ী A/B/C/D, B-1/B-2 ও D-1 ইউনিটের GPA যোগ্যতা যুক্ত করা হয়েছে। পোষ্য কোটা বহাল। আসনসংখ্যা ৮ ডিসেম্বরের সভায় চূড়ান্ত হবে—তাই এখনো নির্ধারিত নয়। আবেদন শুরুর তারিখ ১০ বনাম ২০ ডিসেম্বরের প্রতিবেদনগত অমিল ও অফিসিয়াল পোর্টালের maintenance-এর কারণে Pending Review রাখা হয়েছে।"
       },
       "notices": [
         "SC-STAY-VACATED-2026-11-23"
@@ -3026,7 +3044,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-06T21:46:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3047,14 +3065,22 @@
             "supports": [
               "supplementary candidates and conflicting reported Dec 20 application start"
             ]
+          },
+          {
+            "sourceId": "src-cu-gpa-update-2026-12-06",
+            "supports": [
+              "সংশ্লিষ্ট ইউনিটের GPA যোগ্যতা",
+              "পোষ্য কোটা বহাল থাকার সিদ্ধান্ত"
+            ]
           }
         ],
-        "changeNote": "প্রদত্ত ৫ ডিসেম্বরের আপডেট অনুযায়ী আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর বনাম ২০ ডিসেম্বর প্রতিবেদনগত অমিল রয়েছে এবং অফিসিয়াল পোর্টাল maintenance-এ। প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা যোগ করা হয়েছে; পূর্ণাঙ্গ unit-wise GPA/বিষয়ভিত্তিক যোগ্যতা এখনো JSON-এ যুক্ত করা হয়নি। আবেদন শুরুর তারিখ Pending Review।"
+        "changeNote": "৬ ডিসেম্বরের প্রতিবেদনে প্রকাশিত ইউনিটভিত্তিক GPA যোগ্যতা যুক্ত হয়েছে। পূর্ণাঙ্গ অফিসিয়াল বিজ্ঞপ্তি না পাওয়া পর্যন্ত GPA তথ্য authority-reported এবং verification Pending Review। আবেদন শুরুর তারিখ ১০ বনাম ২০ ডিসেম্বরের অমিলের কারণে application start Pending Review; আসনসংখ্যা ৮ ডিসেম্বরের সভায় চূড়ান্ত হবে।"
       },
       "eligibility": {
         "notes": [
-          "HSC 2026 supplementary examination candidates who failed in no more than two subjects may apply, subject to the official eligibility rules.",
-          "পূর্ণাঙ্গ unit-wise GPA ও বিষয়ভিত্তিক যোগ্যতার শর্ত এখনো JSON-এ যুক্ত করা হয়নি; প্রকাশিত না হওয়া পর্যন্ত এই অংশ Pending Review।"
+          "চতুর্থ বিষয়সহ SSC ও HSC GPA: মোট কমপক্ষে 7.50; SSC-তে পৃথকভাবে কমপক্ষে 4.00 এবং HSC-তে কমপক্ষে 3.00.",
+          "এই GPA শর্ত ৬ ডিসেম্বর ২০২৬-এর সংবাদপ্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত হিসেবে প্রকাশিত; অফিসিয়াল পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত যাচাই-অবস্থা Pending Review.",
+          "HSC 2026 supplementary examination candidates who failed in no more than two subjects may apply, subject to the official eligibility rules."
         ]
       }
     },
@@ -3078,7 +3104,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-06T21:46:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3099,14 +3125,23 @@
             "supports": [
               "supplementary candidates and conflicting reported Dec 20 application start"
             ]
+          },
+          {
+            "sourceId": "src-cu-gpa-update-2026-12-06",
+            "supports": [
+              "সংশ্লিষ্ট ইউনিটের GPA যোগ্যতা",
+              "পোষ্য কোটা বহাল থাকার সিদ্ধান্ত"
+            ]
           }
         ],
-        "changeNote": "প্রদত্ত ৫ ডিসেম্বরের আপডেট অনুযায়ী আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর বনাম ২০ ডিসেম্বর প্রতিবেদনগত অমিল রয়েছে এবং অফিসিয়াল পোর্টাল maintenance-এ। প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা যোগ করা হয়েছে; পূর্ণাঙ্গ unit-wise GPA/বিষয়ভিত্তিক যোগ্যতা এখনো JSON-এ যুক্ত করা হয়নি। আবেদন শুরুর তারিখ Pending Review।"
+        "changeNote": "৬ ডিসেম্বরের প্রতিবেদনে প্রকাশিত ইউনিটভিত্তিক GPA যোগ্যতা যুক্ত হয়েছে। পূর্ণাঙ্গ অফিসিয়াল বিজ্ঞপ্তি না পাওয়া পর্যন্ত GPA তথ্য authority-reported এবং verification Pending Review। আবেদন শুরুর তারিখ ১০ বনাম ২০ ডিসেম্বরের অমিলের কারণে application start Pending Review; আসনসংখ্যা ৮ ডিসেম্বরের সভায় চূড়ান্ত হবে।"
       },
       "eligibility": {
         "notes": [
-          "HSC 2026 supplementary examination candidates who failed in no more than two subjects may apply, subject to the official eligibility rules.",
-          "পূর্ণাঙ্গ unit-wise GPA ও বিষয়ভিত্তিক যোগ্যতার শর্ত এখনো JSON-এ যুক্ত করা হয়নি; প্রকাশিত না হওয়া পর্যন্ত এই অংশ Pending Review।"
+          "মানবিক: চতুর্থ বিষয়সহ SSC+HSC মোট GPA কমপক্ষে 6.50; SSC কমপক্ষে 3.00 এবং HSC কমপক্ষে 2.50.",
+          "বিজ্ঞান ও ব্যবসায় শিক্ষা: চতুর্থ বিষয়সহ SSC+HSC মোট GPA কমপক্ষে 7.00; SSC কমপক্ষে 3.50 এবং HSC কমপক্ষে 3.00.",
+          "এই GPA শর্ত ৬ ডিসেম্বর ২০২৬-এর সংবাদপ্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত হিসেবে প্রকাশিত; অফিসিয়াল পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত যাচাই-অবস্থা Pending Review.",
+          "HSC 2026 supplementary examination candidates who failed in no more than two subjects may apply, subject to the official eligibility rules."
         ]
       }
     },
@@ -3130,7 +3165,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-06T21:46:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3151,14 +3186,24 @@
             "supports": [
               "supplementary candidates and conflicting reported Dec 20 application start"
             ]
+          },
+          {
+            "sourceId": "src-cu-gpa-update-2026-12-06",
+            "supports": [
+              "সংশ্লিষ্ট ইউনিটের GPA যোগ্যতা",
+              "পোষ্য কোটা বহাল থাকার সিদ্ধান্ত"
+            ]
           }
         ],
-        "changeNote": "প্রদত্ত ৫ ডিসেম্বরের আপডেট অনুযায়ী আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর বনাম ২০ ডিসেম্বর প্রতিবেদনগত অমিল রয়েছে এবং অফিসিয়াল পোর্টাল maintenance-এ। প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা যোগ করা হয়েছে; পূর্ণাঙ্গ unit-wise GPA/বিষয়ভিত্তিক যোগ্যতা এখনো JSON-এ যুক্ত করা হয়নি। আবেদন শুরুর তারিখ Pending Review।"
+        "changeNote": "৬ ডিসেম্বরের প্রতিবেদনে প্রকাশিত ইউনিটভিত্তিক GPA যোগ্যতা যুক্ত হয়েছে। পূর্ণাঙ্গ অফিসিয়াল বিজ্ঞপ্তি না পাওয়া পর্যন্ত GPA তথ্য authority-reported এবং verification Pending Review। আবেদন শুরুর তারিখ ১০ বনাম ২০ ডিসেম্বরের অমিলের কারণে application start Pending Review; আসনসংখ্যা ৮ ডিসেম্বরের সভায় চূড়ান্ত হবে।"
       },
       "eligibility": {
         "notes": [
-          "HSC 2026 supplementary examination candidates who failed in no more than two subjects may apply, subject to the official eligibility rules.",
-          "পূর্ণাঙ্গ unit-wise GPA ও বিষয়ভিত্তিক যোগ্যতার শর্ত এখনো JSON-এ যুক্ত করা হয়নি; প্রকাশিত না হওয়া পর্যন্ত এই অংশ Pending Review।"
+          "ব্যবসায় শিক্ষা ও মানবিক: চতুর্থ বিষয়সহ SSC+HSC মোট GPA কমপক্ষে 6.50.",
+          "বিজ্ঞান: চতুর্থ বিষয়সহ SSC+HSC মোট GPA কমপক্ষে 7.00.",
+          "সব বিভাগের ক্ষেত্রে SSC-তে পৃথকভাবে কমপক্ষে 3.50 এবং HSC-তে কমপক্ষে 3.00.",
+          "এই GPA শর্ত ৬ ডিসেম্বর ২০২৬-এর সংবাদপ্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত হিসেবে প্রকাশিত; অফিসিয়াল পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত যাচাই-অবস্থা Pending Review.",
+          "HSC 2026 supplementary examination candidates who failed in no more than two subjects may apply, subject to the official eligibility rules."
         ]
       }
     },
@@ -3182,7 +3227,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-06T21:46:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3203,14 +3248,22 @@
             "supports": [
               "supplementary candidates and conflicting reported Dec 20 application start"
             ]
+          },
+          {
+            "sourceId": "src-cu-gpa-update-2026-12-06",
+            "supports": [
+              "সংশ্লিষ্ট ইউনিটের GPA যোগ্যতা",
+              "পোষ্য কোটা বহাল থাকার সিদ্ধান্ত"
+            ]
           }
         ],
-        "changeNote": "প্রদত্ত ৫ ডিসেম্বরের আপডেট অনুযায়ী আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর বনাম ২০ ডিসেম্বর প্রতিবেদনগত অমিল রয়েছে এবং অফিসিয়াল পোর্টাল maintenance-এ। প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা যোগ করা হয়েছে; পূর্ণাঙ্গ unit-wise GPA/বিষয়ভিত্তিক যোগ্যতা এখনো JSON-এ যুক্ত করা হয়নি। আবেদন শুরুর তারিখ Pending Review।"
+        "changeNote": "৬ ডিসেম্বরের প্রতিবেদনে প্রকাশিত ইউনিটভিত্তিক GPA যোগ্যতা যুক্ত হয়েছে। পূর্ণাঙ্গ অফিসিয়াল বিজ্ঞপ্তি না পাওয়া পর্যন্ত GPA তথ্য authority-reported এবং verification Pending Review। আবেদন শুরুর তারিখ ১০ বনাম ২০ ডিসেম্বরের অমিলের কারণে application start Pending Review; আসনসংখ্যা ৮ ডিসেম্বরের সভায় চূড়ান্ত হবে।"
       },
       "eligibility": {
         "notes": [
-          "HSC 2026 supplementary examination candidates who failed in no more than two subjects may apply, subject to the official eligibility rules.",
-          "পূর্ণাঙ্গ unit-wise GPA ও বিষয়ভিত্তিক যোগ্যতার শর্ত এখনো JSON-এ যুক্ত করা হয়নি; প্রকাশিত না হওয়া পর্যন্ত এই অংশ Pending Review।"
+          "চতুর্থ বিষয়সহ SSC ও HSC GPA: মোট কমপক্ষে 7.00; SSC-তে পৃথকভাবে কমপক্ষে 3.50 এবং HSC-তে কমপক্ষে 3.00.",
+          "এই GPA শর্ত ৬ ডিসেম্বর ২০২৬-এর সংবাদপ্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত হিসেবে প্রকাশিত; অফিসিয়াল পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত যাচাই-অবস্থা Pending Review.",
+          "HSC 2026 supplementary examination candidates who failed in no more than two subjects may apply, subject to the official eligibility rules."
         ]
       }
     },
@@ -3235,7 +3288,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-06T21:46:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3249,13 +3302,22 @@
             "supports": [
               "official admission portal"
             ]
+          },
+          {
+            "sourceId": "src-cu-gpa-update-2026-12-06",
+            "supports": [
+              "সংশ্লিষ্ট ইউনিটের GPA যোগ্যতা",
+              "পোষ্য কোটা বহাল থাকার সিদ্ধান্ত"
+            ]
           }
         ],
-        "changeNote": "প্রদত্ত ৫ ডিসেম্বরের আপডেট অনুযায়ী আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর বনাম ২০ ডিসেম্বর প্রতিবেদনগত অমিল রয়েছে এবং অফিসিয়াল পোর্টাল maintenance-এ। প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা যোগ করা হয়েছে; পূর্ণাঙ্গ unit-wise GPA/বিষয়ভিত্তিক যোগ্যতা এখনো JSON-এ যুক্ত করা হয়নি। আবেদন শুরুর তারিখ Pending Review।"
+        "changeNote": "৬ ডিসেম্বরের প্রতিবেদনে প্রকাশিত ইউনিটভিত্তিক GPA যোগ্যতা যুক্ত হয়েছে। পূর্ণাঙ্গ অফিসিয়াল বিজ্ঞপ্তি না পাওয়া পর্যন্ত GPA তথ্য authority-reported এবং verification Pending Review। আবেদন শুরুর তারিখ ১০ বনাম ২০ ডিসেম্বরের অমিলের কারণে application start Pending Review; আসনসংখ্যা ৮ ডিসেম্বরের সভায় চূড়ান্ত হবে।"
       },
       "eligibility": {
         "notes": [
-          "পূর্ণাঙ্গ unit-wise GPA ও বিষয়ভিত্তিক যোগ্যতার শর্ত এখনো JSON-এ যুক্ত করা হয়নি; প্রকাশিত না হওয়া পর্যন্ত এই অংশ Pending Review।"
+          "মানবিক: চতুর্থ বিষয়সহ SSC+HSC মোট GPA কমপক্ষে 6.50; SSC কমপক্ষে 3.00 এবং HSC কমপক্ষে 2.50.",
+          "বিজ্ঞান ও ব্যবসায় শিক্ষা: চতুর্থ বিষয়সহ SSC+HSC মোট GPA কমপক্ষে 7.00; SSC কমপক্ষে 3.50 এবং HSC কমপক্ষে 3.00.",
+          "এই GPA শর্ত ৬ ডিসেম্বর ২০২৬-এর সংবাদপ্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত হিসেবে প্রকাশিত; অফিসিয়াল পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত যাচাই-অবস্থা Pending Review."
         ]
       }
     },
@@ -3280,7 +3342,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-06T21:46:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3294,13 +3356,22 @@
             "supports": [
               "official admission portal"
             ]
+          },
+          {
+            "sourceId": "src-cu-gpa-update-2026-12-06",
+            "supports": [
+              "সংশ্লিষ্ট ইউনিটের GPA যোগ্যতা",
+              "পোষ্য কোটা বহাল থাকার সিদ্ধান্ত"
+            ]
           }
         ],
-        "changeNote": "প্রদত্ত ৫ ডিসেম্বরের আপডেট অনুযায়ী আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর বনাম ২০ ডিসেম্বর প্রতিবেদনগত অমিল রয়েছে এবং অফিসিয়াল পোর্টাল maintenance-এ। প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা যোগ করা হয়েছে; পূর্ণাঙ্গ unit-wise GPA/বিষয়ভিত্তিক যোগ্যতা এখনো JSON-এ যুক্ত করা হয়নি। আবেদন শুরুর তারিখ Pending Review।"
+        "changeNote": "৬ ডিসেম্বরের প্রতিবেদনে প্রকাশিত ইউনিটভিত্তিক GPA যোগ্যতা যুক্ত হয়েছে। পূর্ণাঙ্গ অফিসিয়াল বিজ্ঞপ্তি না পাওয়া পর্যন্ত GPA তথ্য authority-reported এবং verification Pending Review। আবেদন শুরুর তারিখ ১০ বনাম ২০ ডিসেম্বরের অমিলের কারণে application start Pending Review; আসনসংখ্যা ৮ ডিসেম্বরের সভায় চূড়ান্ত হবে।"
       },
       "eligibility": {
         "notes": [
-          "পূর্ণাঙ্গ unit-wise GPA ও বিষয়ভিত্তিক যোগ্যতার শর্ত এখনো JSON-এ যুক্ত করা হয়নি; প্রকাশিত না হওয়া পর্যন্ত এই অংশ Pending Review।"
+          "মানবিক: চতুর্থ বিষয়সহ SSC+HSC মোট GPA কমপক্ষে 6.50; SSC কমপক্ষে 3.00 এবং HSC কমপক্ষে 2.50.",
+          "বিজ্ঞান ও ব্যবসায় শিক্ষা: চতুর্থ বিষয়সহ SSC+HSC মোট GPA কমপক্ষে 7.00; SSC কমপক্ষে 3.50 এবং HSC কমপক্ষে 3.00.",
+          "এই GPA শর্ত ৬ ডিসেম্বর ২০২৬-এর সংবাদপ্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত হিসেবে প্রকাশিত; অফিসিয়াল পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত যাচাই-অবস্থা Pending Review."
         ]
       }
     },
@@ -3325,7 +3396,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-06T21:46:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3339,13 +3410,21 @@
             "supports": [
               "official admission portal"
             ]
+          },
+          {
+            "sourceId": "src-cu-gpa-update-2026-12-06",
+            "supports": [
+              "সংশ্লিষ্ট ইউনিটের GPA যোগ্যতা",
+              "পোষ্য কোটা বহাল থাকার সিদ্ধান্ত"
+            ]
           }
         ],
-        "changeNote": "প্রদত্ত ৫ ডিসেম্বরের আপডেট অনুযায়ী আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর বনাম ২০ ডিসেম্বর প্রতিবেদনগত অমিল রয়েছে এবং অফিসিয়াল পোর্টাল maintenance-এ। প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা যোগ করা হয়েছে; পূর্ণাঙ্গ unit-wise GPA/বিষয়ভিত্তিক যোগ্যতা এখনো JSON-এ যুক্ত করা হয়নি। আবেদন শুরুর তারিখ Pending Review।"
+        "changeNote": "৬ ডিসেম্বরের প্রতিবেদনে প্রকাশিত ইউনিটভিত্তিক GPA যোগ্যতা যুক্ত হয়েছে। পূর্ণাঙ্গ অফিসিয়াল বিজ্ঞপ্তি না পাওয়া পর্যন্ত GPA তথ্য authority-reported এবং verification Pending Review। আবেদন শুরুর তারিখ ১০ বনাম ২০ ডিসেম্বরের অমিলের কারণে application start Pending Review; আসনসংখ্যা ৮ ডিসেম্বরের সভায় চূড়ান্ত হবে।"
       },
       "eligibility": {
         "notes": [
-          "পূর্ণাঙ্গ unit-wise GPA ও বিষয়ভিত্তিক যোগ্যতার শর্ত এখনো JSON-এ যুক্ত করা হয়নি; প্রকাশিত না হওয়া পর্যন্ত এই অংশ Pending Review।"
+          "চতুর্থ বিষয়সহ SSC ও HSC GPA: মোট কমপক্ষে 5.50; SSC-তে পৃথকভাবে কমপক্ষে 2.50 এবং HSC-তে কমপক্ষে 2.00.",
+          "এই GPA শর্ত ৬ ডিসেম্বর ২০২৬-এর সংবাদপ্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত হিসেবে প্রকাশিত; অফিসিয়াল পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত যাচাই-অবস্থা Pending Review."
         ]
       }
     },
@@ -9574,6 +9653,14 @@
       "sourceType": "third_party_discovery_only",
       "retrievedAt": "2026-12-06T16:00:00+06:00",
       "documentReference": "Report published 1 Nov 2026 independently reports the Acting Registrar-signed notice moving the tests to 17–18 Jan 2027."
+    },
+    {
+      "id": "src-cu-gpa-update-2026-12-06",
+      "label": "Prothom Alo — CU 2026–27 unit-wise GPA eligibility and pet quota update (6 December 2026)",
+      "sourceType": "third_party_discovery_only",
+      "url": "https://www.google.com/url?sa=E&q=https%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFqBhoOTukUQTX0FA_WloA3u1AaQaHVnZXEfcdBkA069T35bcKXD4qqTA_ujxXUeX2B6_ECGQdcleUvXUmPDl98pCE_2lLdLamuML9Fv_tKe64EGvTk1eoeoESiIo88km8hapQIUK51alwWnYQHO-c%3D",
+      "retrievedAt": "2026-12-06T21:46:00+06:00",
+      "documentReference": "৬ ডিসেম্বর ২০২৬-এর প্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত, ডিন ও সহ-উপাচার্যের নিশ্চিতকরণ অনুযায়ী A/B/C/D এবং B-1/B-2/D-1 ইউনিটের GPA যোগ্যতা ও পোষ্য কোটা বহাল থাকার তথ্য। আসনসংখ্যা ৮ ডিসেম্বরের সভায় চূড়ান্ত হওয়ার কথা; আবেদন শুরুর তারিখ নিয়ে ১০ বনাম ২০ ডিসেম্বর অমীমাংসিত।"
     }
   ]
 }
