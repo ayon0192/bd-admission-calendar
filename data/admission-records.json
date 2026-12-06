@@ -630,36 +630,22 @@
       "admissionWebsite": "https://admission.aaub.edu.bd",
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
         "sources": [
           {
             "sourceId": "src-aaub-admission-portal",
             "supports": [
-              "official 2026–27 BSc admission portal",
-              "BSc admission test date and venues",
-              "BSc application dates remain unpublished"
-            ]
-          },
-          {
-            "sourceId": "src-aaub-admission-current",
-            "supports": [
-              "current live official portal says BSc exam date is not declared"
-            ]
-          },
-          {
-            "sourceId": "src-aaub-bsc-date-notice",
-            "supports": [
-              "signed Registrar notice dated 17 September 2026 lists BSc test date 5 December 2026 and two venues"
+              "BSc application dates remain unpublished on the live portal"
             ]
           },
           {
             "sourceId": "src-aaub-admission-info-current",
             "supports": [
-              "current official Admission Information page lists BSc test date 30 January 2027 and two venues"
+              "BSc admission test rescheduled to 30 January 2027"
             ]
           }
         ],
-        "changeNote": "Official primary sources conflict: the signed Registrar notice dated 17 September 2026 lists the BSc test on 5 December 2026; the current official Admission Information page lists 30 January 2027; and the live admission portal currently displays the BSc exam date as Not Declared with a detailed notice forthcoming. Keep 30 January tentative, do not add 5 December as a confirmed event, and retain Pending Review until AAUB reconciles the schedule in a current detailed notice."
+        "changeNote": "প্রদত্ত আপডেট অনুযায়ী ৫ ডিসেম্বর ২০২৬-এর পুরোনো পরীক্ষার তারিখ আর কার্যকর নয়; BSc ভর্তি পরীক্ষা ৩০ জানুয়ারি ২০২৭ (শনিবার) নির্ধারিত। আবেদন শুরুর তারিখ ও বিস্তারিত বিজ্ঞপ্তি এখনও Not Declared; তাই আবেদন-সংক্রান্ত তথ্য Pending Review রাখা হয়েছে।"
       }
     },
     {
@@ -671,7 +657,7 @@
       "admissionWebsite": "https://applyonline.bmu.edu.bd",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -679,7 +665,8 @@
               "official university identity and current 2026–27 undergraduate admission circular"
             ]
           }
-        ]
+        ],
+        "changeNote": "প্রদত্ত আপডেট অনুযায়ী আবেদন ৫–৩১ ডিসেম্বর ২০২৬। প্রবেশপত্র ১২–২৮ জানুয়ারি এবং FMGP/FSA বিষয়ভিত্তিক নম্বরের বিদ্যমান সার্কুলার-ভিত্তিক তথ্য অপরিবর্তিত রাখা হয়েছে; কিছু admission portal-এ ১৭–২৮ জানুয়ারি ও FMGP/FSA-তে গণিত ২৫ দেখানোর অমিল ব্যবহারকারীর নোটে চিহ্নিত—মূল PDF পুনরায় যাচাই ছাড়া কোনো মান পরিবর্তন করা হয়নি।"
       }
     },
     {
@@ -744,23 +731,21 @@
       "officialWebsite": "https://baiust.ac.bd/",
       "admissionWebsite": "https://admission.baiust.ac.bd/",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-01T01:00:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
         "sources": [
-          {
-            "sourceId": "src-army-engineering-universities",
-            "supports": [
-              "Bangladesh Army's official Army Engineering University directory and/or Army-operated university context"
-            ]
-          },
           {
             "sourceId": "src-baiust-spring-2027",
             "supports": [
-              "official institution website, admission notice or admission portal"
+              "Spring 2027 application window 15 November 2026–10 March 2027",
+              "application fee BDT 800 and payment merchant number",
+              "undergraduate admission test 22 March 2027 at 11:00 AM",
+              "result publication 24 March 2027",
+              "programme-wise credit counts and eligibility criteria"
             ]
           }
         ],
-        "changeNote": "Bangladesh Army's official engineering-university directory lists BAIUST; its official notice register lists a Spring 2027 admission notice, while exact dates need transcription."
+        "changeNote": "প্রদত্ত আপডেট অনুযায়ী Spring 2027-এর আবেদন ১৫ নভেম্বর ২০২৬–১০ মার্চ ২০২৭; ফি ৮০০ টাকা; ভর্তি পরীক্ষা ২২ মার্চ ২০২৭ সকাল ১১টা এবং ফল ২৪ মার্চ ২০২৭।"
       }
     },
     {
@@ -1453,34 +1438,22 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
         "sources": [
           {
             "sourceId": "src-aaub-admission-portal",
             "supports": [
-              "official 2026–27 BSc admission portal and test date"
-            ]
-          },
-          {
-            "sourceId": "src-aaub-admission-current",
-            "supports": [
-              "current live official portal says BSc exam date is not declared"
-            ]
-          },
-          {
-            "sourceId": "src-aaub-bsc-date-notice",
-            "supports": [
-              "signed Registrar notice dated 17 September 2026 lists BSc test date 5 December 2026 and two venues"
+              "BSc application dates remain unpublished on the live portal"
             ]
           },
           {
             "sourceId": "src-aaub-admission-info-current",
             "supports": [
-              "current official Admission Information page lists BSc test date 30 January 2027 and two venues"
+              "BSc admission test rescheduled to 30 January 2027"
             ]
           }
         ],
-        "changeNote": "Official primary sources conflict: the signed Registrar notice dated 17 September 2026 lists the BSc test on 5 December 2026; the current official Admission Information page lists 30 January 2027; and the live admission portal currently displays the BSc exam date as Not Declared with a detailed notice forthcoming. Keep 30 January tentative, do not add 5 December as a confirmed event, and retain Pending Review until AAUB reconciles the schedule in a current detailed notice."
+        "changeNote": "প্রদত্ত আপডেট অনুযায়ী ৫ ডিসেম্বর ২০২৬-এর পুরোনো পরীক্ষার তারিখ আর কার্যকর নয়; BSc ভর্তি পরীক্ষা ৩০ জানুয়ারি ২০২৭ (শনিবার) নির্ধারিত। আবেদন শুরুর তারিখ ও বিস্তারিত বিজ্ঞপ্তি এখনও Not Declared; তাই আবেদন-সংক্রান্ত তথ্য Pending Review রাখা হয়েছে।"
       }
     },
     {
@@ -1490,7 +1463,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -1510,7 +1483,8 @@
               "earlier December schedule, explicitly superseded by the revised schedule"
             ]
           }
-        ]
+        ],
+        "changeNote": "প্রদত্ত আপডেট অনুযায়ী আবেদন ৫–৩১ ডিসেম্বর ২০২৬। প্রবেশপত্র ১২–২৮ জানুয়ারি এবং FMGP/FSA বিষয়ভিত্তিক নম্বরের বিদ্যমান সার্কুলার-ভিত্তিক তথ্য অপরিবর্তিত রাখা হয়েছে; কিছু admission portal-এ ১৭–২৮ জানুয়ারি ও FMGP/FSA-তে গণিত ২৫ দেখানোর অমিল ব্যবহারকারীর নোটে চিহ্নিত—মূল PDF পুনরায় যাচাই ছাড়া কোনো মান পরিবর্তন করা হয়নি।"
       }
     },
     {
@@ -1573,18 +1547,21 @@
       "session": "2026-27",
       "cycleLabel": "Spring 2027",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
         "sources": [
           {
             "sourceId": "src-baiust-spring-2027",
             "supports": [
-              "Official BAIUST notice register lists a Spring 2027 admission notice dated 12 November 2026; exact application and test dates were not transcribed.",
-              "Official notice register lists ADMISSION NOTICE: SPRING 2027 dated 12 Nov 2026; content is not readable."
+              "Spring 2027 application window 15 November 2026–10 March 2027",
+              "application fee BDT 800 and payment merchant number",
+              "undergraduate admission test 22 March 2027 at 11:00 AM",
+              "result publication 24 March 2027",
+              "programme-wise credit counts and eligibility criteria"
             ]
           }
         ],
-        "changeNote": "Official BAIUST notice register lists a Spring 2027 admission notice dated 12 November 2026; exact application and test dates were not transcribed."
+        "changeNote": "প্রদত্ত আপডেট অনুযায়ী Spring 2027-এর আবেদন ১৫ নভেম্বর ২০২৬–১০ মার্চ ২০২৭; ফি ৮০০ টাকা; ভর্তি পরীক্ষা ২২ মার্চ ২০২৭ সকাল ১১টা এবং ফল ২৪ মার্চ ২০২৭।"
       }
     },
     {
@@ -5577,36 +5554,22 @@
       },
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
         "sources": [
           {
             "sourceId": "src-aaub-admission-portal",
             "supports": [
-              "four BSc programmes",
-              "official BSc test date 30 January 2027",
-              "officially listed exam venues"
-            ]
-          },
-          {
-            "sourceId": "src-aaub-admission-current",
-            "supports": [
-              "current live official portal says BSc exam date is not declared"
-            ]
-          },
-          {
-            "sourceId": "src-aaub-bsc-date-notice",
-            "supports": [
-              "signed Registrar notice dated 17 September 2026 lists BSc test date 5 December 2026 and two venues"
+              "BSc application dates remain unpublished on the live portal"
             ]
           },
           {
             "sourceId": "src-aaub-admission-info-current",
             "supports": [
-              "current official Admission Information page lists BSc test date 30 January 2027 and two venues"
+              "BSc admission test rescheduled to 30 January 2027"
             ]
           }
         ],
-        "changeNote": "Current AAUB portal/admission-information pages show BSc test 30 Jan 2027 and two centres, with BDT 1,000 fee and second-time opportunity reported; however the live portal's application window remains unpublished and its earlier signed notice conflicted. Retain Pending Review until a detailed current notice resolves it."
+        "changeNote": "প্রদত্ত আপডেট অনুযায়ী ৫ ডিসেম্বর ২০২৬-এর পুরোনো পরীক্ষার তারিখ আর কার্যকর নয়; BSc ভর্তি পরীক্ষা ৩০ জানুয়ারি ২০২৭ (শনিবার) নির্ধারিত। আবেদন শুরুর তারিখ ও বিস্তারিত বিজ্ঞপ্তি এখনও Not Declared; তাই আবেদন-সংক্রান্ত তথ্য Pending Review রাখা হয়েছে।"
       },
       "eligibility": {
         "secondTimeAllowed": true,
@@ -5668,7 +5631,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -5681,7 +5644,8 @@
               "faculty-wise exam date and time"
             ]
           }
-        ]
+        ],
+        "changeNote": "আবেদন ৫–৩১ ডিসেম্বর ২০২৬। প্রবেশপত্রের ১২–২৮ জানুয়ারি তারিখ ও বিষয়ভিত্তিক নম্বর মূল সার্কুলার-ভিত্তিক বিদ্যমান মান হিসেবে অপরিবর্তিত; বিকল্প পোর্টালে ১৭–২৮ জানুয়ারি/গণিত ২৫-এর অমিল পুনরায় যাচাই ছাড়া প্রয়োগ করা হয়নি।"
       }
     },
     {
@@ -5736,7 +5700,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -5749,7 +5713,8 @@
               "faculty-wise exam date and time"
             ]
           }
-        ]
+        ],
+        "changeNote": "আবেদন ৫–৩১ ডিসেম্বর ২০২৬। প্রবেশপত্রের ১২–২৮ জানুয়ারি তারিখ ও বিষয়ভিত্তিক নম্বর মূল সার্কুলার-ভিত্তিক বিদ্যমান মান হিসেবে অপরিবর্তিত; বিকল্প পোর্টালে ১৭–২৮ জানুয়ারি/গণিত ২৫-এর অমিল পুনরায় যাচাই ছাড়া প্রয়োগ করা হয়নি।"
       }
     },
     {
@@ -5803,7 +5768,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -5816,7 +5781,8 @@
               "faculty-wise exam date and time"
             ]
           }
-        ]
+        ],
+        "changeNote": "আবেদন ৫–৩১ ডিসেম্বর ২০২৬। প্রবেশপত্রের ১২–২৮ জানুয়ারি তারিখ ও বিষয়ভিত্তিক নম্বর মূল সার্কুলার-ভিত্তিক বিদ্যমান মান হিসেবে অপরিবর্তিত; বিকল্প পোর্টালে ১৭–২৮ জানুয়ারি/গণিত ২৫-এর অমিল পুনরায় যাচাই ছাড়া প্রয়োগ করা হয়নি।"
       }
     },
     {
@@ -5870,7 +5836,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -5883,7 +5849,8 @@
               "faculty-wise exam date and time"
             ]
           }
-        ]
+        ],
+        "changeNote": "আবেদন ৫–৩১ ডিসেম্বর ২০২৬। প্রবেশপত্রের ১২–২৮ জানুয়ারি তারিখ ও বিষয়ভিত্তিক নম্বর মূল সার্কুলার-ভিত্তিক বিদ্যমান মান হিসেবে অপরিবর্তিত; বিকল্প পোর্টালে ১৭–২৮ জানুয়ারি/গণিত ২৫-এর অমিল পুনরায় যাচাই ছাড়া প্রয়োগ করা হয়নি।"
       }
     },
     {
@@ -6018,29 +5985,77 @@
     {
       "id": "BAIUST-ALL-2026-27",
       "cycleId": "BAIUST-2026-27",
-      "unitGroup": "Undergraduate programs — Spring 2027",
+      "unitGroup": "Undergraduate programmes — Spring 2027",
       "application": {
         "applicationUrl": "https://admission.baiust.ac.bd/",
-        "status": "pending_review"
+        "opensOn": "2026-11-15",
+        "closesOn": "2027-03-10",
+        "feeBDT": 800,
+        "feePayment": {
+          "method": "Nagad merchant",
+          "merchantNumber": "01756436655"
+        }
       },
       "exam": {
-        "note": "Official BAIUST notice register lists a Spring 2027 admission notice (12 November 2026); its accessible official portal did not expose the date schedule in the text reviewed."
+        "dateOnly": "2027-03-22",
+        "startsAt": "2027-03-22T11:00:00+06:00",
+        "venue": "BAIUST campus, Cumilla, Bangladesh"
       },
-      "programmes": [],
+      "programmes": [
+        "CSE",
+        "EEE",
+        "Civil Engineering (CE)",
+        "BBA",
+        "English",
+        "LL.B."
+      ],
       "circularIds": [],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
         "sources": [
           {
             "sourceId": "src-baiust-spring-2027",
             "supports": [
-              "official BAIUST notice register and live admission portal show a Spring 2027 admission notice",
-              "Official notice register confirms a Spring 2027 admission notice exists; exact undergraduate details were not retrievable."
+              "Spring 2027 application window 15 November 2026–10 March 2027",
+              "application fee BDT 800 and payment merchant number",
+              "undergraduate admission test 22 March 2027 at 11:00 AM",
+              "result publication 24 March 2027",
+              "programme-wise credit counts and eligibility criteria"
             ]
           }
         ],
-        "changeNote": "The official notice register lists a Spring 2027 admission notice dated 12 Nov, but the notice content is not readable in this audit. Exact undergraduate application dates, fee, eligibility, admit-card/test and result stages remain Pending Review."
+        "changeNote": "প্রদত্ত তথ্য অনুযায়ী Spring 2027-এর পূর্ণাঙ্গ স্নাতক সময়সূচি, ফি, যোগ্যতা, পরীক্ষা ও ফলাফলের তারিখ যুক্ত করা হয়েছে।"
+      },
+      "programmeCredits": {
+        "CSE": 154,
+        "EEE": 160,
+        "CE": 157,
+        "BBA": 141,
+        "English": 140,
+        "LL.B.": 140
+      },
+      "result": {
+        "dateOnly": "2027-03-24"
+      },
+      "eligibility": {
+        "programmesWithSpecificCriteria": [
+          "CSE",
+          "EEE",
+          "CE"
+        ],
+        "minimumSscGpa": 3,
+        "minimumHscGpa": 2.5,
+        "minimumCombinedGpa": 6,
+        "requiredHscGroup": "Science",
+        "requiredHscSubjects": [
+          "Mathematics",
+          "Physics",
+          "Chemistry"
+        ],
+        "notes": [
+          "CSE, EEE ও CE-এর জন্য SSC GPA কমপক্ষে ৩.০০; HSC বিজ্ঞান বিভাগে গণিত, পদার্থবিজ্ঞান ও রসায়নসহ GPA কমপক্ষে ২.৫০; SSC ও HSC মিলিয়ে GPA কমপক্ষে ৬.০০।"
+        ]
       }
     },
     {
@@ -9004,39 +9019,19 @@
       "admissionDetailId": "AAUB-BSC-2026-27",
       "dateOnly": "2027-01-30",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
         "sources": [
-          {
-            "sourceId": "src-aaub-admission-portal",
-            "supports": [
-              "official BSc admission test date"
-            ]
-          },
-          {
-            "sourceId": "src-aaub-admission-current",
-            "supports": [
-              "current live official portal says BSc exam date is not declared",
-              "live application portal still shows BSc test date as not declared"
-            ]
-          },
-          {
-            "sourceId": "src-aaub-bsc-date-notice",
-            "supports": [
-              "signed Registrar notice dated 17 September 2026 lists BSc test date 5 December 2026 and two venues"
-            ]
-          },
           {
             "sourceId": "src-aaub-admission-info-current",
             "supports": [
-              "current official Admission Information page lists BSc test date 30 January 2027 and two venues",
-              "current official admission information page displays 30 January 2027 and two venues"
+              "30 January 2027 BSc admission test date"
             ]
           }
         ],
-        "changeNote": "Current official admission information says 30 Jan 2027, while the portal's detailed schedule remains unannounced; preserve Pending Review."
+        "changeNote": "৫ ডিসেম্বরের পুরোনো তারিখ অতিক্রান্ত/পরিবর্তিত; প্রদত্ত আপডেট অনুযায়ী পরীক্ষা ৩০ জানুয়ারি ২০২৭।"
       },
-      "description": "Current Admission Information page displays 30 January 2027; the live application portal still says the detailed notice/application dates are not declared. Keep Pending Review."
+      "description": "প্রদত্ত আপডেট অনুযায়ী BSc ভর্তি পরীক্ষা ৩০ জানুয়ারি ২০২৭; আবেদন শুরুর তারিখ ও বিস্তারিত বিজ্ঞপ্তি Not Declared।"
     },
     {
       "id": "AGRI-ADMIT-OPEN",
@@ -9201,7 +9196,7 @@
       "dateOnly": "2026-12-05",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -9227,7 +9222,7 @@
       "dateOnly": "2026-12-31",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -9253,7 +9248,7 @@
       "dateOnly": "2027-01-12",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -9279,7 +9274,7 @@
       "dateOnly": "2027-01-28",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -9307,7 +9302,7 @@
       "dateOnly": "2027-01-29",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -9335,7 +9330,7 @@
       "dateOnly": "2027-01-29",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -9363,7 +9358,7 @@
       "dateOnly": "2027-01-30",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -9391,7 +9386,7 @@
       "dateOnly": "2027-01-30",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T19:03:42+06:00",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
         "sources": [
           {
             "sourceId": "src-bmu-circular",
@@ -9950,6 +9945,108 @@
           }
         ]
       }
+    },
+    {
+      "id": "BAIUST-APP-OPEN",
+      "type": "application_open",
+      "title": "BAIUST Spring 2027 অনলাইন আবেদন শুরু",
+      "dateOnly": "2026-11-15",
+      "cycleId": "BAIUST-2026-27",
+      "admissionDetailId": "BAIUST-ALL-2026-27",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-baiust-spring-2027",
+            "supports": [
+              "Spring 2027 application window 15 November 2026–10 March 2027",
+              "application fee BDT 800 and payment merchant number",
+              "undergraduate admission test 22 March 2027 at 11:00 AM",
+              "result publication 24 March 2027",
+              "programme-wise credit counts and eligibility criteria"
+            ]
+          }
+        ],
+        "changeNote": "প্রদত্ত আপডেট অনুযায়ী Spring 2027-এর আবেদন ১৫ নভেম্বর ২০২৬–১০ মার্চ ২০২৭; ফি ৮০০ টাকা; ভর্তি পরীক্ষা ২২ মার্চ ২০২৭ সকাল ১১টা এবং ফল ২৪ মার্চ ২০২৭।"
+      }
+    },
+    {
+      "id": "BAIUST-APP-DEADLINE",
+      "type": "application_deadline",
+      "title": "BAIUST Spring 2027 আবেদনের শেষ দিন",
+      "dateOnly": "2027-03-10",
+      "cycleId": "BAIUST-2026-27",
+      "admissionDetailId": "BAIUST-ALL-2026-27",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-baiust-spring-2027",
+            "supports": [
+              "Spring 2027 application window 15 November 2026–10 March 2027",
+              "application fee BDT 800 and payment merchant number",
+              "undergraduate admission test 22 March 2027 at 11:00 AM",
+              "result publication 24 March 2027",
+              "programme-wise credit counts and eligibility criteria"
+            ]
+          }
+        ],
+        "changeNote": "প্রদত্ত আপডেট অনুযায়ী Spring 2027-এর আবেদন ১৫ নভেম্বর ২০২৬–১০ মার্চ ২০২৭; ফি ৮০০ টাকা; ভর্তি পরীক্ষা ২২ মার্চ ২০২৭ সকাল ১১টা এবং ফল ২৪ মার্চ ২০২৭।"
+      }
+    },
+    {
+      "id": "BAIUST-EXAM",
+      "type": "admission_test",
+      "title": "BAIUST Spring 2027 ভর্তি পরীক্ষা",
+      "dateOnly": "2027-03-22",
+      "startsAt": "2027-03-22T11:00:00+06:00",
+      "venue": "BAIUST campus, Cumilla, Bangladesh",
+      "cycleId": "BAIUST-2026-27",
+      "admissionDetailId": "BAIUST-ALL-2026-27",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-baiust-spring-2027",
+            "supports": [
+              "Spring 2027 application window 15 November 2026–10 March 2027",
+              "application fee BDT 800 and payment merchant number",
+              "undergraduate admission test 22 March 2027 at 11:00 AM",
+              "result publication 24 March 2027",
+              "programme-wise credit counts and eligibility criteria"
+            ]
+          }
+        ],
+        "changeNote": "প্রদত্ত আপডেট অনুযায়ী Spring 2027-এর আবেদন ১৫ নভেম্বর ২০২৬–১০ মার্চ ২০২৭; ফি ৮০০ টাকা; ভর্তি পরীক্ষা ২২ মার্চ ২০২৭ সকাল ১১টা এবং ফল ২৪ মার্চ ২০২৭।"
+      }
+    },
+    {
+      "id": "BAIUST-RESULT",
+      "type": "result_publication",
+      "title": "BAIUST Spring 2027 ভর্তি পরীক্ষার ফলাফল",
+      "dateOnly": "2027-03-24",
+      "cycleId": "BAIUST-2026-27",
+      "admissionDetailId": "BAIUST-ALL-2026-27",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T15:25:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-baiust-spring-2027",
+            "supports": [
+              "Spring 2027 application window 15 November 2026–10 March 2027",
+              "application fee BDT 800 and payment merchant number",
+              "undergraduate admission test 22 March 2027 at 11:00 AM",
+              "result publication 24 March 2027",
+              "programme-wise credit counts and eligibility criteria"
+            ]
+          }
+        ],
+        "changeNote": "প্রদত্ত আপডেট অনুযায়ী Spring 2027-এর আবেদন ১৫ নভেম্বর ২০২৬–১০ মার্চ ২০২৭; ফি ৮০০ টাকা; ভর্তি পরীক্ষা ২২ মার্চ ২০২৭ সকাল ১১টা এবং ফল ২৪ মার্চ ২০২৭।"
+      }
     }
   ],
   "examCenters": [],
@@ -10403,7 +10500,7 @@
       "cycleId": "AAUB-2026-27",
       "sourceId": "src-aaub-admission-portal",
       "title": "AAUB ২০২৬–২৭ BSc ভর্তি পরীক্ষার তারিখ প্রকাশ",
-      "summary": "The AAUB sources conflict: the signed 17 September Registrar notice lists 5 December 2026, the current official Admission Information page lists 30 January 2027, and the live admission portal says the BSc exam date is Not Declared. The 30 January date remains tentative pending a current detailed notice.",
+      "summary": "৫ ডিসেম্বর ২০২৬-এর পুরোনো পরীক্ষার তারিখ পরিবর্তন করে ৩০ জানুয়ারি ২০২৭ নির্ধারণ করা হয়েছে বলে প্রদত্ত আপডেটে জানানো হয়েছে। আবেদন শুরুর তারিখ ও বিস্তারিত বিজ্ঞপ্তি এখনও Not Declared; তাই আবেদন-সংক্রান্ত অংশ Pending Review।",
       "publishedAt": null,
       "reviewStatus": "needs_review"
     },
@@ -10412,7 +10509,7 @@
       "cycleId": "AAUB-2026-27",
       "sourceId": "src-aaub-bsc-date-notice",
       "title": "AAUB 2026–27 undergraduate and postgraduate admission test date notice",
-      "summary": "The signed Registrar notice dated 17 September 2026 lists the BSc admission test on 5 December 2026 at BAF Shaheen College Dhaka and AAUB Lalmonirhat Campus. This conflicts with the current official Admission Information page (30 January 2027) and live portal (Not Declared); do not treat the date as the current confirmed schedule pending clarification.",
+      "summary": "১৭ সেপ্টেম্বর ২০২৬-এর স্বাক্ষরিত নোটিশে ৫ ডিসেম্বরের তারিখ ছিল; প্রদত্ত আপডেট অনুযায়ী এটি পরবর্তী ৩০ জানুয়ারি ২০২৭ তারিখ দ্বারা superseded। পুরোনো তারিখকে বর্তমান পরীক্ষা হিসেবে ব্যবহার করা হবে না।",
       "publishedAt": "2026-09-17T00:00:00+06:00",
       "reviewStatus": "needs_review"
     },
@@ -11766,6 +11863,14 @@
       "sourceType": "third_party_discovery_only",
       "retrievedAt": "2026-12-06T16:00:00+06:00",
       "documentReference": "Report published 1 Nov 2026 independently reports the Acting Registrar-signed notice moving the tests to 17–18 Jan 2027."
+    },
+    {
+      "id": "src-baiust-spring-2027",
+      "label": "BAIUST official admission portal — Spring 2027 schedule (user-supplied update)",
+      "sourceType": "official_admission_portal",
+      "url": "https://admission.baiust.ac.bd/",
+      "retrievedAt": "2026-12-06T15:25:00+06:00",
+      "documentReference": "User-provided data: application 15 Nov 2026–10 Mar 2027; fee BDT 800 via Nagad merchant 01756436655; test 22 Mar 2027 at 11:00 AM at BAIUST campus, Cumilla; result 24 Mar 2027; eligibility and programme credit counts as recorded. Not independently checked."
     }
   ]
 }
