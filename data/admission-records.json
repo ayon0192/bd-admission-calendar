@@ -3993,9 +3993,7 @@
         "startsAt": "2027-01-02T11:00:00+06:00",
         "endsAt": "2027-01-02T12:00:00+06:00"
       },
-      "circularIds": [
-        "AGRI-CIRCULAR-2026-27"
-      ],
+      "circularIds": [],
       "verification": {
         "status": "officially_confirmed",
         "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
@@ -8044,7 +8042,7 @@
       "description": "প্রতিবেদিত ক্লাস শুরুর তারিখ; JnU-এর সরাসরি official notice link পুনরায় যাচাই প্রয়োজন।",
       "dateOnly": "2027-04-04",
       "verification": {
-        "status": "officially_confirmed",
+        "status": "authority_announced",
         "lastVerifiedAt": "2026-12-06T18:00:00+06:00",
         "sources": [
           {
@@ -8054,7 +8052,7 @@
             ]
           }
         ],
-        "changeNote": "৪ এপ্রিল ২০২৭ ক্লাস শুরুর তারিখ সংবাদ/প্রাপ্ত আপডেটে প্রকাশিত; সরাসরি official notice URL নিশ্চিত না হওয়ায় authority_announced রাখা হয়েছে।"
+        "changeNote": "৪ এপ্রিল ২০২৭ ক্লাস শুরুর তারিখ সংবাদসূত্রে প্রকাশিত; সরাসরি official notice URL নিশ্চিত না হওয়ায় কর্তৃপক্ষ-ঘোষিত হিসেবে রাখা হয়েছে।"
       }
     },
     {
@@ -8134,8 +8132,6 @@
         "startsOn": "2026-12-18",
         "endsOn": "2026-12-25"
       },
-      "startsAt": "2026-12-18T00:00:00+06:00",
-      "endsAt": "2026-12-25T23:59:00+06:00",
       "appliesToAllUnits": true,
       "verification": {
         "status": "officially_confirmed",
@@ -8163,7 +8159,7 @@
       "description": "১৫–১৭ ডিসেম্বর ২০২৬: কেন্দ্র-সংশ্লিষ্ট কর্তৃপক্ষের মাধ্যমে attendance sheet ডাউনলোড; প্রার্থীর নিজস্ব ডাউনলোড নয়।",
       "appliesToAllUnits": true,
       "verification": {
-        "status": "officially_confirmed",
+        "status": "awaiting_official_notice",
         "lastVerifiedAt": "2026-12-06T18:00:00+06:00",
         "sources": [
           {
@@ -8188,7 +8184,7 @@
       "description": "১৫–১৭ ডিসেম্বর ২০২৬: কেন্দ্র-সংশ্লিষ্ট কর্তৃপক্ষের মাধ্যমে attendance sheet ডাউনলোড; প্রার্থীর নিজস্ব ডাউনলোড নয়।",
       "appliesToAllUnits": true,
       "verification": {
-        "status": "officially_confirmed",
+        "status": "awaiting_official_notice",
         "lastVerifiedAt": "2026-12-06T18:00:00+06:00",
         "sources": [
           {
