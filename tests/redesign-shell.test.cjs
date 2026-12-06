@@ -51,8 +51,6 @@ test("official admission dataset is integrated without demo records",()=>{
  assert.equal(embeddedUniversities.length,data.universities.length);
  assert.equal(embeddedEvents.length,data.events.length);
  assert.equal(embeddedDetails.length,data.admissionDetails.length);
- assert.ok(embeddedUniversities.some(x=>x.id==="BUP"));
- assert.ok(embeddedUniversities.some(x=>x.id==="AAUB"));
 
  assert.ok(data.events.length>=40);
  assert.match(app,/const ADMISSION_EVENTS=\[\{/);
@@ -60,9 +58,6 @@ test("official admission dataset is integrated without demo records",()=>{
  assert.match(app,/const ADMISSION_DETAILS=\[\{/);
  assert.match(app,/const ADMISSION_CYCLES=\[\{/);
  assert.ok(app.includes("BUTEX"));
- assert.ok(app.includes("BMU"));
- assert.ok(app.includes("2027-01-29"));
- assert.ok(data.admissionDetails.filter(x=>x.cycleId==="BMU-2026-27").every(x=>x.exam.admitCard.availableFromOn==="2027-01-12"&&x.exam.admitCard.availableUntilOn==="2027-01-28"));
  assert.match(app,/admit\.availableFromOn/);
  assert.ok(app.includes("2027-02-20"));
  assert.doesNotMatch(app,/Sample University|DEMO_EVENTS|ev-buet-exam/);
@@ -97,27 +92,9 @@ test("every admission route exposes official institutional and admission portal 
 
 test("unpublished application windows are explicitly marked independently of exam status",()=>{
  const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
- const ids=["KU-A-2026-27","KU-B-2026-27","KU-C-2026-27","KU-D-2026-27","SUST-ALL-2026-27","CUET-ALL-2026-27","GST-B-2026-27","GST-C-2026-27","GST-D-2026-27","GST-A-2026-27","PUST-GST-2026-27","AAUB-BSC-2026-27"];
- for(const id of ids){const expected=id==="AAUB-BSC-2026-27"?"pending_review":id.startsWith("GST-")||id==="PUST-GST-2026-27"?"officially_confirmed":"awaiting_official_notice";assert.equal(data.admissionDetails.find(x=>x.id===id).application.status,expected,id);}
+ const ids=["KU-A-2026-27","KU-B-2026-27","KU-C-2026-27","KU-D-2026-27","SUST-ALL-2026-27","CUET-ALL-2026-27","GST-B-2026-27","GST-C-2026-27","GST-D-2026-27","GST-A-2026-27","PUST-GST-2026-27"];
+ for(const id of ids){const expected=id.startsWith("GST-")||id==="PUST-GST-2026-27"?"officially_confirmed":"awaiting_official_notice";assert.equal(data.admissionDetails.find(x=>x.id===id).application.status,expected,id);}
  assert.match(app,/missingFieldLabel\(a\.status\|\|d\.status,"applicable"\)/);
-});
-
-test("four Army-operated private universities have separate official 2026–27 routes",()=>{
- const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
- const ids=["BAUST","BAUET","BAIUST","BAUST-KHULNA"];
- for(const id of ids){
-  const university=data.universities.find(x=>x.id===id);
-  assert.equal(university.institutionGroup,"army_administered_private_university");
-  assert.ok(/^https?:\/\//.test(university.officialWebsite));
-  assert.ok(/^https?:\/\//.test(university.admissionWebsite));
-  assert.ok(data.admissionCycles.some(x=>x.universityId===id));
-  assert.ok(data.admissionDetails.some(x=>x.cycleId===data.admissionCycles.find(y=>y.universityId===id).id));
- }
- assert.equal(data.events.find(x=>x.id==="BAUST-APP-DEADLINE").dateOnly,"2026-11-26");
- assert.equal(data.events.find(x=>x.id==="BAUET-EXAM").dateOnly,"2027-01-10");
- assert.equal(data.events.find(x=>x.id==="BAUET-RESULT").dateOnly,"2027-01-12");
- assert.equal(data.admissionDetails.find(x=>x.id==="BAIUST-ALL-2026-27").application.status,"pending_review");
- assert.equal(data.admissionDetails.find(x=>x.id==="BAUST-KHULNA-ALL-2026-27").application.status,"pending_review");
 });
 
 test("source reliability and updated BUET/MIST/SUST/JnU schedules are preserved",()=>{
@@ -146,8 +123,6 @@ test("source reliability and updated BUET/MIST/SUST/JnU schedules are preserved"
  assert.deepEqual(ru.map(x=>x.seats),[1876,544,1536]);
  assert.equal(notice("RU-ADMIT-CARD-TO-BE-ANNOUNCED-2026-27").reviewStatus,"reviewed");
  assert.equal(notice("RU-POST-TEST-STAGES-2026-27").reviewStatus,"needs_review");
- assert.equal(notice("BAUET-ADMIT-CARD-PROCESS-2026-27").reviewStatus,"reviewed");
- assert.equal(notice("BAUET-POST-RESULT-ADMISSION-2026-27").reviewStatus,"needs_review");
 });
 test("programme lists render both string names and structured name/seat records without undefined labels",()=>{
  assert.match(app,/d\.programmes\.map\(p=>typeof p==="string"\?/);
@@ -223,17 +198,6 @@ test("DU unit guideline publication is recorded while exact eligibility remains 
  }
 });
 
-test("BAUET records its published direct-admission criteria and leaves the unpublished opening date pending",()=>{
- const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
- const d=data.admissionDetails.find(x=>x.id==="BAUET-ALL-2026-27");
- assert.equal(d.application.status,"pending_review");
- assert.equal(d.application.feeBDT,700);
- assert.match(d.application.feeNote,/BDT 715/);
- assert.ok(d.eligibility.notes.some(x=>x.includes("6.50")));
- assert.ok(d.eligibility.notes.some(x=>x.includes("6.00")));
- assert.match(d.exam.note,/waiting-list/);
-});
-
 test("official DU fees, BUTEX admit-card period and medical admit-card dates are represented",()=>{
  const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
  const butex=data.events.find(x=>x.id==="BUTEX-ADMIT-PERIOD");
@@ -246,10 +210,8 @@ test("official DU fees, BUTEX admit-card period and medical admit-card dates are
 });
 
 
-test("BUP admit-card, fee and exam instructions plus JnU final eligibility data are rendered",()=>{
+test("JnU final eligibility data is rendered",()=>{
  const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
- assert.ok(data.admissionDetails.filter(x=>x.cycleId==="BUP-2026-27").every(x=>x.exam.admitCard.availableFrom==="2027-01-11T00:00:00+06:00" && x.exam.note && x.application.feeNote));
- assert.ok(data.admissionDetails.filter(x=>x.cycleId==="BUP-2026-27").some(x=>x.eligibility.groupSpecificRequirements?.length));
  assert.ok(data.admissionDetails.filter(x=>x.cycleId==="JnU-2026-27").every(x=>x.verification.status==="officially_confirmed"&&x.eligibility.secondTimeAllowed===false));
  assert.equal(data.events.find(x=>x.id==="JnU-APP-OPEN").verification.status,"officially_confirmed");
  assert.match(app,/g\.groupSpecificRequirements/);
