@@ -62,8 +62,8 @@
       "shortName": "University of Chittagong",
       "institutionGroup": "general_public_university",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -79,7 +79,7 @@
             ]
           }
         ],
-        "changeNote": "Dates are confirmed by the Pro-Vice-Chancellor as reported 11 November; application and fee deadlines are updated from the revised announcement."
+        "changeNote": "প্রদত্ত ৫ ডিসেম্বরের আপডেট অনুযায়ী আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর বনাম ২০ ডিসেম্বর প্রতিবেদনগত অমিল রয়েছে এবং অফিসিয়াল পোর্টাল maintenance-এ। প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা যোগ করা হয়েছে; পূর্ণাঙ্গ unit-wise GPA/বিষয়ভিত্তিক যোগ্যতা এখনো JSON-এ যুক্ত করা হয়নি। আবেদন শুরুর তারিখ Pending Review।"
       },
       "officialWebsite": "https://cu.ac.bd",
       "admissionWebsite": "https://admission.cu.ac.bd"
@@ -149,7 +149,7 @@
       "institutionGroup": "general_public_university",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-reschedule-bss",
@@ -165,7 +165,7 @@
             ]
           }
         ],
-        "changeNote": "The test dates are revised to 4–5 February; the university stated that detailed application information would be published later."
+        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী পরীক্ষা ৪ ফেব্রুয়ারি (A/B) ও ৫ ফেব্রুয়ারি ২০২৭ (C/D); অফিসিয়াল পোর্টালে এখনও “Online Admission Portal Launching Soon”। পূর্ণাঙ্গ সার্কুলার, আবেদনকাল ও যোগ্যতা প্রকাশিত নয়।"
       },
       "officialWebsite": "https://ku.ac.bd",
       "admissionWebsite": "https://admission.ku.ac.bd"
@@ -215,8 +215,8 @@
       "shortName": "Comilla University",
       "institutionGroup": "general_public_university",
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -231,7 +231,7 @@
             ]
           }
         ],
-        "changeNote": "Official university press releases dated 24 September and 11 November provide unit-wise exam dates and the revised application window."
+        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী ১০–৩১ ডিসেম্বর আবেদন এবং ৫–৭ ফেব্রুয়ারি ২০২৭ ইউনিটভিত্তিক পরীক্ষা নির্ধারিত। ১,০৭০ আসন ও শিথিল GPA শর্ত authority_announced রাখা হয়েছে; মূল আন্ডারগ্র্যাজুয়েট পেজে সংশোধিত পূর্ণাঙ্গ সার্কুলার আপলোড হয়নি।"
       },
       "officialWebsite": "https://www.cou.ac.bd/",
       "admissionWebsite": "https://www.cou.ac.bd/"
@@ -289,7 +289,7 @@
       "institutionGroup": "engineering_university",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cuet-official-date",
@@ -310,7 +310,7 @@
             ]
           }
         ],
-        "changeNote": "CUET's 19 September official academic-information notice called 23 January 2027 a probable test date, but its current official Admission page says no undergraduate admission test is presently scheduled. Keep the date tentative; application dates and final circular are unpublished."
+        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী ২৩ জানুয়ারি ২০২৭ কেবল সম্ভাব্য পরীক্ষার তারিখ; অফিসিয়াল admission পোর্টালে পূর্ণাঙ্গ সার্কুলার বা আবেদন শুরুর তারিখ প্রকাশিত হয়নি।"
       },
       "officialWebsite": "https://cuet.ac.bd/",
       "admissionWebsite": "https://cuet.ac.bd/admission"
@@ -358,7 +358,7 @@
       "admissionWebsite": "https://admission.kuet.ac.bd",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-kuet-portal",
@@ -384,7 +384,7 @@
       "institutionGroup": "specialized_public_institution",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -405,7 +405,7 @@
       "institutionGroup": "specialized_public_institution",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T12:54:15+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-bau-circular",
@@ -503,7 +503,7 @@
       "institutionGroup": "specialized_public_institution",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-afmc-circular",
@@ -545,7 +545,7 @@
       "institutionGroup": "specialized_public_institution",
       "verification": {
         "status": "awaiting_official_notice",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-iut-notices",
@@ -555,7 +555,7 @@
             ]
           }
         ],
-        "changeNote": "Rechecked the official IUT notice portal on 30 November 2026. It still identifies the 2025–26 cycle as closed and lists no 2026–27 undergraduate admission circular or dates. Keep awaiting official notice; do not carry over 2025–26 migration or registration events."
+        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী অফিসিয়াল ভর্তি পোর্টাল এখনও ২০২৫–২৬ সেশন দেখাচ্ছে; ২০২৬–২৭ সেশনের কোনো ভর্তি বিজ্ঞপ্তি প্রকাশিত হয়নি। পুরোনো সেশনের তারিখ ২০২৬–২৭ হিসেবে ব্যবহার করা হয়নি।"
       },
       "officialWebsite": "https://www.iutoic-dhaka.edu",
       "admissionWebsite": "https://admission.iutoic-dhaka.edu"
@@ -588,7 +588,7 @@
       "admissionWebsite": "https://acas.edu.bd",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-official-circular",
@@ -799,7 +799,7 @@
       "admissionWebsite": "https://acas.edu.bd/",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-sau-coordinator-notice",
@@ -918,8 +918,8 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -935,7 +935,7 @@
             ]
           }
         ],
-        "changeNote": "Dates are confirmed by the Pro-Vice-Chancellor as reported 11 November; application and fee deadlines are updated from the revised announcement."
+        "changeNote": "প্রদত্ত ৫ ডিসেম্বরের আপডেট অনুযায়ী আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর বনাম ২০ ডিসেম্বর প্রতিবেদনগত অমিল রয়েছে এবং অফিসিয়াল পোর্টাল maintenance-এ। প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা যোগ করা হয়েছে; পূর্ণাঙ্গ unit-wise GPA/বিষয়ভিত্তিক যোগ্যতা এখনো JSON-এ যুক্ত করা হয়নি। আবেদন শুরুর তারিখ Pending Review।"
       }
     },
     {
@@ -1002,7 +1002,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-reschedule-bss",
@@ -1018,7 +1018,7 @@
             ]
           }
         ],
-        "changeNote": "The test dates are revised to 4–5 February; the university stated that detailed application information would be published later."
+        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী পরীক্ষা ৪ ফেব্রুয়ারি (A/B) ও ৫ ফেব্রুয়ারি ২০২৭ (C/D); অফিসিয়াল পোর্টালে এখনও “Online Admission Portal Launching Soon”। পূর্ণাঙ্গ সার্কুলার, আবেদনকাল ও যোগ্যতা প্রকাশিত নয়।"
       }
     },
     {
@@ -1064,8 +1064,8 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -1080,7 +1080,7 @@
             ]
           }
         ],
-        "changeNote": "Official university press releases dated 24 September and 11 November provide unit-wise exam dates and the revised application window."
+        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী ১০–৩১ ডিসেম্বর আবেদন এবং ৫–৭ ফেব্রুয়ারি ২০২৭ ইউনিটভিত্তিক পরীক্ষা নির্ধারিত। ১,০৭০ আসন ও শিথিল GPA শর্ত authority_announced রাখা হয়েছে; মূল আন্ডারগ্র্যাজুয়েট পেজে সংশোধিত পূর্ণাঙ্গ সার্কুলার আপলোড হয়নি।"
       }
     },
     {
@@ -1133,7 +1133,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cuet-official-date",
@@ -1154,7 +1154,7 @@
             ]
           }
         ],
-        "changeNote": "CUET's 19 September official academic-information notice called 23 January 2027 a probable test date, but its current official Admission page says no undergraduate admission test is presently scheduled. Keep the date tentative; application dates and final circular are unpublished."
+        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী ২৩ জানুয়ারি ২০২৭ কেবল সম্ভাব্য পরীক্ষার তারিখ; অফিসিয়াল admission পোর্টালে পূর্ণাঙ্গ সার্কুলার বা আবেদন শুরুর তারিখ প্রকাশিত হয়নি।"
       }
     },
     {
@@ -1207,7 +1207,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-kuet-portal",
@@ -1233,7 +1233,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-01T00:54:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -1260,7 +1260,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T12:54:15+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-bau-circular",
@@ -1342,7 +1342,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-afmc-circular",
@@ -1380,7 +1380,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "awaiting_official_notice",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-iut-notices",
@@ -1389,7 +1389,7 @@
             ]
           }
         ],
-        "changeNote": "Rechecked the official IUT notice portal on 30 November 2026. It still identifies the 2025–26 cycle as closed and lists no 2026–27 undergraduate admission circular or dates. Keep awaiting official notice; do not carry over 2025–26 migration or registration events."
+        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী অফিসিয়াল ভর্তি পোর্টাল এখনও ২০২৫–২৬ সেশন দেখাচ্ছে; ২০২৬–২৭ সেশনের কোনো ভর্তি বিজ্ঞপ্তি প্রকাশিত হয়নি। পুরোনো সেশনের তারিখ ২০২৬–২৭ হিসেবে ব্যবহার করা হয়নি।"
       }
     },
     {
@@ -1417,7 +1417,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-official-circular",
@@ -1619,7 +1619,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-sau-coordinator-notice",
@@ -3102,7 +3102,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-kuet-portal",
@@ -3250,7 +3250,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -3278,9 +3278,12 @@
       "unitGroup": "A Unit",
       "application": {
         "applicationUrl": "https://admission.cu.ac.bd/",
-        "opensOn": "2026-12-10",
         "closesOn": "2027-01-10",
-        "feePaymentDeadlineOn": "2027-01-12"
+        "feePaymentDeadlineOn": "2027-01-12",
+        "feeBDT": 1000,
+        "status": "pending_review",
+        "statusNote": "আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর ও ২০ ডিসেম্বরের প্রতিবেদনগত অমিল; অফিসিয়াল পোর্টাল maintenance-এ। ১০ ডিসেম্বর চূড়ান্ত তারিখ নয়।",
+        "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।"
       },
       "exam": {
         "dateOnly": "2027-01-30",
@@ -3288,8 +3291,8 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3317,11 +3320,12 @@
             ]
           }
         ],
-        "changeNote": "Main-unit centres and supplementary-candidate provision were added from published reports. Application opening is conflicted: one report says 10 December, another says 20 December; retain the date as disputed until official portal confirmation."
+        "changeNote": "প্রদত্ত ৫ ডিসেম্বরের আপডেট অনুযায়ী আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর বনাম ২০ ডিসেম্বর প্রতিবেদনগত অমিল রয়েছে এবং অফিসিয়াল পোর্টাল maintenance-এ। প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা যোগ করা হয়েছে; পূর্ণাঙ্গ unit-wise GPA/বিষয়ভিত্তিক যোগ্যতা এখনো JSON-এ যুক্ত করা হয়নি। আবেদন শুরুর তারিখ Pending Review।"
       },
       "eligibility": {
         "notes": [
-          "HSC 2026 supplementary examination candidates who failed in no more than two subjects may apply, subject to the official eligibility rules."
+          "HSC 2026 supplementary examination candidates who failed in no more than two subjects may apply, subject to the official eligibility rules.",
+          "পূর্ণাঙ্গ unit-wise GPA ও বিষয়ভিত্তিক যোগ্যতার শর্ত এখনো JSON-এ যুক্ত করা হয়নি; প্রকাশিত না হওয়া পর্যন্ত এই অংশ Pending Review।"
         ]
       }
     },
@@ -3331,9 +3335,12 @@
       "unitGroup": "B Unit",
       "application": {
         "applicationUrl": "https://admission.cu.ac.bd/",
-        "opensOn": "2026-12-10",
         "closesOn": "2027-01-10",
-        "feePaymentDeadlineOn": "2027-01-12"
+        "feePaymentDeadlineOn": "2027-01-12",
+        "feeBDT": 1000,
+        "status": "pending_review",
+        "statusNote": "আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর ও ২০ ডিসেম্বরের প্রতিবেদনগত অমিল; অফিসিয়াল পোর্টাল maintenance-এ। ১০ ডিসেম্বর চূড়ান্ত তারিখ নয়।",
+        "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।"
       },
       "exam": {
         "dateOnly": "2027-02-05",
@@ -3341,8 +3348,8 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3370,11 +3377,12 @@
             ]
           }
         ],
-        "changeNote": "Main-unit centres and supplementary-candidate provision were added from published reports. Application opening is conflicted: one report says 10 December, another says 20 December; retain the date as disputed until official portal confirmation."
+        "changeNote": "প্রদত্ত ৫ ডিসেম্বরের আপডেট অনুযায়ী আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর বনাম ২০ ডিসেম্বর প্রতিবেদনগত অমিল রয়েছে এবং অফিসিয়াল পোর্টাল maintenance-এ। প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা যোগ করা হয়েছে; পূর্ণাঙ্গ unit-wise GPA/বিষয়ভিত্তিক যোগ্যতা এখনো JSON-এ যুক্ত করা হয়নি। আবেদন শুরুর তারিখ Pending Review।"
       },
       "eligibility": {
         "notes": [
-          "HSC 2026 supplementary examination candidates who failed in no more than two subjects may apply, subject to the official eligibility rules."
+          "HSC 2026 supplementary examination candidates who failed in no more than two subjects may apply, subject to the official eligibility rules.",
+          "পূর্ণাঙ্গ unit-wise GPA ও বিষয়ভিত্তিক যোগ্যতার শর্ত এখনো JSON-এ যুক্ত করা হয়নি; প্রকাশিত না হওয়া পর্যন্ত এই অংশ Pending Review।"
         ]
       }
     },
@@ -3384,9 +3392,12 @@
       "unitGroup": "C Unit",
       "application": {
         "applicationUrl": "https://admission.cu.ac.bd/",
-        "opensOn": "2026-12-10",
         "closesOn": "2027-01-10",
-        "feePaymentDeadlineOn": "2027-01-12"
+        "feePaymentDeadlineOn": "2027-01-12",
+        "feeBDT": 1000,
+        "status": "pending_review",
+        "statusNote": "আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর ও ২০ ডিসেম্বরের প্রতিবেদনগত অমিল; অফিসিয়াল পোর্টাল maintenance-এ। ১০ ডিসেম্বর চূড়ান্ত তারিখ নয়।",
+        "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।"
       },
       "exam": {
         "dateOnly": "2027-01-29",
@@ -3394,8 +3405,8 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3423,11 +3434,12 @@
             ]
           }
         ],
-        "changeNote": "Main-unit centres and supplementary-candidate provision were added from published reports. Application opening is conflicted: one report says 10 December, another says 20 December; retain the date as disputed until official portal confirmation."
+        "changeNote": "প্রদত্ত ৫ ডিসেম্বরের আপডেট অনুযায়ী আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর বনাম ২০ ডিসেম্বর প্রতিবেদনগত অমিল রয়েছে এবং অফিসিয়াল পোর্টাল maintenance-এ। প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা যোগ করা হয়েছে; পূর্ণাঙ্গ unit-wise GPA/বিষয়ভিত্তিক যোগ্যতা এখনো JSON-এ যুক্ত করা হয়নি। আবেদন শুরুর তারিখ Pending Review।"
       },
       "eligibility": {
         "notes": [
-          "HSC 2026 supplementary examination candidates who failed in no more than two subjects may apply, subject to the official eligibility rules."
+          "HSC 2026 supplementary examination candidates who failed in no more than two subjects may apply, subject to the official eligibility rules.",
+          "পূর্ণাঙ্গ unit-wise GPA ও বিষয়ভিত্তিক যোগ্যতার শর্ত এখনো JSON-এ যুক্ত করা হয়নি; প্রকাশিত না হওয়া পর্যন্ত এই অংশ Pending Review।"
         ]
       }
     },
@@ -3437,9 +3449,12 @@
       "unitGroup": "D Unit",
       "application": {
         "applicationUrl": "https://admission.cu.ac.bd/",
-        "opensOn": "2026-12-10",
         "closesOn": "2027-01-10",
-        "feePaymentDeadlineOn": "2027-01-12"
+        "feePaymentDeadlineOn": "2027-01-12",
+        "feeBDT": 1000,
+        "status": "pending_review",
+        "statusNote": "আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর ও ২০ ডিসেম্বরের প্রতিবেদনগত অমিল; অফিসিয়াল পোর্টাল maintenance-এ। ১০ ডিসেম্বর চূড়ান্ত তারিখ নয়।",
+        "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।"
       },
       "exam": {
         "dateOnly": "2027-02-06",
@@ -3447,8 +3462,8 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3476,11 +3491,12 @@
             ]
           }
         ],
-        "changeNote": "Main-unit centres and supplementary-candidate provision were added from published reports. Application opening is conflicted: one report says 10 December, another says 20 December; retain the date as disputed until official portal confirmation."
+        "changeNote": "প্রদত্ত ৫ ডিসেম্বরের আপডেট অনুযায়ী আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর বনাম ২০ ডিসেম্বর প্রতিবেদনগত অমিল রয়েছে এবং অফিসিয়াল পোর্টাল maintenance-এ। প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা যোগ করা হয়েছে; পূর্ণাঙ্গ unit-wise GPA/বিষয়ভিত্তিক যোগ্যতা এখনো JSON-এ যুক্ত করা হয়নি। আবেদন শুরুর তারিখ Pending Review।"
       },
       "eligibility": {
         "notes": [
-          "HSC 2026 supplementary examination candidates who failed in no more than two subjects may apply, subject to the official eligibility rules."
+          "HSC 2026 supplementary examination candidates who failed in no more than two subjects may apply, subject to the official eligibility rules.",
+          "পূর্ণাঙ্গ unit-wise GPA ও বিষয়ভিত্তিক যোগ্যতার শর্ত এখনো JSON-এ যুক্ত করা হয়নি; প্রকাশিত না হওয়া পর্যন্ত এই অংশ Pending Review।"
         ]
       }
     },
@@ -3490,17 +3506,20 @@
       "unitGroup": "B-1 Sub-unit",
       "application": {
         "applicationUrl": "https://admission.cu.ac.bd/",
-        "opensOn": "2026-12-10",
         "closesOn": "2027-01-10",
-        "feePaymentDeadlineOn": "2027-01-12"
+        "feePaymentDeadlineOn": "2027-01-12",
+        "feeBDT": 1000,
+        "status": "pending_review",
+        "statusNote": "আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর ও ২০ ডিসেম্বরের প্রতিবেদনগত অমিল; অফিসিয়াল পোর্টাল maintenance-এ। ১০ ডিসেম্বর চূড়ান্ত তারিখ নয়।",
+        "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।"
       },
       "exam": {
         "dateOnly": "2027-02-03"
       },
       "circularIds": [],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3516,7 +3535,12 @@
             ]
           }
         ],
-        "changeNote": "Application period was revised; unit-wise test dates remain as previously announced."
+        "changeNote": "প্রদত্ত ৫ ডিসেম্বরের আপডেট অনুযায়ী আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর বনাম ২০ ডিসেম্বর প্রতিবেদনগত অমিল রয়েছে এবং অফিসিয়াল পোর্টাল maintenance-এ। প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা যোগ করা হয়েছে; পূর্ণাঙ্গ unit-wise GPA/বিষয়ভিত্তিক যোগ্যতা এখনো JSON-এ যুক্ত করা হয়নি। আবেদন শুরুর তারিখ Pending Review।"
+      },
+      "eligibility": {
+        "notes": [
+          "পূর্ণাঙ্গ unit-wise GPA ও বিষয়ভিত্তিক যোগ্যতার শর্ত এখনো JSON-এ যুক্ত করা হয়নি; প্রকাশিত না হওয়া পর্যন্ত এই অংশ Pending Review।"
+        ]
       }
     },
     {
@@ -3525,17 +3549,20 @@
       "unitGroup": "B-2 Sub-unit",
       "application": {
         "applicationUrl": "https://admission.cu.ac.bd/",
-        "opensOn": "2026-12-10",
         "closesOn": "2027-01-10",
-        "feePaymentDeadlineOn": "2027-01-12"
+        "feePaymentDeadlineOn": "2027-01-12",
+        "feeBDT": 1000,
+        "status": "pending_review",
+        "statusNote": "আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর ও ২০ ডিসেম্বরের প্রতিবেদনগত অমিল; অফিসিয়াল পোর্টাল maintenance-এ। ১০ ডিসেম্বর চূড়ান্ত তারিখ নয়।",
+        "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।"
       },
       "exam": {
         "dateOnly": "2027-02-04"
       },
       "circularIds": [],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3551,7 +3578,12 @@
             ]
           }
         ],
-        "changeNote": "Application period was revised; unit-wise test dates remain as previously announced."
+        "changeNote": "প্রদত্ত ৫ ডিসেম্বরের আপডেট অনুযায়ী আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর বনাম ২০ ডিসেম্বর প্রতিবেদনগত অমিল রয়েছে এবং অফিসিয়াল পোর্টাল maintenance-এ। প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা যোগ করা হয়েছে; পূর্ণাঙ্গ unit-wise GPA/বিষয়ভিত্তিক যোগ্যতা এখনো JSON-এ যুক্ত করা হয়নি। আবেদন শুরুর তারিখ Pending Review।"
+      },
+      "eligibility": {
+        "notes": [
+          "পূর্ণাঙ্গ unit-wise GPA ও বিষয়ভিত্তিক যোগ্যতার শর্ত এখনো JSON-এ যুক্ত করা হয়নি; প্রকাশিত না হওয়া পর্যন্ত এই অংশ Pending Review।"
+        ]
       }
     },
     {
@@ -3560,17 +3592,20 @@
       "unitGroup": "D-1 Sub-unit",
       "application": {
         "applicationUrl": "https://admission.cu.ac.bd/",
-        "opensOn": "2026-12-10",
         "closesOn": "2027-01-10",
-        "feePaymentDeadlineOn": "2027-01-12"
+        "feePaymentDeadlineOn": "2027-01-12",
+        "feeBDT": 1000,
+        "status": "pending_review",
+        "statusNote": "আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর ও ২০ ডিসেম্বরের প্রতিবেদনগত অমিল; অফিসিয়াল পোর্টাল maintenance-এ। ১০ ডিসেম্বর চূড়ান্ত তারিখ নয়।",
+        "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।"
       },
       "exam": {
         "dateOnly": "2027-02-08"
       },
       "circularIds": [],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3586,7 +3621,12 @@
             ]
           }
         ],
-        "changeNote": "Application period was revised; unit-wise test dates remain as previously announced."
+        "changeNote": "প্রদত্ত ৫ ডিসেম্বরের আপডেট অনুযায়ী আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর বনাম ২০ ডিসেম্বর প্রতিবেদনগত অমিল রয়েছে এবং অফিসিয়াল পোর্টাল maintenance-এ। প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা যোগ করা হয়েছে; পূর্ণাঙ্গ unit-wise GPA/বিষয়ভিত্তিক যোগ্যতা এখনো JSON-এ যুক্ত করা হয়নি। আবেদন শুরুর তারিখ Pending Review।"
+      },
+      "eligibility": {
+        "notes": [
+          "পূর্ণাঙ্গ unit-wise GPA ও বিষয়ভিত্তিক যোগ্যতার শর্ত এখনো JSON-এ যুক্ত করা হয়নি; প্রকাশিত না হওয়া পর্যন্ত এই অংশ Pending Review।"
+        ]
       }
     },
     {
@@ -3603,7 +3643,7 @@
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-reschedule-bss",
@@ -3619,7 +3659,7 @@
             ]
           }
         ],
-        "changeNote": "Application window and detailed eligibility were not yet published in the sources checked."
+        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী পরীক্ষা ৪ ফেব্রুয়ারি (A/B) ও ৫ ফেব্রুয়ারি ২০২৭ (C/D); অফিসিয়াল পোর্টালে এখনও “Online Admission Portal Launching Soon”। পূর্ণাঙ্গ সার্কুলার, আবেদনকাল ও যোগ্যতা প্রকাশিত নয়।"
       }
     },
     {
@@ -3636,7 +3676,7 @@
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-reschedule-bss",
@@ -3652,7 +3692,7 @@
             ]
           }
         ],
-        "changeNote": "Application window and detailed eligibility were not yet published in the sources checked."
+        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী পরীক্ষা ৪ ফেব্রুয়ারি (A/B) ও ৫ ফেব্রুয়ারি ২০২৭ (C/D); অফিসিয়াল পোর্টালে এখনও “Online Admission Portal Launching Soon”। পূর্ণাঙ্গ সার্কুলার, আবেদনকাল ও যোগ্যতা প্রকাশিত নয়।"
       }
     },
     {
@@ -3669,7 +3709,7 @@
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-reschedule-bss",
@@ -3685,7 +3725,7 @@
             ]
           }
         ],
-        "changeNote": "Application window and detailed eligibility were not yet published in the sources checked."
+        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী পরীক্ষা ৪ ফেব্রুয়ারি (A/B) ও ৫ ফেব্রুয়ারি ২০২৭ (C/D); অফিসিয়াল পোর্টালে এখনও “Online Admission Portal Launching Soon”। পূর্ণাঙ্গ সার্কুলার, আবেদনকাল ও যোগ্যতা প্রকাশিত নয়।"
       }
     },
     {
@@ -3702,7 +3742,7 @@
       "circularIds": [],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-reschedule-bss",
@@ -3718,7 +3758,7 @@
             ]
           }
         ],
-        "changeNote": "Application window and detailed eligibility were not yet published in the sources checked."
+        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী পরীক্ষা ৪ ফেব্রুয়ারি (A/B) ও ৫ ফেব্রুয়ারি ২০২৭ (C/D); অফিসিয়াল পোর্টালে এখনও “Online Admission Portal Launching Soon”। পূর্ণাঙ্গ সার্কুলার, আবেদনকাল ও যোগ্যতা প্রকাশিত নয়।"
       }
     },
     {
@@ -3835,7 +3875,7 @@
       ],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -3858,7 +3898,7 @@
             ]
           }
         ],
-        "changeNote": "২৩ নভেম্বরের প্রকাশিত প্রতিবেদন অনুযায়ী CoU-তে ১৮০ আসন বৃদ্ধি, নতুন ইউনিটভিত্তিক আসন ও শিথিল GPA শর্ত যোগ করা হয়েছে; সরাসরি official updated circular প্রকাশিত হলে পুনরায় মিলিয়ে নিতে হবে।"
+        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী ১০–৩১ ডিসেম্বর আবেদন এবং ৫–৭ ফেব্রুয়ারি ২০২৭ ইউনিটভিত্তিক পরীক্ষা নির্ধারিত। ১,০৭০ আসন ও শিথিল GPA শর্ত authority_announced রাখা হয়েছে; মূল আন্ডারগ্র্যাজুয়েট পেজে সংশোধিত পূর্ণাঙ্গ সার্কুলার আপলোড হয়নি।"
       },
       "seats": 360,
       "eligibility": {
@@ -3890,7 +3930,7 @@
       ],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -3913,7 +3953,7 @@
             ]
           }
         ],
-        "changeNote": "২৩ নভেম্বরের প্রকাশিত প্রতিবেদন অনুযায়ী CoU-তে ১৮০ আসন বৃদ্ধি, নতুন ইউনিটভিত্তিক আসন ও শিথিল GPA শর্ত যোগ করা হয়েছে; সরাসরি official updated circular প্রকাশিত হলে পুনরায় মিলিয়ে নিতে হবে।"
+        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী ১০–৩১ ডিসেম্বর আবেদন এবং ৫–৭ ফেব্রুয়ারি ২০২৭ ইউনিটভিত্তিক পরীক্ষা নির্ধারিত। ১,০৭০ আসন ও শিথিল GPA শর্ত authority_announced রাখা হয়েছে; মূল আন্ডারগ্র্যাজুয়েট পেজে সংশোধিত পূর্ণাঙ্গ সার্কুলার আপলোড হয়নি।"
       },
       "seats": 470,
       "eligibility": {
@@ -3945,7 +3985,7 @@
       ],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -3968,7 +4008,7 @@
             ]
           }
         ],
-        "changeNote": "২৩ নভেম্বরের প্রকাশিত প্রতিবেদন অনুযায়ী CoU-তে ১৮০ আসন বৃদ্ধি, নতুন ইউনিটভিত্তিক আসন ও শিথিল GPA শর্ত যোগ করা হয়েছে; সরাসরি official updated circular প্রকাশিত হলে পুনরায় মিলিয়ে নিতে হবে।"
+        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী ১০–৩১ ডিসেম্বর আবেদন এবং ৫–৭ ফেব্রুয়ারি ২০২৭ ইউনিটভিত্তিক পরীক্ষা নির্ধারিত। ১,০৭০ আসন ও শিথিল GPA শর্ত authority_announced রাখা হয়েছে; মূল আন্ডারগ্র্যাজুয়েট পেজে সংশোধিত পূর্ণাঙ্গ সার্কুলার আপলোড হয়নি।"
       },
       "seats": 240,
       "eligibility": {
@@ -4093,8 +4133,8 @@
         "AGRI-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-official-circular",
@@ -4120,7 +4160,7 @@
             ]
           }
         ],
-        "changeNote": "আবেদন ফি ১,৬০০ টাকা, মোট আসন ৩,৭৯৫, ন্যূনতম combined GPA ৮, আবেদন ২৫ নভেম্বর–১৫ ডিসেম্বর, পরীক্ষা ২ জানুয়ারি ও ফল ৭ জানুয়ারি SAU-hosted signed guideline/ACAS portal-এ মিলেছে। তবে প্রবেশপত্রের তারিখে অমিল: signed PDF-এ ২১ ডিসেম্বর, live ACAS portal-এ ২৭ ডিসেম্বর; portal-এর বর্তমান ধাপ ২৭ ডিসেম্বর হিসেবে রাখা হলেও এ অংশ Pending Review।"
+        "changeNote": "৫ ডিসেম্বর পর্যন্ত প্রদত্ত আপডেট অনুযায়ী মূল তথ্য: ৩,৭৯৫ আসন, আবেদন ফি ১,৬০০ টাকা, আবেদন ২৫ নভেম্বর–১৫ ডিসেম্বর, পরীক্ষা ২ জানুয়ারি ২০২৭ এবং ফল ৭ জানুয়ারি ২০২৭। প্রবেশপত্রের তারিখের ২১ বনাম ২৭ ডিসেম্বর অমিলটি আলাদা AGRI-ADMIT-OPEN event-এ Pending Review রয়েছে।"
       },
       "seats": 3795,
       "seatNote": "SAU-hosted signed Agricultural Cluster 2026–27 guideline: 9 universities, total 3,795 seats.",
@@ -4168,7 +4208,7 @@
       "circularIds": [],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-bau-circular",
@@ -4394,7 +4434,7 @@
       "circularIds": [],
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cuet-official-date",
@@ -4415,7 +4455,7 @@
             ]
           }
         ],
-        "changeNote": "CUET's 19 September official academic-information notice called 23 January 2027 a probable test date, but its current official Admission page says no undergraduate admission test is presently scheduled. Keep the date tentative; application dates and final circular are unpublished."
+        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী ২৩ জানুয়ারি ২০২৭ কেবল সম্ভাব্য পরীক্ষার তারিখ; অফিসিয়াল admission পোর্টালে পূর্ণাঙ্গ সার্কুলার বা আবেদন শুরুর তারিখ প্রকাশিত হয়নি।"
       }
     },
     {
@@ -5050,7 +5090,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-afmc-circular",
@@ -6106,7 +6146,7 @@
       "circularIds": [],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-sau-coordinator-notice",
@@ -7157,7 +7197,7 @@
       "dateOnly": "2026-12-10",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-kuet-portal",
@@ -7185,7 +7225,7 @@
       "dateOnly": "2027-01-08",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-kuet-portal",
@@ -7214,7 +7254,7 @@
       "dateOnly": "2027-01-21",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-kuet-portal",
@@ -7243,7 +7283,7 @@
       "dateOnly": "2026-12-10",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-01T00:54:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-application-postponement",
@@ -7275,7 +7315,7 @@
       "dateOnly": "2027-01-10",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -7297,7 +7337,7 @@
       "dateOnly": "2027-01-15",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -7322,7 +7362,7 @@
       "dateOnly": "2027-01-29",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -7344,7 +7384,7 @@
       "dateOnly": "2027-02-15",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -7366,7 +7406,7 @@
       "dateOnly": "2026-12-10",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -7391,8 +7431,8 @@
       "appliesToAllUnits": true,
       "dateOnly": "2026-12-10",
       "verification": {
-        "status": "changed",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -7421,9 +7461,9 @@
             ]
           }
         ],
-        "changeNote": "Two media sources disagree on the CU application opening date (10 Dec vs 20 Dec 2026); the date is not treated as officially confirmed."
+        "changeNote": "প্রদত্ত ৫ ডিসেম্বরের আপডেট অনুযায়ী আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর বনাম ২০ ডিসেম্বর প্রতিবেদনগত অমিল রয়েছে এবং অফিসিয়াল পোর্টাল maintenance-এ। প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা যোগ করা হয়েছে; পূর্ণাঙ্গ unit-wise GPA/বিষয়ভিত্তিক যোগ্যতা এখনো JSON-এ যুক্ত করা হয়নি। আবেদন শুরুর তারিখ Pending Review।"
       },
-      "description": "Conflicting media dates: The Daily Star reports 10 Dec 2026; The Business Standard reports 20 Dec 2026. Official portal confirmation is required."
+      "description": "একটি প্রতিবেদনে ১০ ডিসেম্বর এবং অন্যটিতে ২০ ডিসেম্বর আবেদন শুরুর কথা বলা হয়েছে। অফিসিয়াল পোর্টাল maintenance-এ থাকায় ১০ ডিসেম্বর কেবল একটি প্রতিবেদনে প্রকাশিত তারিখ; চূড়ান্ত নয়। Pending Review।"
     },
     {
       "id": "CU-APP-DEADLINE",
@@ -7434,7 +7474,7 @@
       "dateOnly": "2027-01-10",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -7462,7 +7502,7 @@
       "dateOnly": "2027-01-12",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -7490,7 +7530,7 @@
       "dateOnly": "2027-01-30",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -7518,7 +7558,7 @@
       "dateOnly": "2027-02-05",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -7546,7 +7586,7 @@
       "dateOnly": "2027-01-29",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -7574,7 +7614,7 @@
       "dateOnly": "2027-02-06",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -7602,7 +7642,7 @@
       "dateOnly": "2027-02-03",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -7630,7 +7670,7 @@
       "dateOnly": "2027-02-04",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -7658,7 +7698,7 @@
       "dateOnly": "2027-02-08",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -7686,7 +7726,7 @@
       "dateOnly": "2027-02-04",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-reschedule-bss",
@@ -7714,7 +7754,7 @@
       "dateOnly": "2027-02-04",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-reschedule-bss",
@@ -7742,7 +7782,7 @@
       "dateOnly": "2027-02-05",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-reschedule-bss",
@@ -7770,7 +7810,7 @@
       "dateOnly": "2027-02-05",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-reschedule-bss",
@@ -7962,7 +8002,7 @@
       "dateOnly": "2027-02-05",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -7989,7 +8029,7 @@
       "dateOnly": "2027-02-06",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -8016,7 +8056,7 @@
       "dateOnly": "2027-02-07",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -8042,7 +8082,7 @@
       "dateOnly": "2026-12-31",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -8105,7 +8145,7 @@
       "dateOnly": "2026-11-25",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-official-circular",
@@ -8125,7 +8165,7 @@
       "dateOnly": "2026-12-15",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-official-circular",
@@ -8147,7 +8187,7 @@
       "dateOnly": "2027-01-02",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-official-circular",
@@ -8217,7 +8257,7 @@
       "dateOnly": "2027-01-23",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-11-30T08:56:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-cuet-official-date",
@@ -8470,7 +8510,7 @@
       "dateOnly": "2026-11-29",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-afmc-circular",
@@ -8491,7 +8531,7 @@
       "dateOnly": "2027-01-04",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-afmc-circular",
@@ -8515,7 +8555,7 @@
       },
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-afmc-circular",
@@ -8537,7 +8577,7 @@
       "dateOnly": "2027-01-15",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-afmc-circular",
@@ -9008,7 +9048,7 @@
       "description": "বর্তমান ACAS পোর্টালে ২৭ ডিসেম্বর; SAU-hosted signed guideline PDF-এ ২১ ডিসেম্বর। কর্তৃপক্ষের স্পষ্টীকরণ না পাওয়া পর্যন্ত তারিখটি Pending Review।",
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-official-circular",
@@ -9033,7 +9073,7 @@
             ]
           }
         ],
-        "changeNote": "Live ACAS portal says 27 Dec while signed guideline PDF says 21 Dec; keep the live portal date visible but Pending Review."
+        "changeNote": "Signed guideline lists 21 Dec while live ACAS portal lists 27 Dec; keep the admit-card date Pending Review until clarified."
       }
     },
     {
@@ -9046,7 +9086,7 @@
       "description": "স্বাক্ষরিত ভর্তি নির্দেশিকার সময়সূচিতে ২৭ ডিসেম্বর ওয়েবসাইটে আসন বিন্যাস প্রকাশের কথা বলা হয়েছে।",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-official-circular",
@@ -9067,7 +9107,7 @@
       "description": "বর্তমান ACAS অফিসিয়াল ভর্তি পোর্টালে ফলাফল প্রকাশের তারিখ ৭ জানুয়ারি ২০২৭ দেখানো হয়েছে। ফলাফলে মেধা ও অপেক্ষমান তালিকা থাকবে।",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-acas-portal",
@@ -9094,7 +9134,7 @@
       "dateOnly": "2026-11-10",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T12:53:25+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-kuet-guidelines-2026-27",
@@ -9115,7 +9155,7 @@
       "description": "যোগ্য প্রার্থীদের পূর্ণ তালিকা KUET-এর ওয়েবসাইটে প্রকাশ করা হবে; এরপর Applicant Dashboard থেকে প্রবেশপত্র সংগ্রহ করা যাবে।",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-kuet-guidelines-2026-27",
@@ -9141,7 +9181,7 @@
       "description": "প্রবেশপত্র ১৭ জানুয়ারি ২০২৭ সকাল ১০:০০টা থেকে ২৪ জানুয়ারি রাত ১১:৫৯টা পর্যন্ত ডাউনলোড করা যাবে।",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-30T13:00:51+06:00",
+        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
