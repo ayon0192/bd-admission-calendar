@@ -10979,11 +10979,11 @@
     },
     {
       "id": "src-sust-official",
-      "label": "Shahjalal University of Science and Technology official website",
-      "sourceType": "official_university_notice",
-      "url": "https://www.sust.edu/",
-      "retrievedAt": "2026-12-01T04:40:14+06:00",
-      "documentReference": "Official SUST website could not be read in the 1 Dec audit (HTTP 403); no direct current-cycle admission notice was retrieved."
+      "label": "SUST official 2026–27 admission portal — full circular not yet published",
+      "sourceType": "official_admission_portal",
+      "url": "https://admission.sust.edu.bd/",
+      "retrievedAt": "2026-12-06T16:00:00+06:00",
+      "documentReference": "As of 5 Dec 2026 the admission portal still displays the 2025–26 session; no 2026–27 full circular or application window is visible. Keep application status awaiting_official_notice."
     },
     {
       "id": "src-cou-exam-press",
