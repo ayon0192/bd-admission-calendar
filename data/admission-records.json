@@ -124,7 +124,7 @@
       "admissionWebsite": "https://admission.jnu.ac.bd",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T18:00:00+06:00",
+        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -412,12 +412,6 @@
             "supports": [
               "official BAU notice board lists the nine-university cluster circular",
               "BAU official notice board lists the 2026–27 agricultural cluster circular"
-            ]
-          },
-          {
-            "sourceId": "src-agri-circular-copy",
-            "supports": [
-              "cluster circular application/test information"
             ]
           },
           {
@@ -931,23 +925,23 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-gst-dates-observer",
+            "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
-              "GST committee's 2026–27 cluster schedule"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           },
           {
-            "sourceId": "src-gst-unit-times-observer",
+            "sourceId": "src-pust-official",
             "supports": [
-              "reported membership list identifies PUST among the GST cluster institutions"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
         ],
-        "changeNote": "PUST participates through the GST cluster; shared test dates are listed under GST, not duplicated here."
+        "changeNote": "৫ ডিসেম্বর ২০২৬-এর সংশোধিত GST বিজ্ঞপ্তি অনুযায়ী PUST গুচ্ছের মাধ্যমে ভর্তি হবে; অভিন্ন GST সময়সূচি GST রুটে দেখানো হয়, এখানে আলাদা পরীক্ষা হিসেবে পুনরাবৃত্তি করা হয়নি."
       },
       "notices": [
         "SC-STAY-VACATED-2026-11-23"
@@ -1127,12 +1121,6 @@
             "supports": [
               "official BAU notice board lists the nine-university cluster circular",
               "BAU official notice board lists the 2026–27 agricultural cluster circular"
-            ]
-          },
-          {
-            "sourceId": "src-agri-circular-copy",
-            "supports": [
-              "cluster circular application/test information"
             ]
           },
           {
@@ -1384,7 +1372,7 @@
           {
             "sourceId": "src-du-guideline-iba-2026-27",
             "supports": [
-              "Official DU IBA Unit guideline page for the 2026–27 admission cycle."
+              "Official IBA Unit guideline page dated 11 November 2026; unit eligibility is transcribed in the matching admission detail."
             ]
           }
         ],
@@ -1442,15 +1430,14 @@
               "2026–27 admission information",
               "published dates and admission process",
               "official DU portal: unit-wise application fee and admit-card download window",
-              "official portal lists separate unit admission-guideline pages; unit GPA/subject conditions still need transcription",
+              "official portal unit-guideline pages are listed; unit GPA/subject eligibility is transcribed in the corresponding admission details",
               "official 2026–27 admission portal: unit fees, exam schedule and admission dates"
             ]
           },
           {
             "sourceId": "src-du-guideline-science-2026-27",
             "supports": [
-              "Official Science Unit guideline page is published and dated 11 November 2026; exact GPA and subject prerequisites remain pending transcription.",
-              "official unit guideline notice published 11 November 2026"
+              "Official Science Unit guideline page dated 11 November 2026; unit eligibility is transcribed in the matching admission detail."
             ]
           },
           {
@@ -1514,15 +1501,14 @@
               "2026–27 admission information",
               "published dates and admission process",
               "official DU portal: unit-wise application fee and admit-card download window",
-              "official portal lists separate unit admission-guideline pages; unit GPA/subject conditions still need transcription",
+              "official portal unit-guideline pages are listed; unit GPA/subject eligibility is transcribed in the corresponding admission details",
               "official 2026–27 admission portal: unit fees, exam schedule and admission dates"
             ]
           },
           {
             "sourceId": "src-du-guideline-alss-2026-27",
             "supports": [
-              "Official Arts, Law and Social Science Unit guideline page is published and dated 11 November 2026; exact GPA and subject prerequisites remain pending transcription.",
-              "official unit guideline notice published 11 November 2026"
+              "Official Arts, Law and Social Science Unit guideline page dated 11 November 2026; unit eligibility is transcribed in the matching admission detail."
             ]
           },
           {
@@ -1586,15 +1572,14 @@
               "2026–27 admission information",
               "published dates and admission process",
               "official DU portal: unit-wise application fee and admit-card download window",
-              "official portal lists separate unit admission-guideline pages; unit GPA/subject conditions still need transcription",
+              "official portal unit-guideline pages are listed; unit GPA/subject eligibility is transcribed in the corresponding admission details",
               "official 2026–27 admission portal: unit fees, exam schedule and admission dates"
             ]
           },
           {
             "sourceId": "src-du-guideline-fine-arts-2026-27",
             "supports": [
-              "Official Fine Arts Unit guideline page is published and dated 11 November 2026; exact GPA and subject prerequisites remain pending transcription.",
-              "official unit guideline notice published 11 November 2026"
+              "Official Fine Arts Unit guideline page dated 11 November 2026; unit eligibility is transcribed in the matching admission detail."
             ]
           },
           {
@@ -1658,15 +1643,14 @@
               "2026–27 admission information",
               "published dates and admission process",
               "official DU portal: unit-wise application fee and admit-card download window",
-              "official portal lists separate unit admission-guideline pages; unit GPA/subject conditions still need transcription",
+              "official portal unit-guideline pages are listed; unit GPA/subject eligibility is transcribed in the corresponding admission details",
               "official 2026–27 admission portal: unit fees, exam schedule and admission dates"
             ]
           },
           {
             "sourceId": "src-du-guideline-business-2026-27",
             "supports": [
-              "Official Business Studies Unit guideline page is published and dated 11 November 2026; exact GPA and subject prerequisites remain pending transcription.",
-              "official unit guideline notice published 11 November 2026"
+              "Official Business Studies Unit guideline page dated 11 November 2026; unit eligibility is transcribed in the matching admission detail."
             ]
           },
           {
@@ -3514,25 +3498,35 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-01T04:40:14+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-06T16:00:00+06:00",
         "sources": [
           {
             "sourceId": "src-sust-reschedule",
             "supports": [
-              "SUST press release dated 1 November 2026",
-              "Third-party mirror only; not direct official confirmation."
+              "2026–27 admission facts and latest update recorded in this record"
+            ]
+          },
+          {
+            "sourceId": "src-sust-reschedule-jagonews-2026-11-01",
+            "supports": [
+              "2026–27 admission facts and latest update recorded in this record"
+            ]
+          },
+          {
+            "sourceId": "src-sust-reschedule-observer-2026-11-01",
+            "supports": [
+              "2026–27 admission facts and latest update recorded in this record"
             ]
           },
           {
             "sourceId": "src-sust-official",
             "supports": [
-              "issuing university",
-              "Official site returned 403 in the 1 Dec audit."
+              "2026–27 admission facts and latest update recorded in this record"
             ]
           }
         ],
-        "changeNote": "The reported 17–18 Jan dates come from a third-party press-release copy; direct official SUST confirmation was unavailable (403)."
+        "changeNote": "১ নভেম্বরের ভারপ্রাপ্ত রেজিস্ট্রার-স্বাক্ষরিত প্রেস বিজ্ঞপ্তি এবং স্বাধীন সংবাদ প্রতিবেদন ১৭–১৮ জানুয়ারি ২০২৭-এর পরীক্ষার সময়সূচি সমর্থন করে। পূর্ণাঙ্গ সার্কুলার ও আবেদনের সময়সূচি এখনও আলাদাভাবে প্রকাশের অপেক্ষায়।"
       }
     },
     {
@@ -3626,7 +3620,7 @@
       ],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-06T18:00:00+06:00",
+        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -3682,7 +3676,7 @@
       ],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-06T18:00:00+06:00",
+        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -3738,7 +3732,7 @@
       ],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-06T18:00:00+06:00",
+        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -3969,12 +3963,6 @@
             ]
           },
           {
-            "sourceId": "src-agri-circular-copy",
-            "supports": [
-              "cluster circular application/test information"
-            ]
-          },
-          {
             "sourceId": "src-agri-official-circular",
             "supports": [
               "signed 25 November 2026 official cluster circular: BDT 1,600 common application fee",
@@ -4098,7 +4086,7 @@
         ]
       },
       "seats": 5270,
-      "seatNote": "সরকারি ৪০টি মেডিকেল কলেজে মোট ৫,২৭০টি MBBS আসন। নতুন নরসিংদী, ঠাকুরগাঁও ও সরকারি কর্মচারী মেডিকেল কলেজে ৫০টি করে আসন রয়েছে (মোট ১৫০টি); ৫,২৭০ হলো সব ৪০টি সরকারি কলেজের মোট আসন। বেসরকারি মেডিকেল/ডেন্টাল মিলিয়ে ৫,৮৪৬ আসনের পরিসংখ্যান ব্যবহারকারী-প্রদত্ত; course-wise বিভাজন আলাদা করে নির্দিষ্ট করা হয়নি।"
+      "seatNote": "সরকারি ৪০টি মেডিকেল কলেজে মোট ৫,২৭০টি MBBS আসন। নতুন নরসিংদী, ঠাকুরগাঁও ও সরকারি কর্মচারী মেডিকেল কলেজে ৫০টি করে আসন রয়েছে (মোট ১৫০টি); ৫,২৭০ হলো সব ৪০টি সরকারি কলেজের মোট আসন।"
     },
     {
       "id": "BDS-ALL-2026-27",
@@ -4187,7 +4175,7 @@
         ]
       },
       "seats": 545,
-      "seatNote": "সরকারি ডেন্টাল কলেজ ও ইউনিটে মোট ৫৪৫টি BDS আসন; বেসরকারি ডেন্টালে ১,৩৬০টি। বেসরকারি মেডিকেল/ডেন্টাল মিলিয়ে ৫,৮৪৬ আসনের পরিসংখ্যান ব্যবহারকারী-প্রদত্ত; course-wise বিভাজন আলাদা করে নির্দিষ্ট করা হয়নি।"
+      "seatNote": "সরকারি ডেন্টাল কলেজ ও ইউনিটে মোট ৫৪৫টি BDS আসন; বেসরকারি ডেন্টালে ১,৩৬০টি।"
     },
     {
       "id": "CUET-ALL-2026-27",
@@ -5760,7 +5748,7 @@
       "dateOnly": "2026-11-25",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T18:00:00+06:00",
+        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -5794,7 +5782,7 @@
       "dateOnly": "2026-12-10",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T18:00:00+06:00",
+        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -5823,7 +5811,7 @@
       "dateOnly": "2027-01-01",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T18:00:00+06:00",
+        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -5852,7 +5840,7 @@
       "dateOnly": "2027-01-08",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T18:00:00+06:00",
+        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -5881,7 +5869,7 @@
       "dateOnly": "2027-01-15",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T18:00:00+06:00",
+        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -5910,7 +5898,7 @@
       "dateOnly": "2027-01-22",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T18:00:00+06:00",
+        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -5939,7 +5927,7 @@
       "dateOnly": "2027-01-23",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T18:00:00+06:00",
+        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -7981,7 +7969,7 @@
       "dateOnly": "2027-04-04",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-06T18:00:00+06:00",
+        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-quota-guideline-report",
@@ -8073,7 +8061,7 @@
       "appliesToAllUnits": true,
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T18:00:00+06:00",
+        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-official-application-inauguration-2026-11-29",
@@ -8098,7 +8086,7 @@
       "appliesToAllUnits": true,
       "verification": {
         "status": "awaiting_official_notice",
-        "lastVerifiedAt": "2026-12-06T18:00:00+06:00",
+        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
         "sources": [
           {
             "sourceId": "src-medical-applicant-count-bss-2026-12-05",
@@ -8123,7 +8111,7 @@
       "appliesToAllUnits": true,
       "verification": {
         "status": "awaiting_official_notice",
-        "lastVerifiedAt": "2026-12-06T18:00:00+06:00",
+        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
         "sources": [
           {
             "sourceId": "src-medical-applicant-count-bss-2026-12-05",
@@ -8595,10 +8583,10 @@
       "id": "BUET-REPORTED-SCHEDULE-PENDING-2026-27",
       "cycleId": "BUET-2026-27",
       "sourceId": "src-buet-admission-bdnews24",
-      "title": "BUET 2026–27 schedule reported by bdnews24 — official verification pending",
-      "summary": "The 23 Nov bdnews24 report lists application 1 Dec–7 Jan, fee payment through 8 Jan, test 1 Feb and 1,309 seats, but does not name a responsible official or link the official circular. The official portal returned no readable schedule text in this audit. Reported dates remain Pending Review; no opening time is asserted.",
+      "title": "BUET 2026–27 schedule — secondary report corroborated by the official 22 November circular",
+      "summary": "The 23 Nov bdnews24 report lists applications 1 Dec–7 Jan, fee payment through 8 Jan, the test on 1 Feb 2027 and 1,309 seats. The official BUET circular dated 22 Nov confirms the 1 Feb 2027 test and is the controlling source for current facts. This secondary report is retained for context; its schedule is no longer pending.",
       "publishedAt": "2026-11-23T14:00:00+06:00",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "SUST-RESCHEDULE-REPORT-ONLY-2026-27",
@@ -8677,7 +8665,7 @@
       "cycleId": "DU-2026-27",
       "sourceId": "src-du-guideline-science-2026-27",
       "title": "DU Science Unit admission guidelines published",
-      "summary": "Official DU portal lists the Science Unit admission guideline page dated 11 November 2026. The exact GPA and subject prerequisites remain Pending Review because the full guideline body/attachment could not be extracted from the accessible page.",
+      "summary": "Official DU portal lists the Science Unit guideline page dated 11 November 2026. The unit-specific GPA and passing-year eligibility has already been transcribed into the matching 2026–27 admission detail; this notice no longer has a pending-transcription status.",
       "publishedAt": null,
       "reviewStatus": "reviewed"
     },
@@ -8686,7 +8674,7 @@
       "cycleId": "DU-2026-27",
       "sourceId": "src-du-guideline-alss-2026-27",
       "title": "DU Arts, Law and Social Science Unit admission guidelines published",
-      "summary": "Official DU portal lists the Arts, Law and Social Science Unit admission guideline page dated 11 November 2026. The exact GPA and subject prerequisites remain Pending Review because the full guideline body/attachment could not be extracted from the accessible page.",
+      "summary": "Official DU portal lists the Arts, Law and Social Science Unit guideline page dated 11 November 2026. The unit-specific GPA and passing-year eligibility has already been transcribed into the matching 2026–27 admission detail; this notice no longer has a pending-transcription status.",
       "publishedAt": null,
       "reviewStatus": "reviewed"
     },
@@ -8695,7 +8683,7 @@
       "cycleId": "DU-2026-27",
       "sourceId": "src-du-guideline-business-2026-27",
       "title": "DU Business Studies Unit admission guidelines published",
-      "summary": "Official DU portal lists the Business Studies Unit admission guideline page dated 11 November 2026. The exact GPA and subject prerequisites remain Pending Review because the full guideline body/attachment could not be extracted from the accessible page.",
+      "summary": "Official DU portal lists the Business Studies Unit guideline page dated 11 November 2026. The unit-specific GPA and passing-year eligibility has already been transcribed into the matching 2026–27 admission detail; this notice no longer has a pending-transcription status.",
       "publishedAt": null,
       "reviewStatus": "reviewed"
     },
@@ -8704,7 +8692,7 @@
       "cycleId": "DU-2026-27",
       "sourceId": "src-du-guideline-fine-arts-2026-27",
       "title": "DU Fine Arts Unit admission guidelines published",
-      "summary": "Official DU portal lists the Fine Arts Unit admission guideline page dated 11 November 2026. The exact GPA and subject prerequisites remain Pending Review because the full guideline body/attachment could not be extracted from the accessible page.",
+      "summary": "Official DU portal lists the Fine Arts Unit guideline page dated 11 November 2026. The unit-specific GPA and passing-year eligibility has already been transcribed into the matching 2026–27 admission detail; this notice no longer has a pending-transcription status.",
       "publishedAt": null,
       "reviewStatus": "reviewed"
     },
@@ -8713,7 +8701,7 @@
       "cycleId": "DU-2026-27",
       "sourceId": "src-du-guideline-iba-2026-27",
       "title": "DU IBA Unit admission guidelines published",
-      "summary": "Official DU portal lists the IBA Unit admission guideline page dated 11 November 2026. The exact GPA and subject prerequisites remain Pending Review because the full guideline body/attachment could not be extracted from the accessible page.",
+      "summary": "Official DU portal lists the IBA Unit guideline page dated 11 November 2026. The unit-specific GPA and passing-year eligibility has already been transcribed into the matching 2026–27 admission detail; this notice no longer has a pending-transcription status.",
       "publishedAt": null,
       "reviewStatus": "reviewed"
     },
@@ -8725,15 +8713,6 @@
       "summary": "SAU-hosted signed circular gives 3,795 seats and BDT 1,600 fee; this corrects earlier 3,765/BDT 1,500 data. The signed PDF lists admit-card availability from 21 Dec, while the live ACAS portal displays 27 Dec. Earlier media values should not override the signed primary source.",
       "publishedAt": "2026-12-04T10:00:00+06:00",
       "reviewStatus": "reviewed"
-    },
-    {
-      "id": "BUET-OFFICIAL-CONFIRMATION-2026-12-01",
-      "cycleId": "BUET-2026-27",
-      "sourceId": "src-buet-admission-portal",
-      "title": "BUET 2026–27 schedule verification — 1 December 2026",
-      "summary": "The 1 Dec audit had no readable schedule from the official portal. A later BUET website notice dated 5 Dec now confirms the test date as 16 Jan 2027; application deadline and further details remain pending.",
-      "publishedAt": "2026-12-01T00:00:00+06:00",
-      "reviewStatus": "needs_review"
     },
     {
       "id": "RUET-FULL-CIRCULAR-2026-12-03",
@@ -8785,7 +8764,7 @@
       "cycleId": "JnU-2026-27",
       "sourceId": "src-jnu-quota-guideline-report",
       "title": "JnU quota/subject-choice guideline update — 29 November 2026",
-      "summary": "Quota applications are to be made during subject choice. Reported thresholds include 24/72 minimum and 25% pass in each subject; updated unit seats, GPA and service-charge-inclusive fees are recorded in the unit details. Pre-existing HSC-year/application timestamp conflicts remain unresolved.",
+      "summary": "Quota applications are to be made during subject choice. Reported thresholds include 24/72 minimum and 25% pass in each subject; updated unit seats, GPA and service-charge-inclusive fees are recorded in the unit details. HSC 2026 eligibility and the 25 November noon application opening are recorded separately; the earlier year/timestamp discrepancy has been superseded by the signed admission circular and official application-inauguration notice. Direct quota-specific official notice link remains unavailable, so this quota item remains under review.",
       "publishedAt": "2026-11-29T00:00:00+06:00",
       "reviewStatus": "needs_review"
     },
@@ -8817,11 +8796,11 @@
       "reviewStatus": "reviewed"
     },
     {
-      "id": "BUET-EXAM-DATE-NOTICE-2026-12-05",
+      "id": "BUET-INITIAL-DATE-REPORT-2026-11-07",
       "cycleId": "BUET-2026-27",
-      "sourceId": "src-buet-official-date-notice-2026-12-05",
-      "title": "BUET initial reported exam date — superseded by 22 November 2026 official circular",
-      "summary": "Prothom Alo's 7 Nov 2026 report initially mentioned 16 Jan 2027. The date was superseded after the 18 Nov academic council decision; BUET's 22 Nov official circular sets the examination for 1 Feb 2027.",
+      "sourceId": "src-buet-initial-date-report-2026-11-07",
+      "title": "BUET initial reported test date — superseded by the official 22 November circular",
+      "summary": "Prothom Alo's report published on 7 Nov 2026 initially mentioned 16 Jan 2027. That preliminary date was superseded by the final BUET circular dated 22 Nov 2026, which sets the examination for 1 Feb 2027. This item is retained only as a historical record.",
       "publishedAt": "2026-11-07T00:00:00+06:00",
       "reviewStatus": "reviewed"
     },
@@ -8914,7 +8893,7 @@
       "sourceType": "official_admission_portal",
       "url": "https://admission.eis.du.ac.bd/en/408b7c8ad06e4d9954fa2d948a01f508/1025155142_1",
       "retrievedAt": "2026-12-02T04:19:28+06:00",
-      "documentReference": "Official DU admission portal rechecked 2 December: unit-wise fees and admit-card windows; special notice extends applications to 28 November; five separate unit-guideline pages are dated 11 November 2026. Exact GPA/subject requirements remain pending transcription."
+      "documentReference": "Official DU admission portal rechecked 2 December: unit-wise fees and admit-card windows; special notice extends applications to 28 November; five separate unit-guideline pages are dated 11 November 2026. Unit GPA/subject eligibility is already transcribed in the corresponding admissionDetails eligibility records."
     },
     {
       "id": "src-ru-portal",
@@ -8986,7 +8965,7 @@
       "sourceType": "official_admission_portal",
       "url": "https://ugadmission.buet.ac.bd/",
       "retrievedAt": "2026-12-04T22:30:00+06:00",
-      "documentReference": "Official BUET undergraduate portal rechecked 4 December 2026; no readable 2026–27 circular/schedule body could be independently retrieved in this audit."
+      "documentReference": "Official BUET undergraduate portal rechecked 4 December 2026; no readable 2026–27 circular/schedule body could be independently retrieved from that page. This is only a portal-access observation, not evidence that no official schedule existed; the final 22 Nov official circular is the primary schedule source."
     },
     {
       "id": "src-buet-admission-bdnews24",
@@ -8994,7 +8973,7 @@
       "sourceType": "third_party_discovery_only",
       "url": "https://bdnews24.com/campus/f5xg6xepjd",
       "retrievedAt": "2026-12-01T04:40:14+06:00",
-      "documentReference": "Tier 3 bdnews24 report dated 23 Nov lists BUET dates and 1,309 seats, but does not name a responsible official or link the official circular; used as a discovery lead only."
+      "documentReference": "Secondary bdnews24 report dated 23 Nov 2026 lists BUET's application window, fee deadline, 1 Feb test and 1,309 seats. The schedule is corroborated by the official BUET circular dated 22 Nov 2026; this report is secondary context, not a pending or primary source."
     },
     {
       "id": "src-cu-revised-dates",
@@ -9070,19 +9049,19 @@
     },
     {
       "id": "src-gst-dates-observer",
-      "label": "The Daily Observer — GST 2026–27 unit dates confirmed unchanged (21 November 2026)",
+      "label": "Archived — The Daily Observer original GST 2026–27 schedule report (21 Nov 2026; superseded)",
       "sourceType": "third_party_discovery_only",
       "url": "https://observerbd.com/news/607738",
       "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "Co-convener GST admission committee confirmed dates remain 19, 20 and 27 March 2027; 23 participating institutions."
+      "documentReference": "Historical 21 Nov 2026 report of the earlier GST schedule. Its original dates are superseded by the GST Committee's signed revised 5 Dec 2026 notice; do not use this item for current GST or PUST dates."
     },
     {
       "id": "src-gst-unit-times-observer",
-      "label": "The Daily Observer — GST unit-wise 2026–27 test times (18 September 2026)",
+      "label": "Archived — The Daily Observer original GST unit-time report (18 Sep 2026; superseded)",
       "sourceType": "third_party_discovery_only",
       "url": "https://observerbd.com/news/594050",
       "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "Committee meeting report gives Unit B 19 March 11:00–12:00; Unit C 20 March 11:00–12:00; Unit D 20 March 15:00–16:00; Unit A 27 March 11:00–12:00."
+      "documentReference": "Historical 18 Sep 2026 report of earlier GST unit-wise test times. This pre-revision schedule is superseded by the GST Committee's signed revised 5 Dec 2026 notice; do not use it for current GST or PUST dates."
     },
     {
       "id": "src-agri-bau-circular",
@@ -9134,19 +9113,19 @@
     },
     {
       "id": "src-mist-circular-archive",
-      "label": "MIST 2026–27 undergraduate admission circular — archived full text",
+      "label": "Archived secondary copy — MIST 2026–27 pre-revision circular (superseded by 2 Dec official revision)",
       "sourceType": "third_party_discovery_only",
       "url": "https://students.bd/en/notice/mist-undergraduate-admission-circular-2026-27",
       "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "Reproduces MIST undergraduate circular: applications 5–21 January; shortlist 25 January; Unit C 5 February, Units A/B 6 February 2027."
+      "documentReference": "Historical copy of the earlier schedule (applications 5–21 January; shortlist 25 January; Unit C 5 February and Units A/B 6 February 2027). It was superseded by the official revised MIST circular dated 2 December 2026; do not use these old application dates for the current cycle."
     },
     {
       "id": "src-mist-admission-portal",
-      "label": "MIST official undergraduate admission portal",
+      "label": "MIST official admission portal — legacy 2026 session page observed on 4 Dec 2026",
       "sourceType": "official_admission_portal",
       "url": "https://admission.mist.ac.bd/",
       "retrievedAt": "2026-12-04T22:30:00+06:00",
-      "documentReference": "Official MIST portal rechecked 4 December 2026; its visible page still displays Undergraduate Programs – 2026 and deadline 19 January 2026, with no readable 2026–27 revised Unit D notice."
+      "documentReference": "The official portal's visible page during the 4 Dec check still showed Undergraduate Programs – 2026 and the old 19 Jan 2026 deadline. This is a legacy-cycle portal view, not the 2026–27 schedule; use the official revised 2 Dec 2026 circular for current-cycle facts."
     },
     {
       "id": "src-clash-5feb-prothomalo",
@@ -9290,7 +9269,7 @@
       "sourceType": "official_admission_portal",
       "url": "https://admission.eis.du.ac.bd/en/b45de047fde97gsg488cadae3cfe8e88dc01/1025115907_1",
       "retrievedAt": "2026-12-02T04:19:28+06:00",
-      "documentReference": "Official DU portal page for the Science Unit, dated 11 Nov 2026. Full guideline text/attachment is not exposed in the accessible page; exact GPA and subject criteria remain pending."
+      "documentReference": "Official DU portal page for the Science Unit, dated 11 November 2026. Unit-specific GPA and subject eligibility is transcribed in the corresponding 2026–27 admissionDetails eligibility record; the guideline page remains a reference for the published unit guidance."
     },
     {
       "id": "src-du-guideline-alss-2026-27",
@@ -9298,7 +9277,7 @@
       "sourceType": "official_admission_portal",
       "url": "https://admission.eis.du.ac.bd/en/b45de047fde9788c53fradae3cfe8e88dc02/1625103154_1",
       "retrievedAt": "2026-12-02T04:19:28+06:00",
-      "documentReference": "Official DU portal page for the Arts, Law and Social Science Unit, dated 11 Nov 2026. Full guideline text/attachment is not exposed in the accessible page; exact GPA and subject criteria remain pending."
+      "documentReference": "Official DU portal page for the Arts, Law and Social Science Unit, dated 11 November 2026. Unit-specific GPA and subject eligibility is transcribed in the corresponding 2026–27 admissionDetails eligibility record; the guideline page remains a reference for the published unit guidance."
     },
     {
       "id": "src-du-guideline-business-2026-27",
@@ -9306,7 +9285,7 @@
       "sourceType": "official_admission_portal",
       "url": "https://admission.eis.du.ac.bd/en/b45de047fde9788cad5h6esae3cfe8e88dc03/1725304686_1",
       "retrievedAt": "2026-12-02T04:19:28+06:00",
-      "documentReference": "Official DU portal page for the Business Studies Unit, dated 11 Nov 2026. Full guideline text/attachment is not exposed in the accessible page; exact GPA and subject criteria remain pending."
+      "documentReference": "Official DU portal page for the Business Studies Unit, dated 11 November 2026. Unit-specific GPA and subject eligibility is transcribed in the corresponding 2026–27 admissionDetails eligibility record; the guideline page remains a reference for the published unit guidance."
     },
     {
       "id": "src-du-guideline-fine-arts-2026-27",
@@ -9314,7 +9293,7 @@
       "sourceType": "official_admission_portal",
       "url": "https://admission.eis.du.ac.bd/en/b45de047fde97fsgfg8cadaghge3cfe8e88dc05/1725304686_1",
       "retrievedAt": "2026-12-02T04:19:28+06:00",
-      "documentReference": "Official DU portal page for the Fine Arts Unit, dated 11 Nov 2026. Full guideline text/attachment is not exposed in the accessible page; exact GPA and subject criteria remain pending."
+      "documentReference": "Official DU portal page for the Fine Arts Unit, dated 11 November 2026. Unit-specific GPA and subject eligibility is transcribed in the corresponding 2026–27 admissionDetails eligibility record; the guideline page remains a reference for the published unit guidance."
     },
     {
       "id": "src-du-guideline-iba-2026-27",
@@ -9322,7 +9301,7 @@
       "sourceType": "official_admission_portal",
       "url": "https://admission.eis.du.ac.bd/en/b45de047fde973543hj88ae3cfe8e88dc06/1725304686_1",
       "retrievedAt": "2026-12-02T04:19:28+06:00",
-      "documentReference": "Official DU portal page for the IBA Unit, dated 11 Nov 2026. Full guideline text/attachment is not exposed in the accessible page; exact GPA and subject criteria remain pending."
+      "documentReference": "Official DU portal page for the IBA Unit, dated 11 November 2026. Unit-specific GPA and subject eligibility is transcribed in the corresponding 2026–27 admissionDetails eligibility record; the guideline page remains a reference for the published unit guidance."
     },
     {
       "id": "src-ru-application-portal",
@@ -9453,12 +9432,12 @@
       "documentReference": "Official registration page visibly identifies Session 2026–2027 and provides Applicant account setup and an Application Guide link. The page itself does not expose the full schedule text."
     },
     {
-      "id": "src-buet-official-date-notice-2026-12-05",
-      "label": "Prothom Alo — initial BUET date report (7 Nov 2026; superseded)",
+      "id": "src-buet-initial-date-report-2026-11-07",
+      "label": "Prothom Alo — initial BUET date report (7 Nov 2026; superseded; historical)",
       "sourceType": "third_party_discovery_only",
       "url": "https://en.prothomalo.com/youth/education/n2vti9k72r",
       "retrievedAt": "2026-11-07T00:00:00+06:00",
-      "documentReference": "Initial report dated 7 Nov 2026; superseded by the 18 Nov academic council decision and final 22 Nov circular setting the test for 1 Feb 2027. This is not a 5 Dec source."
+      "documentReference": "Historical initial report dated 7 Nov 2026; it mentioned 16 Jan 2027, later superseded by the final BUET official circular dated 22 Nov 2026 setting the examination for 1 Feb 2027. The 7 Nov publication date is the correct date for this source."
     },
     {
       "id": "src-buet-official-circular-2026-11-22",
