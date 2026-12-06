@@ -1301,7 +1301,7 @@
             ]
           },
           {
-            "sourceId": "src-medical-applicant-count-bss",
+            "sourceId": "src-medical-applicant-count-bss-2026-12-05",
             "supports": [
               "2026–27 admission facts and latest update recorded in this record"
             ]
@@ -1326,7 +1326,7 @@
             ]
           },
           {
-            "sourceId": "src-medical-applicant-count-bss",
+            "sourceId": "src-medical-applicant-count-bss-2026-12-05",
             "supports": [
               "2026–27 admission facts and latest update recorded in this record"
             ]
@@ -4268,7 +4268,7 @@
             ]
           },
           {
-            "sourceId": "src-medical-applicant-count-bss",
+            "sourceId": "src-medical-applicant-count-bss-2026-12-05",
             "supports": [
               "2026–27 admission facts and latest update recorded in this record"
             ]
@@ -4346,7 +4346,7 @@
             ]
           },
           {
-            "sourceId": "src-medical-applicant-count-bss",
+            "sourceId": "src-medical-applicant-count-bss-2026-12-05",
             "supports": [
               "2026–27 admission facts and latest update recorded in this record"
             ]
@@ -10841,7 +10841,7 @@
     {
       "id": "MBBS-BDS-FINAL-APPLICATION-COUNT-2026-12-05",
       "cycleId": "MBBS-2026-27",
-      "sourceId": "src-medical-applicant-count-bss",
+      "sourceId": "src-medical-applicant-count-bss-2026-12-05",
       "title": "MBBS/BDS applications closed — 93,519 fee-paid candidates",
       "summary": "Applications closed 3 Dec 2026 and fee payment closed 4 Dec 2026; no extension. BSS, citing DGME, reports 93,519 fee-paid applicants across public/private MBBS and BDS. Attendance sheets are available to relevant exam-centre heads 15–17 Dec; candidate admit-card window is 14–17 Dec.",
       "publishedAt": "2026-12-05T00:00:00+06:00",
