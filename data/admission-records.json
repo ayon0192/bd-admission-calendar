@@ -619,7 +619,7 @@
             ]
           },
           {
-            "sourceId": "src-agri-2026-27-sau-copy",
+            "sourceId": "src-agri-official-circular",
             "supports": [
               "official SAU-hosted signed 2026–27 cluster circular",
               "SAU seat count and common application/exam schedule"
@@ -1172,9 +1172,7 @@
         ],
         "changeNote": "২০২৬–২৭ MBBS/BDS আবেদন ৩ ডিসেম্বর শেষ; ৪ ডিসেম্বর ফি পরিশোধও বন্ধ হয়েছে। DGME-এর ২৫ নভেম্বর বিজ্ঞপ্তি এবং ৫ ডিসেম্বর BSS রিপোর্ট অনুযায়ী মোট ফি-পরিশোধকারী আবেদনকারী ৯৩,৫১৯।"
       },
-      "notices": [
-        "SC-STAY-VACATED-2026-11-23"
-      ]
+      "notices": []
     },
     {
       "id": "BDS-2026-27",
@@ -1200,9 +1198,7 @@
         ],
         "changeNote": "২০২৬–২৭ MBBS/BDS আবেদন ৩ ডিসেম্বর শেষ; ৪ ডিসেম্বর ফি পরিশোধও বন্ধ হয়েছে। DGME-এর ২৫ নভেম্বর বিজ্ঞপ্তি এবং ৫ ডিসেম্বর BSS রিপোর্ট অনুযায়ী মোট ফি-পরিশোধকারী আবেদনকারী ৯৩,৫১৯।"
       },
-      "notices": [
-        "SC-STAY-VACATED-2026-11-23"
-      ]
+      "notices": []
     },
     {
       "id": "AFMC-2026-27",
@@ -1223,9 +1219,7 @@
           }
         ]
       },
-      "notices": [
-        "SC-STAY-VACATED-2026-11-23"
-      ]
+      "notices": []
     },
     {
       "id": "MIST-2026-27",
@@ -1266,9 +1260,7 @@
         ],
         "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী অফিসিয়াল ভর্তি পোর্টাল এখনও ২০২৫–২৬ সেশন দেখাচ্ছে; ২০২৬–২৭ সেশনের কোনো ভর্তি বিজ্ঞপ্তি প্রকাশিত হয়নি। পুরোনো সেশনের তারিখ ২০২৬–২৭ হিসেবে ব্যবহার করা হয়নি।"
       },
-      "notices": [
-        "SC-STAY-VACATED-2026-11-23"
-      ]
+      "notices": []
     },
     {
       "id": "GST-2026-27",
@@ -1328,7 +1320,7 @@
             ]
           },
           {
-            "sourceId": "src-agri-2026-27-sau-copy",
+            "sourceId": "src-agri-official-circular",
             "supports": [
               "SAU 705 seats and common cluster dates"
             ]
@@ -3066,7 +3058,7 @@
             ]
           },
           {
-            "sourceId": "src-cu-application-start-dec10",
+            "sourceId": "src-cu-revised-dates",
             "supports": [
               "main unit examination centres and reported Dec 10 application start"
             ]
@@ -3123,7 +3115,7 @@
             ]
           },
           {
-            "sourceId": "src-cu-application-start-dec10",
+            "sourceId": "src-cu-revised-dates",
             "supports": [
               "main unit examination centres and reported Dec 10 application start"
             ]
@@ -3180,7 +3172,7 @@
             ]
           },
           {
-            "sourceId": "src-cu-application-start-dec10",
+            "sourceId": "src-cu-revised-dates",
             "supports": [
               "main unit examination centres and reported Dec 10 application start"
             ]
@@ -3237,7 +3229,7 @@
             ]
           },
           {
-            "sourceId": "src-cu-application-start-dec10",
+            "sourceId": "src-cu-revised-dates",
             "supports": [
               "main unit examination centres and reported Dec 10 application start"
             ]
@@ -3941,7 +3933,7 @@
             ]
           },
           {
-            "sourceId": "src-agri-2026-27-sau-copy",
+            "sourceId": "src-agri-official-circular",
             "supports": [
               "signed official circular: 3,795 seats, BDT 1,600, minimum combined GPA 8, 25 Nov–15 Dec application, 2 Jan exam and 7 Jan result"
             ]
@@ -4018,7 +4010,7 @@
             ]
           },
           {
-            "sourceId": "src-agri-2026-27-sau-copy",
+            "sourceId": "src-agri-official-circular",
             "supports": [
               "updated signed 2026–27 ACAS/SAU circular: common application fee BDT 1,600 and BAU seat count"
             ]
@@ -4842,7 +4834,7 @@
             ]
           },
           {
-            "sourceId": "src-gst-official-portal",
+            "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
               "2026–27 revised admission circular / notice and the fields recorded here"
             ]
@@ -4971,7 +4963,7 @@
             ]
           },
           {
-            "sourceId": "src-agri-2026-27-sau-copy",
+            "sourceId": "src-agri-official-circular",
             "supports": [
               "SAU seats, application dates, fee, eligibility and exam schedule"
             ]
@@ -6265,7 +6257,7 @@
             ]
           },
           {
-            "sourceId": "src-cu-application-start-dec10",
+            "sourceId": "src-cu-revised-dates",
             "supports": [
               "reported application opening 10 Dec 2026"
             ]
@@ -7012,7 +7004,7 @@
             ]
           },
           {
-            "sourceId": "src-agri-2026-27-sau-copy",
+            "sourceId": "src-agri-official-circular",
             "supports": [
               "2 January 2027 examination date and 11:00–12:00 time"
             ]
@@ -7607,7 +7599,7 @@
             ]
           },
           {
-            "sourceId": "src-agri-2026-27-sau-copy",
+            "sourceId": "src-agri-official-circular",
             "supports": [
               "signed 2026–27 guideline lists 21 December 2026"
             ]
@@ -8046,7 +8038,7 @@
         "lastVerifiedAt": "2026-12-06T18:00:00+06:00",
         "sources": [
           {
-            "sourceId": "src-jnu-class-start-report",
+            "sourceId": "src-jnu-quota-guideline-report",
             "supports": [
               "reported class commencement date 4 April 2027"
             ]
@@ -8543,7 +8535,7 @@
       "reviewStatus": "reviewed"
     },
     {
-      "id": "COU-APP-ANNOUNCEMENT-2026-27",
+      "id": "COU-APP-START-ANNOUNCEMENT-2026-27",
       "cycleId": "CoU-2026-27",
       "sourceId": "src-cou-home",
       "title": "Comilla University 2026–27 undergraduate application start announcement",
@@ -8644,7 +8636,7 @@
     {
       "id": "JnU-APPLICATION-LAUNCH-NEWS-2026-27",
       "cycleId": "JnU-2026-27",
-      "sourceId": "src-jnu-launch-news",
+      "sourceId": "src-jnu-official-application-inauguration-2026-11-29",
       "title": "JnU 2026–27 online application inaugurated at 12:00 noon on 25 November",
       "summary": "Official JnU news published 29 Nov confirms the Vice-Chancellor inaugurated the application process on 25 Nov. Prothom Alo's 26 Nov report confirms online application began at noon on 25 Nov and HSC passing year 2026 only; the older 22 Nov portal timestamp is stale.",
       "publishedAt": "2026-11-29T00:00:00+06:00",
@@ -9060,8 +9052,8 @@
       "label": "The Daily Star — CU revised 2026–27 application and unit test schedule (11 November 2026)",
       "sourceType": "third_party_discovery_only",
       "url": "https://www.thedailystar.net/campus/news/cu-admission-applications-open-dec-10-tests-begin-jan-29-4321081",
-      "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "Pro-Vice-Chancellor confirms applications 10 December–10 January, fee deadline 12 January; unit tests 29 January–8 February."
+      "retrievedAt": "2026-12-04T22:30:00+06:00",
+      "documentReference": "The same 11 November 2026 report covers applications opening 10 December, closing 10 January, fee deadline 12 January, and unit tests 29 January–8 February; it also reports CU, DU and RU test centres."
     },
     {
       "id": "src-cu-admission-portal",
@@ -9161,11 +9153,11 @@
     },
     {
       "id": "src-agri-official-circular",
-      "label": "Agricultural Cluster official 2026–27 admission guideline (19 November 2026; ACAS portal)",
+      "label": "Agricultural Cluster official 2026–27 signed admission guideline (SAU-hosted PDF, 25 November 2026)",
       "sourceType": "official_university_notice",
       "url": "https://sau.edu.bd/uploads/pdf/academic/admission/2026-11-25_6b06656924282.pdf",
       "retrievedAt": "2026-12-04T22:30:00+06:00",
-      "documentReference": "২৫ নভেম্বর ২০২৬-এর সংশোধিত স্বাক্ষরিত নির্দেশিকা: ৯ বিশ্ববিদ্যালয়, ৩,৭৯৫ আসন, আবেদন ফি ১,৬০০ টাকা, পরীক্ষা ২ জানুয়ারি ২০২৭।"
+      "documentReference": "SAU-hosted signed 25 November 2026 guideline: nine universities, 3,795 seats, SAU 705 seats, application 25 November–15 December, fee BDT 1,600, exam 2 January 2027 11:00–12:00, result 7 January; admit card from 21 December."
     },
     {
       "id": "src-medical-dgme",
@@ -9272,14 +9264,6 @@
       "documentReference": "PUST official homepage and notice board; PUST participates in the GST cluster, so the shared admission route is the GST portal."
     },
     {
-      "id": "src-buet-official-site",
-      "label": "Bangladesh University of Engineering and Technology official website",
-      "sourceType": "official_university_notice",
-      "url": "https://www.buet.ac.bd/",
-      "retrievedAt": "2026-11-30T19:49:00+06:00",
-      "documentReference": "BUET official institutional website; undergraduate admission is handled through the separate official UG admission portal."
-    },
-    {
       "id": "src-medical-dgme-site",
       "label": "Directorate General of Medical Education official website",
       "sourceType": "official_authority_announcement",
@@ -9296,14 +9280,6 @@
       "documentReference": "Live DGME/Teletalk application portal identifies the 2026–27 MBBS & BDS admission session."
     },
     {
-      "id": "src-gst-official-portal",
-      "label": "GST integrated admission official portal",
-      "sourceType": "official_admission_portal",
-      "url": "https://gstadmission.ac.bd/",
-      "retrievedAt": "2026-11-30T19:49:00+06:00",
-      "documentReference": "The GST portal is cited as the official application and admission route in university-issued GST instructions. Its 2026–27 application circular/window remains unpublished in the sources checked."
-    },
-    {
       "id": "src-ruet-application-window-bss",
       "label": "BSS — RUET 2026–27 application window (25 November 2026)",
       "sourceType": "third_party_discovery_only",
@@ -9318,14 +9294,6 @@
       "url": "https://www.butex.edu.bd/%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%B8%E0%A6%BF-%E0%A6%87%E0%A6%A8-%E0%A6%9F%E0%A7%87%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%9F%E0%A6%BE%E0%A6%87%E0%A6%B2-%E0%A6%87%E0%A6%9E%E0%A7%8D%E0%A6%9C-3/",
       "retrievedAt": "2026-12-01T00:54:00+06:00",
       "documentReference": "Official BUTEX notice dated 30 November 2026: the 2026–27 Level-1 Term-1 application start moves from 1 December 2026 to 10 December 2026 for unavoidable reasons. The notice does not state a new start time; the 1 December opening is superseded."
-    },
-    {
-      "id": "src-jnu-launch-news",
-      "label": "Jagannath University official news — online application inauguration (29 Nov 2026)",
-      "url": "https://jnu.ac.bd/newsite/newsdetails/139385",
-      "sourceType": "official_university_notice",
-      "retrievedAt": "2026-12-02T04:19:28+06:00",
-      "documentReference": "Official JnU news item reports the online admission process was inaugurated on 25 Nov 2026. It does not explain the portal's 22 Nov timestamp or resolve the circular's conflicting HSC year."
     },
     {
       "id": "src-ru-application-guideline",
@@ -9424,14 +9392,6 @@
       "documentReference": "SAU official notice dated 9 September 2026 identifies Sher-e-Bangla Agricultural University as the 2026–27 Agricultural Cluster coordinator and confirms the 2 January 2027 test date."
     },
     {
-      "id": "src-agri-2026-27-sau-copy",
-      "label": "SAU-hosted signed Agricultural Cluster 2026–27 admission guideline",
-      "sourceType": "official_university_notice",
-      "url": "https://sau.edu.bd/uploads/pdf/academic/admission/2026-11-25_6b06656924282.pdf",
-      "retrievedAt": "2026-12-04T22:30:00+06:00",
-      "documentReference": "SAU-hosted signed 2026–27 guideline: nine universities, 3,795 seats, SAU 705 seats, application 25 November–15 December, fee BDT 1,600, exam 2 January 11:00–12:00 and result 7 January; PDF lists admit card from 21 December."
-    },
-    {
       "id": "src-buet-circular-report",
       "label": "BUET 2026–27 admission schedule — secondary reproduction",
       "sourceType": "third_party_discovery_only",
@@ -9489,27 +9449,11 @@
     },
     {
       "id": "src-jnu-quota-guideline-report",
-      "label": "Jagannath University 2026–27 quota/subject-choice guideline — 29 November update",
+      "label": "Jagannath University homepage — 2026–27 quota/subject-choice guideline and class-start reports (secondary references; direct notice URLs pending)",
       "sourceType": "third_party_discovery_only",
       "url": "https://jnu.ac.bd/",
       "retrievedAt": "2026-12-04T22:30:00+06:00",
-      "documentReference": "User-supplied notice reference and reported quota conditions; the exact notice PDF URL was not independently retrievable in this review."
-    },
-    {
-      "id": "src-jnu-class-start-report",
-      "label": "Jagannath University 2026–27 class-start announcement",
-      "sourceType": "third_party_discovery_only",
-      "url": "https://jnu.ac.bd/",
-      "retrievedAt": "2026-12-04T22:30:00+06:00",
-      "documentReference": "Reported 4 April 2027 class commencement date; source is retained as secondary pending a directly retrievable official notice."
-    },
-    {
-      "id": "src-cu-application-start-dec10",
-      "label": "The Daily Star — CU application opens 10 December 2026",
-      "sourceType": "third_party_discovery_only",
-      "url": "https://www.thedailystar.net/campus/news/cu-admission-applications-open-dec-10-tests-begin-jan-29-4321081",
-      "retrievedAt": "2026-12-04T22:30:00+06:00",
-      "documentReference": "11 November 2026 report says CU applications start 10 December and main-unit tests will use CU, DU and RU centres."
+      "documentReference": "The JnU homepage was supplied as the landing source for two reported items: the 29 November quota/subject-choice guideline conditions and the reported 4 April 2027 class commencement date. Exact notice/article URLs were not available in the supplied record; these claims remain secondary/pending direct notice links."
     },
     {
       "id": "src-cu-application-start-dec20",
@@ -9577,11 +9521,11 @@
     },
     {
       "id": "src-gst-revised-notice-2026-12-05",
-      "label": "GST Admission Test Committee signed revised notice — 5 December 2026",
+      "label": "GST Admission Test Committee official portal and signed revised 2026–27 notice (5 December 2026)",
       "sourceType": "official_authority_announcement",
       "url": "https://gstadmission.ac.bd/",
       "retrievedAt": "2026-12-06T14:10:00+06:00",
-      "documentReference": "Committee-secretary-signed 5 Dec 2026 notice: applications 9 Dec 12:00–10 Jan 23:59; C 19 Mar, B 20 Mar, A 21 Mar 2027; architecture drawing 27 Mar 15:30–16:30; GPA criteria, 0.25 negative marking, pass mark 30."
+      "documentReference": "The official admission portal is the access point for the integrated admission process; the same URL is also the landing page associated with the Committee's signed 5 December 2026 revised notice. Keep the notice-specific details in the linked circular/notice records."
     },
     {
       "id": "src-mist-official-revised-circular-2026-12-02",
@@ -9657,11 +9601,11 @@
     },
     {
       "id": "src-jnu-official-application-inauguration-2026-11-29",
-      "label": "Jagannath University official news — online admission application inaugurated 25 November",
+      "label": "Jagannath University official news — 2026–27 online admission application inaugurated 25 November (published 29 November 2026)",
       "url": "https://jnu.ac.bd/newsite/newsdetails/139385",
       "sourceType": "official_university_notice",
       "retrievedAt": "2026-12-06T16:00:00+06:00",
-      "documentReference": "Official JnU news, published 29 Nov 2026, states the Vice-Chancellor inaugurated the 2026–27 online application process on 25 Nov 2026."
+      "documentReference": "Official JnU news item reports that the Vice-Chancellor inaugurated the 2026–27 online application process on 25 November 2026. It does not explain the portal's 22 November timestamp or resolve the circular's conflicting HSC year."
     },
     {
       "id": "src-jnu-application-guideline-confirmation-2026-11-26",
