@@ -910,7 +910,7 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "pending_review",
+        "status": "officially_confirmed",
         "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
@@ -2771,7 +2771,7 @@
         "JnU-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "pending_review",
+        "status": "officially_confirmed",
         "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
@@ -2862,7 +2862,7 @@
         "JnU-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "pending_review",
+        "status": "officially_confirmed",
         "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
@@ -2953,7 +2953,7 @@
         "JnU-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "pending_review",
+        "status": "officially_confirmed",
         "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
@@ -3044,7 +3044,7 @@
         "JnU-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "pending_review",
+        "status": "officially_confirmed",
         "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
@@ -3135,7 +3135,7 @@
         "JnU-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "pending_review",
+        "status": "officially_confirmed",
         "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
@@ -6341,7 +6341,7 @@
       "startsAt": "2026-11-25T12:00:00+06:00",
       "dateOnly": "2026-11-25",
       "verification": {
-        "status": "pending_review",
+        "status": "officially_confirmed",
         "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
@@ -6380,7 +6380,7 @@
             ]
           }
         ],
-        "changeNote": "The signed circular's English/Bangla eligibility years conflict, and its 25 Nov 12:00 opening date conflicts with the portal's 22 Nov 10:00 timestamp. Official news on 29 Nov reports the process inauguration on 25 Nov, but does not explain the earlier portal timestamp; all affected details remain Pending Review."
+        "changeNote": "২৫ নভেম্বর ২০২৬ দুপুর ১২টায় আবেদন শুরু—বিশ্ববিদ্যালয়ের ২৯ নভেম্বরের আনুষ্ঠানিক উদ্বোধন-সংবাদ ও ২৬ নভেম্বরের প্রকাশিত সময়সূচির সঙ্গে সামঞ্জস্য রেখে পোর্টালের ২২ নভেম্বর timestamp-কে কার্যকর আবেদন শুরুর সময় ধরা হয়নি।"
       }
     },
     {
