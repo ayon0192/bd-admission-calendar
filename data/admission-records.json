@@ -7329,7 +7329,7 @@
       "appliesToAllUnits": true,
       "dateOnly": "2027-01-07",
       "verification": {
-        "status": "authority_announced",
+        "status": "pending_review",
         "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
@@ -7389,7 +7389,7 @@
       "appliesToAllUnits": true,
       "dateOnly": "2027-01-08",
       "verification": {
-        "status": "authority_announced",
+        "status": "pending_review",
         "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
@@ -7449,7 +7449,7 @@
       "admissionDetailId": "BUET-ALL-2026-27",
       "dateOnly": "2027-02-01",
       "verification": {
-        "status": "authority_announced",
+        "status": "pending_review",
         "lastVerifiedAt": "2026-12-05T19:10:00+06:00",
         "sources": [
           {
@@ -7483,7 +7483,7 @@
             ]
           }
         ],
-        "changeNote": "BUET's 5 Dec 2026 website notice, reported by Prothom Alo, confirms the test date as 16 Jan 2027. The notice/report does not state a test time; no time is asserted."
+        "changeNote": "BUET-এর ২০২৬–২৭ circular-transcription ও ১ ডিসেম্বরের রিপোর্টে পরীক্ষা ১ ফেব্রুয়ারি বলা হয়েছে; ৫ ডিসেম্বরের Prothom Alo প্রতিবেদনে ১৬ জানুয়ারি বলা হয়েছে। ১৬ জানুয়ারি shortlist প্রকাশের তারিখও হতে পারে। সরাসরি প্রাথমিক নোটিশে দ্বন্দ্ব নিষ্পত্তি না হওয়া পর্যন্ত পরীক্ষার তারিখ Pending Review।"
       },
       "appliesToAllUnits": false
     },
@@ -10175,10 +10175,10 @@
       "id": "BUET-EXAM-DATE-NOTICE-2026-12-05",
       "cycleId": "BUET-2026-27",
       "sourceId": "src-buet-official-date-notice-2026-12-05",
-      "title": "BUET confirms 16 January 2027 undergraduate admission test in 5 December notice",
-      "summary": "Prothom Alo reports on 5 Dec 2026 that BUET published a notice on its official website confirming the 2026–27 undergraduate admission test for 16 Jan 2027. The notice does not specify test time; it says the application deadline and other details will be announced in a subsequent notice.",
+      "title": "BUET 2026–27 পরীক্ষার তারিখের দ্বন্দ্ব — ১৬ জানুয়ারি বনাম ১ ফেব্রুয়ারি",
+      "summary": "৫ ডিসেম্বরের Prothom Alo প্রতিবেদন ১৬ জানুয়ারিকে পরীক্ষার তারিখ বলেছে; অন্যদিকে ২০২৬–২৭ circular-transcription ও ১ ডিসেম্বরের প্রতিবেদন ১ ফেব্রুয়ারি বলেছে। ১৬ জানুয়ারি shortlist প্রকাশের তারিখও হতে পারে। সরাসরি প্রাথমিক নোটিশ দিয়ে দ্বন্দ্ব মেটানো না হওয়া পর্যন্ত বিষয়টি যাচাইাধীন।",
       "publishedAt": "2026-12-05T00:00:00+06:00",
-      "reviewStatus": "reviewed"
+      "reviewStatus": "needs_review"
     },
     {
       "id": "GST-REVISED-SCHEDULE-2026-12-05",
