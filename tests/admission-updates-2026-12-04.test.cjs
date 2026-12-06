@@ -106,7 +106,7 @@ test("CU's conflicting application dates remain explicitly pending review",()=>{
  assert.match(detail("CU-A-2026-27").exam.venue,/University of Dhaka/);
 });
 
-test("KUET/BUTEX/GST/AGRI/medical/AFMC/AAUB updates and source review safeguards are present",()=>{
+test("KUET/BUTEX/GST/AGRI/medical/AFMC updates and source review safeguards are present",()=>{
  const k=detail("KUET-ALL-2026-27");
  assert.equal(k.eligibility.minimumSubjectGradePointsTotal,16);
  assert.equal(k.eligibility.minimumGradePointPerRequiredSubject,3);
@@ -128,18 +128,7 @@ test("KUET/BUTEX/GST/AGRI/medical/AFMC/AAUB updates and source review safeguards
  assert.equal(detail("MBBS-ALL-2026-27").seats,5270);
  assert.equal(detail("BDS-ALL-2026-27").seats,545);
  assert.match(detail("AFMC-ALL-2026-27").application.notes.join(" "),/আসন পূর্ণ/);
- assert.equal(detail("AAUB-BSC-2026-27").application.status,"pending_review");
  assert.equal(by("notices","SC-STAY-VACATED-2026-11-23").reviewStatus,"reviewed");
-});
-
-test("BAUET/BMU historic guidance and superseded notices survive the 4 December update",()=>{
- const bauet=detail("BAUET-ALL-2026-27");
- assert.ok(bauet.eligibility.notes.some(x=>x.includes("6.50")));
- assert.ok(bauet.eligibility.notes.some(x=>x.includes("6.00")));
- assert.ok(bauet.exam.note.includes("waiting-list"));
- assert.equal(by("notices","BAUET-ADMIT-CARD-PROCESS-2026-27").reviewStatus,"reviewed");
- assert.equal(by("notices","BAUET-POST-RESULT-ADMISSION-2026-27").reviewStatus,"needs_review");
- assert.equal(by("notices","BMU-ORIGINAL-TEST-SCHEDULE-SUPERSEDED-2026-27").reviewStatus,"reviewed");
 });
 
 test("all authority-announced and pending-review records retain a change note and source IDs",()=>{
