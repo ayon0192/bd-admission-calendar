@@ -62,7 +62,7 @@ if (ruetDetail?.application?.opensAt !== "2026-12-12T10:00:00+06:00" || ruetDeta
 }
 if (event("MBBS-EXAM")?.dateOnly !== "2026-12-18" || event("BDS-EXAM")?.dateOnly !== "2026-12-18") throw new Error("Medical/dental test date announcement is missing.");
 if (event("MBBS-APP-DEADLINE")?.type !== "application_deadline" || event("BDS-APP-DEADLINE")?.type !== "application_deadline" || event("MBBS-FEE-DEADLINE")?.type !== "fee_payment_deadline" || event("BDS-FEE-DEADLINE")?.type !== "fee_payment_deadline") throw new Error("Medical/dental application and fee deadlines must have distinct event types.");
-if (event("GST-B-EXAM")?.dateOnly !== "2027-03-19" || event("GST-A-EXAM")?.dateOnly !== "2027-03-27") throw new Error("GST unit-wise test dates are missing.");
+if (event("GST-C-EXAM")?.dateOnly !== "2027-03-19" || event("GST-B-EXAM")?.dateOnly !== "2027-03-20" || event("GST-A-EXAM")?.dateOnly !== "2027-03-21" || event("GST-D-EXAM")?.dateOnly !== "2027-03-27") throw new Error("GST revised unit-wise test dates are missing.");
 if (event("CUET-EXAM-TENTATIVE")?.verification?.status !== "tentative") throw new Error("CUET probable date must remain tentative.");
 if (event("KUET-APP-OPEN")?.startsAt !== "2026-11-10T10:00:00+06:00" || event("KUET-APP-DEADLINE")?.startsAt !== "2026-12-10T17:00:00+06:00") throw new Error("KUET official application window is incomplete.");
 if (event("KUET-ELIGIBLE-LIST")?.dateOnly !== "2026-12-20") throw new Error("KUET eligible-candidate list date is missing.");
