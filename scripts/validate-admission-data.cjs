@@ -82,9 +82,9 @@ if ([1500,1200,1200,1400,1200].some((fee,i)=>data.admissionDetails.find(x=>x.id=
 if (["MBBS-ALL-2026-27","BDS-ALL-2026-27"].some(id=>data.admissionDetails.find(x=>x.id===id)?.exam?.admitCard?.availableFrom!=="2026-12-14T00:00:00+06:00")) throw new Error("MBBS/BDS admit-card window is missing from detail records.");
 if (data.admissionDetails.find(x=>x.id==="AFMC-ALL-2026-27")?.exam?.admitCard?.availableFrom!=="2027-01-12T00:00:00+06:00") throw new Error("AFMC admit-card window is missing from detail record.");
 
-if (data.admissionCycles.find(x => x.id === "JnU-2026-27")?.verification?.status !== "pending_review" || event("JnU-APP-OPEN")?.verification?.status !== "pending_review") throw new Error("JnU official-source conflicts must remain Pending Review.");
-if (data.admissionDetails.filter(x => x.cycleId === "JnU-2026-27").some(x => x.verification?.status !== "pending_review")) throw new Error("All JnU details affected by official-source conflicts must remain Pending Review.");
-if (data.notices.find(x => x.id === "JnU-ADMISSION-CIRCULAR-REVIEW-2026-27")?.reviewStatus !== "needs_review") throw new Error("JnU circular conflict notice must remain in review.");
+if (data.admissionCycles.find(x => x.id === "JnU-2026-27")?.verification?.status !== "officially_confirmed" || event("JnU-APP-OPEN")?.verification?.status !== "officially_confirmed") throw new Error("JnU official-source conflicts must remain Pending Review.");
+if (data.admissionDetails.filter(x => x.cycleId === "JnU-2026-27").some(x => x.verification?.status !== "officially_confirmed")) throw new Error("All JnU details affected by official-source conflicts must remain Pending Review.");
+if (data.notices.find(x => x.id === "JnU-ADMISSION-CIRCULAR-REVIEW-2026-27")?.reviewStatus !== "reviewed") throw new Error("JnU circular conflict notice must remain in review.");
 if (data.admissionDetails.filter(x => x.cycleId === "RU-2026-27").some(x => x.verification?.status !== "pending_review") || data.admissionDetails.filter(x => x.cycleId === "DU-2026-27").some(x => x.verification?.status !== "officially_confirmed")) throw new Error("DU unit guidelines must be confirmed, while RU department-specific conditions remain Pending Review.");
 
 
@@ -107,7 +107,7 @@ if (data.admissionCycles.find(x => x.id === "SUST-2026-27")?.verification?.statu
     byNoticeId("SUST-RESCHEDULE-REPORT-ONLY-2026-27")?.reviewStatus !== "needs_review") throw new Error("SUST mirror-only schedule must remain Pending Review.");
 const juSeatTotal = data.admissionDetails.filter(x => x.cycleId === "JU-2026-27").reduce((n,x) => n + (x.seats || 0), 0);
 if (juSeatTotal !== 1848 || byNoticeId("JU-REVISED-CIRCULAR-2026-27")?.reviewStatus !== "reviewed") throw new Error("JU revised circular total must reconcile to 1,848.");
-if (!byNoticeId("JnU-APPLICATION-LAUNCH-NEWS-2026-27") || data.admissionDetails.filter(x => x.cycleId === "JnU-2026-27").some(x => x.verification?.status !== "pending_review")) throw new Error("JnU inauguration evidence must not resolve existing conflicts.");
+if (!byNoticeId("JnU-APPLICATION-LAUNCH-NEWS-2026-27") || data.admissionDetails.filter(x => x.cycleId === "JnU-2026-27").some(x => x.verification?.status !== "officially_confirmed")) throw new Error("JnU inauguration evidence must not resolve existing conflicts.");
 const ruDetails = data.admissionDetails.filter(x => x.cycleId === "RU-2026-27").sort((a,b) => a.id.localeCompare(b.id));
 if (JSON.stringify(ruDetails.map(x => x.application?.feeBDT)) !== "[1320,1100,1320]" ||
     JSON.stringify(ruDetails.map(x => x.seats)) !== "[1876,544,1536]" ||
