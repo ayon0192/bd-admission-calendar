@@ -1,0 +1,237 @@
+name: Deploy to Cloudflare Workers
+
+on:
+  workflow_run:
+    workflows:
+      - Quality checks
+      - Repository checks
+      - Validate admission data
+    types: [completed]
+    branches: [main]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  verify-required-checks:
+    name: Verify required checks passed on main
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+      contents: read
+    outputs:
+      should_deploy: ${{ steps.gate.outputs.should_deploy }}
+      target_sha: ${{ steps.gate.outputs.target_sha }}
+    steps:
+      - name: Verify workflow status for target commit
+        id: gate
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            let targetSha;
+
+            if (context.eventName === 'workflow_run') {
+              const wfRun = context.payload.workflow_run;
+              if (!wfRun) {
+                core.setFailed('Missing workflow_run payload.');
+                return;
+              }
+              if (wfRun.event === 'pull_request' || wfRun.event === 'pull_request_target') {
+                core.setFailed(`Blocked: pull request events (${wfRun.event}) cannot trigger production deployment.`);
+                return;
+              }
+              if (wfRun.head_branch !== 'main') {
+                core.setFailed(`Blocked: deployment is only allowed from main branch (got "${wfRun.head_branch}").`);
+                return;
+              }
+              if (wfRun.head_repository && wfRun.head_repository.full_name !== `${owner}/${repo}`) {
+                core.setFailed('Blocked: deployments from forked repositories are not allowed.');
+                return;
+              }
+              if (wfRun.conclusion !== 'success') {
+                core.setFailed(`Blocked: triggering workflow "${wfRun.name}" finished with "${wfRun.conclusion}".`);
+                return;
+              }
+              targetSha = wfRun.head_sha;
+            } else if (context.eventName === 'workflow_dispatch') {
+              if (context.ref !== 'refs/heads/main') {
+                core.setFailed(`Blocked: manual deployment is only allowed from refs/heads/main (got "${context.ref}").`);
+                return;
+              }
+              targetSha = context.sha;
+            } else {
+              core.setFailed(`Blocked: unsupported trigger event "${context.eventName}".`);
+              return;
+            }
+
+            const { data } = await github.rest.actions.listWorkflowRunsForRepo({
+              owner,
+              repo,
+              head_sha: targetSha,
+              per_page: 100,
+            });
+
+            const mainRuns = data.workflow_runs.filter(
+              (r) =>
+                r.head_branch === 'main' &&
+                r.event !== 'pull_request' &&
+                r.event !== 'pull_request_target' &&
+                (!r.head_repository || r.head_repository.full_name === `${owner}/${repo}`)
+            );
+
+            const latestRunByName = (name) => {
+              const matches = mainRuns.filter((r) => r.name === name);
+              if (!matches.length) return null;
+              matches.sort((a, b) => new Date(b.updated_at).getTime() - new Date(a.updated_at).getTime());
+              return matches[0];
+            };
+
+            const requiredWorkflows = ['Repository checks', 'Quality checks'];
+            const optionalPathWorkflows = ['Validate admission data'];
+
+            const checksToVerify = [];
+            for (const name of requiredWorkflows) {
+              const run = latestRunByName(name);
+              if (!run) {
+                core.setFailed(`Blocked: required workflow "${name}" has no run on main for commit ${targetSha}.`);
+                return;
+              }
+              checksToVerify.push({ name, run });
+            }
+
+            for (const name of optionalPathWorkflows) {
+              const run = latestRunByName(name);
+              if (run) {
+                checksToVerify.push({ name, run });
+              }
+            }
+
+            for (const { name, run } of checksToVerify) {
+              if (run.status === 'completed' && run.conclusion !== 'success') {
+                core.setFailed(`Blocked: "${name}" finished with conclusion "${run.conclusion}".`);
+                return;
+              }
+            }
+
+            const pending = checksToVerify.filter(({ run }) => run.status !== 'completed');
+            if (pending.length > 0) {
+              const pendingNames = pending.map((p) => `${p.name} (${p.run.status})`).join(', ');
+              if (context.eventName === 'workflow_dispatch') {
+                core.setFailed(`Blocked: required checks are not completed yet: ${pendingNames}`);
+                return;
+              }
+              core.info(`Waiting for remaining required workflow(s): ${pendingNames}`);
+              core.setOutput('should_deploy', 'false');
+              return;
+            }
+
+            const deployRuns = mainRuns.filter(
+              (r) => r.name === 'Deploy to Cloudflare Workers' && r.id !== context.runId
+            );
+            const alreadyDeployed = deployRuns.some(
+              (r) => r.status === 'completed' && r.conclusion === 'success'
+            );
+            const earlierDeployActive = deployRuns.some(
+              (r) => r.status !== 'completed' && r.id < context.runId
+            );
+
+            if (alreadyDeployed || earlierDeployActive) {
+              core.info(`Deployment for verified commit ${targetSha} is already completed or in progress.`);
+              core.setOutput('should_deploy', 'false');
+              return;
+            }
+
+            core.info(`All required checks passed for commit ${targetSha}. Proceeding to deployment.`);
+            core.setOutput('should_deploy', 'true');
+            core.setOutput('target_sha', targetSha);
+
+  deploy:
+    name: Build, deploy & verify production
+    needs: verify-required-checks
+    if: >-
+      needs.verify-required-checks.outputs.should_deploy == 'true' &&
+      github.event_name != 'pull_request' &&
+      github.event_name != 'pull_request_target'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    concurrency:
+      group: bdac-production-deploy
+      cancel-in-progress: false
+    steps:
+      - name: Check out verified commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.verify-required-checks.outputs.target_sha }}
+          persist-credentials: false
+
+      - name: Set up Node.js from project pin
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+
+      - name: Verify Cloudflare deployment secrets are configured
+        env:
+          CF_TOKEN_PRESENT: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
+          CF_ACCOUNT_PRESENT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
+        run: |
+          if [ "$CF_TOKEN_PRESENT" != "true" ] || [ "$CF_ACCOUNT_PRESENT" != "true" ]; then
+            echo "::error::Missing CLOUDFLARE_API_TOKEN or CLOUDFLARE_ACCOUNT_ID in GitHub Repository Secrets."
+            exit 1
+          fi
+          echo "Cloudflare deployment secrets are configured."
+
+      - name: Install Wrangler CLI
+        run: |
+          npm install --global wrangler@4
+          npx wrangler --version
+
+      - name: Build production site
+        run: node scripts/build.cjs
+
+      - name: Deploy to Cloudflare Workers
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx wrangler deploy
+
+      - name: Verify live production deployment
+        run: |
+          set -euo pipefail
+          URL="https://bdac.ayon0192.workers.dev"
+          BODY_FILE="/tmp/bdac-home.html"
+          DATA_FILE="/tmp/bdac-data.json"
+          STATUS=""
+
+          for attempt in 1 2 3 4 5; do
+            STATUS="$(curl -sS -L --max-time 20 -o "$BODY_FILE" -w "%{http_code}" "$URL/")" || STATUS="000"
+            if [ "$STATUS" = "200" ] && grep -q "বাংলাদেশ ভর্তি ক্যালেন্ডার" "$BODY_FILE" && grep -q "ভর্তি সহায়িকা" "$BODY_FILE"; then
+              break
+            fi
+            echo "Attempt $attempt: HTTP $STATUS (waiting 5s before retry)..."
+            sleep 5
+          done
+
+          if [ "$STATUS" != "200" ]; then
+            echo "::error::Live site check failed with HTTP status $STATUS"
+            exit 1
+          fi
+
+          if ! grep -q "বাংলাদেশ ভর্তি ক্যালেন্ডার" "$BODY_FILE" || ! grep -q "ভর্তি সহায়িকা" "$BODY_FILE"; then
+            echo "::error::Live homepage response did not contain expected BDAC content."
+            exit 1
+          fi
+
+          DATA_STATUS="$(curl -sS -L --max-time 20 -o "$DATA_FILE" -w "%{http_code}" "$URL/data/admission-records.json")"
+          if [ "$DATA_STATUS" != "200" ]; then
+            echo "::error::Live admission dataset endpoint returned HTTP $DATA_STATUS"
+            exit 1
+          fi
+
+          node -e "const d = JSON.parse(require('node:fs').readFileSync('$DATA_FILE', 'utf8')); if (!d || typeof d !== 'object') throw new Error('Invalid JSON');"
+          echo "Live verification passed: $URL/ (HTTP $STATUS) and /data/admission-records.json (HTTP $DATA_STATUS)"
