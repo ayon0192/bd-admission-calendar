@@ -50,7 +50,7 @@ if (!data.notices.find(x => x.id === "BUTEX-APPLICATION-START-POSTPONED-2026-27"
 }
 if (event("COU-APP-OPEN")?.dateOnly !== "2026-12-10" || event("COU-APP-OPEN")?.verification?.status !== "officially_confirmed") throw new Error("Comilla University official application-start announcement is missing or mislabelled.");
 if (event("COU-APP-DEADLINE")?.dateOnly !== "2026-12-31" || event("COU-A-EXAM")?.dateOnly !== "2027-02-05" || event("COU-B-EXAM")?.dateOnly !== "2027-02-06" || event("COU-C-EXAM")?.dateOnly !== "2027-02-07") throw new Error("CoU official application or unit exam dates are missing.");
-if (event("BUET-EXAM")?.dateOnly !== "2027-02-01" || event("BUET-EXAM")?.verification?.status !== "authority_announced" || event("BUET-EXAM")?.startsAt || event("BUET-APP-OPEN")?.dateOnly !== "2026-12-01") throw new Error("BUET revised notice exam date or application opening is missing.");
+if (event("BUET-EXAM")?.dateOnly !== "2027-02-01" || event("BUET-EXAM")?.verification?.status !== "pending_review" || event("BUET-EXAM")?.startsAt || event("BUET-APP-OPEN")?.dateOnly !== "2026-12-01") throw new Error("BUET revised notice exam date or application opening is missing.");
 if (event("CU-APP-OPEN")?.dateOnly !== "2026-12-10" || event("CU-B-EXAM")?.dateOnly !== "2027-02-05" || event("CU-D1-EXAM")?.dateOnly !== "2027-02-08") throw new Error("CU revised dates are missing.");
 if (event("KU-A-EXAM")?.dateOnly !== "2027-02-04" || event("KU-D-EXAM")?.dateOnly !== "2027-02-05") throw new Error("Khulna University revised dates are missing.");
 if (event("SUST-EXAM-DAY-1")?.dateOnly !== "2027-01-17" || event("SUST-EXAM-DAY-2")?.dateOnly !== "2027-01-18") throw new Error("SUST revised exam dates are missing.");
@@ -98,10 +98,10 @@ const byEventId = id => data.events.find(x => x.id === id);
 const byNoticeId = id => data.notices.find(x => x.id === id);
 if (data.admissionCycles.find(x => x.id === "BUET-2026-27")?.verification?.status !== "authority_announced" ||
     byEventId("BUET-APP-OPEN")?.startsAt !== "2026-12-01T10:00:00+06:00" || byEventId("BUET-APP-OPEN")?.verification?.status !== "authority_announced" ||
-    byEventId("BUET-EXAM")?.dateOnly !== "2027-02-01" || byEventId("BUET-EXAM")?.verification?.status !== "authority_announced" ||
+    byEventId("BUET-EXAM")?.dateOnly !== "2027-02-01" || byEventId("BUET-EXAM")?.verification?.status !== "pending_review" ||
     byEventId("BUET-APP-DEADLINE")?.verification?.status !== "pending_review" || byEventId("BUET-FEE-DEADLINE")?.verification?.status !== "pending_review" ||
     byEventId("BUET-SHORTLIST") || byEventId("BUET-RESULT") ||
-    byNoticeId("BUET-EXAM-DATE-NOTICE-2026-12-05")?.reviewStatus !== "reviewed") throw new Error("BUET revised notice date or still-unannounced milestones are missing or mislabelled.");
+    byNoticeId("BUET-EXAM-DATE-NOTICE-2026-12-05")?.reviewStatus !== "needs_review") throw new Error("BUET revised notice date or still-unannounced milestones are missing or mislabelled.");
 if (data.admissionCycles.find(x => x.id === "SUST-2026-27")?.verification?.status !== "pending_review" ||
     data.events.filter(x => x.cycleId === "SUST-2026-27").some(x => x.verification?.status !== "pending_review") ||
     byNoticeId("SUST-RESCHEDULE-REPORT-ONLY-2026-27")?.reviewStatus !== "needs_review") throw new Error("SUST mirror-only schedule must remain Pending Review.");
