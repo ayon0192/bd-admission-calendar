@@ -71,7 +71,7 @@ function buildEmbeddedData(data) {
     officialWebsite:university.officialWebsite||"",admissionWebsite:university.admissionWebsite||"",
     sources:sourceUrls(university,sourcesById)
   }));
-  const cycles = data.admissionCycles.map(cycle => ({id:cycle.id,universityId:cycle.universityId,session:cycle.session||"",label:cycle.cycleLabel||cycle.session||cycle.id}));
+  const cycles = data.admissionCycles.map(cycle => ({id:cycle.id,universityId:cycle.universityId,session:cycle.session||"",label:cycle.cycleLabel||cycle.session||cycle.id,...(cycle.applicationStats?{applicationStats:cycle.applicationStats}:{})}));
   const details = data.admissionDetails.map(detail => {
     const cycle=cyclesById.get(detail.cycleId);
     return {id:detail.id,cycleId:detail.cycleId,universityId:cycle?cycle.universityId:"",unit:detail.unitGroup,
