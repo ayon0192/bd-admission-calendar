@@ -3048,19 +3048,14 @@
             "sourceId": "src-cu-revised-dates",
             "supports": [
               "revised application dates",
-              "unit-wise test dates"
+              "unit-wise test dates",
+              "main unit examination centres and reported Dec 10 application start"
             ]
           },
           {
             "sourceId": "src-cu-admission-portal",
             "supports": [
               "official admission portal"
-            ]
-          },
-          {
-            "sourceId": "src-cu-revised-dates",
-            "supports": [
-              "main unit examination centres and reported Dec 10 application start"
             ]
           },
           {
@@ -3105,19 +3100,14 @@
             "sourceId": "src-cu-revised-dates",
             "supports": [
               "revised application dates",
-              "unit-wise test dates"
+              "unit-wise test dates",
+              "main unit examination centres and reported Dec 10 application start"
             ]
           },
           {
             "sourceId": "src-cu-admission-portal",
             "supports": [
               "official admission portal"
-            ]
-          },
-          {
-            "sourceId": "src-cu-revised-dates",
-            "supports": [
-              "main unit examination centres and reported Dec 10 application start"
             ]
           },
           {
@@ -3162,19 +3152,14 @@
             "sourceId": "src-cu-revised-dates",
             "supports": [
               "revised application dates",
-              "unit-wise test dates"
+              "unit-wise test dates",
+              "main unit examination centres and reported Dec 10 application start"
             ]
           },
           {
             "sourceId": "src-cu-admission-portal",
             "supports": [
               "official admission portal"
-            ]
-          },
-          {
-            "sourceId": "src-cu-revised-dates",
-            "supports": [
-              "main unit examination centres and reported Dec 10 application start"
             ]
           },
           {
@@ -3219,19 +3204,14 @@
             "sourceId": "src-cu-revised-dates",
             "supports": [
               "revised application dates",
-              "unit-wise test dates"
+              "unit-wise test dates",
+              "main unit examination centres and reported Dec 10 application start"
             ]
           },
           {
             "sourceId": "src-cu-admission-portal",
             "supports": [
               "official admission portal"
-            ]
-          },
-          {
-            "sourceId": "src-cu-revised-dates",
-            "supports": [
-              "main unit examination centres and reported Dec 10 application start"
             ]
           },
           {
@@ -3922,7 +3902,8 @@
               "official total seat count of 3,765",
               "SSC/HSC eligibility",
               "admission test date and time",
-              "signed ACAS guideline: fee BDT 1,500, 3,765 seats, eligibility, exam and 21 December admit-card window"
+              "signed ACAS guideline: fee BDT 1,500, 3,765 seats, eligibility, exam and 21 December admit-card window",
+              "signed official circular: 3,795 seats, BDT 1,600, minimum combined GPA 8, 25 Nov–15 Dec application, 2 Jan exam and 7 Jan result"
             ]
           },
           {
@@ -3930,12 +3911,6 @@
             "supports": [
               "official portal currently displays 27 December on the admit-card step and 7 January result",
               "live official portal displays admit-card step 27 December, conflicting with signed PDF date 21 December"
-            ]
-          },
-          {
-            "sourceId": "src-agri-official-circular",
-            "supports": [
-              "signed official circular: 3,795 seats, BDT 1,600, minimum combined GPA 8, 25 Nov–15 Dec application, 2 Jan exam and 7 Jan result"
             ]
           }
         ],
@@ -4006,12 +3981,7 @@
           {
             "sourceId": "src-agri-official-circular",
             "supports": [
-              "official cluster circular: common fee, BAU seat count and eligibility"
-            ]
-          },
-          {
-            "sourceId": "src-agri-official-circular",
-            "supports": [
+              "official cluster circular: common fee, BAU seat count and eligibility",
               "updated signed 2026–27 ACAS/SAU circular: common application fee BDT 1,600 and BAU seat count"
             ]
           }
@@ -4827,12 +4797,6 @@
         "status": "officially_confirmed",
         "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
-          {
-            "sourceId": "src-gst-revised-notice-2026-12-05",
-            "supports": [
-              "2026–27 revised admission circular / notice and the fields recorded here"
-            ]
-          },
           {
             "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
@@ -6246,7 +6210,8 @@
             "sourceId": "src-cu-revised-dates",
             "supports": [
               "revised application dates",
-              "unit-wise test dates"
+              "unit-wise test dates",
+              "reported application opening 10 Dec 2026"
             ]
           },
           {
@@ -6254,12 +6219,6 @@
             "supports": [
               "official admission portal",
               "official admission portal to resolve the conflict"
-            ]
-          },
-          {
-            "sourceId": "src-cu-revised-dates",
-            "supports": [
-              "reported application opening 10 Dec 2026"
             ]
           },
           {
@@ -7000,12 +6959,7 @@
           {
             "sourceId": "src-agri-official-circular",
             "supports": [
-              "official Agricultural Cluster circular dates and schedule"
-            ]
-          },
-          {
-            "sourceId": "src-agri-official-circular",
-            "supports": [
+              "official Agricultural Cluster circular dates and schedule",
               "2 January 2027 examination date and 11:00–12:00 time"
             ]
           }
@@ -7587,7 +7541,8 @@
             "supports": [
               "official circular: 21 December admit-card window",
               "official circular: 27 December seat-plan publication",
-              "official circular: merit/waiting list and post-result admission process"
+              "official circular: merit/waiting list and post-result admission process",
+              "signed 2026–27 guideline lists 21 December 2026"
             ]
           },
           {
@@ -7596,12 +7551,6 @@
               "official portal: 7 January 2027 result date",
               "official portal: conflicting 27 December admit-card step",
               "current live official admission portal step shows 27 December 2026"
-            ]
-          },
-          {
-            "sourceId": "src-agri-official-circular",
-            "supports": [
-              "signed 2026–27 guideline lists 21 December 2026"
             ]
           }
         ],
@@ -9453,7 +9402,7 @@
       "sourceType": "third_party_discovery_only",
       "url": "https://jnu.ac.bd/",
       "retrievedAt": "2026-12-04T22:30:00+06:00",
-      "documentReference": "The JnU homepage was supplied as the landing source for two reported items: the 29 November quota/subject-choice guideline conditions and the reported 4 April 2027 class commencement date. Exact notice/article URLs were not available in the supplied record; these claims remain secondary/pending direct notice links."
+      "documentReference": "JnU homepage landing source for reported 29 Nov quota/subject-choice conditions and 4 Apr 2027 class start. Exact notice URLs were unavailable; both claims remain secondary pending direct links."
     },
     {
       "id": "src-cu-application-start-dec20",
