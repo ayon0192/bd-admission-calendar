@@ -232,12 +232,21 @@ function greetingText(){
 }
 function safeUrl(u){return typeof u==="string"&&/^https?:\/\//i.test(u)?u:"";}
 function badgeHtml(view){return '<span class="badge" data-tone="'+view.tone+'"><svg viewBox="0 0 24 24" aria-hidden="true">'+BADGE_ICON[view.tone]+'</svg>'+esc(view.label)+'</span>';}
+function resolveEventSourceUrl(e){
+ const refs=e&&e.verification&&Array.isArray(e.verification.sources)?e.verification.sources:[];
+ for(const ref of refs){
+  const source=(ADMISSION_SOURCES||[]).find(s=>s.id===ref.sourceId);
+  const url=safeUrl(source&&source.url);
+  if(url)return url;
+ }
+ return safeUrl(e&&e.sourceUrl)||"";
+}
 function mainAction(e){
- const uni=UNIVERSITIES.find(u=>u.id===e.universityId),portal=safeUrl(uni&&uni.admissionWebsite),notice=safeUrl(e.sourceUrl);
+ const uni=UNIVERSITIES.find(u=>u.id===e.universityId),portal=safeUrl(uni&&uni.admissionWebsite),notice=resolveEventSourceUrl(e);
  const text=e.type==="admit_card_deadline"?"প্রবেশপত্র নাও · অফিসিয়াল সাইট":"আবেদন করো · অফিসিয়াল সাইট";
  const ext=(href,label)=>'<a class="btn btn-main" href="'+esc(href)+'" target="_blank" rel="noopener noreferrer" aria-label="'+esc(label+" — নতুন ট্যাবে খুলবে")+'">'+label+'</a>';
+ if(notice)return ext(notice,"মূল সূত্র দেখো");
  if(portal)return ext(portal,text);
- if(notice)return ext(notice,"বিজ্ঞপ্তি পড়ো · অফিসিয়াল সূত্র");
  return '<button class="btn btn-main" type="button" data-action="event-detail" data-id="'+esc(e.id)+'">উৎস দেখো</button>';
 }
 function eventSubtitle(e){
@@ -978,15 +987,24 @@ function classifySourceKind(url,sourceType){
  return "university";
 }
 function buildNoticeFeed(circulars,notices,sources){
+ const byId=new Map((sources||[]).map(s=>[s.id,s]));
  const byUrl=new Map((sources||[]).map(s=>[s.url,s]));
+ const sourceFor=record=>{
+  const sourceId=record.sourceId||(record.verification&&record.verification.sources&&record.verification.sources[0]&&record.verification.sources[0].sourceId);
+  return sourceId?byId.get(sourceId):null;
+ };
  const items=[];
  (circulars||[]).forEach(c=>{
-  const url=c.url||c.sourceUrl||"",src=byUrl.get(url);
+  const src=sourceFor(c)||byUrl.get(c.url||c.sourceUrl||c.documentUrl||"");
+  if(src&&src.lifecycleStatus==="archive_superseded")return;
+  const url=c.url||c.sourceUrl||c.documentUrl||(src&&src.url)||"";
   const kind=classifySourceKind(url,src&&src.sourceType);
-  items.push({id:c.id,kind,official:kind!=="news",isPdf:kind==="pdf",isCircular:true,universityId:c.universityId,university:c.university,title:c.title,summary:"",publishedAt:c.publishedAt||"",url,sourceLabel:src&&src.label||""});
+  items.push({id:c.id,kind,official:kind!=="news",isPdf:kind==="pdf",isCircular:true,universityId:c.universityId,university:c.university,title:c.title,summary:c.summary||c.sourceNote||"",publishedAt:c.publishedAt||"",url,sourceLabel:src&&src.label||""});
  });
  (notices||[]).forEach(n=>{
-  const url=n.url||"",src=byUrl.get(url);
+  const src=sourceFor(n)||byUrl.get(n.url||"");
+  if(src&&src.lifecycleStatus==="archive_superseded")return;
+  const url=n.url||n.sourceUrl||(src&&src.url)||"";
   const kind=classifySourceKind(url,src&&src.sourceType);
   items.push({id:n.id,kind,official:kind!=="news",isPdf:kind==="pdf",isCircular:false,universityId:n.universityId,university:n.university,title:n.title,summary:n.summary||"",publishedAt:n.publishedAt||"",url,sourceLabel:src&&src.label||""});
  });
@@ -1168,7 +1186,7 @@ function bindGlobal(){
    if(a==="favourite"){const L=state.targets.universityIds,i=L.indexOf(action.dataset.id);if(i<0)L.push(action.dataset.id);else L.splice(i,1);persistPrefs();renderAll();}
    if(a==="clear-search"){state.search="";resetMultiFilters("calendar");}
    if(a==="prev-month"||a==="next-month"){const step=a==="prev-month"?-1:1;if(state.view==="week")state.weekStart=addDaysISO(state.weekStart,step*7);else shiftMonth(step);renderCalendar();}
-   if(a==="event-detail"){const ev=ADMISSION_EVENTS.find(x=>x.id===action.dataset.id);if(ev)showMessage(ev.university,(TYPE_LABEL[ev.type]||"ইভেন্ট")+(ev.unit&&ev.unit!=="সকল ইউনিট"?" ("+unitLabel(ev.unit)+")":"")+" · "+eventDateLabel(ev)+" · "+(evTimeKnown(ev)?timeLabel(ev.time):"সময় প্রকাশিত নয়")+" · "+statusView(ev).label,ev.sourceUrl,"অফিসিয়াল সূত্র দেখো",googleCalendarUrl(ev));}
+   if(a==="event-detail"){const ev=ADMISSION_EVENTS.find(x=>x.id===action.dataset.id);if(ev)showMessage(ev.university,(TYPE_LABEL[ev.type]||"ইভেন্ট")+(ev.unit&&ev.unit!=="সকল ইউনিট"?" ("+unitLabel(ev.unit)+")":"")+" · "+eventDateLabel(ev)+" · "+(evTimeKnown(ev)?timeLabel(ev.time):"সময় প্রকাশিত নয়")+" · "+statusView(ev).label,resolveEventSourceUrl(ev),"মূল সূত্র দেখো",googleCalendarUrl(ev));}
   }
  });
  document.querySelectorAll(".theme-toggle").forEach(themeButton=>themeButton.addEventListener("click",()=>{
