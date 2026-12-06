@@ -8086,29 +8086,16 @@
       "startsAt": "2026-12-21T10:00:00+06:00",
       "dateOnly": "2026-12-21",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-revised-circular-mirror",
+            "sourceId": "src-mist-official-revised-circular-2026-12-02",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-the-daily-campus-revised",
-            "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
+              "MIST official revised 2026–27 notice and published admission milestones"
             ]
           }
-        ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        ]
       }
     },
     {
@@ -8120,29 +8107,16 @@
       "startsAt": "2027-01-14T23:59:00+06:00",
       "dateOnly": "2027-01-14",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-revised-circular-mirror",
+            "sourceId": "src-mist-official-revised-circular-2026-12-02",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-the-daily-campus-revised",
-            "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
+              "MIST official revised 2026–27 notice and published admission milestones"
             ]
           }
-        ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        ]
       }
     },
     {
@@ -8153,29 +8127,16 @@
       "appliesToAllUnits": true,
       "dateOnly": "2027-01-18",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-revised-circular-mirror",
+            "sourceId": "src-mist-official-revised-circular-2026-12-02",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-the-daily-campus-revised",
-            "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
+              "MIST official revised 2026–27 notice and published admission milestones"
             ]
           }
-        ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        ]
       }
     },
     {
@@ -8188,29 +8149,16 @@
       "endsAt": "2027-02-05T11:00:00+06:00",
       "dateOnly": "2027-02-05",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-revised-circular-mirror",
+            "sourceId": "src-mist-official-revised-circular-2026-12-02",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-the-daily-campus-revised",
-            "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
+              "MIST official revised 2026–27 notice and published admission milestones"
             ]
           }
-        ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        ]
       },
       "appliesToAllUnits": false
     },
@@ -8224,29 +8172,16 @@
       "endsAt": "2027-02-06T12:00:00+06:00",
       "dateOnly": "2027-02-06",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-revised-circular-mirror",
+            "sourceId": "src-mist-official-revised-circular-2026-12-02",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-the-daily-campus-revised",
-            "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
+              "MIST official revised 2026–27 notice and published admission milestones"
             ]
           }
-        ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        ]
       },
       "appliesToAllUnits": false
     },
@@ -8266,7 +8201,7 @@
           {
             "sourceId": "src-mist-official-revised-circular-2026-12-02",
             "supports": [
-              "2026–27 revised admission circular / notice and the fields recorded here"
+              "MIST official revised 2026–27 notice and published admission milestones"
             ]
           }
         ]
@@ -9616,29 +9551,16 @@
       "endsAt": "2027-02-06T12:00:00+06:00",
       "dateOnly": "2027-02-06",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-revised-circular-mirror",
+            "sourceId": "src-mist-official-revised-circular-2026-12-02",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-the-daily-campus-revised",
-            "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
+              "MIST official revised 2026–27 notice and published admission milestones"
             ]
           }
-        ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        ]
       }
     },
     {
@@ -9819,7 +9741,7 @@
           {
             "sourceId": "src-mist-official-revised-circular-2026-12-02",
             "supports": [
-              "Unit B architecture drawing test: 200 marks, 2 hours"
+              "MIST official revised 2026–27 notice and published admission milestones"
             ]
           }
         ]
