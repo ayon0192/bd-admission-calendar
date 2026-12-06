@@ -3034,7 +3034,7 @@
         "feePaymentDeadlineOn": "2027-01-12",
         "feeBDT": 1000,
         "status": "pending_review",
-        "statusNote": "আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর ও ২০ ডিসেম্বরের প্রতিবেদনগত অমিল; অফিসিয়াল পোর্টাল maintenance-এ। ১০ ডিসেম্বর চূড়ান্ত তারিখ নয়।",
+        "statusNote": "আপাতত ১০ ডিসেম্বর ২০২৬ আবেদন শুরুর তারিখ প্রদর্শিত হচ্ছে; অফিসিয়াল পোর্টাল maintenance-এ থাকায় তারিখটি Pending Review।",
         "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।"
       },
       "exam": {
@@ -3080,7 +3080,8 @@
         "notes": [
           "চতুর্থ বিষয়সহ SSC ও HSC GPA: মোট কমপক্ষে 7.50; SSC-তে পৃথকভাবে কমপক্ষে 4.00 এবং HSC-তে কমপক্ষে 3.00.",
           "এই GPA শর্ত ৬ ডিসেম্বর ২০২৬-এর সংবাদপ্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত হিসেবে প্রকাশিত; অফিসিয়াল পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত যাচাই-অবস্থা Pending Review.",
-          "HSC 2026 supplementary examination candidates who failed in no more than two subjects may apply, subject to the official eligibility rules."
+          "HSC 2026 supplementary examination candidates who failed in no more than two subjects may apply, subject to the official eligibility rules.",
+          "৬ ডিসেম্বর ২০২৬-এর ভর্তি কমিটির সিদ্ধান্ত-সংক্রান্ত প্রতিবেদনে পোষ্য কোটা বহাল রাখার কথা জানানো হয়েছে; পূর্ণাঙ্গ অফিসিয়াল বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত তথ্যটি Pending Review।"
         ]
       }
     },
@@ -3094,7 +3095,7 @@
         "feePaymentDeadlineOn": "2027-01-12",
         "feeBDT": 1000,
         "status": "pending_review",
-        "statusNote": "আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর ও ২০ ডিসেম্বরের প্রতিবেদনগত অমিল; অফিসিয়াল পোর্টাল maintenance-এ। ১০ ডিসেম্বর চূড়ান্ত তারিখ নয়।",
+        "statusNote": "আপাতত ১০ ডিসেম্বর ২০২৬ আবেদন শুরুর তারিখ প্রদর্শিত হচ্ছে; অফিসিয়াল পোর্টাল maintenance-এ থাকায় তারিখটি Pending Review।",
         "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।"
       },
       "exam": {
@@ -3141,7 +3142,8 @@
           "মানবিক: চতুর্থ বিষয়সহ SSC+HSC মোট GPA কমপক্ষে 6.50; SSC কমপক্ষে 3.00 এবং HSC কমপক্ষে 2.50.",
           "বিজ্ঞান ও ব্যবসায় শিক্ষা: চতুর্থ বিষয়সহ SSC+HSC মোট GPA কমপক্ষে 7.00; SSC কমপক্ষে 3.50 এবং HSC কমপক্ষে 3.00.",
           "এই GPA শর্ত ৬ ডিসেম্বর ২০২৬-এর সংবাদপ্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত হিসেবে প্রকাশিত; অফিসিয়াল পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত যাচাই-অবস্থা Pending Review.",
-          "HSC 2026 supplementary examination candidates who failed in no more than two subjects may apply, subject to the official eligibility rules."
+          "HSC 2026 supplementary examination candidates who failed in no more than two subjects may apply, subject to the official eligibility rules.",
+          "৬ ডিসেম্বর ২০২৬-এর ভর্তি কমিটির সিদ্ধান্ত-সংক্রান্ত প্রতিবেদনে পোষ্য কোটা বহাল রাখার কথা জানানো হয়েছে; পূর্ণাঙ্গ অফিসিয়াল বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত তথ্যটি Pending Review।"
         ]
       }
     },
@@ -3155,7 +3157,7 @@
         "feePaymentDeadlineOn": "2027-01-12",
         "feeBDT": 1000,
         "status": "pending_review",
-        "statusNote": "আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর ও ২০ ডিসেম্বরের প্রতিবেদনগত অমিল; অফিসিয়াল পোর্টাল maintenance-এ। ১০ ডিসেম্বর চূড়ান্ত তারিখ নয়।",
+        "statusNote": "আপাতত ১০ ডিসেম্বর ২০২৬ আবেদন শুরুর তারিখ প্রদর্শিত হচ্ছে; অফিসিয়াল পোর্টাল maintenance-এ থাকায় তারিখটি Pending Review।",
         "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।"
       },
       "exam": {
@@ -3203,7 +3205,8 @@
           "বিজ্ঞান: চতুর্থ বিষয়সহ SSC+HSC মোট GPA কমপক্ষে 7.00.",
           "সব বিভাগের ক্ষেত্রে SSC-তে পৃথকভাবে কমপক্ষে 3.50 এবং HSC-তে কমপক্ষে 3.00.",
           "এই GPA শর্ত ৬ ডিসেম্বর ২০২৬-এর সংবাদপ্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত হিসেবে প্রকাশিত; অফিসিয়াল পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত যাচাই-অবস্থা Pending Review.",
-          "HSC 2026 supplementary examination candidates who failed in no more than two subjects may apply, subject to the official eligibility rules."
+          "HSC 2026 supplementary examination candidates who failed in no more than two subjects may apply, subject to the official eligibility rules.",
+          "৬ ডিসেম্বর ২০২৬-এর ভর্তি কমিটির সিদ্ধান্ত-সংক্রান্ত প্রতিবেদনে পোষ্য কোটা বহাল রাখার কথা জানানো হয়েছে; পূর্ণাঙ্গ অফিসিয়াল বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত তথ্যটি Pending Review।"
         ]
       }
     },
@@ -3217,7 +3220,7 @@
         "feePaymentDeadlineOn": "2027-01-12",
         "feeBDT": 1000,
         "status": "pending_review",
-        "statusNote": "আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর ও ২০ ডিসেম্বরের প্রতিবেদনগত অমিল; অফিসিয়াল পোর্টাল maintenance-এ। ১০ ডিসেম্বর চূড়ান্ত তারিখ নয়।",
+        "statusNote": "আপাতত ১০ ডিসেম্বর ২০২৬ আবেদন শুরুর তারিখ প্রদর্শিত হচ্ছে; অফিসিয়াল পোর্টাল maintenance-এ থাকায় তারিখটি Pending Review।",
         "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।"
       },
       "exam": {
@@ -3263,7 +3266,8 @@
         "notes": [
           "চতুর্থ বিষয়সহ SSC ও HSC GPA: মোট কমপক্ষে 7.00; SSC-তে পৃথকভাবে কমপক্ষে 3.50 এবং HSC-তে কমপক্ষে 3.00.",
           "এই GPA শর্ত ৬ ডিসেম্বর ২০২৬-এর সংবাদপ্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত হিসেবে প্রকাশিত; অফিসিয়াল পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত যাচাই-অবস্থা Pending Review.",
-          "HSC 2026 supplementary examination candidates who failed in no more than two subjects may apply, subject to the official eligibility rules."
+          "HSC 2026 supplementary examination candidates who failed in no more than two subjects may apply, subject to the official eligibility rules.",
+          "৬ ডিসেম্বর ২০২৬-এর ভর্তি কমিটির সিদ্ধান্ত-সংক্রান্ত প্রতিবেদনে পোষ্য কোটা বহাল রাখার কথা জানানো হয়েছে; পূর্ণাঙ্গ অফিসিয়াল বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত তথ্যটি Pending Review।"
         ]
       }
     },
@@ -3277,7 +3281,7 @@
         "feePaymentDeadlineOn": "2027-01-12",
         "feeBDT": 1000,
         "status": "pending_review",
-        "statusNote": "আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর ও ২০ ডিসেম্বরের প্রতিবেদনগত অমিল; অফিসিয়াল পোর্টাল maintenance-এ। ১০ ডিসেম্বর চূড়ান্ত তারিখ নয়।",
+        "statusNote": "আপাতত ১০ ডিসেম্বর ২০২৬ আবেদন শুরুর তারিখ প্রদর্শিত হচ্ছে; অফিসিয়াল পোর্টাল maintenance-এ থাকায় তারিখটি Pending Review।",
         "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।"
       },
       "exam": {
@@ -3317,7 +3321,8 @@
         "notes": [
           "মানবিক: চতুর্থ বিষয়সহ SSC+HSC মোট GPA কমপক্ষে 6.50; SSC কমপক্ষে 3.00 এবং HSC কমপক্ষে 2.50.",
           "বিজ্ঞান ও ব্যবসায় শিক্ষা: চতুর্থ বিষয়সহ SSC+HSC মোট GPA কমপক্ষে 7.00; SSC কমপক্ষে 3.50 এবং HSC কমপক্ষে 3.00.",
-          "এই GPA শর্ত ৬ ডিসেম্বর ২০২৬-এর সংবাদপ্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত হিসেবে প্রকাশিত; অফিসিয়াল পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত যাচাই-অবস্থা Pending Review."
+          "এই GPA শর্ত ৬ ডিসেম্বর ২০২৬-এর সংবাদপ্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত হিসেবে প্রকাশিত; অফিসিয়াল পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত যাচাই-অবস্থা Pending Review.",
+          "৬ ডিসেম্বর ২০২৬-এর ভর্তি কমিটির সিদ্ধান্ত-সংক্রান্ত প্রতিবেদনে পোষ্য কোটা বহাল রাখার কথা জানানো হয়েছে; পূর্ণাঙ্গ অফিসিয়াল বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত তথ্যটি Pending Review।"
         ]
       }
     },
@@ -3331,7 +3336,7 @@
         "feePaymentDeadlineOn": "2027-01-12",
         "feeBDT": 1000,
         "status": "pending_review",
-        "statusNote": "আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর ও ২০ ডিসেম্বরের প্রতিবেদনগত অমিল; অফিসিয়াল পোর্টাল maintenance-এ। ১০ ডিসেম্বর চূড়ান্ত তারিখ নয়।",
+        "statusNote": "আপাতত ১০ ডিসেম্বর ২০২৬ আবেদন শুরুর তারিখ প্রদর্শিত হচ্ছে; অফিসিয়াল পোর্টাল maintenance-এ থাকায় তারিখটি Pending Review।",
         "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।"
       },
       "exam": {
@@ -3371,7 +3376,8 @@
         "notes": [
           "মানবিক: চতুর্থ বিষয়সহ SSC+HSC মোট GPA কমপক্ষে 6.50; SSC কমপক্ষে 3.00 এবং HSC কমপক্ষে 2.50.",
           "বিজ্ঞান ও ব্যবসায় শিক্ষা: চতুর্থ বিষয়সহ SSC+HSC মোট GPA কমপক্ষে 7.00; SSC কমপক্ষে 3.50 এবং HSC কমপক্ষে 3.00.",
-          "এই GPA শর্ত ৬ ডিসেম্বর ২০২৬-এর সংবাদপ্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত হিসেবে প্রকাশিত; অফিসিয়াল পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত যাচাই-অবস্থা Pending Review."
+          "এই GPA শর্ত ৬ ডিসেম্বর ২০২৬-এর সংবাদপ্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত হিসেবে প্রকাশিত; অফিসিয়াল পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত যাচাই-অবস্থা Pending Review.",
+          "৬ ডিসেম্বর ২০২৬-এর ভর্তি কমিটির সিদ্ধান্ত-সংক্রান্ত প্রতিবেদনে পোষ্য কোটা বহাল রাখার কথা জানানো হয়েছে; পূর্ণাঙ্গ অফিসিয়াল বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত তথ্যটি Pending Review।"
         ]
       }
     },
@@ -3385,7 +3391,7 @@
         "feePaymentDeadlineOn": "2027-01-12",
         "feeBDT": 1000,
         "status": "pending_review",
-        "statusNote": "আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর ও ২০ ডিসেম্বরের প্রতিবেদনগত অমিল; অফিসিয়াল পোর্টাল maintenance-এ। ১০ ডিসেম্বর চূড়ান্ত তারিখ নয়।",
+        "statusNote": "আপাতত ১০ ডিসেম্বর ২০২৬ আবেদন শুরুর তারিখ প্রদর্শিত হচ্ছে; অফিসিয়াল পোর্টাল maintenance-এ থাকায় তারিখটি Pending Review।",
         "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।"
       },
       "exam": {
@@ -3424,7 +3430,8 @@
       "eligibility": {
         "notes": [
           "চতুর্থ বিষয়সহ SSC ও HSC GPA: মোট কমপক্ষে 5.50; SSC-তে পৃথকভাবে কমপক্ষে 2.50 এবং HSC-তে কমপক্ষে 2.00.",
-          "এই GPA শর্ত ৬ ডিসেম্বর ২০২৬-এর সংবাদপ্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত হিসেবে প্রকাশিত; অফিসিয়াল পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত যাচাই-অবস্থা Pending Review."
+          "এই GPA শর্ত ৬ ডিসেম্বর ২০২৬-এর সংবাদপ্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত হিসেবে প্রকাশিত; অফিসিয়াল পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত যাচাই-অবস্থা Pending Review.",
+          "৬ ডিসেম্বর ২০২৬-এর ভর্তি কমিটির সিদ্ধান্ত-সংক্রান্ত প্রতিবেদনে পোষ্য কোটা বহাল রাখার কথা জানানো হয়েছে; পূর্ণাঙ্গ অফিসিয়াল বিজ্ঞপ্তি প্রকাশ না হওয়া পর্যন্ত তথ্যটি Pending Review।"
         ]
       }
     },
@@ -3870,7 +3877,24 @@
         "resultExpectedOn": "2027-02-08",
         "resultDateTentative": true,
         "shortlistLimit": 18000,
-        "shortlistBasis": "Higher Mathematics, Physics and Chemistry grade points / merit among eligible applicants"
+        "shortlistBasis": "Higher Mathematics, Physics and Chemistry grade points / merit among eligible applicants",
+        "mcqSession": {
+          "groups": [
+            "ক",
+            "খ"
+          ],
+          "startsAt": "2027-01-28T09:30:00+06:00",
+          "endsAt": "2027-01-28T12:00:00+06:00",
+          "format": "MCQ"
+        },
+        "groupKhaDrawingSession": {
+          "groups": [
+            "খ"
+          ],
+          "startsAt": "2027-01-28T12:15:00+06:00",
+          "endsAt": "2027-01-28T13:15:00+06:00",
+          "format": "মুক্তহস্ত অঙ্কন ও দৃষ্টিগত/স্থানিক ধীশক্তি পরীক্ষা"
+        }
       },
       "circularIds": [
         "RUET-CIRCULAR-2026-27"
@@ -6268,7 +6292,7 @@
       "dateOnly": "2026-12-10",
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-06T23:00:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -6292,9 +6316,9 @@
             ]
           }
         ],
-        "changeNote": "প্রদত্ত ৫ ডিসেম্বরের আপডেট অনুযায়ী আবেদন শুরুর তারিখ নিয়ে ১০ ডিসেম্বর বনাম ২০ ডিসেম্বর প্রতিবেদনগত অমিল রয়েছে এবং অফিসিয়াল পোর্টাল maintenance-এ। প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা যোগ করা হয়েছে; পূর্ণাঙ্গ unit-wise GPA/বিষয়ভিত্তিক যোগ্যতা এখনো JSON-এ যুক্ত করা হয়নি। আবেদন শুরুর তারিখ Pending Review।"
+        "changeNote": "৬ ডিসেম্বর ২০২৬-এর মুক্তকণ্ঠ প্রতিবেদনে ১০ ডিসেম্বর আবেদন শুরুর কথা জানানো হয়েছে। ১২ নভেম্বরের TBS প্রতিবেদনে ২০ ডিসেম্বর বলা হয়েছিল এবং অফিসিয়াল admission portal maintenance-এ থাকায় ১০ ডিসেম্বরকে আপাতত প্রদর্শিত তারিখ হিসেবে রাখা হয়েছে; যাচাই-অবস্থা Pending Review।"
       },
-      "description": "একটি প্রতিবেদনে ১০ ডিসেম্বর এবং অন্যটিতে ২০ ডিসেম্বর আবেদন শুরুর কথা বলা হয়েছে। অফিসিয়াল পোর্টাল maintenance-এ থাকায় ১০ ডিসেম্বর কেবল একটি প্রতিবেদনে প্রকাশিত তারিখ; চূড়ান্ত নয়। Pending Review।"
+      "description": "৬ ডিসেম্বরের মুক্তকণ্ঠ প্রতিবেদনে আবেদন শুরুর তারিখ ১০ ডিসেম্বর ২০২৬ বলা হয়েছে। অফিসিয়াল পোর্টাল চালু হয়ে বিজ্ঞপ্তি যাচাই না হওয়া পর্যন্ত তারিখটি Pending Review থাকবে।"
     },
     {
       "id": "CU-APP-DEADLINE",
@@ -6957,7 +6981,9 @@
           {
             "sourceId": "src-ruet-full-circular-report",
             "supports": [
-              "reported test time 09:30–13:15, MCQ 400 and Group B drawing 200"
+              "3 Dec 2026 signed full circular reported by The Daily Campus",
+              "application, fee, shortlist, seat-plan, admit-card and result dates",
+              "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
             ]
           }
         ],
@@ -6965,7 +6991,8 @@
       },
       "appliesToAllUnits": false,
       "startsAt": "2027-01-28T09:30:00+06:00",
-      "endsAt": "2027-01-28T13:15:00+06:00"
+      "endsAt": "2027-01-28T13:15:00+06:00",
+      "description": "২৮ জানুয়ারি ২০২৭: ‘ক’ ও ‘খ’ গ্রুপের MCQ সকাল ৯:৩০–দুপুর ১২:০০; শুধু ‘খ’ গ্রুপের মুক্তহস্ত অঙ্কন ও দৃষ্টিগত/স্থানিক ধীশক্তি পরীক্ষা দুপুর ১২:১৫–১:১৫।"
     },
     {
       "id": "AGRI-APP-OPEN",
@@ -7763,7 +7790,9 @@
           {
             "sourceId": "src-ruet-full-circular-report",
             "supports": [
-              "reported open time 12 Dec 2026, 10:00"
+              "3 Dec 2026 signed full circular reported by The Daily Campus",
+              "application, fee, shortlist, seat-plan, admit-card and result dates",
+              "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
             ]
           }
         ],
@@ -7798,7 +7827,9 @@
           {
             "sourceId": "src-ruet-full-circular-report",
             "supports": [
-              "reported closing time 7 Jan 2027, 17:00"
+              "3 Dec 2026 signed full circular reported by The Daily Campus",
+              "application, fee, shortlist, seat-plan, admit-card and result dates",
+              "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
             ]
           }
         ],
@@ -7823,7 +7854,9 @@
           {
             "sourceId": "src-ruet-full-circular-report",
             "supports": [
-              "reported fee payment deadline 10 Jan 2027, 12:00"
+              "3 Dec 2026 signed full circular reported by The Daily Campus",
+              "application, fee, shortlist, seat-plan, admit-card and result dates",
+              "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
             ]
           }
         ],
@@ -7846,7 +7879,9 @@
           {
             "sourceId": "src-ruet-full-circular-report",
             "supports": [
-              "reported shortlist date 14 Jan 2027, 17:00 and 18,000 candidate cap"
+              "3 Dec 2026 signed full circular reported by The Daily Campus",
+              "application, fee, shortlist, seat-plan, admit-card and result dates",
+              "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
             ]
           }
         ],
@@ -7869,7 +7904,9 @@
           {
             "sourceId": "src-ruet-full-circular-report",
             "supports": [
-              "reported seat plan date 17 Jan 2027, 17:00"
+              "3 Dec 2026 signed full circular reported by The Daily Campus",
+              "application, fee, shortlist, seat-plan, admit-card and result dates",
+              "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
             ]
           }
         ],
@@ -7892,7 +7929,9 @@
           {
             "sourceId": "src-ruet-full-circular-report",
             "supports": [
-              "reported admit-card availability 20 Jan 2027, 17:00"
+              "3 Dec 2026 signed full circular reported by The Daily Campus",
+              "application, fee, shortlist, seat-plan, admit-card and result dates",
+              "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
             ]
           }
         ],
@@ -7914,7 +7953,9 @@
           {
             "sourceId": "src-ruet-full-circular-report",
             "supports": [
-              "reported expected result date 8 Feb 2027"
+              "3 Dec 2026 signed full circular reported by The Daily Campus",
+              "application, fee, shortlist, seat-plan, admit-card and result dates",
+              "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
             ]
           }
         ]
@@ -8460,8 +8501,8 @@
     {
       "id": "RUET-CIRCULAR-2026-27",
       "cycleId": "RUET-2026-27",
-      "title": "RUET 2026–27 undergraduate admission circular (reported full circular)",
-      "documentUrl": "https://digibanglatech.news/197529",
+      "title": "RUET 2026–27 undergraduate admission circular (signed circular reported by The Daily Campus)",
+      "documentUrl": "https://thedailycampus.com/admission-updates/285190",
       "publishedAt": "2026-12-03T00:00:00+06:00",
       "verification": {
         "status": "authority_announced",
@@ -8476,7 +8517,7 @@
           {
             "sourceId": "src-ruet-full-circular-report",
             "supports": [
-              "report published 3 Dec 2026 containing the full admission circular details"
+              "3 Dec 2026 report of the signed full admission circular and detailed exam sessions"
             ]
           }
         ],
@@ -8499,7 +8540,8 @@
               "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ]
+        ],
+        "changeNote": "২ ডিসেম্বর ২০২৬-এর MIST revised notice board circular (MIST–Deakin Unit D-সহ) বর্তমান ও কার্যকর। ১৯ নভেম্বরের আগের circular কেবল historical record হিসেবে রাখা হয়েছে এবং lifecycleStatus=superseded; তারিখ/নিয়ম বর্তমান পরিকল্পনায় প্রযোজ্য নয়।"
       }
     },
     {
@@ -8843,9 +8885,9 @@
       "cycleId": "JnU-2026-27",
       "sourceId": "src-jnu-quota-guideline-report",
       "title": "JnU quota/subject-choice guideline update — 29 November 2026",
-      "summary": "Quota applications are to be made during subject choice. Reported thresholds include 24/72 minimum and 25% pass in each subject; updated unit seats, GPA and service-charge-inclusive fees are recorded in the unit details. HSC 2026 eligibility and the 25 November noon application opening are recorded separately; the earlier year/timestamp discrepancy has been superseded by the signed admission circular and official application-inauguration notice. Direct quota-specific official notice link remains unavailable, so this quota item remains under review.",
+      "summary": "২৫ নভেম্বর ২০২৬-এর portal-based ভর্তি নির্দেশিকা অনুযায়ী quota আবেদন subject choice-এর সময় করতে হবে। ন্যূনতম ২৪/৭২ নম্বর এবং প্রতিটি বিষয়ে অন্তত ২৫% বা ৬ নম্বর (যেটি বেশি) পেতে হবে। FFQ: ৫%; ক্ষুদ্র নৃ-গোষ্ঠী ও হরিজন-দলিত SEQ/HDQ: ১%। HSC passing year 2026 এবং ২৫ নভেম্বর দুপুরে আবেদন শুরুর তথ্য আলাদা স্বাক্ষরিত ভর্তি নির্দেশিকা ও বিশ্ববিদ্যালয়ের উদ্বোধনী বিজ্ঞপ্তিতে নিশ্চিত; এ বিষয়ে পুরোনো কোনো অমিল আর প্রযোজ্য নয়। নির্দেশিকার PDF admission.jnu.ac.bd পোর্টাল-ভিত্তিক; সাধারণ notice archive-এ আলাদা public PDF link নেই।",
       "publishedAt": "2026-11-29T00:00:00+06:00",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "CU-APPLICATION-START-CONFLICT-2026-12-04",
@@ -9192,11 +9234,12 @@
     },
     {
       "id": "src-mist-circular-archive",
-      "label": "Archived secondary copy — MIST 2026–27 pre-revision circular (superseded by 2 Dec official revision)",
+      "label": "MIST 2026–27 pre-revision circular — SUPERSEDED by official 2 December 2026 revision",
       "sourceType": "third_party_discovery_only",
       "url": "https://students.bd/en/notice/mist-undergraduate-admission-circular-2026-27",
       "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "Historical copy of the earlier schedule (applications 5–21 January; shortlist 25 January; Unit C 5 February and Units A/B 6 February 2027). It was superseded by the official revised MIST circular dated 2 December 2026; do not use these old application dates for the current cycle."
+      "documentReference": "HISTORICAL / SUPERSEDED: 19 November 2026 pre-revision circular. Its application window (5–21 January) and shortlist date (25 January) are no longer current. The official revised circular dated 2 December 2026 replaces this notice and adds Unit D. Do not use the earlier dates for current admission planning.",
+      "lifecycleStatus": "superseded"
     },
     {
       "id": "src-mist-admission-portal",
@@ -9408,11 +9451,11 @@
     },
     {
       "id": "src-ruet-full-circular-report",
-      "label": "RUET 2026–27 full circular — report published 3 December 2026",
+      "label": "The Daily Campus — RUET 2026–27 full admission circular (3 December 2026)",
       "sourceType": "third_party_discovery_only",
-      "url": "https://digibanglatech.news/197529",
-      "retrievedAt": "2026-12-04T22:30:00+06:00",
-      "documentReference": "News report states RUET 2026–27 full circular was published on 3 December 2026; official public notices index still exposed only the previous cycle during this check."
+      "url": "https://thedailycampus.com/admission-updates/285190",
+      "retrievedAt": "2026-12-06T23:00:00+06:00",
+      "documentReference": "৩ ডিসেম্বর ২০২৬-এর The Daily Campus প্রতিবেদনে ভর্তি কমিটির সভাপতি ও ডিন অধ্যাপক ড. মো. কামরুজ্জামানের স্বাক্ষরিত পূর্ণাঙ্গ বিজ্ঞপ্তির তথ্য: আবেদন ১২ ডিসেম্বর ১০:০০–৭ জানুয়ারি ১৭:০০; ফি জমা ১০ জানুয়ারি ১২:০০; যোগ্য তালিকা ১৪ জানুয়ারি ১৭:০০; আসনবিন্যাস ১৭ জানুয়ারি; প্রবেশপত্র ২০ জানুয়ারি; পরীক্ষা ২৮ জানুয়ারি। অফিসিয়াল RUET notice index-এ PDF সরাসরি দৃশ্যমান না হওয়ায় সামগ্রিক যাচাই-অবস্থা authority_announced রাখা হয়েছে।"
     },
     {
       "id": "src-mist-revised-circular-mirror",
@@ -9456,11 +9499,11 @@
     },
     {
       "id": "src-jnu-quota-guideline-report",
-      "label": "Jagannath University homepage — 2026–27 quota/subject-choice guideline and class-start reports (secondary references; direct notice URLs pending)",
-      "sourceType": "third_party_discovery_only",
-      "url": "https://jnu.ac.bd/",
-      "retrievedAt": "2026-12-04T22:30:00+06:00",
-      "documentReference": "JnU homepage landing source for reported 29 Nov quota/subject-choice conditions and 4 Apr 2027 class start. Exact notice URLs were unavailable; both claims remain secondary pending direct links."
+      "label": "Jagannath University official admission portal — 2026–27 quota/subject-choice guideline",
+      "sourceType": "official_admission_portal",
+      "url": "https://admission.jnu.ac.bd/",
+      "retrievedAt": "2026-12-06T23:00:00+06:00",
+      "documentReference": "২৫ নভেম্বর ২০২৬-এর স্নাতক (সম্মান) ও BBA ১ম বর্ষ ভর্তি নির্দেশিকার portal-based PDF-এ quota/subject-choice শর্ত: ৭২-এর মধ্যে ন্যূনতম ২৪; কোনো বিষয়ে ২৫% বা ৬-এর কম নয়; FFQ ৫%; ক্ষুদ্র নৃ-গোষ্ঠী ও হরিজন-দলিত SEQ/HDQ ১%। PDF-টি admission.jnu.ac.bd পোর্টাল-ভিত্তিক; jnu.ac.bd-এর সাধারণ notice archive-এ আলাদা publicly indexed PDF link পাওয়া যায়নি।"
     },
     {
       "id": "src-cu-application-start-dec20",
