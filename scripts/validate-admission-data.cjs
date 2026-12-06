@@ -51,7 +51,7 @@ if (!data.notices.find(x => x.id === "BUTEX-APPLICATION-START-POSTPONED-2026-27"
 if (event("COU-APP-OPEN")?.dateOnly !== "2026-12-10" || event("COU-APP-OPEN")?.verification?.status !== "officially_confirmed") throw new Error("Comilla University official application-start announcement is missing or mislabelled.");
 if (event("COU-APP-DEADLINE")?.dateOnly !== "2026-12-31" || event("COU-A-EXAM")?.dateOnly !== "2027-02-05" || event("COU-B-EXAM")?.dateOnly !== "2027-02-06" || event("COU-C-EXAM")?.dateOnly !== "2027-02-07") throw new Error("CoU official application or unit exam dates are missing.");
 if (event("BUET-EXAM")?.dateOnly !== "2027-02-01" || event("BUET-EXAM")?.verification?.status !== "officially_confirmed" || event("BUET-EXAM")?.startsAt || event("BUET-APP-OPEN")?.dateOnly !== "2026-12-01") throw new Error("BUET final 22 November circular exam date or application opening is missing.");
-if (event("CU-APP-OPEN")?.dateOnly !== "2026-12-10" || event("CU-B-EXAM")?.dateOnly !== "2027-02-05" || event("CU-D1-EXAM")?.dateOnly !== "2027-02-08") throw new Error("CU revised dates are missing.");
+if (event("CU-APP-OPEN")?.dateOnly !== "2026-12-10" || event("CU-APP-OPEN")?.verification?.status !== "pending_review" || event("CU-B-EXAM")?.dateOnly !== "2027-02-05" || event("CU-D1-EXAM")?.dateOnly !== "2027-02-08") throw new Error("CU reported application date must remain Pending Review while unit exam dates remain recorded.");
 if (event("KU-A-EXAM")?.dateOnly !== "2027-02-04" || event("KU-D-EXAM")?.dateOnly !== "2027-02-05") throw new Error("Khulna University revised dates are missing.");
 if (event("SUST-EXAM-DAY-1")?.dateOnly !== "2027-01-17" || event("SUST-EXAM-DAY-2")?.dateOnly !== "2027-01-18") throw new Error("SUST revised exam dates are missing.");
 if (event("RUET-EXAM")?.dateOnly !== "2027-01-28" || event("AGRI-EXAM")?.dateOnly !== "2027-01-02") throw new Error("RUET or Agricultural Cluster test dates are missing.");
@@ -242,9 +242,14 @@ if(["CoU-A-2026-27","CoU-B-2026-27","CoU-C-2026-27"].reduce((n,id)=>n+(requiredD
 if(jnuSeatCheck()!==2957 || requiredNotice("JnU-QUOTA-GUIDELINE-2026-11-29")?.reviewStatus!=="needs_review" ||
    byEventId("JnU-CLASSES-START")?.dateOnly!=="2027-04-04") throw new Error("JnU unit seat/quota/class-start updates are incomplete.");
 function jnuSeatCheck(){return data.admissionDetails.filter(x=>x.cycleId==="JnU-2026-27").reduce((n,x)=>n+(x.seats||0),0);}
-if(byEventId("CU-APP-OPEN")?.verification?.status!=="changed" ||
+if(byEventId("CU-APP-OPEN")?.verification?.status!=="pending_review" ||
    requiredNotice("CU-APPLICATION-START-CONFLICT-2026-12-04")?.reviewStatus!=="needs_review" ||
    !requiredDetail("CU-A-2026-27")?.exam?.venue?.includes("University of Dhaka")) throw new Error("CU application-date conflict, centres or supplementary eligibility is incomplete.");
+const cuDetails=data.admissionDetails.filter(x=>x.cycleId==="CU-2026-27");
+if(cuDetails.length!==7 || cuDetails.some(x=>x.application?.feeBDT!==1000 || x.application?.status!=="pending_review" || x.application?.opensOn!==undefined || !x.eligibility?.notes?.some(n=>n.includes("যোগ্যতার শর্ত এখনো JSON-এ যুক্ত করা হয়নি")))) throw new Error("CU per-unit fee, unresolved application opening or missing-eligibility note is incomplete.");
+if(data.admissionCycles.find(x=>x.id==="CoU-2026-27")?.verification?.status!=="authority_announced" || data.universities.find(x=>x.id==="CoU")?.verification?.status!=="authority_announced") throw new Error("CoU revised seats and relaxed GPA must remain authority-announced until the revised full circular is uploaded.");
+if(data.admissionCycles.find(x=>x.id==="IUT-2026-27")?.verification?.status!=="awaiting_official_notice" || data.admissionCycles.find(x=>x.id==="CUET-2026-27")?.verification?.status!=="tentative") throw new Error("IUT notice-pending or CUET tentative status is incorrect.");
+if(agriDetail?.verification?.status!=="officially_confirmed" || event("AGRI-ADMIT-OPEN")?.verification?.status!=="pending_review") throw new Error("AGRI core schedule confirmation and separate admit-card conflict statuses are incorrect.");
 if(kuet.eligibility.minimumSubjectGradePointsTotal!==16 || kuet.eligibility.minimumGradePointPerRequiredSubject!==3 ||
    kuet.exam.negativeMarkingPercent!==25 || kuet.exam.shortlistExpectedOn!=="2026-12-20" || kuet.exam.resultExpectedOn!=="2027-01-21") throw new Error("KUET updated eligibility and milestone fields are incomplete.");
 if(JSON.stringify(butex.eligibility.eligibleSscYears)!=="[2023,2024]" || JSON.stringify(butex.eligibility.eligibleHscYears)!=="[2026]" || butex.exam.shortlistLimit!==14000) throw new Error("BUTEX passing years, fee or shortlist limit are incomplete.");
