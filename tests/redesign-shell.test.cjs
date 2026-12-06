@@ -98,7 +98,7 @@ test("every admission route exposes official institutional and admission portal 
 test("unpublished application windows are explicitly marked independently of exam status",()=>{
  const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
  const ids=["KU-A-2026-27","KU-B-2026-27","KU-C-2026-27","KU-D-2026-27","SUST-ALL-2026-27","CUET-ALL-2026-27","GST-B-2026-27","GST-C-2026-27","GST-D-2026-27","GST-A-2026-27","PUST-GST-2026-27","AAUB-BSC-2026-27"];
- for(const id of ids){const expected=id==="AAUB-BSC-2026-27"?"pending_review":"awaiting_official_notice";assert.equal(data.admissionDetails.find(x=>x.id===id).application.status,expected,id);}
+ for(const id of ids){const expected=id==="AAUB-BSC-2026-27"?"pending_review":id.startsWith("GST-")||id==="PUST-GST-2026-27"?"officially_confirmed":"awaiting_official_notice";assert.equal(data.admissionDetails.find(x=>x.id===id).application.status,expected,id);}
  assert.match(app,/missingFieldLabel\(a\.status\|\|d\.status,"applicable"\)/);
 });
 
@@ -124,12 +124,12 @@ test("source reliability, announced BUET/MIST schedules and unresolved JnU confl
  const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
  const event=id=>data.events.find(x=>x.id===id);
  const notice=id=>data.notices.find(x=>x.id===id);
- assert.equal(data.admissionCycles.find(x=>x.id==="BUET-2026-27").verification.status,"authority_announced");
+ assert.equal(data.admissionCycles.find(x=>x.id==="BUET-2026-27").verification.status,"officially_confirmed");
  assert.equal(event("BUET-APP-OPEN").startsAt,"2026-12-01T10:00:00+06:00");
- assert.equal(event("BUET-APP-OPEN").verification.status,"authority_announced");
- assert.equal(event("BUET-EXAM").dateOnly,"2027-01-16");
- assert.equal(event("BUET-EXAM").verification.status,"authority_announced");
- assert.equal(event("BUET-APP-DEADLINE").verification.status,"pending_review");
+ assert.equal(event("BUET-APP-OPEN").verification.status,"officially_confirmed");
+ assert.equal(event("BUET-EXAM").dateOnly,"2027-02-01");
+ assert.equal(event("BUET-EXAM").verification.status,"officially_confirmed");
+ assert.equal(event("BUET-APP-DEADLINE").verification.status,"officially_confirmed");
  assert.equal(data.admissionCycles.find(x=>x.id==="SUST-2026-27").verification.status,"pending_review");
  assert.ok(data.events.filter(x=>x.cycleId==="SUST-2026-27").every(x=>x.verification.status==="pending_review"));
  assert.equal(notice("JU-REVISED-CIRCULAR-2026-27").reviewStatus,"reviewed");
@@ -178,8 +178,8 @@ test("latest official admission lifecycle updates are embedded in the production
  assert.ok(embeddedEvents.some(x=>x.id==="AGRI-RESULT"));
  assert.equal(kuet.application.feeNote,data.admissionDetails.find(x=>x.id==="KUET-ALL-2026-27").application.feeNote);
  assert.equal(agri.application.feeBDT,1600);
- assert.equal(embeddedDetails.find(x=>x.id==="MIST-A-2026-27").status,"authority_announced");
-  assert.equal(embeddedEvents.find(x=>x.id==="BUET-EXAM").date,"2027-01-16");
+ assert.equal(embeddedDetails.find(x=>x.id==="MIST-A-2026-27").status,"officially_confirmed");
+  assert.equal(embeddedEvents.find(x=>x.id==="BUET-EXAM").date,"2027-02-01");
 });
 
 
