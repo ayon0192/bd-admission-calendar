@@ -519,7 +519,7 @@
         ]
       },
       "officialWebsite": "https://www.afmc.edu.bd",
-      "admissionWebsite": "http://afmc.teletalk.com.bd"
+      "admissionWebsite": "https://afmc.teletalk.com.bd/"
     },
     {
       "id": "MIST",
@@ -8092,7 +8092,7 @@
         "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
         "sources": [
           {
-            "sourceId": "src-jnu-quota-guideline-report",
+            "sourceId": "src-jnu-admission-portal",
             "supports": [
               "reported class commencement date 4 April 2027"
             ]
@@ -8336,7 +8336,7 @@
       }
     },
     {
-      "id": "COU-APP-ANNOUNCEMENT-2026-27",
+      "id": "COU-APP-CIRCULAR-2026-27",
       "cycleId": "CoU-2026-27",
       "title": "Comilla University 2026–27 application window press release (11 November 2026)",
       "documentUrl": "https://cou.ac.bd/public/upload/news/20261111_1794403520.pdf",
@@ -8483,7 +8483,7 @@
       "id": "BUET-CIRCULAR-2026-27",
       "cycleId": "BUET-2026-27",
       "title": "BUET undergraduate admission 2026–27 official circular — 22 November 2026",
-      "documentUrl": "https://www.buet.ac.bd/",
+      "documentUrl": "https://ugadmission.buet.ac.bd/",
       "publishedAt": "2026-11-22T00:00:00+06:00",
       "verification": {
         "status": "officially_confirmed",
@@ -8496,7 +8496,8 @@
             ]
           }
         ]
-      }
+      },
+      "sourceNote": "সরাসরি পাবলিক PDF URL উন্মুক্ত পাওয়া যায়নি; BUET-এর অফিসিয়াল আন্ডারগ্র্যাজুয়েট ভর্তি পোর্টাল ব্যবহার করুন।"
     },
     {
       "id": "RUET-CIRCULAR-2026-27",
@@ -8522,7 +8523,8 @@
           }
         ],
         "changeNote": "Reported as published on 3 Dec 2026; official notices index did not expose the new PDF in this audit."
-      }
+      },
+      "sourceNote": "অফিসিয়াল নোটিশ ডিরেক্টরিতে ২০২৬–২৭-এর পূর্ণ PDF পাওয়া যায়নি; লিংকটি তৃতীয়-পক্ষের প্রতিবেদন, তাই authority_announced হিসেবে দেখাতে হবে।"
     },
     {
       "id": "MIST-CIRCULAR-2026-27",
@@ -8542,7 +8544,8 @@
           }
         ],
         "changeNote": "২ ডিসেম্বর ২০২৬-এর MIST revised notice board circular (MIST–Deakin Unit D-সহ) বর্তমান ও কার্যকর। ১৯ নভেম্বরের আগের circular কেবল historical record হিসেবে রাখা হয়েছে এবং lifecycleStatus=superseded; তারিখ/নিয়ম বর্তমান পরিকল্পনায় প্রযোজ্য নয়।"
-      }
+      },
+      "sourceNote": "MIST-এর অফিসিয়াল নোটিশ বোর্ডে ২ ডিসেম্বরের সংশোধিত বিজ্ঞপ্তি: MIST Admission Notice-2026-27_Deakin_03-12-26.pdf। সরাসরি পাবলিক PDF URL উন্মুক্ত নয়।"
     },
     {
       "id": "GST-CIRCULAR-2026-27",
@@ -8561,7 +8564,8 @@
             ]
           }
         ]
-      }
+      },
+      "sourceNote": "৫ ডিসেম্বর ২০২৬-এর সংশোধিত বিজ্ঞপ্তির সরাসরি PDF URL পোর্টালে উন্মুক্ত পাওয়া যায়নি; এটি অফিসিয়াল ভর্তি পোর্টালের ল্যান্ডিং লিংক।"
     }
   ],
   "notices": [
@@ -8883,7 +8887,7 @@
     {
       "id": "JnU-QUOTA-GUIDELINE-2026-11-29",
       "cycleId": "JnU-2026-27",
-      "sourceId": "src-jnu-quota-guideline-report",
+      "sourceId": "src-jnu-admission-portal",
       "title": "JnU quota/subject-choice guideline update — 29 November 2026",
       "summary": "২৫ নভেম্বর ২০২৬-এর portal-based ভর্তি নির্দেশিকা অনুযায়ী quota আবেদন subject choice-এর সময় করতে হবে। ন্যূনতম ২৪/৭২ নম্বর এবং প্রতিটি বিষয়ে অন্তত ২৫% বা ৬ নম্বর (যেটি বেশি) পেতে হবে। FFQ: ৫%; ক্ষুদ্র নৃ-গোষ্ঠী ও হরিজন-দলিত SEQ/HDQ: ১%। HSC passing year 2026 এবং ২৫ নভেম্বর দুপুরে আবেদন শুরুর তথ্য আলাদা স্বাক্ষরিত ভর্তি নির্দেশিকা ও বিশ্ববিদ্যালয়ের উদ্বোধনী বিজ্ঞপ্তিতে নিশ্চিত; এ বিষয়ে পুরোনো কোনো অমিল আর প্রযোজ্য নয়। নির্দেশিকার PDF admission.jnu.ac.bd পোর্টাল-ভিত্তিক; সাধারণ notice archive-এ আলাদা public PDF link নেই।",
       "publishedAt": "2026-11-29T00:00:00+06:00",
@@ -9174,7 +9178,8 @@
       "sourceType": "third_party_discovery_only",
       "url": "https://observerbd.com/news/607738",
       "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "Historical 21 Nov 2026 report of the earlier GST schedule. Its original dates are superseded by the GST Committee's signed revised 5 Dec 2026 notice; do not use this item for current GST or PUST dates."
+      "documentReference": "Historical 21 Nov 2026 report of the earlier GST schedule. Its original dates are superseded by the GST Committee's signed revised 5 Dec 2026 notice; do not use this item for current GST or PUST dates.",
+      "lifecycleStatus": "archive_superseded"
     },
     {
       "id": "src-gst-unit-times-observer",
@@ -9182,7 +9187,8 @@
       "sourceType": "third_party_discovery_only",
       "url": "https://observerbd.com/news/594050",
       "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "Historical 18 Sep 2026 report of earlier GST unit-wise test times. This pre-revision schedule is superseded by the GST Committee's signed revised 5 Dec 2026 notice; do not use it for current GST or PUST dates."
+      "documentReference": "Historical 18 Sep 2026 report of earlier GST unit-wise test times. This pre-revision schedule is superseded by the GST Committee's signed revised 5 Dec 2026 notice; do not use it for current GST or PUST dates.",
+      "lifecycleStatus": "archive_superseded"
     },
     {
       "id": "src-agri-bau-circular",
@@ -9198,7 +9204,8 @@
       "sourceType": "third_party_discovery_only",
       "url": "https://students.bd/bn/notice/agricultural-cluster-admission-circular-2026-2027",
       "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "পুরোনো/অসমর্থিত কপি: ১,৫০০ টাকা ও ৩,৭৬৫ আসনের তথ্য সংশোধিত ২৫ নভেম্বর ২০২৬ স্বাক্ষরিত নির্দেশিকা দ্বারা superseded; চূড়ান্ত রেকর্ডে ১,৬০০ টাকা ও ৩,৭৯৫ আসন।"
+      "documentReference": "পুরোনো/অসমর্থিত কপি: ১,৫০০ টাকা ও ৩,৭৬৫ আসনের তথ্য সংশোধিত ২৫ নভেম্বর ২০২৬ স্বাক্ষরিত নির্দেশিকা দ্বারা superseded; চূড়ান্ত রেকর্ডে ১,৬০০ টাকা ও ৩,৭৯৫ আসন।",
+      "lifecycleStatus": "archive_superseded"
     },
     {
       "id": "src-agri-official-circular",
@@ -9239,7 +9246,7 @@
       "url": "https://students.bd/en/notice/mist-undergraduate-admission-circular-2026-27",
       "retrievedAt": "2026-11-23T21:23:00+06:00",
       "documentReference": "SUPERSEDED: 19 Nov 2026 pre-revision MIST circular. Its 5–21 Jan application window and 25 Jan shortlist date are obsolete; the 2 Dec revised circular replaces it and adds Unit D. Do not use these dates.",
-      "lifecycleStatus": "superseded"
+      "lifecycleStatus": "archive_superseded"
     },
     {
       "id": "src-mist-admission-portal",
@@ -9271,7 +9278,7 @@
       "sourceType": "official_admission_portal",
       "url": "https://admission.jnu.ac.bd/",
       "retrievedAt": "2026-11-29T00:53:00+06:00",
-      "documentReference": "Official admission portal last checked 29 Nov: application portal reports opening 22 Nov 2026 at 10:00 AM; conflicts with signed circular's 25 Nov 2026 at 12:00 PM. Live fetch on 30 Nov timed out."
+      "documentReference": "Official admission portal last checked 29 Nov: application portal reports opening 22 Nov 2026 at 10:00 AM; conflicts with signed circular's 25 Nov 2026 at 12:00 PM. Live fetch on 30 Nov timed out. Quota/subject-choice guideline dated 25 Nov 2026: minimum 24/72; at least 25% or 6 per subject; FFQ 5%; ethnic-minority and Harijan-Dalit SEQ/HDQ 1%."
     },
     {
       "id": "src-cuet-admission-page",
@@ -9447,7 +9454,8 @@
       "sourceType": "third_party_discovery_only",
       "url": "https://students.bd/bn/notice/buet-admission-circular-2026-2027",
       "retrievedAt": "2026-12-04T22:30:00+06:00",
-      "documentReference": "Secondary reproduction of reported 2026–27 BUET dates, module structure, fees and seat information; primary official portal did not expose readable current-cycle details during this review."
+      "documentReference": "Secondary reproduction of reported 2026–27 BUET dates, module structure, fees and seat information; primary official portal did not expose readable current-cycle details during this review.",
+      "lifecycleStatus": "secondary_mirror"
     },
     {
       "id": "src-ruet-full-circular-report",
@@ -9455,7 +9463,8 @@
       "sourceType": "third_party_discovery_only",
       "url": "https://thedailycampus.com/admission-updates/285190",
       "retrievedAt": "2026-12-06T23:00:00+06:00",
-      "documentReference": "The Daily Campus, 3 Dec 2026: full RUET circular signed by the admission committee chair/dean. Application 12 Dec–7 Jan; fee deadline 10 Jan; eligible list 14 Jan; seat plan 17 Jan; admit card 20 Jan; test 28 Jan. Authority-announced pending official PDF indexing."
+      "documentReference": "The Daily Campus, 3 Dec 2026: full RUET circular signed by the admission committee chair/dean. Application 12 Dec–7 Jan; fee deadline 10 Jan; eligible list 14 Jan; seat plan 17 Jan; admit card 20 Jan; test 28 Jan. Authority-announced pending official PDF indexing.",
+      "lifecycleStatus": "secondary_mirror"
     },
     {
       "id": "src-mist-revised-circular-mirror",
@@ -9463,7 +9472,8 @@
       "sourceType": "third_party_discovery_only",
       "url": "https://community-r2.udvashunmesh.net/attachments/6b11559c2420e575de94da83/MIST_Admission_Notice-2026-27.pdf",
       "retrievedAt": "2026-12-04T22:30:00+06:00",
-      "documentReference": "Third-party mirror of the revised MIST notice: applications 21 December 2026–14 January 2027, shortlist 18 January, Unit C on 5 February and Units A/B/D on 6 February; official MIST portal still displays the 2026 cycle."
+      "documentReference": "Third-party mirror of the revised MIST notice: applications 21 December 2026–14 January 2027, shortlist 18 January, Unit C on 5 February and Units A/B/D on 6 February; official MIST portal still displays the 2026 cycle.",
+      "lifecycleStatus": "secondary_mirror"
     },
     {
       "id": "src-du-official-admission-guidelines",
@@ -9496,14 +9506,6 @@
       "url": "https://tbsgraduates.net/campus/cou-cuts-gpa-requirements-adds-180-seats-for-2026-27/",
       "retrievedAt": "2026-12-04T22:30:00+06:00",
       "documentReference": "Report on Comilla University’s 180-seat increase, revised unit totals and relaxed GPA conditions; treat these details as authority-announced pending a directly linked official circular."
-    },
-    {
-      "id": "src-jnu-quota-guideline-report",
-      "label": "Jagannath University official admission portal — 2026–27 quota/subject-choice guideline",
-      "sourceType": "official_admission_portal",
-      "url": "https://admission.jnu.ac.bd/",
-      "retrievedAt": "2026-12-06T23:00:00+06:00",
-      "documentReference": "JnU portal PDF dated 25 Nov 2026: minimum 24/72; at least 25% or 6 per subject; FFQ 5%; ethnic-minority and Harijan-Dalit SEQ/HDQ 1%. Portal-hosted PDF; no separate public PDF link in the general notice archive."
     },
     {
       "id": "src-cu-application-start-dec20",
@@ -9559,7 +9561,8 @@
       "sourceType": "third_party_discovery_only",
       "url": "https://en.prothomalo.com/youth/education/n2vti9k72r",
       "retrievedAt": "2026-11-07T00:00:00+06:00",
-      "documentReference": "Historical initial report dated 7 Nov 2026; it mentioned 16 Jan 2027, later superseded by the final BUET official circular dated 22 Nov 2026 setting the examination for 1 Feb 2027. The 7 Nov publication date is the correct date for this source."
+      "documentReference": "Historical initial report dated 7 Nov 2026; it mentioned 16 Jan 2027, later superseded by the final BUET official circular dated 22 Nov 2026 setting the examination for 1 Feb 2027. The 7 Nov publication date is the correct date for this source.",
+      "lifecycleStatus": "archive_superseded"
     },
     {
       "id": "src-buet-official-circular-2026-11-22",
@@ -9701,7 +9704,7 @@
       "id": "src-cu-gpa-update-2026-12-06",
       "label": "Prothom Alo — CU 2026–27 unit-wise GPA eligibility and pet quota update (6 December 2026)",
       "sourceType": "third_party_discovery_only",
-      "url": "https://www.google.com/url?sa=E&q=https%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFqBhoOTukUQTX0FA_WloA3u1AaQaHVnZXEfcdBkA069T35bcKXD4qqTA_ujxXUeX2B6_ECGQdcleUvXUmPDl98pCE_2lLdLamuML9Fv_tKe64EGvTk1eoeoESiIo88km8hapQIUK51alwWnYQHO-c%3D",
+      "url": "https://www.prothomalo.com/bangladesh/district/oqg3l3v3y4",
       "retrievedAt": "2026-12-06T21:46:00+06:00",
       "documentReference": "৬ ডিসেম্বর ২০২৬-এর প্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত, ডিন ও সহ-উপাচার্যের নিশ্চিতকরণ অনুযায়ী A/B/C/D এবং B-1/B-2/D-1 ইউনিটের GPA যোগ্যতা ও পোষ্য কোটা বহাল থাকার তথ্য। আসনসংখ্যা ৮ ডিসেম্বরের সভায় চূড়ান্ত হওয়ার কথা; আবেদন শুরুর তারিখ নিয়ে ১০ বনাম ২০ ডিসেম্বর অমীমাংসিত।"
     }
