@@ -102,8 +102,12 @@ test("KUET/BUTEX/GST/AGRI/medical/AFMC/AAUB updates and source review safeguards
  assert.equal(k.exam.resultExpectedOn,"2027-01-21");
  assert.deepEqual(detail("BUTEX-ALL-2026-27").eligibility.eligibleSscYears,[2023,2024]);
  assert.deepEqual(detail("BUTEX-ALL-2026-27").eligibility.eligibleHscYears,[2026]);
- assert.equal(event("GST-APP-OPEN").verification.status,"authority_announced");
- assert.equal(event("GST-APP-DEADLINE").verification.status,"authority_announced");
+ assert.equal(event("GST-APP-OPEN").verification.status,"officially_confirmed");
+ assert.equal(event("GST-APP-DEADLINE").verification.status,"officially_confirmed");
+ assert.equal(event("GST-APP-DEADLINE").startsAt,"2027-01-10T23:59:00+06:00");
+ assert.equal(event("GST-C-EXAM").dateOnly,"2027-03-19");
+ assert.equal(event("GST-B-EXAM").dateOnly,"2027-03-20");
+ assert.equal(event("GST-A-EXAM").dateOnly,"2027-03-21");
  assert.equal(detail("AGRI-ALL-2026-27").seats,3795);
  assert.equal(detail("AGRI-ALL-2026-27").application.feeBDT,1600);
  assert.equal(event("AGRI-ADMIT-OPEN").dateOnly,"2026-12-27");
