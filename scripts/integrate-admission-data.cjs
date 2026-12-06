@@ -100,7 +100,7 @@ function buildEmbeddedData(data) {
     const cycle=cyclesById.get(circular.cycleId),university=cycle?universitiesById.get(cycle.universityId):null;
     const source=circular.verification.sources&&circular.verification.sources.length?sourcesById.get(circular.verification.sources[0].sourceId):null;
     return {id:circular.id,universityId:university?university.id:"",university:university?university.name:"",
-      title:circular.title||"ভর্তি বিজ্ঞপ্তি",url:circular.documentUrl,publishedAt:circular.publishedAt||"",
+      title:circular.title||"ভর্তি বিজ্ঞপ্তি",summary:circular.sourceNote||"",url:circular.documentUrl,publishedAt:circular.publishedAt||"",
       sourceUrl:source?source.url:circular.documentUrl,status:circular.verification.status};
   });
   const notices=data.notices.map(notice=>{
@@ -110,7 +110,7 @@ function buildEmbeddedData(data) {
       url:source?source.url:"",reviewStatus:notice.reviewStatus};
   });
   const sources=data.sources.map(source=>({id:source.id,label:source.label,url:source.url,sourceType:source.sourceType,
-    retrievedAt:source.retrievedAt,documentReference:source.documentReference||""}));
+    retrievedAt:source.retrievedAt,documentReference:source.documentReference||"",...(source.lifecycleStatus?{lifecycleStatus:source.lifecycleStatus}:{})}));
   return {ADMISSION_EVENTS:events,UNIVERSITIES:universities,ADMISSION_CYCLES:cycles,ADMISSION_DETAILS:details,
     ADMISSION_CIRCULARS:circulars,ADMISSION_NOTICES:notices,ADMISSION_SOURCES:sources};
 }
