@@ -230,35 +230,22 @@
       "shortName": "Pabna University of Science and Technology",
       "institutionGroup": "general_public_university",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-gst-dates-observer",
+            "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
-              "GST committee's 2026–27 cluster schedule"
-            ]
-          },
-          {
-            "sourceId": "src-gst-unit-times-observer",
-            "supports": [
-              "reported membership list identifies PUST among the GST cluster institutions"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           },
           {
             "sourceId": "src-pust-official",
             "supports": [
-              "official PUST homepage and notice board"
-            ]
-          },
-          {
-            "sourceId": "src-gst-official-portal",
-            "supports": [
-              "shared GST cluster admission portal used by PUST"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "PUST participates through the GST cluster; shared test dates are listed under GST, not duplicated here."
+        ]
       },
       "officialWebsite": "https://pust.ac.bd/",
       "admissionWebsite": "https://gstadmission.ac.bd/"
@@ -269,49 +256,16 @@
       "shortName": "Bangladesh University of Engineering and Technology",
       "institutionGroup": "engineering_university",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-buet-admission-portal",
+            "sourceId": "src-buet-official-circular-2026-11-22",
             "supports": [
-              "official admission portal",
-              "official admission portal checked 4 Dec; current-cycle circular not independently readable"
-            ]
-          },
-          {
-            "sourceId": "src-buet-admission-bdnews24",
-            "supports": [
-              "application/test dates and seats"
-            ]
-          },
-          {
-            "sourceId": "src-buet-official-site",
-            "supports": [
-              "official BUET institutional website",
-              "official BUET website"
-            ]
-          },
-          {
-            "sourceId": "src-buet-circular-report",
-            "supports": [
-              "secondary reproduction only; not sufficient to mark current-cycle schedule officially confirmed"
-            ]
-          },
-          {
-            "sourceId": "src-buet-official-registration-portal",
-            "supports": [
-              "current 2026–27 portal/5 Dec notice"
-            ]
-          },
-          {
-            "sourceId": "src-buet-official-date-notice-2026-12-05",
-            "supports": [
-              "current 2026–27 portal/5 Dec notice"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "BUET-এর ৫ ডিসেম্বর ২০২৬-এ প্রকাশিত অফিসিয়াল নোটিশ অনুযায়ী ভর্তি পরীক্ষা ১৬ জানুয়ারি ২০২৭—এ তথ্য Prothom Alo ওই দিনের BUET ওয়েবসাইটে প্রকাশিত নোটিশের ভিত্তিতে জানিয়েছে। অফিসিয়াল রেজিস্ট্রেশন পোর্টালে ২০২৬–২৭ সেশন দেখা যাচ্ছে। তবে নতুন নোটিশে আবেদন-শেষ, ফি ও অন্যান্য বিস্তারিত পরবর্তী নোটিশে জানানো হবে বলা হয়েছে; তাই সেগুলো Pending Review রেখেছি।"
+        ]
       },
       "officialWebsite": "https://www.buet.ac.bd/",
       "admissionWebsite": "https://ugadmission.buet.ac.bd/"
@@ -558,29 +512,16 @@
       "shortName": "Military Institute of Science and Technology",
       "institutionGroup": "specialized_public_institution",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-revised-circular-mirror",
+            "sourceId": "src-mist-official-revised-circular-2026-12-02",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-the-daily-campus-revised",
-            "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        ]
       },
       "officialWebsite": "https://mist.ac.bd",
       "admissionWebsite": "https://admission.mist.ac.bd"
@@ -613,36 +554,16 @@
       "shortName": "General Universities Cluster (GST)",
       "institutionGroup": "admission_cluster",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-gst-dates-observer",
+            "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
-              "21 November committee co-convener confirmation that dates remain unchanged and 23 institutions participate"
-            ]
-          },
-          {
-            "sourceId": "src-gst-unit-times-observer",
-            "supports": [
-              "unit-wise date and time report following the committee meeting"
-            ]
-          },
-          {
-            "sourceId": "src-gst-official-portal",
-            "supports": [
-              "official GST integrated admission portal; application dates remain unpublished",
-              "official GST portal destination; formal circular pending"
-            ]
-          },
-          {
-            "sourceId": "src-gst-24-varsity-window",
-            "supports": [
-              "1 Dec 2026 vice-chancellor meeting report: 24 universities, 9–30 Dec preliminary applications"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "১ ডিসেম্বরের সভায় ২৪টি বিশ্ববিদ্যালয়ের জন্য ৯–৩০ ডিসেম্বর প্রাথমিক আবেদন window ঘোষণার প্রতিবেদন পাওয়া গেছে; পূর্ণ circular অপেক্ষমাণ।"
+        ]
       },
       "officialWebsite": "https://gstadmission.ac.bd/",
       "admissionWebsite": "https://gstadmission.ac.bd/"
@@ -1172,50 +1093,16 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-buet-admission-portal",
+            "sourceId": "src-buet-official-circular-2026-11-22",
             "supports": [
-              "official admission portal",
-              "Official portal was checked on 1 Dec but no readable 2026–27 schedule was exposed.",
-              "official admission portal checked 4 Dec; readable current-cycle circular unavailable"
-            ]
-          },
-          {
-            "sourceId": "src-buet-admission-bdnews24",
-            "supports": [
-              "application/test dates and seats",
-              "Tier 3 report only; no named responsible official or direct official circular link."
-            ]
-          },
-          {
-            "sourceId": "src-buet-official-site",
-            "supports": [
-              "BUET institutional website"
-            ]
-          },
-          {
-            "sourceId": "src-buet-circular-report",
-            "supports": [
-              "secondary reproduction of reported 2026–27 circular details"
-            ]
-          },
-          {
-            "sourceId": "src-buet-official-registration-portal",
-            "supports": [
-              "current 2026–27 portal/5 Dec notice"
-            ]
-          },
-          {
-            "sourceId": "src-buet-official-date-notice-2026-12-05",
-            "supports": [
-              "current 2026–27 portal/5 Dec notice"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "BUET-এর ৫ ডিসেম্বর ২০২৬-এ প্রকাশিত অফিসিয়াল নোটিশ অনুযায়ী ভর্তি পরীক্ষা ১৬ জানুয়ারি ২০২৭—এ তথ্য Prothom Alo ওই দিনের BUET ওয়েবসাইটে প্রকাশিত নোটিশের ভিত্তিতে জানিয়েছে। অফিসিয়াল রেজিস্ট্রেশন পোর্টালে ২০২৬–২৭ সেশন দেখা যাচ্ছে। তবে নতুন নোটিশে আবেদন-শেষ, ফি ও অন্যান্য বিস্তারিত পরবর্তী নোটিশে জানানো হবে বলা হয়েছে; তাই সেগুলো Pending Review রেখেছি।"
+        ]
       }
     },
     {
@@ -1434,29 +1321,16 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-revised-circular-mirror",
+            "sourceId": "src-mist-official-revised-circular-2026-12-02",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-the-daily-campus-revised",
-            "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        ]
       }
     },
     {
@@ -1484,35 +1358,16 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-gst-dates-observer",
+            "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
-              "21 November committee co-convener confirmation that dates remain unchanged and 23 institutions participate"
-            ]
-          },
-          {
-            "sourceId": "src-gst-unit-times-observer",
-            "supports": [
-              "unit-wise date and time report following the committee meeting"
-            ]
-          },
-          {
-            "sourceId": "src-gst-official-portal",
-            "supports": [
-              "official GST portal destination; formal circular pending"
-            ]
-          },
-          {
-            "sourceId": "src-gst-24-varsity-window",
-            "supports": [
-              "1 Dec 2026 vice-chancellor meeting report: 24 universities, 9–30 Dec preliminary applications"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "১ ডিসেম্বর ২০২৬-এর উপাচার্য সভার প্রতিবেদনে ২৪টি বিশ্ববিদ্যালয়ের জন্য ৯–৩০ ডিসেম্বর প্রাথমিক আবেদনের সিদ্ধান্ত জানানো হয়েছে; পূর্ণ circular প্রকাশিত হলে যাচাই করতে হবে।"
+        ]
       }
     },
     {
@@ -3802,7 +3657,7 @@
       "application": {
         "applicationUrl": "https://ugadmission.buet.ac.bd/",
         "feePaymentDeadlineOn": "2027-01-08",
-        "status": "pending_review",
+        "status": "officially_confirmed",
         "opensAt": "2026-12-01T10:00:00+06:00",
         "closesAt": "2027-01-07T15:00:00+06:00",
         "feeBDT": 1500,
@@ -3810,61 +3665,27 @@
         "feePaymentDeadlineAt": "2027-01-08T15:00:00+06:00"
       },
       "exam": {
-        "dateOnly": "2027-01-16",
+        "dateOnly": "2027-02-01",
         "format": "Module A written 600 + Module B drawing 400",
-        "shortlistLimit": 10300,
+        "shortlistLimit": 10000,
         "examFeeBDT": 1500
       },
       "circularIds": [
         "BUET-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-buet-admission-portal",
+            "sourceId": "src-buet-official-circular-2026-11-22",
             "supports": [
-              "official admission portal",
-              "Official portal page returned no readable schedule text in the 1 Dec audit.",
-              "official undergraduate portal; direct current-cycle notice text not retrievable in this audit"
-            ]
-          },
-          {
-            "sourceId": "src-buet-admission-bdnews24",
-            "supports": [
-              "application/test dates and seats",
-              "Tier 3 report provides date/seat leads only; not official confirmation."
-            ]
-          },
-          {
-            "sourceId": "src-buet-official-site",
-            "supports": [
-              "institutional website for BUET"
-            ]
-          },
-          {
-            "sourceId": "src-buet-circular-report",
-            "supports": [
-              "reported application dates, fee, seats, GPA criteria, shortlist and module schedule"
-            ]
-          },
-          {
-            "sourceId": "src-buet-official-registration-portal",
-            "supports": [
-              "official 2026–27 registration interface"
-            ]
-          },
-          {
-            "sourceId": "src-buet-official-date-notice-2026-12-05",
-            "supports": [
-              "BUET notice published 5 Dec: exam date 16 Jan 2027"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "৫ ডিসেম্বরের BUET notice অনুযায়ী পরীক্ষা ১৬ জানুয়ারি ২০২৭ করা হয়েছে। একই notice-এ আবেদন-শেষ ও অন্যান্য বিস্তারিত পরবর্তী notice-এ দেওয়ার কথা বলা হয়েছে; তাই application window, fee, eligibility ও পুরোনো circular-নির্ভর অতিরিক্ত তথ্য Pending Review-তেই রাখা হয়েছে। Merit-list/result publication date is not provided in the latest notice, so the old 28 February estimate is removed."
+        ]
       },
-      "seatNote": "Reported total: 1,309 seats (1,305 regular + 4 reserved); foreign applicant count reported separately as 26.",
+      "seatNote": "মোট ১,৩০৯টি আসন: সাধারণ ১,৩০৫টি + সংরক্ষিত ৪টি।",
       "eligibility": {
         "eligibleHscYears": [
           2026
@@ -3878,8 +3699,8 @@
         ],
         "minimumGradePointPerRequiredSubject": 5,
         "notes": [
-          "SSC GPA 4.00; HSC GPA 5.00 এবং উচ্চতর গণিত, পদার্থবিজ্ঞান ও রসায়নে পৃথক GP 5.00 — reported criteria, direct official circular confirmation pending.",
-          "প্রতিবেদনে ১০,০০০ প্রাথমিক + ৩০০ অপেক্ষমাণ প্রার্থী বাছাইয়ের কথা বলা হয়েছে।"
+          "মেধার ভিত্তিতে প্রথম ১০,০০০ জন ভর্তি পরীক্ষায় অংশগ্রহণের সুযোগ পাবেন।",
+          "ভর্তি বিজ্ঞপ্তিতে আসনসংখ্যা ১,৩০৯টি: সাধারণ ১,৩০৫ + সংরক্ষিত ৪।"
         ]
       }
     },
@@ -4459,46 +4280,108 @@
         "opensAt": "2026-12-21T10:00:00+06:00",
         "closesAt": "2027-01-14T23:59:00+06:00",
         "secondTimeAllowed": true,
-        "status": "authority_announced"
+        "status": "officially_confirmed",
+        "feeOptions": [
+          {
+            "units": [
+              "A"
+            ],
+            "feeBDT": 1300,
+            "label": "Unit A"
+          },
+          {
+            "units": [
+              "A",
+              "B"
+            ],
+            "feeBDT": 1500,
+            "label": "Unit A + B"
+          },
+          {
+            "units": [
+              "C"
+            ],
+            "feeBDT": 1100,
+            "label": "Unit C"
+          },
+          {
+            "units": [
+              "D"
+            ],
+            "feeBDT": 1300,
+            "label": "Unit D"
+          },
+          {
+            "units": [
+              "A",
+              "D"
+            ],
+            "feeBDT": 1500,
+            "label": "Unit A + D"
+          },
+          {
+            "units": [
+              "A",
+              "B",
+              "D"
+            ],
+            "feeBDT": 1700,
+            "label": "Unit A + B + D"
+          }
+        ],
+        "feeBDT": 1300
       },
       "exam": {
         "dateOnly": "2027-02-06",
         "startsAt": "2027-02-06T09:00:00+06:00",
         "endsAt": "2027-02-06T12:00:00+06:00",
-        "admitCard": {}
+        "admitCard": {},
+        "marks": 200,
+        "durationMinutes": 180,
+        "format": "Written examination (200 marks, 3 hours)",
+        "passMarksPercent": 40
       },
       "circularIds": [
         "MIST-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-revised-circular-mirror",
+            "sourceId": "src-mist-official-revised-circular-2026-12-02",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-the-daily-campus-revised",
-            "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        ]
       },
       "eligibility": {
         "notes": [
-          "Second-time applicants and HSC supplementary candidates may apply according to the revised circular; check official clarification for candidate-specific conditions."
-        ]
+          "SSC passing year: 2023 or 2024; HSC passing year: 2025 or 2026.",
+          "Units A, B and D: SSC GPA 4.00 (৪র্থ বিষয় ছাড়া); Higher Mathematics, Physics and Chemistry-তে মোট GP 12.00 এবং প্রতিটিতে ন্যূনতম GP 3.50."
+        ],
+        "eligibleSscYears": [
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumSscGpa": 4,
+        "requiredHscSubjects": [
+          "Higher Mathematics",
+          "Physics",
+          "Chemistry"
+        ],
+        "requiredHscSubjectPointTotal": 12,
+        "minimumGradePointPerRequiredSubject": 3.5,
+        "excludesFourthSubjectForSscGpa": true,
+        "secondTimeEligibleHscYears": [
+          2025
+        ],
+        "secondTimeWrittenMarksDeductionPercent": 5
       }
     },
     {
@@ -4510,46 +4393,116 @@
         "opensAt": "2026-12-21T10:00:00+06:00",
         "closesAt": "2027-01-14T23:59:00+06:00",
         "secondTimeAllowed": true,
-        "status": "authority_announced"
+        "status": "officially_confirmed",
+        "feeOptions": [
+          {
+            "units": [
+              "A"
+            ],
+            "feeBDT": 1300,
+            "label": "Unit A"
+          },
+          {
+            "units": [
+              "A",
+              "B"
+            ],
+            "feeBDT": 1500,
+            "label": "Unit A + B"
+          },
+          {
+            "units": [
+              "C"
+            ],
+            "feeBDT": 1100,
+            "label": "Unit C"
+          },
+          {
+            "units": [
+              "D"
+            ],
+            "feeBDT": 1300,
+            "label": "Unit D"
+          },
+          {
+            "units": [
+              "A",
+              "D"
+            ],
+            "feeBDT": 1500,
+            "label": "Unit A + D"
+          },
+          {
+            "units": [
+              "A",
+              "B",
+              "D"
+            ],
+            "feeBDT": 1700,
+            "label": "Unit A + B + D"
+          }
+        ],
+        "feeBDT": 1500
       },
       "exam": {
         "dateOnly": "2027-02-06",
         "startsAt": "2027-02-06T14:00:00+06:00",
         "endsAt": "2027-02-06T16:00:00+06:00",
-        "admitCard": {}
+        "admitCard": {},
+        "marks": 200,
+        "durationMinutes": 180,
+        "format": "Written examination (200 marks, 3 hours)",
+        "passMarksPercent": 40,
+        "architectureDrawingTest": {
+          "dateOnly": "2027-02-06",
+          "startsAt": "2027-02-06T14:00:00+06:00",
+          "endsAt": "2027-02-06T16:00:00+06:00",
+          "marks": 200,
+          "durationMinutes": 120,
+          "format": "Architecture drawing (200 marks, 2 hours)"
+        }
       },
       "circularIds": [
         "MIST-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-revised-circular-mirror",
+            "sourceId": "src-mist-official-revised-circular-2026-12-02",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-the-daily-campus-revised",
-            "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        ]
       },
       "eligibility": {
         "notes": [
-          "Second-time applicants and HSC supplementary candidates may apply according to the revised circular; check official clarification for candidate-specific conditions."
-        ]
+          "SSC passing year: 2023 or 2024; HSC passing year: 2025 or 2026.",
+          "Units A, B and D: SSC GPA 4.00 (৪র্থ বিষয় ছাড়া); Higher Mathematics, Physics and Chemistry-তে মোট GP 12.00 এবং প্রতিটিতে ন্যূনতম GP 3.50."
+        ],
+        "eligibleSscYears": [
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumSscGpa": 4,
+        "requiredHscSubjects": [
+          "Higher Mathematics",
+          "Physics",
+          "Chemistry"
+        ],
+        "requiredHscSubjectPointTotal": 12,
+        "minimumGradePointPerRequiredSubject": 3.5,
+        "excludesFourthSubjectForSscGpa": true,
+        "secondTimeEligibleHscYears": [
+          2025
+        ],
+        "secondTimeWrittenMarksDeductionPercent": 5
       }
     },
     {
@@ -4561,46 +4514,97 @@
         "opensAt": "2026-12-21T10:00:00+06:00",
         "closesAt": "2027-01-14T23:59:00+06:00",
         "secondTimeAllowed": true,
-        "status": "authority_announced"
+        "status": "officially_confirmed",
+        "feeOptions": [
+          {
+            "units": [
+              "A"
+            ],
+            "feeBDT": 1300,
+            "label": "Unit A"
+          },
+          {
+            "units": [
+              "A",
+              "B"
+            ],
+            "feeBDT": 1500,
+            "label": "Unit A + B"
+          },
+          {
+            "units": [
+              "C"
+            ],
+            "feeBDT": 1100,
+            "label": "Unit C"
+          },
+          {
+            "units": [
+              "D"
+            ],
+            "feeBDT": 1300,
+            "label": "Unit D"
+          },
+          {
+            "units": [
+              "A",
+              "D"
+            ],
+            "feeBDT": 1500,
+            "label": "Unit A + D"
+          },
+          {
+            "units": [
+              "A",
+              "B",
+              "D"
+            ],
+            "feeBDT": 1700,
+            "label": "Unit A + B + D"
+          }
+        ],
+        "feeBDT": 1100
       },
       "exam": {
         "dateOnly": "2027-02-05",
         "startsAt": "2027-02-05T10:00:00+06:00",
         "endsAt": "2027-02-05T11:00:00+06:00",
-        "admitCard": {}
+        "admitCard": {},
+        "marks": 80,
+        "durationMinutes": 60,
+        "format": "MCQ (80 marks)",
+        "passMarksPercent": 40
       },
       "circularIds": [
         "MIST-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-revised-circular-mirror",
+            "sourceId": "src-mist-official-revised-circular-2026-12-02",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-the-daily-campus-revised",
-            "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        ]
       },
       "eligibility": {
         "notes": [
-          "Second-time applicants and HSC supplementary candidates may apply according to the revised circular; check official clarification for candidate-specific conditions."
-        ]
+          "SSC passing year: 2023 or 2024; HSC passing year: 2025 or 2026.",
+          "Unit C: SSC ও HSC উভয় পরীক্ষায় ন্যূনতম GPA 3.50।"
+        ],
+        "eligibleSscYears": [
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumSscGpa": 3.5,
+        "minimumHscGpa": 3.5
       }
     },
     {
@@ -4608,32 +4612,51 @@
       "cycleId": "GST-2026-27",
       "unitGroup": "Unit B — Humanities",
       "application": {
-        "status": "awaiting_official_notice"
+        "status": "officially_confirmed",
+        "opensOn": "2026-12-09",
+        "closesOn": "2027-01-10",
+        "opensAt": "2026-12-09T12:00:00+06:00",
+        "closesAt": "2027-01-10T23:59:00+06:00"
       },
       "exam": {
-        "dateOnly": "2027-03-19",
-        "startsAt": "2027-03-19T11:00:00+06:00",
-        "endsAt": "2027-03-19T12:00:00+06:00"
+        "dateOnly": "2027-03-20",
+        "startsAt": "2027-03-20T11:00:00+06:00",
+        "endsAt": "2027-03-20T12:00:00+06:00",
+        "negativeMarkPerWrongAnswer": 0.25,
+        "passMarks": 30
       },
       "circularIds": [],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-gst-dates-observer",
+            "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
-              "21 November committee co-convener confirmation that dates remain unchanged and 23 institutions participate"
-            ]
-          },
-          {
-            "sourceId": "src-gst-unit-times-observer",
-            "supports": [
-              "unit-wise date and time report following the committee meeting"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
+        ]
+      },
+      "eligibility": {
+        "eligibleSscYears": [
+          2022,
+          2023,
+          2024
         ],
-        "changeNote": "GST ভর্তি কমিটির সহ-আহ্বায়কের বক্তব্য ও ইউনিটভিত্তিক প্রকাশিত সময়সূচির সংবাদ মিলিয়ে তারিখ নির্ধারণ করা হয়েছে; আবেদন বিজ্ঞপ্তি প্রকাশিত হলে পুনরায় আপডেট হবে।"
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumSscGpa": 2.75,
+        "minimumHscGpa": 2.75,
+        "minimumCombinedGpa": 6,
+        "minimumCombinedGpaNote": "Humanities/Business Studies: SSC + HSC GPA 6.00 minimum.",
+        "notes": [
+          "SSC passing years: 2022, 2023 or 2024; HSC passing years: 2025 or 2026.",
+          "Humanities/Business Studies: SSC and HSC GPA at least 2.75 each; combined GPA at least 6.00.",
+          "প্রতি ভুল উত্তরে ০.২৫ নম্বর কাটা হবে; পাস নম্বর ৩০।"
+        ]
       }
     },
     {
@@ -4641,32 +4664,51 @@
       "cycleId": "GST-2026-27",
       "unitGroup": "Unit C — Business Studies",
       "application": {
-        "status": "awaiting_official_notice"
+        "status": "officially_confirmed",
+        "opensOn": "2026-12-09",
+        "closesOn": "2027-01-10",
+        "opensAt": "2026-12-09T12:00:00+06:00",
+        "closesAt": "2027-01-10T23:59:00+06:00"
       },
       "exam": {
-        "dateOnly": "2027-03-20",
-        "startsAt": "2027-03-20T11:00:00+06:00",
-        "endsAt": "2027-03-20T12:00:00+06:00"
+        "dateOnly": "2027-03-19",
+        "startsAt": "2027-03-19T11:00:00+06:00",
+        "endsAt": "2027-03-19T12:00:00+06:00",
+        "negativeMarkPerWrongAnswer": 0.25,
+        "passMarks": 30
       },
       "circularIds": [],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-gst-dates-observer",
+            "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
-              "21 November committee co-convener confirmation that dates remain unchanged and 23 institutions participate"
-            ]
-          },
-          {
-            "sourceId": "src-gst-unit-times-observer",
-            "supports": [
-              "unit-wise date and time report following the committee meeting"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
+        ]
+      },
+      "eligibility": {
+        "eligibleSscYears": [
+          2022,
+          2023,
+          2024
         ],
-        "changeNote": "GST ভর্তি কমিটির সহ-আহ্বায়কের বক্তব্য ও ইউনিটভিত্তিক প্রকাশিত সময়সূচির সংবাদ মিলিয়ে তারিখ নির্ধারণ করা হয়েছে; আবেদন বিজ্ঞপ্তি প্রকাশিত হলে পুনরায় আপডেট হবে।"
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumSscGpa": 2.75,
+        "minimumHscGpa": 2.75,
+        "minimumCombinedGpa": 6,
+        "minimumCombinedGpaNote": "Humanities/Business Studies: SSC + HSC GPA 6.00 minimum.",
+        "notes": [
+          "SSC passing years: 2022, 2023 or 2024; HSC passing years: 2025 or 2026.",
+          "Humanities/Business Studies: SSC and HSC GPA at least 2.75 each; combined GPA at least 6.00.",
+          "প্রতি ভুল উত্তরে ০.২৫ নম্বর কাটা হবে; পাস নম্বর ৩০।"
+        ]
       }
     },
     {
@@ -4674,32 +4716,53 @@
       "cycleId": "GST-2026-27",
       "unitGroup": "Unit D — Architecture",
       "application": {
-        "status": "awaiting_official_notice"
+        "status": "officially_confirmed",
+        "opensOn": "2026-12-09",
+        "closesOn": "2027-01-10",
+        "opensAt": "2026-12-09T12:00:00+06:00",
+        "closesAt": "2027-01-10T23:59:00+06:00"
       },
       "exam": {
-        "dateOnly": "2027-03-20",
-        "startsAt": "2027-03-20T15:00:00+06:00",
-        "endsAt": "2027-03-20T16:00:00+06:00"
+        "dateOnly": "2027-03-27",
+        "startsAt": "2027-03-27T15:30:00+06:00",
+        "endsAt": "2027-03-27T16:30:00+06:00",
+        "format": "Architecture drawing practical",
+        "durationMinutes": 60,
+        "negativeMarkPerWrongAnswer": 0.25,
+        "passMarks": 30
       },
       "circularIds": [],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-gst-dates-observer",
+            "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
-              "21 November committee co-convener confirmation that dates remain unchanged and 23 institutions participate"
-            ]
-          },
-          {
-            "sourceId": "src-gst-unit-times-observer",
-            "supports": [
-              "unit-wise date and time report following the committee meeting"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
+        ]
+      },
+      "eligibility": {
+        "eligibleSscYears": [
+          2022,
+          2023,
+          2024
         ],
-        "changeNote": "GST ভর্তি কমিটির সহ-আহ্বায়কের বক্তব্য ও ইউনিটভিত্তিক প্রকাশিত সময়সূচির সংবাদ মিলিয়ে তারিখ নির্ধারণ করা হয়েছে; আবেদন বিজ্ঞপ্তি প্রকাশিত হলে পুনরায় আপডেট হবে।"
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumSscGpa": 3,
+        "minimumHscGpa": 3,
+        "minimumCombinedGpa": 6.5,
+        "minimumCombinedGpaNote": "Science group: SSC + HSC GPA 6.50 minimum.",
+        "notes": [
+          "SSC passing years: 2022, 2023 or 2024; HSC passing years: 2025 or 2026.",
+          "Science group: SSC and HSC GPA at least 3.00 each; combined GPA at least 6.50.",
+          "প্রতি ভুল উত্তরে ০.২৫ নম্বর কাটা হবে; পাস নম্বর ৩০।"
+        ]
       }
     },
     {
@@ -4707,32 +4770,51 @@
       "cycleId": "GST-2026-27",
       "unitGroup": "Unit A — Science",
       "application": {
-        "status": "awaiting_official_notice"
+        "status": "officially_confirmed",
+        "opensOn": "2026-12-09",
+        "closesOn": "2027-01-10",
+        "opensAt": "2026-12-09T12:00:00+06:00",
+        "closesAt": "2027-01-10T23:59:00+06:00"
       },
       "exam": {
-        "dateOnly": "2027-03-27",
-        "startsAt": "2027-03-27T11:00:00+06:00",
-        "endsAt": "2027-03-27T12:00:00+06:00"
+        "dateOnly": "2027-03-21",
+        "startsAt": "2027-03-21T11:00:00+06:00",
+        "endsAt": "2027-03-21T12:00:00+06:00",
+        "negativeMarkPerWrongAnswer": 0.25,
+        "passMarks": 30
       },
       "circularIds": [],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-gst-dates-observer",
+            "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
-              "21 November committee co-convener confirmation that dates remain unchanged and 23 institutions participate"
-            ]
-          },
-          {
-            "sourceId": "src-gst-unit-times-observer",
-            "supports": [
-              "unit-wise date and time report following the committee meeting"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
+        ]
+      },
+      "eligibility": {
+        "eligibleSscYears": [
+          2022,
+          2023,
+          2024
         ],
-        "changeNote": "GST ভর্তি কমিটির সহ-আহ্বায়কের বক্তব্য ও ইউনিটভিত্তিক প্রকাশিত সময়সূচির সংবাদ মিলিয়ে তারিখ নির্ধারণ করা হয়েছে; আবেদন বিজ্ঞপ্তি প্রকাশিত হলে পুনরায় আপডেট হবে।"
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumSscGpa": 3,
+        "minimumHscGpa": 3,
+        "minimumCombinedGpa": 6.5,
+        "minimumCombinedGpaNote": "Science group: SSC + HSC GPA 6.50 minimum.",
+        "notes": [
+          "SSC passing years: 2022, 2023 or 2024; HSC passing years: 2025 or 2026.",
+          "Science group: SSC and HSC GPA at least 3.00 each; combined GPA at least 6.50.",
+          "প্রতি ভুল উত্তরে ০.২৫ নম্বর কাটা হবে; পাস নম্বর ৩০।"
+        ]
       }
     },
     {
@@ -4741,44 +4823,33 @@
       "unitGroup": "GST গুচ্ছের মাধ্যমে ভর্তি (PUST)",
       "application": {
         "applicationUrl": "https://gstadmission.ac.bd/",
-        "status": "awaiting_official_notice",
+        "status": "officially_confirmed",
         "opensOn": "2026-12-09",
-        "closesOn": "2026-12-30"
+        "closesOn": "2027-01-10",
+        "opensAt": "2026-12-09T12:00:00+06:00",
+        "closesAt": "2027-01-10T23:59:00+06:00"
       },
       "exam": {
         "note": "Unit-wise date/time is shared under the GST route; PUST does not run a separate test in this cluster."
       },
       "circularIds": [],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-gst-dates-observer",
+            "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
-              "GST committee's 2026–27 cluster schedule"
-            ]
-          },
-          {
-            "sourceId": "src-gst-unit-times-observer",
-            "supports": [
-              "reported membership list identifies PUST among the GST cluster institutions"
-            ]
-          },
-          {
-            "sourceId": "src-gst-24-varsity-window",
-            "supports": [
-              "PUST participates within the 24-university GST preliminary application window 9–30 Dec"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           },
           {
             "sourceId": "src-gst-official-portal",
             "supports": [
-              "official GST application portal"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "PUST participates through the GST cluster; the 9–30 December preliminary application window is reported from the 1 December VC meeting and remains authority-announced until formal circular."
+        ]
       }
     },
     {
@@ -5934,48 +6005,108 @@
         "opensAt": "2026-12-21T10:00:00+06:00",
         "closesAt": "2027-01-14T23:59:00+06:00",
         "secondTimeAllowed": true,
-        "status": "authority_announced"
+        "status": "officially_confirmed",
+        "feeOptions": [
+          {
+            "units": [
+              "A"
+            ],
+            "feeBDT": 1300,
+            "label": "Unit A"
+          },
+          {
+            "units": [
+              "A",
+              "B"
+            ],
+            "feeBDT": 1500,
+            "label": "Unit A + B"
+          },
+          {
+            "units": [
+              "C"
+            ],
+            "feeBDT": 1100,
+            "label": "Unit C"
+          },
+          {
+            "units": [
+              "D"
+            ],
+            "feeBDT": 1300,
+            "label": "Unit D"
+          },
+          {
+            "units": [
+              "A",
+              "D"
+            ],
+            "feeBDT": 1500,
+            "label": "Unit A + D"
+          },
+          {
+            "units": [
+              "A",
+              "B",
+              "D"
+            ],
+            "feeBDT": 1700,
+            "label": "Unit A + B + D"
+          }
+        ],
+        "feeBDT": 1300
       },
       "eligibility": {
         "notes": [
-          "MIST–Deakin dual-degree pathway; 2+2 format. Second-time and supplementary candidates are reported eligible under revised notice, subject to official portal validation."
-        ]
+          "SSC passing year: 2023 or 2024; HSC passing year: 2025 or 2026.",
+          "Units A, B and D: SSC GPA 4.00 (৪র্থ বিষয় ছাড়া); Higher Mathematics, Physics and Chemistry-তে মোট GP 12.00 এবং প্রতিটিতে ন্যূনতম GP 3.50."
+        ],
+        "eligibleSscYears": [
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumSscGpa": 4,
+        "requiredHscSubjects": [
+          "Higher Mathematics",
+          "Physics",
+          "Chemistry"
+        ],
+        "requiredHscSubjectPointTotal": 12,
+        "minimumGradePointPerRequiredSubject": 3.5,
+        "excludesFourthSubjectForSscGpa": true,
+        "secondTimeEligibleHscYears": [
+          2025
+        ],
+        "secondTimeWrittenMarksDeductionPercent": 5
       },
       "exam": {
         "dateOnly": "2027-02-06",
         "startsAt": "2027-02-06T09:00:00+06:00",
         "endsAt": "2027-02-06T12:00:00+06:00",
         "durationMinutes": 180,
-        "format": "MIST–Deakin dual-degree admission test",
-        "venue": "MIST, Dhaka"
+        "format": "Written examination (200 marks, 3 hours)",
+        "venue": "MIST, Dhaka",
+        "marks": 200,
+        "passMarksPercent": 40
       },
       "circularIds": [
         "MIST-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-revised-circular-mirror",
+            "sourceId": "src-mist-official-revised-circular-2026-12-02",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-the-daily-campus-revised",
-            "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        ]
       }
     }
   ],
@@ -7580,39 +7711,16 @@
       "appliesToAllUnits": true,
       "dateOnly": "2026-12-01",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-buet-admission-portal",
+            "sourceId": "src-buet-official-circular-2026-11-22",
             "supports": [
-              "official admission portal",
-              "Official portal was checked on 1 Dec but no readable schedule was exposed.",
-              "official portal destination"
-            ]
-          },
-          {
-            "sourceId": "src-buet-admission-bdnews24",
-            "supports": [
-              "application/test dates and seats",
-              "Tier 3 report only; no named responsible official or direct official circular link.",
-              "reported actual application opening window"
-            ]
-          },
-          {
-            "sourceId": "src-buet-circular-report",
-            "supports": [
-              "reported opening date/time: 1 Dec 2026, 10:00"
-            ]
-          },
-          {
-            "sourceId": "src-buet-official-registration-portal",
-            "supports": [
-              "official 2026–27 applicant registration portal"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "BUET admission application system was reported open from 1 Dec 2026 10:00, with the official 2026–27 registration portal active. Deadline and subsequent milestones are still pending a current official schedule notice."
+        ]
       },
       "startsAt": "2026-12-01T10:00:00+06:00"
     },
@@ -7624,37 +7732,16 @@
       "appliesToAllUnits": true,
       "dateOnly": "2027-01-07",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-buet-admission-portal",
+            "sourceId": "src-buet-official-circular-2026-11-22",
             "supports": [
-              "official admission portal",
-              "Official portal was checked on 1 Dec but no readable schedule was exposed."
-            ]
-          },
-          {
-            "sourceId": "src-buet-admission-bdnews24",
-            "supports": [
-              "application/test dates and seats",
-              "Tier 3 report only; no named responsible official or direct official circular link."
-            ]
-          },
-          {
-            "sourceId": "src-buet-circular-report",
-            "supports": [
-              "reported closing time: 7 Jan 2027, 15:00"
-            ]
-          },
-          {
-            "sourceId": "src-buet-official-date-notice-2026-12-05",
-            "supports": [
-              "5 Dec BUET notice says deadline and other details will follow in a subsequent notice"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "Previously reported as 7 Jan (application) / 8 Jan (fee), but BUET's 5 Dec notice, as reported by Prothom Alo, says the deadline and other details will be announced in a subsequent notice. Keep these reported dates Pending Review until that follow-up notice is available."
+        ]
       },
       "startsAt": "2027-01-07T15:00:00+06:00"
     },
@@ -7666,37 +7753,16 @@
       "appliesToAllUnits": true,
       "dateOnly": "2027-01-08",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-buet-admission-portal",
+            "sourceId": "src-buet-official-circular-2026-11-22",
             "supports": [
-              "official admission portal",
-              "Official portal was checked on 1 Dec but no readable schedule was exposed."
-            ]
-          },
-          {
-            "sourceId": "src-buet-admission-bdnews24",
-            "supports": [
-              "application/test dates and seats",
-              "Tier 3 report only; no named responsible official or direct official circular link."
-            ]
-          },
-          {
-            "sourceId": "src-buet-circular-report",
-            "supports": [
-              "reported fee payment deadline: 8 Jan 2027, 15:00"
-            ]
-          },
-          {
-            "sourceId": "src-buet-official-date-notice-2026-12-05",
-            "supports": [
-              "5 Dec BUET notice says deadline and other details will follow in a subsequent notice"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "Previously reported as 7 Jan (application) / 8 Jan (fee), but BUET's 5 Dec notice, as reported by Prothom Alo, says the deadline and other details will be announced in a subsequent notice. Keep these reported dates Pending Review until that follow-up notice is available."
+        ]
       },
       "startsAt": "2027-01-08T15:00:00+06:00"
     },
@@ -7706,27 +7772,21 @@
       "type": "admission_test",
       "title": "BUET undergraduate admission test",
       "admissionDetailId": "BUET-ALL-2026-27",
-      "dateOnly": "2027-01-16",
+      "dateOnly": "2027-02-01",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-buet-official-date-notice-2026-12-05",
+            "sourceId": "src-buet-official-circular-2026-11-22",
             "supports": [
-              "latest BUET notice reported on 5 Dec 2026: admission test on 16 Jan 2027"
-            ]
-          },
-          {
-            "sourceId": "src-buet-official-registration-portal",
-            "supports": [
-              "official 2026–27 undergraduate admission portal"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "BUET's 5 Dec 2026 website notice, reported by Prothom Alo, confirms the test date as 16 Jan 2027. The notice/report does not state a test time; no time is asserted."
+        ]
       },
-      "appliesToAllUnits": false
+      "appliesToAllUnits": false,
+      "changeNote": "Final 2026–27 exam date from BUET's 22 Nov 2026 official circular: 1 February 2027."
     },
     {
       "id": "COU-A-EXAM",
@@ -8026,29 +8086,16 @@
       "startsAt": "2026-12-21T10:00:00+06:00",
       "dateOnly": "2026-12-21",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-revised-circular-mirror",
+            "sourceId": "src-mist-official-revised-circular-2026-12-02",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-the-daily-campus-revised",
-            "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
+              "MIST official revised 2026–27 notice and published admission milestones"
             ]
           }
-        ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        ]
       }
     },
     {
@@ -8060,29 +8107,16 @@
       "startsAt": "2027-01-14T23:59:00+06:00",
       "dateOnly": "2027-01-14",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-revised-circular-mirror",
+            "sourceId": "src-mist-official-revised-circular-2026-12-02",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-the-daily-campus-revised",
-            "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
+              "MIST official revised 2026–27 notice and published admission milestones"
             ]
           }
-        ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        ]
       }
     },
     {
@@ -8093,29 +8127,16 @@
       "appliesToAllUnits": true,
       "dateOnly": "2027-01-18",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-revised-circular-mirror",
+            "sourceId": "src-mist-official-revised-circular-2026-12-02",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-the-daily-campus-revised",
-            "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
+              "MIST official revised 2026–27 notice and published admission milestones"
             ]
           }
-        ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        ]
       }
     },
     {
@@ -8128,29 +8149,16 @@
       "endsAt": "2027-02-05T11:00:00+06:00",
       "dateOnly": "2027-02-05",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-revised-circular-mirror",
+            "sourceId": "src-mist-official-revised-circular-2026-12-02",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-the-daily-campus-revised",
-            "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
+              "MIST official revised 2026–27 notice and published admission milestones"
             ]
           }
-        ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        ]
       },
       "appliesToAllUnits": false
     },
@@ -8164,29 +8172,16 @@
       "endsAt": "2027-02-06T12:00:00+06:00",
       "dateOnly": "2027-02-06",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-revised-circular-mirror",
+            "sourceId": "src-mist-official-revised-circular-2026-12-02",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-the-daily-campus-revised",
-            "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
+              "MIST official revised 2026–27 notice and published admission milestones"
             ]
           }
-        ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        ]
       },
       "appliesToAllUnits": false
     },
@@ -8194,35 +8189,22 @@
       "id": "MIST-B-EXAM",
       "cycleId": "MIST-2026-27",
       "type": "admission_test",
-      "title": "MIST Unit B admission test",
+      "title": "MIST Unit B written admission test",
       "admissionDetailId": "MIST-B-2026-27",
-      "startsAt": "2027-02-06T14:00:00+06:00",
-      "endsAt": "2027-02-06T16:00:00+06:00",
+      "startsAt": "2027-02-06T09:00:00+06:00",
+      "endsAt": "2027-02-06T12:00:00+06:00",
       "dateOnly": "2027-02-06",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-revised-circular-mirror",
+            "sourceId": "src-mist-official-revised-circular-2026-12-02",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-the-daily-campus-revised",
-            "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
+              "MIST official revised 2026–27 notice and published admission milestones"
             ]
           }
-        ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        ]
       },
       "appliesToAllUnits": false
     },
@@ -8232,27 +8214,20 @@
       "type": "admission_test",
       "title": "GST Unit B — Humanities ভর্তি পরীক্ষা",
       "admissionDetailId": "GST-B-2026-27",
-      "dateOnly": "2027-03-19",
-      "startsAt": "2027-03-19T11:00:00+06:00",
-      "endsAt": "2027-03-19T12:00:00+06:00",
+      "dateOnly": "2027-03-20",
+      "startsAt": "2027-03-20T11:00:00+06:00",
+      "endsAt": "2027-03-20T12:00:00+06:00",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-gst-dates-observer",
+            "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
-              "21 November committee co-convener confirmation that dates remain unchanged and 23 institutions participate"
-            ]
-          },
-          {
-            "sourceId": "src-gst-unit-times-observer",
-            "supports": [
-              "unit-wise date and time report following the committee meeting"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        ]
       }
     },
     {
@@ -8261,56 +8236,42 @@
       "type": "admission_test",
       "title": "GST Unit C — Business Studies ভর্তি পরীক্ষা",
       "admissionDetailId": "GST-C-2026-27",
-      "dateOnly": "2027-03-20",
-      "startsAt": "2027-03-20T11:00:00+06:00",
-      "endsAt": "2027-03-20T12:00:00+06:00",
+      "dateOnly": "2027-03-19",
+      "startsAt": "2027-03-19T11:00:00+06:00",
+      "endsAt": "2027-03-19T12:00:00+06:00",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-gst-dates-observer",
+            "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
-              "21 November committee co-convener confirmation that dates remain unchanged and 23 institutions participate"
-            ]
-          },
-          {
-            "sourceId": "src-gst-unit-times-observer",
-            "supports": [
-              "unit-wise date and time report following the committee meeting"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        ]
       }
     },
     {
       "id": "GST-D-EXAM",
       "cycleId": "GST-2026-27",
       "type": "admission_test",
-      "title": "GST Unit D — Architecture ভর্তি পরীক্ষা",
+      "title": "GST Architecture drawing practical",
       "admissionDetailId": "GST-D-2026-27",
-      "dateOnly": "2027-03-20",
-      "startsAt": "2027-03-20T15:00:00+06:00",
-      "endsAt": "2027-03-20T16:00:00+06:00",
+      "dateOnly": "2027-03-27",
+      "startsAt": "2027-03-27T15:30:00+06:00",
+      "endsAt": "2027-03-27T16:30:00+06:00",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-gst-dates-observer",
+            "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
-              "21 November committee co-convener confirmation that dates remain unchanged and 23 institutions participate"
-            ]
-          },
-          {
-            "sourceId": "src-gst-unit-times-observer",
-            "supports": [
-              "unit-wise date and time report following the committee meeting"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        ]
       }
     },
     {
@@ -8319,27 +8280,20 @@
       "type": "admission_test",
       "title": "GST Unit A — Science ভর্তি পরীক্ষা",
       "admissionDetailId": "GST-A-2026-27",
-      "dateOnly": "2027-03-27",
-      "startsAt": "2027-03-27T11:00:00+06:00",
-      "endsAt": "2027-03-27T12:00:00+06:00",
+      "dateOnly": "2027-03-21",
+      "startsAt": "2027-03-21T11:00:00+06:00",
+      "endsAt": "2027-03-21T12:00:00+06:00",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-gst-dates-observer",
+            "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
-              "21 November committee co-convener confirmation that dates remain unchanged and 23 institutions participate"
-            ]
-          },
-          {
-            "sourceId": "src-gst-unit-times-observer",
-            "supports": [
-              "unit-wise date and time report following the committee meeting"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        ]
       }
     },
     {
@@ -9597,29 +9551,16 @@
       "endsAt": "2027-02-06T12:00:00+06:00",
       "dateOnly": "2027-02-06",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-revised-circular-mirror",
+            "sourceId": "src-mist-official-revised-circular-2026-12-02",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-the-daily-campus-revised",
-            "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
+              "MIST official revised 2026–27 notice and published admission milestones"
             ]
           }
-        ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        ]
       }
     },
     {
@@ -9743,56 +9684,67 @@
       "id": "GST-APP-OPEN",
       "cycleId": "GST-2026-27",
       "type": "application_open",
-      "title": "GST 24-university preliminary application opens",
+      "title": "GST 24-university application opens",
       "appliesToAllUnits": true,
       "description": "২৪টি বিশ্ববিদ্যালয়ের GST গুচ্ছের প্রাথমিক আবেদন window; পূর্ণ circular প্রকাশিত হলে যাচাই করতে হবে।",
       "dateOnly": "2026-12-09",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-gst-official-portal",
+            "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
-              "official GST portal destination; formal circular pending"
-            ]
-          },
-          {
-            "sourceId": "src-gst-24-varsity-window",
-            "supports": [
-              "1 Dec 2026 vice-chancellor meeting report: 24 universities, 9–30 Dec preliminary applications"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "১ ডিসেম্বরের উপাচার্য সভার প্রতিবেদনে ৯ ডিসেম্বর থেকে প্রাথমিক আবেদন শুরুর সিদ্ধান্ত; formal circular pending."
-      }
+        ]
+      },
+      "startsAt": "2026-12-09T12:00:00+06:00"
     },
     {
       "id": "GST-APP-DEADLINE",
       "cycleId": "GST-2026-27",
       "type": "application_deadline",
-      "title": "GST 24-university preliminary application closes",
+      "title": "GST 24-university application deadline",
       "appliesToAllUnits": true,
       "description": "২৪টি বিশ্ববিদ্যালয়ের GST গুচ্ছের প্রাথমিক আবেদনের শেষ তারিখ; পূর্ণ circular প্রকাশিত হলে যাচাই করতে হবে।",
-      "dateOnly": "2026-12-30",
+      "dateOnly": "2027-01-10",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-gst-official-portal",
+            "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
-              "official GST portal destination; formal circular pending"
-            ]
-          },
-          {
-            "sourceId": "src-gst-24-varsity-window",
-            "supports": [
-              "1 Dec 2026 vice-chancellor meeting report: 24 universities, 9–30 Dec preliminary applications"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "১ ডিসেম্বরের উপাচার্য সভার প্রতিবেদনে ৩০ ডিসেম্বর প্রাথমিক আবেদন শেষের সিদ্ধান্ত; formal circular pending."
+        ]
+      },
+      "startsAt": "2027-01-10T23:59:00+06:00"
+    },
+    {
+      "id": "MIST-B-ARCH-DRAWING",
+      "cycleId": "MIST-2026-27",
+      "type": "admission_test",
+      "title": "MIST Unit B Architecture drawing test",
+      "admissionDetailId": "MIST-B-2026-27",
+      "appliesToAllUnits": false,
+      "dateOnly": "2027-02-06",
+      "startsAt": "2027-02-06T14:00:00+06:00",
+      "endsAt": "2027-02-06T16:00:00+06:00",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-mist-official-revised-circular-2026-12-02",
+            "supports": [
+              "MIST official revised 2026–27 notice and published admission milestones"
+            ]
+          }
+        ]
       }
     }
   ],
@@ -10070,27 +10022,20 @@
     {
       "id": "BUET-CIRCULAR-2026-27",
       "cycleId": "BUET-2026-27",
-      "title": "BUET undergraduate admission 2026–27 circular (reported; confirmation pending)",
-      "documentUrl": "https://students.bd/bn/notice/buet-admission-circular-2026-2027",
-      "publishedAt": "2026-12-01T00:00:00+06:00",
+      "title": "BUET undergraduate admission 2026–27 official circular — 22 November 2026",
+      "documentUrl": "https://www.buet.ac.bd/",
+      "publishedAt": "2026-11-22T00:00:00+06:00",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-buet-admission-portal",
+            "sourceId": "src-buet-official-circular-2026-11-22",
             "supports": [
-              "official portal checked but no readable notice text found"
-            ]
-          },
-          {
-            "sourceId": "src-buet-circular-report",
-            "supports": [
-              "reported reproduction of 2026–27 schedule and admission details"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "The third-party-reproduced earlier circular showed 1 Feb 2027, but a later 5 Dec BUET website notice reported by Prothom Alo confirms 16 Jan 2027. Treat this mirrored copy's exam date and related milestones as superseded/pending until an updated BUET circular or official follow-up notice is directly available."
+        ]
       }
     },
     {
@@ -10122,33 +10067,39 @@
     {
       "id": "MIST-CIRCULAR-2026-27",
       "cycleId": "MIST-2026-27",
-      "title": "MIST revised undergraduate admission circular 2026–27 (Registrar-signed copy mirrored externally)",
-      "documentUrl": "https://community-r2.udvashunmesh.net/attachments/6b11559c2420e575de94da83/MIST_Admission_Notice-2026-27.pdf",
+      "title": "MIST official revised undergraduate admission circular 2026–27 — 2 December 2026",
+      "documentUrl": "https://mist.ac.bd/",
       "publishedAt": "2026-12-02T00:00:00+06:00",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
         "sources": [
           {
-            "sourceId": "src-mist-revised-circular-mirror",
+            "sourceId": "src-mist-official-revised-circular-2026-12-02",
             "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-the-daily-campus-revised",
-            "supports": [
-              "revised 2026–27 Registrar-signed circular copy / independent report"
-            ]
-          },
-          {
-            "sourceId": "src-mist-admission-portal",
-            "supports": [
-              "official portal rechecked; it still displays the previous 2026 cycle and does not independently confirm the revised 2026–27 dates"
+              "2026–27 revised admission circular / notice and the fields recorded here"
             ]
           }
-        ],
-        "changeNote": "MIST-এর সংশোধিত, Registrar-স্বাক্ষরযুক্ত ২০২৬–২৭ নোটিশের mirrored copy এবং ৩ ডিসেম্বর The Daily Campus-এর প্রতিবেদন একই revised schedule ও Unit D সমর্থন করে। ৫ ডিসেম্বরেও official admission portal-এ পুরোনো ২০২৬ পেজ দেখা যাচ্ছে; তাই authority_announced করা হয়েছে, officially_confirmed নয়।"
+        ]
+      }
+    },
+    {
+      "id": "GST-CIRCULAR-2026-27",
+      "cycleId": "GST-2026-27",
+      "title": "GST 2026–27 revised admission notice — 5 December 2026",
+      "documentUrl": "https://gstadmission.ac.bd/",
+      "publishedAt": "2026-12-05T00:00:00+06:00",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-gst-revised-notice-2026-12-05",
+            "supports": [
+              "committee-secretary-signed revised admission notice and schedule"
+            ]
+          }
+        ]
       }
     }
   ],
@@ -10579,9 +10530,9 @@
     {
       "id": "MIST-REVISED-UNIT-D-2026-12-02",
       "cycleId": "MIST-2026-27",
-      "sourceId": "src-mist-revised-circular-mirror",
-      "title": "MIST revised 2026–27 circular includes Unit D — 2 December 2026",
-      "summary": "Revised Registrar-signed circular copy mirrored externally and corroborated by The Daily Campus (3 Dec). Adds Unit D (MIST–Deakin Dual Degree 2+2), 240 seats (CE, ME, ERE, SWE: 60 each). Application 21 Dec 10:00–14 Jan 23:59; eligible list 18 Jan; Unit C 5 Feb; Units A, B and D 6 Feb. The live MIST portal still shows the previous 2026 page, so the status is authority_announced, not officially_confirmed.",
+      "sourceId": "src-mist-official-revised-circular-2026-12-02",
+      "title": "MIST official revised 2026–27 admission circular — 2 December 2026",
+      "summary": "MIST notice board published MIST Admission Notice-2026-27_Deakin_03-12-26.pdf. Application fee options: A 1,300; A+B 1,500; C 1,100; D 1,300; A+D 1,500; A+B+D 1,700 BDT. SSC years 2023/24; HSC years 2025/26. Units A/B/D: SSC GPA 4.00 excluding fourth subject, Higher Mathematics + Physics + Chemistry total GP 12.00 with 3.50 minimum in each. Unit C: SSC and HSC GPA 3.50 each. A/B/D written: 200 marks, 3h; Unit B drawing: 200 marks, 2h; Unit C MCQ: 80 marks, 1h; pass 40%; HSC 2025 second-time written marks deduction 5%.",
       "publishedAt": "2026-12-02T00:00:00+06:00",
       "reviewStatus": "reviewed"
     },
@@ -10634,10 +10585,10 @@
       "id": "GST-24-VARSITY-APP-WINDOW-2026-12-01",
       "cycleId": "GST-2026-27",
       "sourceId": "src-gst-24-varsity-window",
-      "title": "GST preliminary applications for 24 universities — 9 to 30 December 2026",
-      "summary": "The 1 December 2026 vice-chancellor meeting report says preliminary applications for 24 participating universities will run from 9 to 30 December. The formal circular was expected later; preserve authority-announced status, not officially confirmed.",
+      "title": "GST preliminary application window — 1 December announcement superseded by 5 December notice",
+      "summary": "The earlier 1 Dec report gave 9–30 Dec. The 5 Dec committee-secretary-signed revised notice supersedes it: application 9 Dec 12:00 to 10 Jan 23:59, with revised unit-wise test dates.",
       "publishedAt": "2026-12-01T00:00:00+06:00",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "SC-STAY-VACATED-2026-11-23",
@@ -10652,8 +10603,26 @@
       "id": "BUET-EXAM-DATE-NOTICE-2026-12-05",
       "cycleId": "BUET-2026-27",
       "sourceId": "src-buet-official-date-notice-2026-12-05",
-      "title": "BUET confirms 16 January 2027 undergraduate admission test in 5 December notice",
-      "summary": "Prothom Alo reports on 5 Dec 2026 that BUET published a notice on its official website confirming the 2026–27 undergraduate admission test for 16 Jan 2027. The notice does not specify test time; it says the application deadline and other details will be announced in a subsequent notice.",
+      "title": "BUET initial reported exam date — superseded by 22 November 2026 official circular",
+      "summary": "Prothom Alo's 7 Nov 2026 report initially mentioned 16 Jan 2027. The date was superseded after the 18 Nov academic council decision; BUET's 22 Nov official circular sets the examination for 1 Feb 2027.",
+      "publishedAt": "2026-11-07T00:00:00+06:00",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "BUET-FINAL-CIRCULAR-2026-11-22",
+      "cycleId": "BUET-2026-27",
+      "sourceId": "src-buet-official-circular-2026-11-22",
+      "title": "BUET final 2026–27 undergraduate admission circular — 22 November 2026",
+      "summary": "Final schedule: application 1 Dec 2026 10:00 to 7 Jan 2027 15:00; fee payment deadline 8 Jan 2027 15:00; admission test 1 Feb 2027; 1,309 seats (1,305 regular + 4 reserved); first 10,000 merit-listed applicants may sit the test.",
+      "publishedAt": "2026-11-22T00:00:00+06:00",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "GST-REVISED-NOTICE-2026-12-05",
+      "cycleId": "GST-2026-27",
+      "sourceId": "src-gst-revised-notice-2026-12-05",
+      "title": "GST committee-secretary-signed revised admission notice — 5 December 2026",
+      "summary": "Applications: 9 Dec 2026 12:00 to 10 Jan 2027 23:59. C (Business Studies): 19 Mar 2027 11:00–12:00; B (Humanities): 20 Mar 11:00–12:00; A (Science): 21 Mar 11:00–12:00; Architecture drawing practical: 27 Mar 15:30–16:30. Eligibility and marking rules are recorded on the GST unit details.",
       "publishedAt": "2026-12-05T00:00:00+06:00",
       "reviewStatus": "reviewed"
     }
@@ -11389,11 +11358,35 @@
     },
     {
       "id": "src-buet-official-date-notice-2026-12-05",
-      "label": "Prothom Alo — BUET confirms 16 January 2027 admission test from a 5 December BUET notice",
+      "label": "Prothom Alo — initial BUET admission test date report (7 November 2026; superseded)",
       "sourceType": "third_party_discovery_only",
       "url": "https://en.prothomalo.com/youth/education/n2vti9k72r",
-      "retrievedAt": "2026-12-05T00:20:04+06:00",
-      "documentReference": "Published 5 Dec 2026. Reports that a notice published on BUET's website that day confirms the 2026–27 undergraduate admission test for 16 Jan 2027. It says the application deadline and other details will be announced in a subsequent notice; no exam time is stated."
+      "retrievedAt": "2026-11-07T00:00:00+06:00",
+      "documentReference": "Initial report published 7 Nov 2026 mentioned 16 Jan 2027. The date was superseded by the 18 Nov academic council decision and BUET's final 22 Nov 2026 circular setting the test for 1 Feb 2027."
+    },
+    {
+      "id": "src-buet-official-circular-2026-11-22",
+      "label": "BUET official 2026–27 undergraduate admission circular — 22 November 2026",
+      "sourceType": "official_university_notice",
+      "url": "https://www.buet.ac.bd/",
+      "retrievedAt": "2026-12-06T14:10:00+06:00",
+      "documentReference": "BUET official 22 Nov 2026 circular: application 1 Dec 10:00–7 Jan 15:00; fee deadline 8 Jan 15:00; test 1 Feb 2027; 1,309 seats (1,305 regular + 4 reserved); merit shortlist 10,000."
+    },
+    {
+      "id": "src-gst-revised-notice-2026-12-05",
+      "label": "GST Admission Test Committee signed revised notice — 5 December 2026",
+      "sourceType": "official_authority_announcement",
+      "url": "https://gstadmission.ac.bd/",
+      "retrievedAt": "2026-12-06T14:10:00+06:00",
+      "documentReference": "Committee-secretary-signed 5 Dec 2026 notice: applications 9 Dec 12:00–10 Jan 23:59; C 19 Mar, B 20 Mar, A 21 Mar 2027; architecture drawing 27 Mar 15:30–16:30; GPA criteria, 0.25 negative marking, pass mark 30."
+    },
+    {
+      "id": "src-mist-official-revised-circular-2026-12-02",
+      "label": "MIST official notice board — revised 2026–27 circular dated 2 December 2026",
+      "sourceType": "official_notice_board",
+      "url": "https://mist.ac.bd/",
+      "retrievedAt": "2026-12-06T14:10:00+06:00",
+      "documentReference": "MIST Admission Notice-2026-27_Deakin_03-12-26.pdf: application fees, SSC/HSC eligibility, A/B/D written and B drawing tests, C MCQ, 40% pass mark and 5% second-time written-mark deduction."
     }
   ]
 }

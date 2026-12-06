@@ -50,7 +50,7 @@ if (!data.notices.find(x => x.id === "BUTEX-APPLICATION-START-POSTPONED-2026-27"
 }
 if (event("COU-APP-OPEN")?.dateOnly !== "2026-12-10" || event("COU-APP-OPEN")?.verification?.status !== "officially_confirmed") throw new Error("Comilla University official application-start announcement is missing or mislabelled.");
 if (event("COU-APP-DEADLINE")?.dateOnly !== "2026-12-31" || event("COU-A-EXAM")?.dateOnly !== "2027-02-05" || event("COU-B-EXAM")?.dateOnly !== "2027-02-06" || event("COU-C-EXAM")?.dateOnly !== "2027-02-07") throw new Error("CoU official application or unit exam dates are missing.");
-if (event("BUET-EXAM")?.dateOnly !== "2027-01-16" || event("BUET-EXAM")?.verification?.status !== "authority_announced" || event("BUET-EXAM")?.startsAt || event("BUET-APP-OPEN")?.dateOnly !== "2026-12-01") throw new Error("BUET 5 December notice exam date or application opening is missing.");
+if (event("BUET-EXAM")?.dateOnly !== "2027-02-01" || event("BUET-EXAM")?.verification?.status !== "officially_confirmed" || event("BUET-EXAM")?.startsAt || event("BUET-APP-OPEN")?.dateOnly !== "2026-12-01") throw new Error("BUET final 22 November circular exam date or application opening is missing.");
 if (event("CU-APP-OPEN")?.dateOnly !== "2026-12-10" || event("CU-B-EXAM")?.dateOnly !== "2027-02-05" || event("CU-D1-EXAM")?.dateOnly !== "2027-02-08") throw new Error("CU revised dates are missing.");
 if (event("KU-A-EXAM")?.dateOnly !== "2027-02-04" || event("KU-D-EXAM")?.dateOnly !== "2027-02-05") throw new Error("Khulna University revised dates are missing.");
 if (event("SUST-EXAM-DAY-1")?.dateOnly !== "2027-01-17" || event("SUST-EXAM-DAY-2")?.dateOnly !== "2027-01-18") throw new Error("SUST revised exam dates are missing.");
@@ -62,7 +62,7 @@ if (ruetDetail?.application?.opensAt !== "2026-12-12T10:00:00+06:00" || ruetDeta
 }
 if (event("MBBS-EXAM")?.dateOnly !== "2026-12-18" || event("BDS-EXAM")?.dateOnly !== "2026-12-18") throw new Error("Medical/dental test date announcement is missing.");
 if (event("MBBS-APP-DEADLINE")?.type !== "application_deadline" || event("BDS-APP-DEADLINE")?.type !== "application_deadline" || event("MBBS-FEE-DEADLINE")?.type !== "fee_payment_deadline" || event("BDS-FEE-DEADLINE")?.type !== "fee_payment_deadline") throw new Error("Medical/dental application and fee deadlines must have distinct event types.");
-if (event("GST-B-EXAM")?.dateOnly !== "2027-03-19" || event("GST-A-EXAM")?.dateOnly !== "2027-03-27") throw new Error("GST unit-wise test dates are missing.");
+if (event("GST-C-EXAM")?.dateOnly !== "2027-03-19" || event("GST-B-EXAM")?.dateOnly !== "2027-03-20" || event("GST-A-EXAM")?.dateOnly !== "2027-03-21" || event("GST-D-EXAM")?.dateOnly !== "2027-03-27") throw new Error("GST revised unit-wise test dates are missing.");
 if (event("CUET-EXAM-TENTATIVE")?.verification?.status !== "tentative") throw new Error("CUET probable date must remain tentative.");
 if (event("KUET-APP-OPEN")?.startsAt !== "2026-11-10T10:00:00+06:00" || event("KUET-APP-DEADLINE")?.startsAt !== "2026-12-10T17:00:00+06:00") throw new Error("KUET official application window is incomplete.");
 if (event("KUET-ELIGIBLE-LIST")?.dateOnly !== "2026-12-20") throw new Error("KUET eligible-candidate list date is missing.");
@@ -89,8 +89,8 @@ if (data.notices.find(x => x.id === "JnU-ADMISSION-CIRCULAR-REVIEW-2026-27")?.re
 if (data.admissionDetails.filter(x => x.cycleId === "RU-2026-27").some(x => x.verification?.status !== "pending_review") || data.admissionDetails.filter(x => x.cycleId === "DU-2026-27").some(x => x.verification?.status !== "officially_confirmed")) throw new Error("DU unit guidelines must be confirmed, while RU department-specific conditions remain Pending Review.");
 
 
-if (data.universities.find(x => x.id === "MIST")?.verification?.status !== "authority_announced" || data.admissionCycles.find(x => x.id === "MIST-2026-27")?.verification?.status !== "authority_announced") throw new Error("MIST revised Registrar-signed circular and independent report must be authority-announced.");
-if (data.admissionDetails.filter(x => x.cycleId === "MIST-2026-27").some(x => x.verification?.status !== "authority_announced") || data.events.filter(x => x.cycleId === "MIST-2026-27").some(x => x.verification?.status !== "authority_announced")) throw new Error("All MIST revised 2026–27 details and events must be authority-announced.");
+if (data.universities.find(x => x.id === "MIST")?.verification?.status !== "officially_confirmed" || data.admissionCycles.find(x => x.id === "MIST-2026-27")?.verification?.status !== "officially_confirmed") throw new Error("MIST official revised notice must be officially confirmed.");
+if (data.admissionDetails.filter(x => x.cycleId === "MIST-2026-27").some(x => x.verification?.status !== "officially_confirmed") || data.events.filter(x => x.cycleId === "MIST-2026-27").some(x => x.verification?.status !== "officially_confirmed")) throw new Error("All MIST revised 2026–27 details and events must be officially confirmed.");
 if (data.universities.find(x => x.id === "BAU")?.verification?.status !== "officially_confirmed") throw new Error("BAU cluster participation must be supported by the direct ACAS circular.");
 
 
@@ -146,12 +146,12 @@ if (data.admissionDetails.find(x => x.id === "BAIUST-ALL-2026-27")?.application?
 
 const byEventId = id => data.events.find(x => x.id === id);
 const byNoticeId = id => data.notices.find(x => x.id === id);
-if (data.admissionCycles.find(x => x.id === "BUET-2026-27")?.verification?.status !== "authority_announced" ||
-    byEventId("BUET-APP-OPEN")?.startsAt !== "2026-12-01T10:00:00+06:00" || byEventId("BUET-APP-OPEN")?.verification?.status !== "authority_announced" ||
-    byEventId("BUET-EXAM")?.dateOnly !== "2027-01-16" || byEventId("BUET-EXAM")?.verification?.status !== "authority_announced" ||
-    byEventId("BUET-APP-DEADLINE")?.verification?.status !== "pending_review" || byEventId("BUET-FEE-DEADLINE")?.verification?.status !== "pending_review" ||
+if (data.admissionCycles.find(x => x.id === "BUET-2026-27")?.verification?.status !== "officially_confirmed" ||
+    byEventId("BUET-APP-OPEN")?.startsAt !== "2026-12-01T10:00:00+06:00" || byEventId("BUET-APP-OPEN")?.verification?.status !== "officially_confirmed" ||
+    byEventId("BUET-EXAM")?.dateOnly !== "2027-02-01" || byEventId("BUET-EXAM")?.verification?.status !== "officially_confirmed" ||
+    byEventId("BUET-APP-DEADLINE")?.verification?.status !== "officially_confirmed" || byEventId("BUET-FEE-DEADLINE")?.verification?.status !== "officially_confirmed" ||
     byEventId("BUET-SHORTLIST") || byEventId("BUET-RESULT") ||
-    byNoticeId("BUET-EXAM-DATE-NOTICE-2026-12-05")?.reviewStatus !== "reviewed") throw new Error("BUET latest notice date or still-unannounced milestones are missing or mislabelled.");
+    byNoticeId("BUET-FINAL-CIRCULAR-2026-11-22")?.reviewStatus !== "reviewed") throw new Error("BUET final circular schedule or milestones are missing or mislabelled.");
 if (data.admissionCycles.find(x => x.id === "SUST-2026-27")?.verification?.status !== "pending_review" ||
     data.events.filter(x => x.cycleId === "SUST-2026-27").some(x => x.verification?.status !== "pending_review") ||
     byNoticeId("SUST-RESCHEDULE-REPORT-ONLY-2026-27")?.reviewStatus !== "needs_review") throw new Error("SUST mirror-only schedule must remain Pending Review.");
@@ -228,7 +228,7 @@ if (data.admissionDetails.filter(x=>x.cycleId==="MIST-2026-27").length!==4 ||
     requiredDetail("MIST-D-2026-27")?.seats!==240 ||
     byEventId("MIST-D-EXAM")?.startsAt!=="2027-02-06T09:00:00+06:00" ||
     requiredDetail("MIST-D-2026-27")?.exam?.format?.length>=120 ||
-    requiredDetail("MIST-D-2026-27")?.verification?.status!=="authority_announced") throw new Error("MIST Unit D or revised schedule is incomplete or over-verified.");
+    requiredDetail("MIST-D-2026-27")?.verification?.status!=="officially_confirmed") throw new Error("MIST Unit D or revised official schedule is incomplete.");
 const duUnits=data.admissionDetails.filter(x=>x.cycleId==="DU-2026-27");
 if(duUnits.length!==5 || duUnits.reduce((n,x)=>n+(x.seats||0),0)!==6125 ||
    duUnits.some(x=>x.verification?.status!=="officially_confirmed" || x.eligibility?.secondTimeAllowed!==false || !x.eligibility?.eligibleHscYears?.includes(2026) || !x.exam?.durationMinutes || !x.exam?.format)) throw new Error("DU five-unit seat, eligibility or exam-format details are incomplete.");
@@ -248,8 +248,9 @@ if(kuet.eligibility.minimumSubjectGradePointsTotal!==16 || kuet.eligibility.mini
    kuet.exam.negativeMarkingPercent!==25 || kuet.exam.shortlistExpectedOn!=="2026-12-20" || kuet.exam.resultExpectedOn!=="2027-01-21") throw new Error("KUET updated eligibility and milestone fields are incomplete.");
 if(JSON.stringify(butex.eligibility.eligibleSscYears)!=="[2023,2024]" || JSON.stringify(butex.eligibility.eligibleHscYears)!=="[2026]" || butex.exam.shortlistLimit!==14000) throw new Error("BUTEX passing years, fee or shortlist limit are incomplete.");
 if(requiredSource("src-gst-24-varsity-window")?.sourceType!=="third_party_discovery_only" ||
-   byEventId("GST-APP-OPEN")?.verification?.status!=="authority_announced" ||
-   byEventId("GST-APP-DEADLINE")?.verification?.changeNote?.trim()==="") throw new Error("GST 24-university preliminary application window is missing.");
+   requiredSource("src-gst-revised-notice-2026-12-05")?.sourceType!=="official_authority_announcement" ||
+   byEventId("GST-APP-OPEN")?.startsAt!=="2026-12-09T12:00:00+06:00" || byEventId("GST-APP-OPEN")?.verification?.status!=="officially_confirmed" ||
+   byEventId("GST-APP-DEADLINE")?.startsAt!=="2027-01-10T23:59:00+06:00" || byEventId("GST-APP-DEADLINE")?.verification?.status!=="officially_confirmed") throw new Error("GST revised 5 December application window is missing.");
 if(requiredDetail("AGRI-ALL-2026-27")?.eligibility?.minimumCombinedGpa!==8 ||
    byEventId("AGRI-ADMIT-OPEN")?.dateOnly!=="2026-12-27" ||
    byEventId("AGRI-ADMIT-OPEN")?.verification?.status!=="pending_review") throw new Error("AGRI revised GPA/result workflow or live-vs-PDF admit-card conflict is missing.");
