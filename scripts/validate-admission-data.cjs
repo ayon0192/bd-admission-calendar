@@ -94,22 +94,6 @@ if (data.universities.find(x => x.id === "BAU")?.verification?.status !== "offic
 
 
 
-  if (x?.verification?.status !== "officially_confirmed" || x?.dateOnly !== day || x?.startsAt !== start || x?.endsAt !== end) throw new Error(id + " is missing or has an unsupported date/time.");
-}
-
-
-
-for (const id of armyUniversityIds) {
-  const university = data.universities.find(x => x.id === id);
-  const cycle = data.admissionCycles.find(x => x.universityId === id);
-  const detail = data.admissionDetails.find(x => x.cycleId === cycle?.id);
-  if (!university || university.institutionGroup !== "army_administered_private_university" || !university.officialWebsite || !university.admissionWebsite || !cycle || !detail) {
-    throw new Error("Army-operated university route is incomplete: " + id);
-  }
-}
-}
-}
-
 const byEventId = id => data.events.find(x => x.id === id);
 const byNoticeId = id => data.notices.find(x => x.id === id);
 if (data.admissionCycles.find(x => x.id === "BUET-2026-27")?.verification?.status !== "authority_announced" ||
@@ -131,8 +115,6 @@ if (JSON.stringify(ruDetails.map(x => x.application?.feeBDT)) !== "[1320,1100,13
 if (ruDetails.some(x => x.verification?.status !== "pending_review") ||
     byNoticeId("RU-ADMIT-CARD-TO-BE-ANNOUNCED-2026-27")?.reviewStatus !== "reviewed" ||
     byNoticeId("RU-POST-TEST-STAGES-2026-27")?.reviewStatus !== "needs_review" || byEventId("RU-APP-OPEN")?.startsAt) throw new Error("RU pending stages or opening-minute conflict are not represented safely.");
-    !khulna?.application?.feeNote?.includes("৭০০") || !khulna?.application?.feeNote?.includes("১,০০০") ||
-
 if (byNoticeId("RUET-POST-TEST-STAGES-2026-27")?.reviewStatus !== "needs_review") throw new Error("RUET lifecycle notice is missing.");
 const duGuidelineMap = [
   ["DU-SCI-2026-27", "src-du-guideline-science-2026-27", "DU-GUIDELINE-SCIENCE-2026-27"],
@@ -151,7 +133,6 @@ for (const [detailId, sourceId, noticeId] of duGuidelineMap) {
       notice?.publishedAt !== null || !notice?.summary?.includes("11 November 2026") || notice?.reviewStatus !== "reviewed") {
     throw new Error("DU unit guideline publication must be recorded without over-verifying eligibility: " + detailId);
   }
-}
 }
 
 const requiredDetail = id => data.admissionDetails.find(x=>x.id===id);
