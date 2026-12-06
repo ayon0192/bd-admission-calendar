@@ -18,22 +18,25 @@ test("SAU gets its own confirmed 2026–27 route without cross-cycle circular li
  assert.equal(detail("BAU-AGRI-2026-27").application.feeBDT,1600);
 });
 
-test("BUET's 5 December notice confirms the revised exam date while further milestones stay pending",()=>{
- assert.equal(by("admissionCycles","BUET-2026-27").verification.status,"authority_announced");
- assert.equal(detail("BUET-ALL-2026-27").verification.status,"pending_review");
+test("BUET's 22 November final circular confirms the revised exam and application milestones",()=>{
+ assert.equal(by("admissionCycles","BUET-2026-27").verification.status,"officially_confirmed");
+ assert.equal(detail("BUET-ALL-2026-27").verification.status,"officially_confirmed");
  assert.equal(detail("BUET-ALL-2026-27").seats,1309);
- assert.equal(detail("BUET-ALL-2026-27").exam.dateOnly,"2027-01-16");
+ assert.equal(detail("BUET-ALL-2026-27").seatNote,"মোট ১,৩০৯টি আসন: সাধারণ ১,৩০৫টি + সংরক্ষিত ৪টি।");
+ assert.equal(detail("BUET-ALL-2026-27").exam.dateOnly,"2027-02-01");
+ assert.equal(detail("BUET-ALL-2026-27").exam.shortlistLimit,10000);
  assert.equal(event("BUET-APP-OPEN").startsAt,"2026-12-01T10:00:00+06:00");
- assert.equal(event("BUET-APP-OPEN").verification.status,"authority_announced");
- assert.equal(event("BUET-APP-DEADLINE").verification.status,"pending_review");
+ assert.equal(event("BUET-APP-OPEN").verification.status,"officially_confirmed");
+ assert.equal(event("BUET-APP-DEADLINE").startsAt,"2027-01-07T15:00:00+06:00");
+ assert.equal(event("BUET-APP-DEADLINE").verification.status,"officially_confirmed");
  assert.equal(event("BUET-FEE-DEADLINE").startsAt,"2027-01-08T15:00:00+06:00");
- assert.equal(event("BUET-FEE-DEADLINE").verification.status,"pending_review");
- assert.equal(event("BUET-EXAM").dateOnly,"2027-01-16");
- assert.equal(event("BUET-EXAM").verification.status,"authority_announced");
+ assert.equal(event("BUET-FEE-DEADLINE").verification.status,"officially_confirmed");
+ assert.equal(event("BUET-EXAM").dateOnly,"2027-02-01");
+ assert.equal(event("BUET-EXAM").verification.status,"officially_confirmed");
  assert.equal(event("BUET-EXAM").startsAt,undefined);
  assert.equal(event("BUET-SHORTLIST"),undefined);
  assert.equal(event("BUET-RESULT"),undefined);
- assert.equal(by("notices","BUET-EXAM-DATE-NOTICE-2026-12-05").reviewStatus,"reviewed");
+ assert.equal(by("notices","BUET-FINAL-CIRCULAR-2026-11-22").reviewStatus,"reviewed");
 });
 
 test("RUET 3 December signed circular report records milestones at authority-announced level",()=>{
@@ -48,16 +51,20 @@ test("RUET 3 December signed circular report records milestones at authority-ann
  assert.equal(event("RUET-RESULT").dateOnly,"2027-02-08");
 });
 
-test("MIST revised Registrar-signed schedule is authority-announced but not officially confirmed",()=>{
+test("MIST 2 December official revised notice records fees, eligibility and examination formats",()=>{
  assert.equal(detail("MIST-D-2026-27").seats,240);
  assert.equal(detail("MIST-D-2026-27").programmes.reduce((n,p)=>n+p.seats,0),240);
  assert.equal(event("MIST-D-EXAM").startsAt,"2027-02-06T09:00:00+06:00");
- assert.equal(by("admissionCycles","MIST-2026-27").verification.status,"authority_announced");
- assert.equal(detail("MIST-D-2026-27").verification.status,"authority_announced");
+ assert.equal(by("admissionCycles","MIST-2026-27").verification.status,"officially_confirmed");
+ assert.equal(detail("MIST-D-2026-27").verification.status,"officially_confirmed");
  assert.equal(detail("MIST-D-2026-27").exam.format.length<120,true);
- assert.ok(data.sources.some(x=>x.id==="src-mist-the-daily-campus-revised"));
+ assert.ok(data.sources.some(x=>x.id==="src-mist-official-revised-circular-2026-12-02"));
  for(const id of ["MIST-A-2026-27","MIST-B-2026-27","MIST-C-2026-27"])assert.deepEqual(detail(id).circularIds,["MIST-CIRCULAR-2026-27"]);
- assert.ok(data.events.filter(x=>x.cycleId==="MIST-2026-27").every(x=>x.verification.status==="authority_announced"));
+ assert.ok(data.events.filter(x=>x.cycleId==="MIST-2026-27").every(x=>x.verification.status==="officially_confirmed"));
+ assert.deepEqual(detail("MIST-C-2026-27").application.feeOptions.map(x=>x.feeBDT),[1300,1500,1100,1300,1500,1700]);
+ assert.equal(detail("MIST-C-2026-27").exam.marks,80);
+ assert.equal(detail("MIST-A-2026-27").exam.marks,200);
+ assert.equal(detail("MIST-A-2026-27").eligibility.secondTimeWrittenMarksDeductionPercent,5);
 });
 
 test("DU five official unit guidelines have complete seats, passing years, GPA and exam formats",()=>{
