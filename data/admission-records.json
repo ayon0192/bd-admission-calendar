@@ -8887,7 +8887,7 @@
       "title": "JnU quota/subject-choice guideline update — 29 November 2026",
       "summary": "২৫ নভেম্বর ২০২৬-এর portal-based ভর্তি নির্দেশিকা অনুযায়ী quota আবেদন subject choice-এর সময় করতে হবে। ন্যূনতম ২৪/৭২ নম্বর এবং প্রতিটি বিষয়ে অন্তত ২৫% বা ৬ নম্বর (যেটি বেশি) পেতে হবে। FFQ: ৫%; ক্ষুদ্র নৃ-গোষ্ঠী ও হরিজন-দলিত SEQ/HDQ: ১%। HSC passing year 2026 এবং ২৫ নভেম্বর দুপুরে আবেদন শুরুর তথ্য আলাদা স্বাক্ষরিত ভর্তি নির্দেশিকা ও বিশ্ববিদ্যালয়ের উদ্বোধনী বিজ্ঞপ্তিতে নিশ্চিত; এ বিষয়ে পুরোনো কোনো অমিল আর প্রযোজ্য নয়। নির্দেশিকার PDF admission.jnu.ac.bd পোর্টাল-ভিত্তিক; সাধারণ notice archive-এ আলাদা public PDF link নেই।",
       "publishedAt": "2026-11-29T00:00:00+06:00",
-      "reviewStatus": "reviewed"
+      "reviewStatus": "needs_review"
     },
     {
       "id": "CU-APPLICATION-START-CONFLICT-2026-12-04",
@@ -9238,7 +9238,7 @@
       "sourceType": "third_party_discovery_only",
       "url": "https://students.bd/en/notice/mist-undergraduate-admission-circular-2026-27",
       "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "HISTORICAL / SUPERSEDED: 19 November 2026 pre-revision circular. Its application window (5–21 January) and shortlist date (25 January) are no longer current. The official revised circular dated 2 December 2026 replaces this notice and adds Unit D. Do not use the earlier dates for current admission planning.",
+      "documentReference": "SUPERSEDED: 19 Nov 2026 pre-revision MIST circular. Its 5–21 Jan application window and 25 Jan shortlist date are obsolete; the 2 Dec revised circular replaces it and adds Unit D. Do not use these dates.",
       "lifecycleStatus": "superseded"
     },
     {
@@ -9455,7 +9455,7 @@
       "sourceType": "third_party_discovery_only",
       "url": "https://thedailycampus.com/admission-updates/285190",
       "retrievedAt": "2026-12-06T23:00:00+06:00",
-      "documentReference": "৩ ডিসেম্বর ২০২৬-এর The Daily Campus প্রতিবেদনে ভর্তি কমিটির সভাপতি ও ডিন অধ্যাপক ড. মো. কামরুজ্জামানের স্বাক্ষরিত পূর্ণাঙ্গ বিজ্ঞপ্তির তথ্য: আবেদন ১২ ডিসেম্বর ১০:০০–৭ জানুয়ারি ১৭:০০; ফি জমা ১০ জানুয়ারি ১২:০০; যোগ্য তালিকা ১৪ জানুয়ারি ১৭:০০; আসনবিন্যাস ১৭ জানুয়ারি; প্রবেশপত্র ২০ জানুয়ারি; পরীক্ষা ২৮ জানুয়ারি। অফিসিয়াল RUET notice index-এ PDF সরাসরি দৃশ্যমান না হওয়ায় সামগ্রিক যাচাই-অবস্থা authority_announced রাখা হয়েছে।"
+      "documentReference": "The Daily Campus, 3 Dec 2026: full RUET circular signed by the admission committee chair/dean. Application 12 Dec–7 Jan; fee deadline 10 Jan; eligible list 14 Jan; seat plan 17 Jan; admit card 20 Jan; test 28 Jan. Authority-announced pending official PDF indexing."
     },
     {
       "id": "src-mist-revised-circular-mirror",
@@ -9503,7 +9503,7 @@
       "sourceType": "official_admission_portal",
       "url": "https://admission.jnu.ac.bd/",
       "retrievedAt": "2026-12-06T23:00:00+06:00",
-      "documentReference": "২৫ নভেম্বর ২০২৬-এর স্নাতক (সম্মান) ও BBA ১ম বর্ষ ভর্তি নির্দেশিকার portal-based PDF-এ quota/subject-choice শর্ত: ৭২-এর মধ্যে ন্যূনতম ২৪; কোনো বিষয়ে ২৫% বা ৬-এর কম নয়; FFQ ৫%; ক্ষুদ্র নৃ-গোষ্ঠী ও হরিজন-দলিত SEQ/HDQ ১%। PDF-টি admission.jnu.ac.bd পোর্টাল-ভিত্তিক; jnu.ac.bd-এর সাধারণ notice archive-এ আলাদা publicly indexed PDF link পাওয়া যায়নি।"
+      "documentReference": "JnU portal PDF dated 25 Nov 2026: minimum 24/72; at least 25% or 6 per subject; FFQ 5%; ethnic-minority and Harijan-Dalit SEQ/HDQ 1%. Portal-hosted PDF; no separate public PDF link in the general notice archive."
     },
     {
       "id": "src-cu-application-start-dec20",
