@@ -1066,7 +1066,7 @@
             ]
           }
         ],
-        "changeNote": "RUET eligibility and top-18,000 shortlist are recorded from Steering Committee information; official admission archive still displays prior-cycle details, so not labelled officially_confirmed."
+        "changeNote": "২ ডিসেম্বর ২০২৬-এর RUET স্বাক্ষরিত অফিসিয়াল ভর্তি বিজ্ঞপ্তি এবং ৭ ডিসেম্বরের অফিসিয়াল নোটিশ সূচি সরাসরি যাচাই করা হয়েছে। প্রকাশিত আবেদন, ফি, যোগ্যতা, প্রবেশপত্র ও পরীক্ষা-সংক্রান্ত ধাপগুলো অফিসিয়াল বিজ্ঞপ্তি দ্বারা সমর্থিত; যোগ্য তালিকা ও ফলাফলের তারিখ বিজ্ঞপ্তিতে সম্ভাব্য হিসেবে চিহ্নিত।"
       },
       "notices": [
         "SC-STAY-VACATED-2026-11-23"
@@ -3874,8 +3874,8 @@
         "dateOnly": "2027-01-28",
         "startsAt": "2027-01-28T09:30:00+06:00",
         "endsAt": "2027-01-28T13:15:00+06:00",
-        "durationMinutes": 225,
-        "format": "MCQ 400 marks; Group B drawing 200 marks",
+        "durationMinutes": 210,
+        "format": "MCQ 400 marks (09:30–12:00); Group Kha drawing 200 marks (12:15–13:15)",
         "venue": "Rajshahi University of Engineering & Technology (RUET) and BUET",
         "shortlistExpectedOn": "2027-01-14",
         "seatPlanExpectedOn": "2027-01-17",
@@ -3891,7 +3891,8 @@
           ],
           "startsAt": "2027-01-28T09:30:00+06:00",
           "endsAt": "2027-01-28T12:00:00+06:00",
-          "format": "MCQ"
+          "format": "MCQ",
+          "durationMinutes": 150
         },
         "groupKhaDrawingSession": {
           "groups": [
@@ -3899,7 +3900,8 @@
           ],
           "startsAt": "2027-01-28T12:15:00+06:00",
           "endsAt": "2027-01-28T13:15:00+06:00",
-          "format": "মুক্তহস্ত অঙ্কন ও দৃষ্টিগত/স্থানিক ধীশক্তি পরীক্ষা"
+          "format": "মুক্তহস্ত অঙ্কন ও দৃষ্টিগত/স্থানিক ধীশক্তি পরীক্ষা",
+          "durationMinutes": 60
         }
       },
       "circularIds": [
@@ -3940,7 +3942,7 @@
             ]
           }
         ],
-        "changeNote": "SSC/HSC eligibility and 18,000 merit shortlist are confirmed by RUET Steering Committee information reported by BSS and Prothom Alo. Full 3 Dec circular PDF is not visible in the official public notice table, so overall data remains authority_announced."
+        "changeNote": "২ ডিসেম্বর ২০২৬-এর RUET স্বাক্ষরিত অফিসিয়াল ভর্তি বিজ্ঞপ্তি এবং ৭ ডিসেম্বরের অফিসিয়াল নোটিশ সূচি সরাসরি যাচাই করা হয়েছে। প্রকাশিত আবেদন, ফি, যোগ্যতা, প্রবেশপত্র ও পরীক্ষা-সংক্রান্ত ধাপগুলো অফিসিয়াল বিজ্ঞপ্তি দ্বারা সমর্থিত; যোগ্য তালিকা ও ফলাফলের তারিখ বিজ্ঞপ্তিতে সম্ভাব্য হিসেবে চিহ্নিত।"
       },
       "seats": 1235,
       "seatNote": "RUET 2026–27 reported full circular: 1,235 undergraduate seats.",
@@ -8562,9 +8564,9 @@
     {
       "id": "RUET-CIRCULAR-2026-27",
       "cycleId": "RUET-2026-27",
-      "title": "RUET 2026–27 undergraduate admission circular (signed circular reported by The Daily Campus)",
-      "documentUrl": "https://thedailycampus.com/admission-updates/285190",
-      "publishedAt": "2026-12-03T00:00:00+06:00",
+      "title": "RUET official 2026–27 undergraduate admission circular — 2 December 2026",
+      "documentUrl": "https://admission.ruet.ac.bd/notices/uploads/2026/02-12-26_Admission_Notice-2026-27_compressed-1-6349d0.pdf",
+      "publishedAt": "2026-12-02T00:00:00+06:00",
       "verification": {
         "status": "officially_confirmed",
         "lastVerifiedAt": "2026-12-09T03:22:53+06:00",
@@ -8588,9 +8590,9 @@
             ]
           }
         ],
-        "changeNote": "Reported as published on 3 Dec 2026; official notices index did not expose the new PDF in this audit."
+        "changeNote": "অফিসিয়াল ভর্তি পোর্টালের নোটিশ সূচি ও বিশ্ববিদ্যালয়-হোস্টেড স্বাক্ষরিত PDF সরাসরি যাচাই করা হয়েছে; PDF-এ সম্ভাব্য হিসেবে চিহ্নিত যোগ্য তালিকা ও ফলাফলের তারিখ tentative রাখা হয়েছে।"
       },
-      "sourceNote": "অফিসিয়াল নোটিশ ডিরেক্টরিতে ২০২৬–২৭-এর পূর্ণ PDF পাওয়া যায়নি; লিংকটি তৃতীয়-পক্ষের প্রতিবেদন, তাই authority_announced হিসেবে দেখাতে হবে।"
+      "sourceNote": "RUET-এর নিজস্ব ভর্তি পোর্টালে হোস্ট করা স্বাক্ষরিত ২ ডিসেম্বর ২০২৬-এর বিজ্ঞপ্তির সরাসরি PDF। অফিসিয়াল নোটিশ সূচিতে বিজ্ঞপ্তিটি ৭ ডিসেম্বর ২০২৬ তারিখে তালিকাভুক্ত।"
     },
     {
       "id": "MIST-CIRCULAR-2026-27",
