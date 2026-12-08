@@ -39,8 +39,11 @@ test("BUET's 22 November final circular confirms the revised exam and applicatio
  assert.equal(by("notices","BUET-FINAL-CIRCULAR-2026-11-22").reviewStatus,"reviewed");
 });
 
-test("RUET 3 December signed circular report records milestones at authority-announced level",()=>{
- assert.equal(by("admissionCycles","RUET-2026-27").verification.status,"authority_announced");
+test("RUET official signed circular confirms published milestones while tentative dates stay provisional",()=>{
+ assert.equal(by("admissionCycles","RUET-2026-27").verification.status,"officially_confirmed");
+ assert.equal(detail("RUET-ALL-2026-27").verification.status,"officially_confirmed");
+ assert.ok(data.sources.some(x=>x.id==="src-ruet-official-circular-2026-12-02" && x.sourceType==="official_university_notice"));
+ assert.equal(data.circulars.find(x=>x.id==="RUET-CIRCULAR-2026-27").documentUrl,"https://admission.ruet.ac.bd/notices/uploads/2026/02-12-26_Admission_Notice-2026-27_compressed-1-6349d0.pdf");
  assert.equal(detail("RUET-ALL-2026-27").seats,1235);
  assert.equal(event("RUET-APP-OPEN").startsAt,"2026-12-12T10:00:00+06:00");
  assert.equal(event("RUET-FEE-DEADLINE").startsAt,"2027-01-10T12:00:00+06:00");
@@ -49,6 +52,8 @@ test("RUET 3 December signed circular report records milestones at authority-ann
  assert.equal(event("RUET-ADMIT-OPEN").startsAt,"2027-01-20T17:00:00+06:00");
  assert.equal(event("RUET-EXAM").endsAt,"2027-01-28T13:15:00+06:00");
  assert.equal(event("RUET-RESULT").dateOnly,"2027-02-08");
+ assert.equal(event("RUET-SHORTLIST").verification.status,"tentative");
+ assert.equal(event("RUET-RESULT").verification.status,"tentative");
 });
 
 test("MIST 2 December official revised notice records fees, eligibility and examination formats",()=>{
