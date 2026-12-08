@@ -149,13 +149,17 @@ if (JSON.stringify(requiredDetail("BAU-AGRI-2026-27")?.circularIds)!=="[]") thro
 if (requiredDetail("BUET-ALL-2026-27")?.seats!==1309 || requiredDetail("BUET-ALL-2026-27")?.exam?.format?.length>=120 ||
     byEventId("BUET-FEE-DEADLINE")?.startsAt!=="2027-01-08T15:00:00+06:00" ||
     byEventId("BUET-SHORTLIST") || byEventId("BUET-RESULT")) throw new Error("BUET 2026–27 reported seat, payment, shortlist or result details are incomplete.");
-if (data.admissionCycles.find(x=>x.id==="RUET-2026-27")?.verification?.status!=="authority_announced" ||
+if (data.admissionCycles.find(x=>x.id==="RUET-2026-27")?.verification?.status!=="officially_confirmed" ||
     requiredDetail("RUET-ALL-2026-27")?.seats!==1235 ||
     byEventId("RUET-FEE-DEADLINE")?.startsAt!=="2027-01-10T12:00:00+06:00" ||
     byEventId("RUET-SHORTLIST")?.startsAt!=="2027-01-14T17:00:00+06:00" ||
     byEventId("RUET-SEAT-PLAN")?.startsAt!=="2027-01-17T17:00:00+06:00" ||
     byEventId("RUET-ADMIT-OPEN")?.startsAt!=="2027-01-20T17:00:00+06:00" ||
-    byEventId("RUET-RESULT")?.dateOnly!=="2027-02-08") throw new Error("RUET full circular milestones are incomplete or over-verified.");
+    byEventId("RUET-RESULT")?.dateOnly!=="2027-02-08" ||
+     byEventId("RUET-SHORTLIST")?.verification?.status!=="tentative" ||
+     byEventId("RUET-RESULT")?.verification?.status!=="tentative" ||
+     !data.sources.some(s=>s.id==="src-ruet-official-circular-2026-12-02" && s.sourceType==="official_university_notice" && s.url==="https://admission.ruet.ac.bd/notices/uploads/2026/02-12-26_Admission_Notice-2026-27_compressed-1-6349d0.pdf") ||
+     data.circulars.find(x=>x.id==="RUET-CIRCULAR-2026-27")?.documentUrl!=="https://admission.ruet.ac.bd/notices/uploads/2026/02-12-26_Admission_Notice-2026-27_compressed-1-6349d0.pdf") throw new Error("RUET official circular source, lifecycle milestones or tentative labels are incomplete.");
 if (data.admissionDetails.filter(x=>x.cycleId==="MIST-2026-27").length!==4 ||
     requiredDetail("MIST-D-2026-27")?.seats!==240 ||
     byEventId("MIST-D-EXAM")?.startsAt!=="2027-02-06T09:00:00+06:00" ||

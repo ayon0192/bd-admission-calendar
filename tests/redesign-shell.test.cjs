@@ -150,8 +150,10 @@ test("latest official admission lifecycle updates are embedded in the production
  assert.equal(ruet.application.closesAt,"2027-01-07T17:00:00+06:00");
  assert.equal(ruetOpen.date,"2026-12-12");
  assert.equal(ruetClose.date,"2027-01-07");
- assert.equal(ruetOpen.status,"authority_announced");
- assert.equal(ruetClose.status,"authority_announced");
+ assert.equal(ruetOpen.status,"officially_confirmed");
+ assert.equal(ruetClose.status,"officially_confirmed");
+ assert.equal(ruetOpen.verified,true);
+ assert.equal(ruetClose.verified,true);
  assert.ok(embeddedEvents.filter(x=>x.status==="authority_announced").every(x=>x.verified===false),"Tier 3 authority-reported dates must remain provisional, not Verified.");
  assert.ok(embeddedEvents.some(x=>x.id==="KUET-APP-OPEN"));
  assert.ok(embeddedEvents.some(x=>x.id==="KUET-ELIGIBLE-LIST"));

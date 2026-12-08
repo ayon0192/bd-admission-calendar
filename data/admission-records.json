@@ -1026,8 +1026,8 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-06T16:00:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-09T03:22:53+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-date-bss",
@@ -1058,9 +1058,15 @@
             "supports": [
               "2026–27 admission facts and latest update recorded in this record"
             ]
+          },
+          {
+            "sourceId": "src-ruet-official-circular-2026-12-02",
+            "supports": [
+              "official signed 2026–27 admission circular and portal schedule"
+            ]
           }
         ],
-        "changeNote": "RUET eligibility and top-18,000 shortlist are recorded from Steering Committee information; official admission archive still displays prior-cycle details, so not labelled officially_confirmed."
+        "changeNote": "২ ডিসেম্বর ২০২৬-এর RUET স্বাক্ষরিত অফিসিয়াল ভর্তি বিজ্ঞপ্তি এবং ৭ ডিসেম্বরের অফিসিয়াল নোটিশ সূচি সরাসরি যাচাই করা হয়েছে। প্রকাশিত আবেদন, ফি, যোগ্যতা, প্রবেশপত্র ও পরীক্ষা-সংক্রান্ত ধাপগুলো অফিসিয়াল বিজ্ঞপ্তি দ্বারা সমর্থিত; যোগ্য তালিকা ও ফলাফলের তারিখ বিজ্ঞপ্তিতে সম্ভাব্য হিসেবে চিহ্নিত।"
       },
       "notices": [
         "SC-STAY-VACATED-2026-11-23"
@@ -3868,8 +3874,8 @@
         "dateOnly": "2027-01-28",
         "startsAt": "2027-01-28T09:30:00+06:00",
         "endsAt": "2027-01-28T13:15:00+06:00",
-        "durationMinutes": 225,
-        "format": "MCQ 400 marks; Group B drawing 200 marks",
+        "durationMinutes": 210,
+        "format": "MCQ 400 marks (09:30–12:00); Group Kha drawing 200 marks (12:15–13:15)",
         "venue": "Rajshahi University of Engineering & Technology (RUET) and BUET",
         "shortlistExpectedOn": "2027-01-14",
         "seatPlanExpectedOn": "2027-01-17",
@@ -3885,7 +3891,8 @@
           ],
           "startsAt": "2027-01-28T09:30:00+06:00",
           "endsAt": "2027-01-28T12:00:00+06:00",
-          "format": "MCQ"
+          "format": "MCQ",
+          "durationMinutes": 150
         },
         "groupKhaDrawingSession": {
           "groups": [
@@ -3893,15 +3900,16 @@
           ],
           "startsAt": "2027-01-28T12:15:00+06:00",
           "endsAt": "2027-01-28T13:15:00+06:00",
-          "format": "মুক্তহস্ত অঙ্কন ও দৃষ্টিগত/স্থানিক ধীশক্তি পরীক্ষা"
+          "format": "মুক্তহস্ত অঙ্কন ও দৃষ্টিগত/স্থানিক ধীশক্তি পরীক্ষা",
+          "durationMinutes": 60
         }
       },
       "circularIds": [
         "RUET-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-06T16:00:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-09T03:22:53+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-date-bss",
@@ -3926,9 +3934,15 @@
             "supports": [
               "2026–27 admission facts and latest update recorded in this record"
             ]
+          },
+          {
+            "sourceId": "src-ruet-official-circular-2026-12-02",
+            "supports": [
+              "official signed 2026–27 admission circular and portal schedule"
+            ]
           }
         ],
-        "changeNote": "SSC/HSC eligibility and 18,000 merit shortlist are confirmed by RUET Steering Committee information reported by BSS and Prothom Alo. Full 3 Dec circular PDF is not visible in the official public notice table, so overall data remains authority_announced."
+        "changeNote": "২ ডিসেম্বর ২০২৬-এর RUET স্বাক্ষরিত অফিসিয়াল ভর্তি বিজ্ঞপ্তি এবং ৭ ডিসেম্বরের অফিসিয়াল নোটিশ সূচি সরাসরি যাচাই করা হয়েছে। প্রকাশিত আবেদন, ফি, যোগ্যতা, প্রবেশপত্র ও পরীক্ষা-সংক্রান্ত ধাপগুলো অফিসিয়াল বিজ্ঞপ্তি দ্বারা সমর্থিত; যোগ্য তালিকা ও ফলাফলের তারিখ বিজ্ঞপ্তিতে সম্ভাব্য হিসেবে চিহ্নিত।"
       },
       "seats": 1235,
       "seatNote": "RUET 2026–27 reported full circular: 1,235 undergraduate seats.",
@@ -6962,8 +6976,8 @@
       "admissionDetailId": "RUET-ALL-2026-27",
       "dateOnly": "2027-01-28",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-09T03:22:53+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-date-bss",
@@ -6984,6 +6998,12 @@
               "3 Dec 2026 signed full circular reported by The Daily Campus",
               "application, fee, shortlist, seat-plan, admit-card and result dates",
               "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
+            ]
+          },
+          {
+            "sourceId": "src-ruet-official-circular-2026-12-02",
+            "supports": [
+              "official signed circular and current admission portal schedule"
             ]
           }
         ],
@@ -7772,8 +7792,8 @@
       "appliesToAllUnits": false,
       "dateOnly": "2026-12-12",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-09T03:22:53+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-application-window-bss",
@@ -7794,6 +7814,12 @@
               "application, fee, shortlist, seat-plan, admit-card and result dates",
               "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
             ]
+          },
+          {
+            "sourceId": "src-ruet-official-circular-2026-12-02",
+            "supports": [
+              "official signed circular and current admission portal schedule"
+            ]
           }
         ],
         "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
@@ -7809,8 +7835,8 @@
       "appliesToAllUnits": false,
       "dateOnly": "2027-01-07",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-09T03:22:53+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-application-window-bss",
@@ -7831,6 +7857,12 @@
               "application, fee, shortlist, seat-plan, admit-card and result dates",
               "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
             ]
+          },
+          {
+            "sourceId": "src-ruet-official-circular-2026-12-02",
+            "supports": [
+              "official signed circular and current admission portal schedule"
+            ]
           }
         ],
         "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
@@ -7848,8 +7880,8 @@
       "startsAt": "2027-01-10T12:00:00+06:00",
       "dateOnly": "2027-01-10",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-09T03:22:53+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-full-circular-report",
@@ -7857,6 +7889,12 @@
               "3 Dec 2026 signed full circular reported by The Daily Campus",
               "application, fee, shortlist, seat-plan, admit-card and result dates",
               "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
+            ]
+          },
+          {
+            "sourceId": "src-ruet-official-circular-2026-12-02",
+            "supports": [
+              "official signed circular and current admission portal schedule"
             ]
           }
         ],
@@ -7873,8 +7911,8 @@
       "startsAt": "2027-01-14T17:00:00+06:00",
       "dateOnly": "2027-01-14",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "tentative",
+        "lastVerifiedAt": "2026-12-09T03:22:53+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-full-circular-report",
@@ -7882,6 +7920,12 @@
               "3 Dec 2026 signed full circular reported by The Daily Campus",
               "application, fee, shortlist, seat-plan, admit-card and result dates",
               "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
+            ]
+          },
+          {
+            "sourceId": "src-ruet-official-circular-2026-12-02",
+            "supports": [
+              "official signed circular and current admission portal schedule"
             ]
           }
         ],
@@ -7898,8 +7942,8 @@
       "startsAt": "2027-01-17T17:00:00+06:00",
       "dateOnly": "2027-01-17",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-09T03:22:53+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-full-circular-report",
@@ -7907,6 +7951,12 @@
               "3 Dec 2026 signed full circular reported by The Daily Campus",
               "application, fee, shortlist, seat-plan, admit-card and result dates",
               "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
+            ]
+          },
+          {
+            "sourceId": "src-ruet-official-circular-2026-12-02",
+            "supports": [
+              "official signed circular and current admission portal schedule"
             ]
           }
         ],
@@ -7923,8 +7973,8 @@
       "startsAt": "2027-01-20T17:00:00+06:00",
       "dateOnly": "2027-01-20",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-09T03:22:53+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-full-circular-report",
@@ -7932,6 +7982,12 @@
               "3 Dec 2026 signed full circular reported by The Daily Campus",
               "application, fee, shortlist, seat-plan, admit-card and result dates",
               "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
+            ]
+          },
+          {
+            "sourceId": "src-ruet-official-circular-2026-12-02",
+            "supports": [
+              "official signed circular and current admission portal schedule"
             ]
           }
         ],
@@ -7948,7 +8004,7 @@
       "dateOnly": "2027-02-08",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "lastVerifiedAt": "2026-12-09T03:22:53+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-full-circular-report",
@@ -7956,6 +8012,12 @@
               "3 Dec 2026 signed full circular reported by The Daily Campus",
               "application, fee, shortlist, seat-plan, admit-card and result dates",
               "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
+            ]
+          },
+          {
+            "sourceId": "src-ruet-official-circular-2026-12-02",
+            "supports": [
+              "official signed circular and current admission portal schedule"
             ]
           }
         ]
@@ -8502,12 +8564,12 @@
     {
       "id": "RUET-CIRCULAR-2026-27",
       "cycleId": "RUET-2026-27",
-      "title": "RUET 2026–27 undergraduate admission circular (signed circular reported by The Daily Campus)",
-      "documentUrl": "https://thedailycampus.com/admission-updates/285190",
-      "publishedAt": "2026-12-03T00:00:00+06:00",
+      "title": "RUET official 2026–27 undergraduate admission circular — 2 December 2026",
+      "documentUrl": "https://admission.ruet.ac.bd/notices/uploads/2026/02-12-26_Admission_Notice-2026-27_compressed-1-6349d0.pdf",
+      "publishedAt": "2026-12-02T00:00:00+06:00",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-09T03:22:53+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-notices",
@@ -8520,11 +8582,17 @@
             "supports": [
               "3 Dec 2026 report of the signed full admission circular and detailed exam sessions"
             ]
+          },
+          {
+            "sourceId": "src-ruet-official-circular-2026-12-02",
+            "supports": [
+              "official signed 2026–27 admission circular and portal schedule"
+            ]
           }
         ],
-        "changeNote": "Reported as published on 3 Dec 2026; official notices index did not expose the new PDF in this audit."
+        "changeNote": "অফিসিয়াল ভর্তি পোর্টালের নোটিশ সূচি ও বিশ্ববিদ্যালয়-হোস্টেড স্বাক্ষরিত PDF সরাসরি যাচাই করা হয়েছে; PDF-এ সম্ভাব্য হিসেবে চিহ্নিত যোগ্য তালিকা ও ফলাফলের তারিখ tentative রাখা হয়েছে।"
       },
-      "sourceNote": "অফিসিয়াল নোটিশ ডিরেক্টরিতে ২০২৬–২৭-এর পূর্ণ PDF পাওয়া যায়নি; লিংকটি তৃতীয়-পক্ষের প্রতিবেদন, তাই authority_announced হিসেবে দেখাতে হবে।"
+      "sourceNote": "RUET-এর নিজস্ব ভর্তি পোর্টালে হোস্ট করা স্বাক্ষরিত ২ ডিসেম্বর ২০২৬-এর বিজ্ঞপ্তির সরাসরি PDF। অফিসিয়াল নোটিশ সূচিতে বিজ্ঞপ্তিটি ৭ ডিসেম্বর ২০২৬ তারিখে তালিকাভুক্ত।"
     },
     {
       "id": "MIST-CIRCULAR-2026-27",
@@ -9707,6 +9775,14 @@
       "url": "https://www.prothomalo.com/bangladesh/district/oqg3l3v3y4",
       "retrievedAt": "2026-12-06T21:46:00+06:00",
       "documentReference": "৬ ডিসেম্বর ২০২৬-এর প্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত, ডিন ও সহ-উপাচার্যের নিশ্চিতকরণ অনুযায়ী A/B/C/D এবং B-1/B-2/D-1 ইউনিটের GPA যোগ্যতা ও পোষ্য কোটা বহাল থাকার তথ্য। আসনসংখ্যা ৮ ডিসেম্বরের সভায় চূড়ান্ত হওয়ার কথা; আবেদন শুরুর তারিখ নিয়ে ১০ বনাম ২০ ডিসেম্বর অমীমাংসিত।"
+    },
+    {
+      "id": "src-ruet-official-circular-2026-12-02",
+      "label": "RUET official admission portal — Undergraduate Admission Circular 2026–27 (published 2 December; portal notice index updated 7 December 2026)",
+      "sourceType": "official_university_notice",
+      "url": "https://admission.ruet.ac.bd/notices/uploads/2026/02-12-26_Admission_Notice-2026-27_compressed-1-6349d0.pdf",
+      "retrievedAt": "2026-12-09T03:22:53+06:00",
+      "documentReference": "RUET-hosted signed 2026–27 circular: application 12 Dec 2026–7 Jan 2027; fee deadline 10 Jan; eligible list (tentative) 14 Jan; seat plan 17 Jan; admit card 20 Jan; test 28 Jan (MCQ 09:30–12:00, Group Kha drawing 12:15–13:15); result (tentative) 8 Feb 2027."
     }
   ]
 }
