@@ -159,7 +159,7 @@ if (data.admissionCycles.find(x=>x.id==="RUET-2026-27")?.verification?.status!==
      byEventId("RUET-SHORTLIST")?.verification?.status!=="tentative" ||
      byEventId("RUET-RESULT")?.verification?.status!=="tentative" ||
      !data.sources.some(s=>s.id==="src-ruet-official-circular-2026-12-02" && s.sourceType==="official_university_notice" && s.url==="https://admission.ruet.ac.bd/notices/uploads/2026/02-12-26_Admission_Notice-2026-27_compressed-1-6349d0.pdf") ||
-     circ?.documentUrl!=="https://admission.ruet.ac.bd/notices/uploads/2026/02-12-26_Admission_Notice-2026-27_compressed-1-6349d0.pdf") throw new Error("RUET official circular source, lifecycle milestones or tentative labels are incomplete.");
+     data.circulars.find(x=>x.id==="RUET-CIRCULAR-2026-27")?.documentUrl!=="https://admission.ruet.ac.bd/notices/uploads/2026/02-12-26_Admission_Notice-2026-27_compressed-1-6349d0.pdf") throw new Error("RUET official circular source, lifecycle milestones or tentative labels are incomplete.");
 if (data.admissionDetails.filter(x=>x.cycleId==="MIST-2026-27").length!==4 ||
     requiredDetail("MIST-D-2026-27")?.seats!==240 ||
     byEventId("MIST-D-EXAM")?.startsAt!=="2027-02-06T09:00:00+06:00" ||
