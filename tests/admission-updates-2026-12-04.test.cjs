@@ -51,7 +51,7 @@ test("RUET official signed circular confirms published milestones while tentativ
  assert.equal(data.circulars.find(x=>x.id==="RUET-CIRCULAR-2026-27").documentUrl,"https://admission.ruet.ac.bd/notices/uploads/2026/02-12-26_Admission_Notice-2026-27_compressed-1-6349d0.pdf");
  assert.equal(detail("RUET-ALL-2026-27").seats,1235);
  assert.equal(event("RUET-APP-OPEN").startsAt,"2026-12-12T10:00:00+06:00");
- assert.equal(event("RUET-APP-OPEN").sourceUrl,"https://admission.ruet.ac.bd/");
+ assert.equal(event("RUET-APP-OPEN").verification.sources[0].sourceId,"src-ruet-current-admission-portal");
  assert.equal(event("RUET-FEE-DEADLINE").startsAt,"2027-01-10T12:00:00+06:00");
  assert.equal(event("RUET-SHORTLIST").startsAt,"2027-01-14T17:00:00+06:00");
  assert.equal(event("RUET-SEAT-PLAN").startsAt,"2027-01-17T17:00:00+06:00");
