@@ -133,6 +133,10 @@ test("KUET/BUTEX/GST/AGRI/medical/AFMC updates and source review safeguards are 
  assert.equal(detail("MBBS-ALL-2026-27").seats,5270);
  assert.equal(detail("BDS-ALL-2026-27").seats,545);
  assert.match(detail("AFMC-ALL-2026-27").application.notes.join(" "),/আসন পূর্ণ/);
+ assert.equal(detail("AFMC-ALL-2026-27").application.closesAt,"2026-12-08T23:59:00+06:00");
+ assert.equal(event("AFMC-APP-DEADLINE").startsAt,"2026-12-08T23:59:00+06:00");
+ assert.equal(detail("AFMC-ALL-2026-27").exam.admitCard.availableFrom,"2027-01-12T10:00:00+06:00");
+ assert.ok(data.sources.some(x=>x.id==="src-afmc-instructions-2026-27" && x.sourceType==="official_university_notice"));
  assert.equal(by("notices","SC-STAY-VACATED-2026-11-23").reviewStatus,"reviewed");
 });
 

@@ -506,8 +506,20 @@
       "institutionGroup": "specialized_public_institution",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:41:00+06:00",
         "sources": [
+          {
+            "sourceId": "src-afmc-instructions-2026-27",
+            "supports": [
+              "2026–27 application schedule: 29 November 2026 12:00 to 8 December 2026 23:59",
+              "BDT 1,000 application fee payable within 24 hours of application",
+              "admit-card download 12 January 2027 10:00 through 15 January 2027",
+              "admission test 15 January 2027 10:00–11:15",
+              "academic and physical eligibility conditions",
+              "photo/signature upload requirements and exam-centre selection",
+              "early closure of a full exam-centre application quota"
+            ]
+          },
           {
             "sourceId": "src-afmc-circular",
             "supports": [
@@ -516,7 +528,8 @@
               "eligibility and application fee"
             ]
           }
-        ]
+        ],
+        "changeNote": "২০২৬–২৭ AFMC/Army/Navy Medical নির্দেশিকা পুনরায় যাচাই: আবেদনের শেষ সময় ৮ ডিসেম্বর ২০২৬ রাত ১১:৫৯; আগের ৪ জানুয়ারি ২০২৭ তারিখটি একই PDF-এর ২০২৫–২৬ সালের পুরোনো পদ্ধতি-অনুচ্ছেদ থেকে ভুলভাবে নেওয়া হয়েছিল।"
       },
       "officialWebsite": "https://www.afmc.edu.bd",
       "admissionWebsite": "https://afmc.teletalk.com.bd/"
@@ -1219,8 +1232,20 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:41:00+06:00",
         "sources": [
+          {
+            "sourceId": "src-afmc-instructions-2026-27",
+            "supports": [
+              "2026–27 application schedule: 29 November 2026 12:00 to 8 December 2026 23:59",
+              "BDT 1,000 application fee payable within 24 hours of application",
+              "admit-card download 12 January 2027 10:00 through 15 January 2027",
+              "admission test 15 January 2027 10:00–11:15",
+              "academic and physical eligibility conditions",
+              "photo/signature upload requirements and exam-centre selection",
+              "early closure of a full exam-centre application quota"
+            ]
+          },
           {
             "sourceId": "src-afmc-circular",
             "supports": [
@@ -1229,7 +1254,8 @@
               "eligibility and application fee"
             ]
           }
-        ]
+        ],
+        "changeNote": "২০২৬–২৭ AFMC/Army/Navy Medical নির্দেশিকা পুনরায় যাচাই: আবেদনের শেষ সময় ৮ ডিসেম্বর ২০২৬ রাত ১১:৫৯; আগের ৪ জানুয়ারি ২০২৭ তারিখটি একই PDF-এর ২০২৫–২৬ সালের পুরোনো পদ্ধতি-অনুচ্ছেদ থেকে ভুলভাবে নেওয়া হয়েছিল।"
       },
       "notices": []
     },
@@ -4914,11 +4940,13 @@
       "application": {
         "applicationUrl": "http://afmc.teletalk.com.bd",
         "opensAt": "2026-11-29T12:00:00+06:00",
-        "closesAt": "2027-01-04T23:59:00+06:00",
+        "closesAt": "2026-12-08T23:59:00+06:00",
         "feeBDT": 1000,
         "feePaymentDeadlineNote": "অনলাইনে আবেদন করার পরবর্তী ২৪ ঘণ্টার মধ্যে প্রিপেইড টেলিটক দিয়ে ফি জমা দিতে হবে।",
         "notes": [
-          "কোনো পরীক্ষাকেন্দ্রের আসন পূর্ণ হয়ে গেলে ৪ জানুয়ারি ২০২৭-এর আগেই ওই কেন্দ্রের জন্য আবেদন বন্ধ হতে পারে; কেন্দ্র নির্বাচন করার আগে portal-এর availability দেখুন।"
+          "কোনো পরীক্ষাকেন্দ্রের আসন পূর্ণ হয়ে গেলে ৮ ডিসেম্বর ২০২৬-এর আগেই ওই কেন্দ্রের জন্য আবেদন বন্ধ হতে পারে; কেন্দ্র নির্বাচন করার আগে portal-এর availability দেখুন।",
+          "ছবি: ৩০০×৩০০ পিক্সেল, সর্বোচ্চ ১০০ KB, JPG/JPEG; স্বাক্ষর: ৩০০×৮০ পিক্সেল, সর্বোচ্চ ৬০ KB, JPG/JPEG। আবেদন কপি ও User ID সংরক্ষণ করতে হবে।",
+          "আবেদনের সময় পছন্দক্রমে দুটি সেনানিবাস পরীক্ষা কেন্দ্র দিতে হবে; কোনো কেন্দ্রের নির্ধারিত ধারণক্ষমতা পূর্ণ হলে ৮ ডিসেম্বরের আগেই ওই কেন্দ্রের আবেদন বন্ধ হতে পারে।"
         ]
       },
       "eligibility": {
@@ -4938,7 +4966,7 @@
         "notes": [
           "AFMC-এর ক্ষেত্রে শারীরিক যোগ্যতা, দৃষ্টিশক্তি ও ডোপ টেস্টের পৃথক শর্ত প্রযোজ্য।",
           "Army/Navy Medical College-এ ভর্তি হওয়া ক্যাডেটদের AFMC-তে migration-এর সুযোগ নেই।",
-          "Application for an individual examination centre may close before 4 January 2027 once that centre's capacity is full."
+          "Application for an individual examination centre may close before 8 December 2026 once that centre's capacity is full."
         ]
       },
       "exam": {
@@ -4949,7 +4977,7 @@
         "format": "MCQ",
         "venue": "পরীক্ষাকেন্দ্রের তথ্য বিজ্ঞপ্তি/প্রবেশপত্র অনুযায়ী",
         "admitCard": {
-          "availableFrom": "2027-01-12T00:00:00+06:00",
+          "availableFrom": "2027-01-12T10:00:00+06:00",
           "url": "http://afmc.teletalk.com.bd"
         }
       },
@@ -4958,8 +4986,20 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:41:00+06:00",
         "sources": [
+          {
+            "sourceId": "src-afmc-instructions-2026-27",
+            "supports": [
+              "2026–27 application schedule: 29 November 2026 12:00 to 8 December 2026 23:59",
+              "BDT 1,000 application fee payable within 24 hours of application",
+              "admit-card download 12 January 2027 10:00 through 15 January 2027",
+              "admission test 15 January 2027 10:00–11:15",
+              "academic and physical eligibility conditions",
+              "photo/signature upload requirements and exam-centre selection",
+              "early closure of a full exam-centre application quota"
+            ]
+          },
           {
             "sourceId": "src-afmc-circular",
             "supports": [
@@ -4971,7 +5011,8 @@
               "early closure of individual exam-centre applications when capacity is filled"
             ]
           }
-        ]
+        ],
+        "changeNote": "AFMC-এর ২০২৬–২৭ অফিসিয়াল নির্দেশিকার স্পষ্ট schedule block অনুযায়ী আবেদন শেষ ৮ ডিসেম্বর ২০২৬ রাত ১১:৫৯; আগের ৪ জানুয়ারি ২০২৭ তারিখটি ২০২৫–২৬ সালের stale procedure paragraph। Admit card ১২ জানুয়ারি সকাল ১০টা থেকে; পরীক্ষা ১৫ জানুয়ারি ১০:০০–১১:১৫। ফল/মেধাতালিকা/চূড়ান্ত ভর্তি-ফি সময়সূচি এই নির্দেশিকায় নির্দিষ্ট নয়।"
       }
     },
     {
@@ -7383,8 +7424,20 @@
       "dateOnly": "2026-11-29",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:41:00+06:00",
         "sources": [
+          {
+            "sourceId": "src-afmc-instructions-2026-27",
+            "supports": [
+              "2026–27 application schedule: 29 November 2026 12:00 to 8 December 2026 23:59",
+              "BDT 1,000 application fee payable within 24 hours of application",
+              "admit-card download 12 January 2027 10:00 through 15 January 2027",
+              "admission test 15 January 2027 10:00–11:15",
+              "academic and physical eligibility conditions",
+              "photo/signature upload requirements and exam-centre selection",
+              "early closure of a full exam-centre application quota"
+            ]
+          },
           {
             "sourceId": "src-afmc-circular",
             "supports": [
@@ -7400,19 +7453,32 @@
       "type": "application_deadline",
       "title": "AFMC/Army/Navy Medical অনলাইন আবেদনের শেষ সময়",
       "appliesToAllUnits": true,
-      "startsAt": "2027-01-04T23:59:00+06:00",
-      "dateOnly": "2027-01-04",
+      "startsAt": "2026-12-08T23:59:00+06:00",
+      "dateOnly": "2026-12-08",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:41:00+06:00",
         "sources": [
+          {
+            "sourceId": "src-afmc-instructions-2026-27",
+            "supports": [
+              "2026–27 application schedule: 29 November 2026 12:00 to 8 December 2026 23:59",
+              "BDT 1,000 application fee payable within 24 hours of application",
+              "admit-card download 12 January 2027 10:00 through 15 January 2027",
+              "admission test 15 January 2027 10:00–11:15",
+              "academic and physical eligibility conditions",
+              "photo/signature upload requirements and exam-centre selection",
+              "early closure of a full exam-centre application quota"
+            ]
+          },
           {
             "sourceId": "src-afmc-circular",
             "supports": [
               "official admission circular schedule"
             ]
           }
-        ]
+        ],
+        "changeNote": "সংশোধন: ২০২৬–২৭ নির্দেশিকার স্পষ্ট schedule block অনুযায়ী শেষ সময় ৮ ডিসেম্বর ২০২৬ রাত ১১:৫৯; ৪ জানুয়ারি ২০২৭ হলো ২০২৫–২৬ সালের পুরোনো procedure text।"
       }
     },
     {
@@ -7428,8 +7494,20 @@
       },
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:41:00+06:00",
         "sources": [
+          {
+            "sourceId": "src-afmc-instructions-2026-27",
+            "supports": [
+              "2026–27 application schedule: 29 November 2026 12:00 to 8 December 2026 23:59",
+              "BDT 1,000 application fee payable within 24 hours of application",
+              "admit-card download 12 January 2027 10:00 through 15 January 2027",
+              "admission test 15 January 2027 10:00–11:15",
+              "academic and physical eligibility conditions",
+              "photo/signature upload requirements and exam-centre selection",
+              "early closure of a full exam-centre application quota"
+            ]
+          },
           {
             "sourceId": "src-afmc-circular",
             "supports": [
@@ -7437,7 +7515,8 @@
             ]
           }
         ]
-      }
+      },
+      "description": "প্রবেশপত্র ১২ জানুয়ারি ২০২৭ সকাল ১০:০০টা থেকে ১৫ জানুয়ারি ২০২৭ পর্যন্ত ডাউনলোড করা যাবে।"
     },
     {
       "id": "AFMC-EXAM",
@@ -7450,8 +7529,20 @@
       "dateOnly": "2027-01-15",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:41:00+06:00",
         "sources": [
+          {
+            "sourceId": "src-afmc-instructions-2026-27",
+            "supports": [
+              "2026–27 application schedule: 29 November 2026 12:00 to 8 December 2026 23:59",
+              "BDT 1,000 application fee payable within 24 hours of application",
+              "admit-card download 12 January 2027 10:00 through 15 January 2027",
+              "admission test 15 January 2027 10:00–11:15",
+              "academic and physical eligibility conditions",
+              "photo/signature upload requirements and exam-centre selection",
+              "early closure of a full exam-centre application quota"
+            ]
+          },
           {
             "sourceId": "src-afmc-circular",
             "supports": [
@@ -9783,6 +9874,14 @@
       "url": "https://admission.ruet.ac.bd/notices/uploads/2026/02-12-26_Admission_Notice-2026-27_compressed-1-6349d0.pdf",
       "retrievedAt": "2026-12-09T03:22:53+06:00",
       "documentReference": "RUET-hosted signed 2026–27 circular: application 12 Dec 2026–7 Jan 2027; fee deadline 10 Jan; eligible list (tentative) 14 Jan; seat plan 17 Jan; admit card 20 Jan; test 28 Jan (MCQ 09:30–12:00, Group Kha drawing 12:15–13:15); result (tentative) 8 Feb 2027."
+    },
+    {
+      "id": "src-afmc-instructions-2026-27",
+      "label": "AFMC official 2026–27 MBBS admission instructions (26 November 2026)",
+      "sourceType": "official_university_notice",
+      "url": "https://afmc.edu.bd/upload/FileUpload/1795701854.pdf",
+      "retrievedAt": "2026-12-09T08:41:00+06:00",
+      "documentReference": "Official 2026–27 instructions: application 29 Nov 2026 12:00–8 Dec 2026 23:59; BDT 1,000 fee within 24 hours; admit card 12 Jan 10:00–15 Jan; test 15 Jan 10:00–11:15. Later 2025–26 dates are stale."
     }
   ]
 }
