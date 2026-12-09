@@ -349,8 +349,8 @@
       "shortName": "Rajshahi University of Engineering & Technology",
       "institutionGroup": "engineering_university",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T00:20:04+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-date-bss",
@@ -370,9 +370,15 @@
             "supports": [
               "3 Dec 2026 report of the full current-cycle admission circular"
             ]
+          },
+          {
+            "sourceId": "src-ruet-current-admission-portal",
+            "supports": [
+              "official portal confirms current 2026–27 application, fee-payment deadline, shortlist, seat-plan, admit-card, exam and tentative result schedule"
+            ]
           }
         ],
-        "changeNote": "RUET-এর ২০২৬–২৭ ভর্তি সময়সূচি ৩ ডিসেম্বর স্বাক্ষরিত পূর্ণাঙ্গ বিজ্ঞপ্তি হিসেবে প্রকাশিত হয়েছে বলে ৪ ডিসেম্বরের DigiBangla প্রতিবেদন এবং BSS-এর Steering Committee-সংক্রান্ত প্রতিবেদনে সমর্থন পাওয়া যায়। সরকারি notice index-এ পূর্ণ PDF সরাসরি না পাওয়ায় authority_announced রাখা হয়েছে, officially_confirmed নয়।"
+        "changeNote": "২ ডিসেম্বরের স্বাক্ষরিত ভর্তি বিজ্ঞপ্তি ও ৯ ডিসেম্বর পুনরায় দেখা অফিসিয়াল admission portal সরাসরি ২০২৬–২৭ সময়সূচি নিশ্চিত করে। ফি-র পরিমাণ অফিসিয়াল circular/portal-এ উল্লেখ নেই; detail record-এ Pending Review/authority_announced রাখা হয়েছে।"
       },
       "officialWebsite": "https://ruet.ac.bd",
       "admissionWebsite": "https://admission.ruet.ac.bd"
@@ -1090,7 +1096,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T03:22:53+06:00",
+        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-date-bss",
@@ -1126,6 +1132,12 @@
             "sourceId": "src-ruet-official-circular-2026-12-02",
             "supports": [
               "official signed 2026–27 admission circular and portal schedule"
+            ]
+          },
+          {
+            "sourceId": "src-ruet-current-admission-portal",
+            "supports": [
+              "official portal confirms current 2026–27 admission schedule and exact published times"
             ]
           }
         ],
@@ -4034,9 +4046,9 @@
         "applicationUrl": "https://admission.ruet.ac.bd/",
         "opensAt": "2026-12-12T10:00:00+06:00",
         "closesAt": "2027-01-07T17:00:00+06:00",
-        "feeBDT": 1500,
-        "feeNote": "আবেদন ফি ১,৫০০ টাকা; Group B drawing-সহ ফি ১,৭০০ টাকা (reported circular data; direct official PDF link pending).",
-        "feePaymentDeadlineAt": "2027-01-10T12:00:00+06:00"
+        "feeNote": "অফিসিয়াল circular ও current portal-এ আবেদন ফি-র পরিমাণ উল্লেখ নেই। ১,৫০০/১,৭০০ টাকার তথ্য কেবল Tier 3 প্রতিবেদনে পাওয়া; প্রাথমিক প্রমাণ না পাওয়া পর্যন্ত Pending Review।",
+        "feePaymentDeadlineAt": "2027-01-10T12:00:00+06:00",
+        "status": "pending_review"
       },
       "exam": {
         "dateOnly": "2027-01-28",
@@ -4076,8 +4088,8 @@
         "RUET-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T03:22:53+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-date-bss",
@@ -4108,9 +4120,15 @@
             "supports": [
               "official signed 2026–27 admission circular and portal schedule"
             ]
+          },
+          {
+            "sourceId": "src-ruet-current-admission-portal",
+            "supports": [
+              "official portal confirms all published schedule milestones and exact times; it does not state the application fee amount"
+            ]
           }
         ],
-        "changeNote": "২ ডিসেম্বর ২০২৬-এর RUET স্বাক্ষরিত অফিসিয়াল ভর্তি বিজ্ঞপ্তি এবং ৭ ডিসেম্বরের অফিসিয়াল নোটিশ সূচি সরাসরি যাচাই করা হয়েছে। প্রকাশিত আবেদন, ফি, যোগ্যতা, প্রবেশপত্র ও পরীক্ষা-সংক্রান্ত ধাপগুলো অফিসিয়াল বিজ্ঞপ্তি দ্বারা সমর্থিত; যোগ্য তালিকা ও ফলাফলের তারিখ বিজ্ঞপ্তিতে সম্ভাব্য হিসেবে চিহ্নিত।"
+        "changeNote": "অফিসিয়াল signed circular ও current admission portal আবেদন, fee-payment deadline, eligibility, shortlist, seat-plan, admit-card, পরীক্ষা ও tentative result-এর সময়সূচি নিশ্চিত করে। তবে application fee amount (১,৫০০/১,৭০০ টাকা) official circular/portal-এ নেই; কেবল Tier 3 প্রতিবেদনে পাওয়া, তাই Verified নয় এবং Pending Review। Merit/waiting-list, subject allocation, migration ও final admission timetable প্রকাশিত উৎসে নেই।"
       },
       "seats": 1235,
       "seatNote": "RUET 2026–27 reported full circular: 1,235 undergraduate seats.",
@@ -7178,7 +7196,7 @@
       "dateOnly": "2027-01-28",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T03:22:53+06:00",
+        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-date-bss",
@@ -7205,6 +7223,12 @@
             "sourceId": "src-ruet-official-circular-2026-12-02",
             "supports": [
               "official signed circular and current admission portal schedule"
+            ]
+          },
+          {
+            "sourceId": "src-ruet-current-admission-portal",
+            "supports": [
+              "official admission portal confirms current published date/time and status"
             ]
           }
         ],
@@ -8044,7 +8068,7 @@
       "dateOnly": "2026-12-12",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T03:22:53+06:00",
+        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-application-window-bss",
@@ -8071,6 +8095,12 @@
             "supports": [
               "official signed circular and current admission portal schedule"
             ]
+          },
+          {
+            "sourceId": "src-ruet-current-admission-portal",
+            "supports": [
+              "official admission portal confirms current published date/time and status"
+            ]
           }
         ],
         "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
@@ -8087,7 +8117,7 @@
       "dateOnly": "2027-01-07",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T03:22:53+06:00",
+        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-application-window-bss",
@@ -8114,6 +8144,12 @@
             "supports": [
               "official signed circular and current admission portal schedule"
             ]
+          },
+          {
+            "sourceId": "src-ruet-current-admission-portal",
+            "supports": [
+              "official admission portal confirms current published date/time and status"
+            ]
           }
         ],
         "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
@@ -8132,7 +8168,7 @@
       "dateOnly": "2027-01-10",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T03:22:53+06:00",
+        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-full-circular-report",
@@ -8146,6 +8182,12 @@
             "sourceId": "src-ruet-official-circular-2026-12-02",
             "supports": [
               "official signed circular and current admission portal schedule"
+            ]
+          },
+          {
+            "sourceId": "src-ruet-current-admission-portal",
+            "supports": [
+              "official admission portal confirms current published date/time and status"
             ]
           }
         ],
@@ -8163,7 +8205,7 @@
       "dateOnly": "2027-01-14",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-12-09T03:22:53+06:00",
+        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-full-circular-report",
@@ -8177,6 +8219,12 @@
             "sourceId": "src-ruet-official-circular-2026-12-02",
             "supports": [
               "official signed circular and current admission portal schedule"
+            ]
+          },
+          {
+            "sourceId": "src-ruet-current-admission-portal",
+            "supports": [
+              "official admission portal confirms current published date/time and status"
             ]
           }
         ],
@@ -8194,7 +8242,7 @@
       "dateOnly": "2027-01-17",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T03:22:53+06:00",
+        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-full-circular-report",
@@ -8208,6 +8256,12 @@
             "sourceId": "src-ruet-official-circular-2026-12-02",
             "supports": [
               "official signed circular and current admission portal schedule"
+            ]
+          },
+          {
+            "sourceId": "src-ruet-current-admission-portal",
+            "supports": [
+              "official admission portal confirms current published date/time and status"
             ]
           }
         ],
@@ -8225,7 +8279,7 @@
       "dateOnly": "2027-01-20",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T03:22:53+06:00",
+        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-full-circular-report",
@@ -8239,6 +8293,12 @@
             "sourceId": "src-ruet-official-circular-2026-12-02",
             "supports": [
               "official signed circular and current admission portal schedule"
+            ]
+          },
+          {
+            "sourceId": "src-ruet-current-admission-portal",
+            "supports": [
+              "official admission portal confirms current published date/time and status"
             ]
           }
         ],
@@ -8255,7 +8315,7 @@
       "dateOnly": "2027-02-08",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-12-09T03:22:53+06:00",
+        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-full-circular-report",
@@ -8269,6 +8329,12 @@
             "sourceId": "src-ruet-official-circular-2026-12-02",
             "supports": [
               "official signed circular and current admission portal schedule"
+            ]
+          },
+          {
+            "sourceId": "src-ruet-current-admission-portal",
+            "supports": [
+              "official admission portal confirms current published date/time and status"
             ]
           }
         ]
@@ -9113,7 +9179,7 @@
       "cycleId": "RUET-2026-27",
       "sourceId": "src-ruet-notices",
       "title": "RUET admit-card, seat-plan and result dates await official publication",
-      "summary": "The BSS report of the Steering Committee decision says admit-card, seat-plan and result dates will be announced later on the official RUET portal. The current official notice page has no 2026–27 date for these stages; no dates have been inferred.",
+      "summary": "২ ডিসেম্বরের signed circular ও current official portal eligible list (tentative), seat plan, admit-card, admission test এবং tentative result-এর তারিখ/সময় দিয়েছে। কিন্তু ফল প্রকাশের পর merit/waiting list, বিভাগ/বিষয় বণ্টন, migration rounds, চূড়ান্ত ভর্তি, কাগজপত্র যাচাই ও final fee deadline-এর তারিখ/নির্দেশনা প্রকাশিত উৎসে নেই; এসব Pending Review, কোনো তারিখ অনুমান করা হয়নি।",
       "publishedAt": null,
       "reviewStatus": "needs_review"
     },
@@ -9174,11 +9240,11 @@
     {
       "id": "RUET-FULL-CIRCULAR-2026-12-03",
       "cycleId": "RUET-2026-27",
-      "sourceId": "src-ruet-full-circular-report",
+      "sourceId": "src-ruet-official-circular-2026-12-02",
       "title": "RUET full 2026–27 circular reported on 3 December",
-      "summary": "1,235 seats; application 12 Dec 10:00–7 Jan 17:00; fee payment 10 Jan; eligible list 14 Jan; seat plan 17 Jan; admit card 20 Jan; test 28 Jan 09:30–13:15 at RUET and BUET; expected result 8 Feb. Official archive still requires direct PDF confirmation.",
+      "summary": "২ ডিসেম্বর ২০২৬-এর RUET-hosted signed ২০২৬–২৭ ভর্তি বিজ্ঞপ্তি সরাসরি পড়া হয়েছে। এতে আবেদন ১২ ডিসেম্বর ১০:০০–৭ জানুয়ারি ১৭:০০, fee payment ১০ জানুয়ারি ১২:০০, eligible list tentative ১৪ জানুয়ারি ১৭:০০, seat plan ১৭ জানুয়ারি ১৭:০০, admit card ২০ জানুয়ারি ১৭:০০, পরীক্ষা ২৮ জানুয়ারি ০৯:৩০–১৩:১৫ এবং result tentative ৮ ফেব্রুয়ারি নিশ্চিত।",
       "publishedAt": "2026-12-03T00:00:00+06:00",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "MIST-REVISED-UNIT-D-2026-12-02",
@@ -9309,9 +9375,9 @@
     {
       "id": "RUET-ELIGIBILITY-SHORTLIST-2026-27",
       "cycleId": "RUET-2026-27",
-      "sourceId": "src-ruet-date-bss",
+      "sourceId": "src-ruet-official-circular-2026-12-02",
       "title": "RUET 2026–27 eligibility and 18,000-candidate shortlist",
-      "summary": "SSC 2023/2024 with GPA 4.00; HSC 2026 with Higher Mathematics, Physics and Chemistry total GP 13.00 and at least 4.00 in each. Up to 18,000 candidates will be selected on merit. Official RUET notice listing still showed 2025–26 materials during this review, so details remain authority-announced.",
+      "summary": "Official signed 2 Dec circular confirms SSC 2023/2024 GPA 4.00; HSC 2026 Higher Mathematics, Physics and Chemistry total GP 13.00 with at least 4.00 in each; up to 18,000 applicants shortlisted on merit. Department allocation and post-test migration dates are not in this notice.",
       "publishedAt": "2026-11-19T00:00:00+06:00",
       "reviewStatus": "reviewed"
     },
@@ -9398,8 +9464,8 @@
       "label": "RUET official admission notices archive",
       "sourceType": "official_admission_portal",
       "url": "https://admission.ruet.ac.bd/notices/",
-      "retrievedAt": "2026-12-05T00:20:04+06:00",
-      "documentReference": "RUET official admission notice index rechecked 5 Dec 2026. It shows the 2026–27 committee-related notice but the full circular PDF is not directly retrievable from the public index."
+      "retrievedAt": "2026-12-09T08:59:46+06:00",
+      "documentReference": "Official RUET notice index checked 9 Dec 2026; it lists the full 2 Dec 2026 2026–27 signed circular. Circular/portal publish schedule milestones; merit/waiting-list, subject allocation, migration and final-admission dates are not listed."
     },
     {
       "id": "src-iut-notices",
@@ -10054,7 +10120,7 @@
       "label": "RUET official admission portal — Undergraduate Admission Circular 2026–27 (published 2 December; portal notice index updated 7 December 2026)",
       "sourceType": "official_university_notice",
       "url": "https://admission.ruet.ac.bd/notices/uploads/2026/02-12-26_Admission_Notice-2026-27_compressed-1-6349d0.pdf",
-      "retrievedAt": "2026-12-09T03:22:53+06:00",
+      "retrievedAt": "2026-12-09T08:59:46+06:00",
       "documentReference": "RUET-hosted signed 2026–27 circular: application 12 Dec 2026–7 Jan 2027; fee deadline 10 Jan; eligible list (tentative) 14 Jan; seat plan 17 Jan; admit card 20 Jan; test 28 Jan (MCQ 09:30–12:00, Group Kha drawing 12:15–13:15); result (tentative) 8 Feb 2027."
     },
     {
@@ -10088,6 +10154,14 @@
       "url": "https://jnuadmission.com/notices/35/pdf",
       "retrievedAt": "2026-12-09T08:53:56+06:00",
       "documentReference": "Official 25 Nov 2026 12-page prospectus: HSC 2026, unit-wise GPA, A–D base fee BDT 1,200 and E BDT 1,500 plus service charge, subject choice/auto-migration, documents and quota threshold. Prospectus requires quota declaration at application."
+    },
+    {
+      "id": "src-ruet-current-admission-portal",
+      "label": "RUET official 2026–27 undergraduate admission portal — checked 9 December 2026",
+      "sourceType": "official_admission_portal",
+      "url": "https://admission.ruet.ac.bd/",
+      "retrievedAt": "2026-12-09T08:59:46+06:00",
+      "documentReference": "Official portal schedule: application 12 Dec 10:00–7 Jan 17:00; fee payment 10 Jan 12:00; eligible list tentative 14 Jan 17:00; seat plan 17 Jan 17:00; admit card 20 Jan 17:00; test 28 Jan 09:30–13:15; result tentative 8 Feb. Fee amount not shown."
     }
   ]
 }
