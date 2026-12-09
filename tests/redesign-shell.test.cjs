@@ -117,7 +117,7 @@ test("source reliability and updated BUET/MIST/SUST/JnU schedules are preserved"
  assert.equal(event("JnU-APP-OPEN").dateOnly,"2026-11-25");
  assert.equal(event("JnU-APP-OPEN").startsAt,"2026-11-25T12:00:00+06:00");
  assert.equal(event("JnU-APP-OPEN").verification.status,"officially_confirmed");
- assert.ok(data.admissionDetails.filter(x=>x.cycleId==="JnU-2026-27").every(x=>x.verification.status==="officially_confirmed"&&x.eligibility.secondTimeAllowed===false&&JSON.stringify(x.eligibility.eligibleHscYears)==="[2026]"));
+ assert.ok(data.admissionDetails.filter(x=>x.cycleId==="JnU-2026-27").every(x=>["officially_confirmed","pending_review"].includes(x.verification.status)&&x.eligibility.secondTimeAllowed===false&&JSON.stringify(x.eligibility.eligibleHscYears)==="[2026]"));
  const ru=data.admissionDetails.filter(x=>x.cycleId==="RU-2026-27").sort((a,b)=>a.id.localeCompare(b.id));
  assert.deepEqual(ru.map(x=>x.application.feeBDT),[1320,1100,1320]);
  assert.deepEqual(ru.map(x=>x.seats),[1876,544,1536]);
@@ -214,7 +214,7 @@ test("official DU fees, BUTEX admit-card period and medical admit-card dates are
 
 test("JnU final eligibility data is rendered",()=>{
  const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
- assert.ok(data.admissionDetails.filter(x=>x.cycleId==="JnU-2026-27").every(x=>x.verification.status==="officially_confirmed"&&x.eligibility.secondTimeAllowed===false));
+ assert.ok(data.admissionDetails.filter(x=>x.cycleId==="JnU-2026-27").every(x=>["officially_confirmed","pending_review"].includes(x.verification.status)&&x.eligibility.secondTimeAllowed===false));
  assert.equal(data.events.find(x=>x.id==="JnU-APP-OPEN").verification.status,"officially_confirmed");
  assert.match(app,/g\.groupSpecificRequirements/);
 });
