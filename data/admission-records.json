@@ -225,7 +225,7 @@
       "institutionGroup": "general_public_university",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -238,9 +238,21 @@
             "supports": [
               "official application window"
             ]
+          },
+          {
+            "sourceId": "src-cou-admission-index",
+            "supports": [
+              "official admission index checked 9 Dec 2026; full 2026–27 undergraduate circular not listed"
+            ]
+          },
+          {
+            "sourceId": "src-cou-seats-gpa-update",
+            "supports": [
+              "Tier 3 report: 1,070 seats, unit-wise seats, revised GPA and BDT 1,000 fee; not primary verification"
+            ]
           }
         ],
-        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী ১০–৩১ ডিসেম্বর আবেদন এবং ৫–৭ ফেব্রুয়ারি ২০২৭ ইউনিটভিত্তিক পরীক্ষা নির্ধারিত। ১,০৭০ আসন ও শিথিল GPA শর্ত authority_announced রাখা হয়েছে; মূল আন্ডারগ্র্যাজুয়েট পেজে সংশোধিত পূর্ণাঙ্গ সার্কুলার আপলোড হয়নি।"
+        "changeNote": "১১ নভেম্বর ২০২৬-এর স্বাক্ষরিত অফিসিয়াল প্রেস বিজ্ঞপ্তি সরাসরি ১০–৩১ ডিসেম্বর আবেদন নিশ্চিত করে; ২৪ সেপ্টেম্বরের স্বাক্ষরিত বিজ্ঞপ্তি A/B/C ইউনিটের পরীক্ষার তারিখ ও সময় নিশ্চিত করে। ৯ ডিসেম্বরের অফিসিয়াল Undergraduate Admission index-এ ২০২৬–২৭-এর পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি নেই। ১,০৭০ আসন, সংশোধিত GPA ও ১,০০০ টাকা ফি TBS Graduates-এর Tier 3 প্রতিবেদনের ভিত্তিতে authority_announced; Tier 1 circular না পাওয়া পর্যন্ত Verified নয়। ফল, মেধাতালিকা, বিষয় বণ্টন, migration ও চূড়ান্ত ভর্তি-সময়সীমা অমীমাংসিত।"
       },
       "officialWebsite": "https://www.cou.ac.bd/",
       "admissionWebsite": "https://www.cou.ac.bd/"
@@ -393,7 +405,7 @@
       "institutionGroup": "specialized_public_institution",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -401,8 +413,15 @@
               "2026–27 admission circular",
               "published application/exam dates and relevant admission details"
             ]
+          },
+          {
+            "sourceId": "src-butex-admission-index",
+            "supports": [
+              "current official undergraduate admission page lists 2026–27 circular and 30 Nov postponement notice; FAQ contains stale contradictory text"
+            ]
           }
-        ]
+        ],
+        "changeNote": "৯ ডিসেম্বর ২০২৬-এ অফিসিয়াল undergraduate admission page পুনরায় দেখা হয়েছে: ২০২৬–২৭ circular ও ৩০ নভেম্বরের start-date পরিবর্তন তালিকাভুক্ত, তবে FAQ-তে stale বাক্য আছে যে circular শিগগির প্রকাশ হবে। ১৯ নভেম্বরের স্বাক্ষরিত circular ও ৩০ নভেম্বরের নির্দিষ্ট notice-ই প্রাথমিক প্রমাণ। আবেদন শুরু ১০ ডিসেম্বর (সময় অনুল্লিখিত), শেষ ১০ জানুয়ারি ২০২৭ ২৩:৫৯; fee ৩০০ টাকা; test fee ১,২০০ টাকা; ৬৩০ আসন; shortlist ১৫ জানুয়ারি; admit card ১৭–২৪ জানুয়ারি; পরীক্ষা ২৯ জানুয়ারি; ফল ১৫ ফেব্রুয়ারি সম্ভাব্য। বিষয়/বিভাগ বণ্টনের নির্দিষ্ট তারিখ, final admission fee/deadline ও migration rounds এই circular-এ নির্দিষ্ট নয়; route আংশিক।"
       },
       "officialWebsite": "https://www.butex.edu.bd/",
       "admissionWebsite": "http://but.teletalk.com.bd"
@@ -927,7 +946,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -940,9 +959,21 @@
             "supports": [
               "official application window"
             ]
+          },
+          {
+            "sourceId": "src-cou-admission-index",
+            "supports": [
+              "official admission index checked 9 Dec 2026; full 2026–27 undergraduate circular not listed"
+            ]
+          },
+          {
+            "sourceId": "src-cou-seats-gpa-update",
+            "supports": [
+              "Tier 3 report: 1,070 seats, unit-wise seats, revised GPA and BDT 1,000 fee; not primary verification"
+            ]
           }
         ],
-        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী ১০–৩১ ডিসেম্বর আবেদন এবং ৫–৭ ফেব্রুয়ারি ২০২৭ ইউনিটভিত্তিক পরীক্ষা নির্ধারিত। ১,০৭০ আসন ও শিথিল GPA শর্ত authority_announced রাখা হয়েছে; মূল আন্ডারগ্র্যাজুয়েট পেজে সংশোধিত পূর্ণাঙ্গ সার্কুলার আপলোড হয়নি।"
+        "changeNote": "১১ নভেম্বর ২০২৬-এর স্বাক্ষরিত অফিসিয়াল প্রেস বিজ্ঞপ্তি সরাসরি ১০–৩১ ডিসেম্বর আবেদন নিশ্চিত করে; ২৪ সেপ্টেম্বরের স্বাক্ষরিত বিজ্ঞপ্তি A/B/C ইউনিটের পরীক্ষার তারিখ ও সময় নিশ্চিত করে। ৯ ডিসেম্বরের অফিসিয়াল Undergraduate Admission index-এ ২০২৬–২৭-এর পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি নেই। ১,০৭০ আসন, সংশোধিত GPA ও ১,০০০ টাকা ফি TBS Graduates-এর Tier 3 প্রতিবেদনের ভিত্তিতে authority_announced; Tier 1 circular না পাওয়া পর্যন্ত Verified নয়। ফল, মেধাতালিকা, বিষয় বণ্টন, migration ও চূড়ান্ত ভর্তি-সময়সীমা অমীমাংসিত।"
       },
       "notices": [
         "SC-STAY-VACATED-2026-11-23"
@@ -1121,7 +1152,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -1136,9 +1167,15 @@
               "official notice dated 30 November 2026 postpones 2026–27 application start from 1 December to 10 December",
               "revised opening date; notice does not publish a time"
             ]
+          },
+          {
+            "sourceId": "src-butex-admission-index",
+            "supports": [
+              "current official undergraduate admission page lists 2026–27 circular and 30 Nov postponement notice; FAQ contains stale contradictory text"
+            ]
           }
         ],
-        "changeNote": "৩০ নভেম্বর ২০২৬-এর BUTEX অফিসিয়াল নোটিশে পূর্বঘোষিত ১ ডিসেম্বর আবেদন শুরুর তারিখ পরিবর্তন করে ১০ ডিসেম্বর করা হয়েছে। নতুন নোটিশে সময় উল্লেখ নেই, তাই শুধু তারিখ রাখা হয়েছে; আবেদনের শেষ সময়, ফি, প্রবেশপত্র ও পরীক্ষা পূর্বের সার্কুলার অনুযায়ী।"
+        "changeNote": "৯ ডিসেম্বর ২০২৬-এ অফিসিয়াল undergraduate admission page পুনরায় দেখা হয়েছে: ২০২৬–২৭ circular ও ৩০ নভেম্বরের start-date পরিবর্তন তালিকাভুক্ত, তবে FAQ-তে stale বাক্য আছে যে circular শিগগির প্রকাশ হবে। ১৯ নভেম্বরের স্বাক্ষরিত circular ও ৩০ নভেম্বরের নির্দিষ্ট notice-ই প্রাথমিক প্রমাণ। আবেদন শুরু ১০ ডিসেম্বর (সময় অনুল্লিখিত), শেষ ১০ জানুয়ারি ২০২৭ ২৩:৫৯; fee ৩০০ টাকা; test fee ১,২০০ টাকা; ৬৩০ আসন; shortlist ১৫ জানুয়ারি; admit card ১৭–২৪ জানুয়ারি; পরীক্ষা ২৯ জানুয়ারি; ফল ১৫ ফেব্রুয়ারি সম্ভাব্য। বিষয়/বিভাগ বণ্টনের নির্দিষ্ট তারিখ, final admission fee/deadline ও migration rounds এই circular-এ নির্দিষ্ট নয়; route আংশিক।"
       },
       "notices": [
         "SC-STAY-VACATED-2026-11-23"
@@ -3034,7 +3071,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -3051,9 +3088,15 @@
               "official notice dated 30 November 2026 postpones 2026–27 application start from 1 December to 10 December",
               "revised opening date; notice does not publish a time"
             ]
+          },
+          {
+            "sourceId": "src-butex-admission-index",
+            "supports": [
+              "current official undergraduate admission page lists 2026–27 circular and 30 Nov postponement notice; FAQ contains stale contradictory text"
+            ]
           }
         ],
-        "changeNote": "৩০ নভেম্বর ২০২৬-এর BUTEX অফিসিয়াল নোটিশে পূর্বঘোষিত ১ ডিসেম্বর আবেদন শুরুর তারিখ পরিবর্তন করে ১০ ডিসেম্বর করা হয়েছে। নতুন নোটিশে সময় উল্লেখ নেই, তাই শুধু তারিখ রাখা হয়েছে; আবেদনের শেষ সময়, ফি, প্রবেশপত্র ও পরীক্ষা পূর্বের সার্কুলার অনুযায়ী।"
+        "changeNote": "৯ ডিসেম্বর ২০২৬-এ অফিসিয়াল undergraduate admission page পুনরায় দেখা হয়েছে: ২০২৬–২৭ circular ও ৩০ নভেম্বরের start-date পরিবর্তন তালিকাভুক্ত, তবে FAQ-তে stale বাক্য আছে যে circular শিগগির প্রকাশ হবে। ১৯ নভেম্বরের স্বাক্ষরিত circular ও ৩০ নভেম্বরের নির্দিষ্ট notice-ই প্রাথমিক প্রমাণ। আবেদন শুরু ১০ ডিসেম্বর (সময় অনুল্লিখিত), শেষ ১০ জানুয়ারি ২০২৭ ২৩:৫৯; fee ৩০০ টাকা; test fee ১,২০০ টাকা; ৬৩০ আসন; shortlist ১৫ জানুয়ারি; admit card ১৭–২৪ জানুয়ারি; পরীক্ষা ২৯ জানুয়ারি; ফল ১৫ ফেব্রুয়ারি সম্ভাব্য। বিষয়/বিভাগ বণ্টনের নির্দিষ্ট তারিখ, final admission fee/deadline ও migration rounds এই circular-এ নির্দিষ্ট নয়; route আংশিক।"
       }
     },
     {
@@ -3738,7 +3781,7 @@
       ],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -3750,18 +3793,23 @@
           {
             "sourceId": "src-cou-application-press",
             "supports": [
-              "official application window",
-              "official application period and fee"
+              "official application period 10–31 December 2026; press release does not state fee"
             ]
           },
           {
             "sourceId": "src-cou-seats-gpa-update",
             "supports": [
-              "reported increase of 180 seats to 1,070 and revised unit-wise GPA criteria"
+              "Tier 3 report: unit seats, 1,070 total seats, revised GPA criteria and BDT 1,000 fee; not primary verification"
+            ]
+          },
+          {
+            "sourceId": "src-cou-admission-index",
+            "supports": [
+              "official admission index checked 9 Dec 2026; full 2026–27 undergraduate circular not listed"
             ]
           }
         ],
-        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী ১০–৩১ ডিসেম্বর আবেদন এবং ৫–৭ ফেব্রুয়ারি ২০২৭ ইউনিটভিত্তিক পরীক্ষা নির্ধারিত। ১,০৭০ আসন ও শিথিল GPA শর্ত authority_announced রাখা হয়েছে; মূল আন্ডারগ্র্যাজুয়েট পেজে সংশোধিত পূর্ণাঙ্গ সার্কুলার আপলোড হয়নি।"
+        "changeNote": "১১ নভেম্বর ২০২৬-এর স্বাক্ষরিত অফিসিয়াল প্রেস বিজ্ঞপ্তি সরাসরি ১০–৩১ ডিসেম্বর আবেদন নিশ্চিত করে; ২৪ সেপ্টেম্বরের স্বাক্ষরিত বিজ্ঞপ্তি A/B/C ইউনিটের পরীক্ষার তারিখ ও সময় নিশ্চিত করে। ৯ ডিসেম্বরের অফিসিয়াল Undergraduate Admission index-এ ২০২৬–২৭-এর পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি নেই। ১,০৭০ আসন, সংশোধিত GPA ও ১,০০০ টাকা ফি TBS Graduates-এর Tier 3 প্রতিবেদনের ভিত্তিতে authority_announced; Tier 1 circular না পাওয়া পর্যন্ত Verified নয়। ফল, মেধাতালিকা, বিষয় বণ্টন, migration ও চূড়ান্ত ভর্তি-সময়সীমা অমীমাংসিত।"
       },
       "seats": 360,
       "eligibility": {
@@ -3794,7 +3842,7 @@
       ],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -3806,18 +3854,23 @@
           {
             "sourceId": "src-cou-application-press",
             "supports": [
-              "official application window",
-              "official application period and fee"
+              "official application period 10–31 December 2026; press release does not state fee"
             ]
           },
           {
             "sourceId": "src-cou-seats-gpa-update",
             "supports": [
-              "reported increase of 180 seats to 1,070 and revised unit-wise GPA criteria"
+              "Tier 3 report: unit seats, 1,070 total seats, revised GPA criteria and BDT 1,000 fee; not primary verification"
+            ]
+          },
+          {
+            "sourceId": "src-cou-admission-index",
+            "supports": [
+              "official admission index checked 9 Dec 2026; full 2026–27 undergraduate circular not listed"
             ]
           }
         ],
-        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী ১০–৩১ ডিসেম্বর আবেদন এবং ৫–৭ ফেব্রুয়ারি ২০২৭ ইউনিটভিত্তিক পরীক্ষা নির্ধারিত। ১,০৭০ আসন ও শিথিল GPA শর্ত authority_announced রাখা হয়েছে; মূল আন্ডারগ্র্যাজুয়েট পেজে সংশোধিত পূর্ণাঙ্গ সার্কুলার আপলোড হয়নি।"
+        "changeNote": "১১ নভেম্বর ২০২৬-এর স্বাক্ষরিত অফিসিয়াল প্রেস বিজ্ঞপ্তি সরাসরি ১০–৩১ ডিসেম্বর আবেদন নিশ্চিত করে; ২৪ সেপ্টেম্বরের স্বাক্ষরিত বিজ্ঞপ্তি A/B/C ইউনিটের পরীক্ষার তারিখ ও সময় নিশ্চিত করে। ৯ ডিসেম্বরের অফিসিয়াল Undergraduate Admission index-এ ২০২৬–২৭-এর পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি নেই। ১,০৭০ আসন, সংশোধিত GPA ও ১,০০০ টাকা ফি TBS Graduates-এর Tier 3 প্রতিবেদনের ভিত্তিতে authority_announced; Tier 1 circular না পাওয়া পর্যন্ত Verified নয়। ফল, মেধাতালিকা, বিষয় বণ্টন, migration ও চূড়ান্ত ভর্তি-সময়সীমা অমীমাংসিত।"
       },
       "seats": 470,
       "eligibility": {
@@ -3850,7 +3903,7 @@
       ],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -3862,18 +3915,23 @@
           {
             "sourceId": "src-cou-application-press",
             "supports": [
-              "official application window",
-              "official application period and fee"
+              "official application period 10–31 December 2026; press release does not state fee"
             ]
           },
           {
             "sourceId": "src-cou-seats-gpa-update",
             "supports": [
-              "reported increase of 180 seats to 1,070 and revised unit-wise GPA criteria"
+              "Tier 3 report: unit seats, 1,070 total seats, revised GPA criteria and BDT 1,000 fee; not primary verification"
+            ]
+          },
+          {
+            "sourceId": "src-cou-admission-index",
+            "supports": [
+              "official admission index checked 9 Dec 2026; full 2026–27 undergraduate circular not listed"
             ]
           }
         ],
-        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী ১০–৩১ ডিসেম্বর আবেদন এবং ৫–৭ ফেব্রুয়ারি ২০২৭ ইউনিটভিত্তিক পরীক্ষা নির্ধারিত। ১,০৭০ আসন ও শিথিল GPA শর্ত authority_announced রাখা হয়েছে; মূল আন্ডারগ্র্যাজুয়েট পেজে সংশোধিত পূর্ণাঙ্গ সার্কুলার আপলোড হয়নি।"
+        "changeNote": "১১ নভেম্বর ২০২৬-এর স্বাক্ষরিত অফিসিয়াল প্রেস বিজ্ঞপ্তি সরাসরি ১০–৩১ ডিসেম্বর আবেদন নিশ্চিত করে; ২৪ সেপ্টেম্বরের স্বাক্ষরিত বিজ্ঞপ্তি A/B/C ইউনিটের পরীক্ষার তারিখ ও সময় নিশ্চিত করে। ৯ ডিসেম্বরের অফিসিয়াল Undergraduate Admission index-এ ২০২৬–২৭-এর পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি নেই। ১,০৭০ আসন, সংশোধিত GPA ও ১,০০০ টাকা ফি TBS Graduates-এর Tier 3 প্রতিবেদনের ভিত্তিতে authority_announced; Tier 1 circular না পাওয়া পর্যন্ত Verified নয়। ফল, মেধাতালিকা, বিষয় বণ্টন, migration ও চূড়ান্ত ভর্তি-সময়সীমা অমীমাংসিত।"
       },
       "seats": 240,
       "eligibility": {
@@ -6198,7 +6256,7 @@
       "dateOnly": "2026-12-10",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-application-postponement",
@@ -6213,6 +6271,12 @@
               "2026–27 admission circular",
               "published application/exam dates and relevant admission details",
               "official circular: application, eligible list and examination schedule"
+            ]
+          },
+          {
+            "sourceId": "src-butex-admission-index",
+            "supports": [
+              "current official undergraduate admission page lists the 30 Nov 2026 start-date postponement"
             ]
           }
         ],
@@ -6230,7 +6294,7 @@
       "dateOnly": "2027-01-10",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -6252,7 +6316,7 @@
       "dateOnly": "2027-01-15",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -6277,7 +6341,7 @@
       "dateOnly": "2027-01-29",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -6299,7 +6363,7 @@
       "dateOnly": "2027-02-15",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -6321,18 +6385,12 @@
       "dateOnly": "2026-12-10",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
         "sources": [
-          {
-            "sourceId": "src-cou-exam-press",
-            "supports": [
-              "official unit-wise exam schedule"
-            ]
-          },
           {
             "sourceId": "src-cou-application-press",
             "supports": [
-              "official application window"
+              "official application period 10–31 December 2026"
             ]
           }
         ]
@@ -6912,18 +6970,12 @@
       "dateOnly": "2027-02-05",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
             "supports": [
-              "official unit-wise exam schedule"
-            ]
-          },
-          {
-            "sourceId": "src-cou-application-press",
-            "supports": [
-              "official application window"
+              "official unit-wise test date and time"
             ]
           }
         ]
@@ -6939,18 +6991,12 @@
       "dateOnly": "2027-02-06",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
             "supports": [
-              "official unit-wise exam schedule"
-            ]
-          },
-          {
-            "sourceId": "src-cou-application-press",
-            "supports": [
-              "official application window"
+              "official unit-wise test date and time"
             ]
           }
         ]
@@ -6966,18 +7012,12 @@
       "dateOnly": "2027-02-07",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
             "supports": [
-              "official unit-wise exam schedule"
-            ]
-          },
-          {
-            "sourceId": "src-cou-application-press",
-            "supports": [
-              "official application window"
+              "official unit-wise test date and time"
             ]
           }
         ]
@@ -6992,18 +7032,12 @@
       "dateOnly": "2026-12-31",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
         "sources": [
-          {
-            "sourceId": "src-cou-exam-press",
-            "supports": [
-              "official unit-wise exam schedule"
-            ]
-          },
           {
             "sourceId": "src-cou-application-press",
             "supports": [
-              "official application window"
+              "official application period 10–31 December 2026"
             ]
           }
         ]
@@ -7864,7 +7898,7 @@
       "description": "প্রবেশপত্র ১৭ জানুয়ারি ২০২৭ সকাল ১০:০০টা থেকে ২৪ জানুয়ারি রাত ১১:৫৯টা পর্যন্ত ডাউনলোড করা যাবে।",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
         "sources": [
           {
             "sourceId": "src-butex-circular",
@@ -9232,7 +9266,7 @@
       "label": "BUTEX official 2026–27 undergraduate admission circular (19 November 2026)",
       "sourceType": "official_university_notice",
       "url": "https://www.butex.edu.bd/wp-content/uploads/2026/11/20261119_%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BF.pdf",
-      "retrievedAt": "2026-12-01T00:54:00+06:00",
+      "retrievedAt": "2026-12-09T08:49:00+06:00",
       "documentReference": "Official 19 Nov 2026 circular: application opens 10 Dec (original 1 Dec start superseded by official 30 Nov notice) and closes 10 Jan; eligible list 15 Jan; admit card 17 Jan 10:00–24 Jan 23:59; test 29 Jan 10:00–12:00; result 15 Feb is probable."
     },
     {
@@ -9312,7 +9346,7 @@
       "label": "Comilla University official press release — unit-wise 2026–27 test dates (24 September 2026)",
       "sourceType": "official_university_notice",
       "url": "https://www.cou.ac.bd/public/upload/news/20260924_1790270649.pdf",
-      "retrievedAt": "2026-11-23T21:23:00+06:00",
+      "retrievedAt": "2026-12-09T08:49:00+06:00",
       "documentReference": "Official signed press release: A 5 February 11:00; B 6 February 15:00; C 7 February 11:00."
     },
     {
@@ -9320,7 +9354,7 @@
       "label": "Comilla University official press release — application period (11 November 2026)",
       "sourceType": "official_university_notice",
       "url": "https://cou.ac.bd/public/upload/news/20261111_1794403520.pdf",
-      "retrievedAt": "2026-11-23T21:23:00+06:00",
+      "retrievedAt": "2026-12-09T08:49:00+06:00",
       "documentReference": "Official press release: applications 10–31 December 2026; previously announced test dates remain unchanged."
     },
     {
@@ -9508,7 +9542,7 @@
       "label": "BUTEX official notice — 2026–27 undergraduate application start postponed to 10 December (30 November 2026)",
       "sourceType": "official_university_notice",
       "url": "https://www.butex.edu.bd/%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%B8%E0%A6%BF-%E0%A6%87%E0%A6%A8-%E0%A6%9F%E0%A7%87%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%9F%E0%A6%BE%E0%A6%87%E0%A6%B2-%E0%A6%87%E0%A6%9E%E0%A7%8D%E0%A6%9C-3/",
-      "retrievedAt": "2026-12-01T00:54:00+06:00",
+      "retrievedAt": "2026-12-09T08:49:00+06:00",
       "documentReference": "Official BUTEX notice dated 30 November 2026: the 2026–27 Level-1 Term-1 application start moves from 1 December 2026 to 10 December 2026 for unavoidable reasons. The notice does not state a new start time; the 1 December opening is superseded."
     },
     {
@@ -9663,8 +9697,8 @@
       "label": "Comilla University revised seats and GPA — 23 November 2026 report",
       "sourceType": "third_party_discovery_only",
       "url": "https://tbsgraduates.net/campus/cou-cuts-gpa-requirements-adds-180-seats-for-2026-27/",
-      "retrievedAt": "2026-12-04T22:30:00+06:00",
-      "documentReference": "Report on Comilla University’s 180-seat increase, revised unit totals and relaxed GPA conditions; treat these details as authority-announced pending a directly linked official circular."
+      "retrievedAt": "2026-12-09T08:49:00+06:00",
+      "documentReference": "Tier 3 TBS Graduates report, 23 Nov 2026: A/B/C seats 360/470/240 (total 1,070), revised GPA criteria and BDT 1,000 application fee. These details remain authority-announced pending Tier 1 circular."
     },
     {
       "id": "src-cu-application-start-dec20",
@@ -9882,6 +9916,22 @@
       "url": "https://afmc.edu.bd/upload/FileUpload/1795701854.pdf",
       "retrievedAt": "2026-12-09T08:41:00+06:00",
       "documentReference": "Official 2026–27 instructions: application 29 Nov 2026 12:00–8 Dec 2026 23:59; BDT 1,000 fee within 24 hours; admit card 12 Jan 10:00–15 Jan; test 15 Jan 10:00–11:15. Later 2025–26 dates are stale."
+    },
+    {
+      "id": "src-cou-admission-index",
+      "label": "Comilla University official undergraduate admission index — checked 9 December 2026",
+      "sourceType": "official_admission_portal",
+      "url": "https://cou.ac.bd/admission",
+      "retrievedAt": "2026-12-09T08:49:00+06:00",
+      "documentReference": "Official undergraduate admission index checked 9 Dec 2026: listed undergraduate items remain 2025–26; no full 2026–27 undergraduate circular is listed. Separate signed 11 Nov press release confirms application dates."
+    },
+    {
+      "id": "src-butex-admission-index",
+      "label": "BUTEX official undergraduate admission page — checked 9 December 2026",
+      "sourceType": "official_admission_portal",
+      "url": "https://www.butex.edu.bd/admissions/",
+      "retrievedAt": "2026-12-09T08:49:00+06:00",
+      "documentReference": "Official page lists the 2026–27 circular and 30 Nov start-date change; FAQ still says the circular will be published soon. No later 2026–27 amendment is listed on this page."
     }
   ]
 }

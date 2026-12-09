@@ -92,6 +92,9 @@ test("RU photo verification results and correction window include the late corre
 
 test("CoU and JnU unit seat totals and updated fee/eligibility notes are consistent",()=>{
  assert.equal(["CoU-A-2026-27","CoU-B-2026-27","CoU-C-2026-27"].reduce((n,id)=>n+detail(id).seats,0),1070);
+ assert.equal(event("COU-APP-OPEN").dateOnly,"2026-12-10");
+ assert.equal(event("COU-APP-DEADLINE").dateOnly,"2026-12-31");
+ assert.ok(data.sources.some(x=>x.id==="src-cou-admission-index" && x.sourceType==="official_admission_portal"));
  assert.ok(["CoU-A-2026-27","CoU-B-2026-27","CoU-C-2026-27"].every(id=>detail(id).application.feeBDT===1000));
  assert.equal(["JnU-A-2026-27","JnU-E-2026-27","JnU-B-2026-27","JnU-C-2026-27","JnU-D-2026-27"].reduce((n,id)=>n+detail(id).seats,0),2957);
  assert.equal(event("JnU-CLASSES-START").dateOnly,"2027-04-04");
@@ -120,6 +123,9 @@ test("KUET/BUTEX/GST/AGRI/medical/AFMC updates and source review safeguards are 
  assert.equal(k.exam.resultExpectedOn,"2027-01-21");
  assert.deepEqual(detail("BUTEX-ALL-2026-27").eligibility.eligibleSscYears,[2023,2024]);
  assert.deepEqual(detail("BUTEX-ALL-2026-27").eligibility.eligibleHscYears,[2026]);
+ assert.equal(detail("BUTEX-ALL-2026-27").application.closesAt,"2027-01-10T23:59:00+06:00");
+ assert.equal(event("BUTEX-APP-OPEN").dateOnly,"2026-12-10");
+ assert.ok(data.sources.some(x=>x.id==="src-butex-admission-index" && x.sourceType==="official_admission_portal"));
  assert.equal(event("GST-APP-OPEN").verification.status,"officially_confirmed");
  assert.equal(event("GST-APP-DEADLINE").verification.status,"officially_confirmed");
  assert.equal(event("GST-APP-DEADLINE").startsAt,"2027-01-10T23:59:00+06:00");
