@@ -7199,6 +7199,12 @@
         "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
         "sources": [
           {
+            "sourceId": "src-ruet-current-admission-portal",
+            "supports": [
+              "official admission portal confirms current published date/time and status"
+            ]
+          },
+          {
             "sourceId": "src-ruet-date-bss",
             "supports": [
               "Steering Committee decision and test date"
@@ -7223,12 +7229,6 @@
             "sourceId": "src-ruet-official-circular-2026-12-02",
             "supports": [
               "official signed circular and current admission portal schedule"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-current-admission-portal",
-            "supports": [
-              "official admission portal confirms current published date/time and status"
             ]
           }
         ],
@@ -8071,6 +8071,12 @@
         "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
         "sources": [
           {
+            "sourceId": "src-ruet-current-admission-portal",
+            "supports": [
+              "official admission portal confirms current published date/time and status"
+            ]
+          },
+          {
             "sourceId": "src-ruet-application-window-bss",
             "supports": [
               "Steering Committee decision: application opening date 12 December 2026"
@@ -8095,12 +8101,6 @@
             "supports": [
               "official signed circular and current admission portal schedule"
             ]
-          },
-          {
-            "sourceId": "src-ruet-current-admission-portal",
-            "supports": [
-              "official admission portal confirms current published date/time and status"
-            ]
           }
         ],
         "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
@@ -8119,6 +8119,12 @@
         "status": "officially_confirmed",
         "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
         "sources": [
+          {
+            "sourceId": "src-ruet-current-admission-portal",
+            "supports": [
+              "official admission portal confirms current published date/time and status"
+            ]
+          },
           {
             "sourceId": "src-ruet-application-window-bss",
             "supports": [
@@ -8144,12 +8150,6 @@
             "supports": [
               "official signed circular and current admission portal schedule"
             ]
-          },
-          {
-            "sourceId": "src-ruet-current-admission-portal",
-            "supports": [
-              "official admission portal confirms current published date/time and status"
-            ]
           }
         ],
         "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
@@ -8171,6 +8171,12 @@
         "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
         "sources": [
           {
+            "sourceId": "src-ruet-current-admission-portal",
+            "supports": [
+              "official admission portal confirms current published date/time and status"
+            ]
+          },
+          {
             "sourceId": "src-ruet-full-circular-report",
             "supports": [
               "3 Dec 2026 signed full circular reported by The Daily Campus",
@@ -8182,12 +8188,6 @@
             "sourceId": "src-ruet-official-circular-2026-12-02",
             "supports": [
               "official signed circular and current admission portal schedule"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-current-admission-portal",
-            "supports": [
-              "official admission portal confirms current published date/time and status"
             ]
           }
         ],
@@ -8208,6 +8208,12 @@
         "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
         "sources": [
           {
+            "sourceId": "src-ruet-current-admission-portal",
+            "supports": [
+              "official admission portal confirms current published date/time and status"
+            ]
+          },
+          {
             "sourceId": "src-ruet-full-circular-report",
             "supports": [
               "3 Dec 2026 signed full circular reported by The Daily Campus",
@@ -8219,12 +8225,6 @@
             "sourceId": "src-ruet-official-circular-2026-12-02",
             "supports": [
               "official signed circular and current admission portal schedule"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-current-admission-portal",
-            "supports": [
-              "official admission portal confirms current published date/time and status"
             ]
           }
         ],
@@ -8245,6 +8245,12 @@
         "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
         "sources": [
           {
+            "sourceId": "src-ruet-current-admission-portal",
+            "supports": [
+              "official admission portal confirms current published date/time and status"
+            ]
+          },
+          {
             "sourceId": "src-ruet-full-circular-report",
             "supports": [
               "3 Dec 2026 signed full circular reported by The Daily Campus",
@@ -8256,12 +8262,6 @@
             "sourceId": "src-ruet-official-circular-2026-12-02",
             "supports": [
               "official signed circular and current admission portal schedule"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-current-admission-portal",
-            "supports": [
-              "official admission portal confirms current published date/time and status"
             ]
           }
         ],
@@ -8282,6 +8282,12 @@
         "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
         "sources": [
           {
+            "sourceId": "src-ruet-current-admission-portal",
+            "supports": [
+              "official admission portal confirms current published date/time and status"
+            ]
+          },
+          {
             "sourceId": "src-ruet-full-circular-report",
             "supports": [
               "3 Dec 2026 signed full circular reported by The Daily Campus",
@@ -8293,12 +8299,6 @@
             "sourceId": "src-ruet-official-circular-2026-12-02",
             "supports": [
               "official signed circular and current admission portal schedule"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-current-admission-portal",
-            "supports": [
-              "official admission portal confirms current published date/time and status"
             ]
           }
         ],
@@ -8318,6 +8318,12 @@
         "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
         "sources": [
           {
+            "sourceId": "src-ruet-current-admission-portal",
+            "supports": [
+              "official admission portal confirms current published date/time and status"
+            ]
+          },
+          {
             "sourceId": "src-ruet-full-circular-report",
             "supports": [
               "3 Dec 2026 signed full circular reported by The Daily Campus",
@@ -8329,12 +8335,6 @@
             "sourceId": "src-ruet-official-circular-2026-12-02",
             "supports": [
               "official signed circular and current admission portal schedule"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-current-admission-portal",
-            "supports": [
-              "official admission portal confirms current published date/time and status"
             ]
           }
         ]
