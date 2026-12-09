@@ -133,7 +133,7 @@
       "admissionWebsite": "https://admission.jnu.ac.bd",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:53:56+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -145,10 +145,17 @@
           {
             "sourceId": "src-jnu-admission-portal",
             "supports": [
-              "official admission portal confirms application portal opening date"
+              "current official portal shows application until 10 Dec 11:00 AM, admit card 18–25 Dec 12:01 PM and a quota-process notice; 11:00 AM conflicts with signed circular 23:59"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-prospectus-2026-11-25",
+            "supports": [
+              "official 25 Nov prospectus confirms HSC 2026, unit GPA, base fees, subject choice, auto-migration and quota criteria"
             ]
           }
-        ]
+        ],
+        "changeNote": "৯ ডিসেম্বর ২০২৬-এর অফিসিয়াল prospectus ও live portal পুনরায় যাচাই: B/D unit-এর পৃথক GPA minimum ৩.০০ (আগের ২.৭৫ ভুল), E unit minimum ২.৭৫ (আগের ২.৫০ ভুল); A–D base application fee ১,২০০ টাকা এবং E ১,৫০০ টাকা, payment-channel service charge অতিরিক্ত—আগের ১,২১২/১,৫১৫ টাকা মোট ধরে নেওয়া হয়েছিল। Signed circular deadline ১০ ডিসেম্বর ২৩:৫৯, কিন্তু live portal ১১:০০ AM দেখায়; deadline time Pending Review। Prospectus quota আবেদন initial application-এ উল্লেখ করতে বলে, live portal ফলের পর subject choice-এ আবেদন করতে বলে; quota process Pending Review। Subject choice ও auto-migration process prospectus-এ আছে, কিন্তু result/merit/waiting-list/migration/final admission dates নেই।"
       }
     },
     {
@@ -842,8 +849,8 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T16:00:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-09T08:53:56+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -862,9 +869,21 @@
             "supports": [
               "2026–27 admission facts and latest update recorded in this record"
             ]
+          },
+          {
+            "sourceId": "src-jnu-prospectus-2026-11-25",
+            "supports": [
+              "official 25 Nov prospectus confirms HSC 2026, unit GPA, base fees, subject choice, auto-migration and quota criteria"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admission-portal",
+            "supports": [
+              "current official portal shows application until 10 Dec 11:00 AM and quota notice; conflicts with prospectus/circular"
+            ]
           }
         ],
-        "changeNote": "Final 25 Nov 2026 guideline and contemporaneous 26 Nov reporting confirm applications opened at noon on 25 Nov. HSC 2026 is the eligible passing year; the earlier portal timestamp is treated as stale pre-launch portal data."
+        "changeNote": "৯ ডিসেম্বর ২০২৬-এর অফিসিয়াল prospectus ও live portal পুনরায় যাচাই: B/D unit-এর পৃথক GPA minimum ৩.০০ (আগের ২.৭৫ ভুল), E unit minimum ২.৭৫ (আগের ২.৫০ ভুল); A–D base application fee ১,২০০ টাকা এবং E ১,৫০০ টাকা, payment-channel service charge অতিরিক্ত—আগের ১,২১২/১,৫১৫ টাকা মোট ধরে নেওয়া হয়েছিল। Signed circular deadline ১০ ডিসেম্বর ২৩:৫৯, কিন্তু live portal ১১:০০ AM দেখায়; deadline time Pending Review। Prospectus quota আবেদন initial application-এ উল্লেখ করতে বলে, live portal ফলের পর subject choice-এ আবেদন করতে বলে; quota process Pending Review। Subject choice ও auto-migration process prospectus-এ আছে, কিন্তু result/merit/waiting-list/migration/final admission dates নেই।"
       },
       "notices": [
         "SC-STAY-VACATED-2026-11-23"
@@ -2549,8 +2568,9 @@
         "applicationUrl": "https://admission.jnu.ac.bd",
         "opensAt": "2026-11-25T12:00:00+06:00",
         "closesAt": "2026-12-10T23:59:00+06:00",
-        "feeBDT": 1212,
-        "feeNote": "সার্ভিস চার্জসহ মোট আবেদন ফি 1,212 টাকা।"
+        "feeBDT": 1200,
+        "feeNote": "মূল আবেদন ফি 1,200 টাকা; bKash/Rocket/RupaliCash payment-channel service charge অতিরিক্ত (পরিমাণ নির্দিষ্ট নয়)।",
+        "status": "pending_review"
       },
       "exam": {
         "startsAt": "2027-01-01T10:00:00+06:00",
@@ -2558,7 +2578,7 @@
         "dateOnly": "2027-01-01",
         "admitCard": {
           "availableFrom": "2026-12-18T00:00:00+06:00",
-          "availableUntil": "2026-12-25T23:59:00+06:00",
+          "availableUntil": "2026-12-25T12:01:00+06:00",
           "url": "https://admission.jnu.ac.bd"
         }
       },
@@ -2566,8 +2586,8 @@
         "JnU-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T16:00:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-09T08:53:56+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -2586,9 +2606,21 @@
             "supports": [
               "2026–27 admission facts and latest update recorded in this record"
             ]
+          },
+          {
+            "sourceId": "src-jnu-prospectus-2026-11-25",
+            "supports": [
+              "official prospectus confirms unit eligibility, base fee, subject prerequisites, documents, subject choice, auto-migration and quota criteria"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admission-portal",
+            "supports": [
+              "current official portal confirms unit GPA and admit-card window; application deadline time and quota process conflict with signed prospectus/circular"
+            ]
           }
         ],
-        "changeNote": "Final guideline/reporting confirms 2026 HSC only and no second-time entry; 2026 supplementary candidates with up to two failed subjects may apply subject to result and unit eligibility."
+        "changeNote": "৯ ডিসেম্বর ২০২৬-এর অফিসিয়াল prospectus ও live portal পুনরায় যাচাই: B/D unit-এর পৃথক GPA minimum ৩.০০ (আগের ২.৭৫ ভুল), E unit minimum ২.৭৫ (আগের ২.৫০ ভুল); A–D base application fee ১,২০০ টাকা এবং E ১,৫০০ টাকা, payment-channel service charge অতিরিক্ত—আগের ১,২১২/১,৫১৫ টাকা মোট ধরে নেওয়া হয়েছিল। Signed circular deadline ১০ ডিসেম্বর ২৩:৫৯, কিন্তু live portal ১১:০০ AM দেখায়; deadline time Pending Review। Prospectus quota আবেদন initial application-এ উল্লেখ করতে বলে, live portal ফলের পর subject choice-এ আবেদন করতে বলে; quota process Pending Review। Subject choice ও auto-migration process prospectus-এ আছে, কিন্তু result/merit/waiting-list/migration/final admission dates নেই।"
       },
       "eligibility": {
         "eligibleSscYears": [
@@ -2619,8 +2651,9 @@
         "applicationUrl": "https://admission.jnu.ac.bd",
         "opensAt": "2026-11-25T12:00:00+06:00",
         "closesAt": "2026-12-10T23:59:00+06:00",
-        "feeBDT": 1515,
-        "feeNote": "সার্ভিস চার্জসহ মোট আবেদন ফি 1,515 টাকা।"
+        "feeBDT": 1500,
+        "feeNote": "মূল আবেদন ফি 1,500 টাকা; bKash/Rocket/RupaliCash payment-channel service charge অতিরিক্ত (পরিমাণ নির্দিষ্ট নয়)।",
+        "status": "pending_review"
       },
       "exam": {
         "startsAt": "2027-01-08T10:00:00+06:00",
@@ -2628,7 +2661,7 @@
         "dateOnly": "2027-01-08",
         "admitCard": {
           "availableFrom": "2026-12-18T00:00:00+06:00",
-          "availableUntil": "2026-12-25T23:59:00+06:00",
+          "availableUntil": "2026-12-25T12:01:00+06:00",
           "url": "https://admission.jnu.ac.bd"
         }
       },
@@ -2636,8 +2669,8 @@
         "JnU-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T16:00:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-09T08:53:56+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -2656,9 +2689,21 @@
             "supports": [
               "2026–27 admission facts and latest update recorded in this record"
             ]
+          },
+          {
+            "sourceId": "src-jnu-prospectus-2026-11-25",
+            "supports": [
+              "official prospectus confirms unit eligibility, base fee, subject prerequisites, documents, subject choice, auto-migration and quota criteria"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admission-portal",
+            "supports": [
+              "current official portal confirms unit GPA and admit-card window; application deadline time and quota process conflict with signed prospectus/circular"
+            ]
           }
         ],
-        "changeNote": "Final guideline/reporting confirms 2026 HSC only and no second-time entry; 2026 supplementary candidates with up to two failed subjects may apply subject to result and unit eligibility."
+        "changeNote": "৯ ডিসেম্বর ২০২৬-এর অফিসিয়াল prospectus ও live portal পুনরায় যাচাই: B/D unit-এর পৃথক GPA minimum ৩.০০ (আগের ২.৭৫ ভুল), E unit minimum ২.৭৫ (আগের ২.৫০ ভুল); A–D base application fee ১,২০০ টাকা এবং E ১,৫০০ টাকা, payment-channel service charge অতিরিক্ত—আগের ১,২১২/১,৫১৫ টাকা মোট ধরে নেওয়া হয়েছিল। Signed circular deadline ১০ ডিসেম্বর ২৩:৫৯, কিন্তু live portal ১১:০০ AM দেখায়; deadline time Pending Review। Prospectus quota আবেদন initial application-এ উল্লেখ করতে বলে, live portal ফলের পর subject choice-এ আবেদন করতে বলে; quota process Pending Review। Subject choice ও auto-migration process prospectus-এ আছে, কিন্তু result/merit/waiting-list/migration/final admission dates নেই।"
       },
       "eligibility": {
         "eligibleSscYears": [
@@ -2671,7 +2716,7 @@
         "notes": [
           "SSC passing years: 2023 or 2024; HSC passing year: 2026 only. HSC 2025 candidates are not eligible; second-time admission is not allowed.",
           "২০২৬ HSC supplementary candidates with up to two failed subjects may apply after taking the supplementary examination, subject to passing and fulfilling the relevant unit eligibility.",
-          "Unit E: combined GPA 5.50, minimum 2.50 separately.",
+          "Unit E: combined GPA 5.50, minimum 2.75 separately.",
           "Quota আবেদন subject choice-এর সময়; minimum 24/72 এবং প্রতিটি বিষয়ে অন্তত 25% pass শর্ত 29 November 2026 quota update-এ উল্লেখিত।"
         ],
         "secondTimeAllowed": false,
@@ -2689,8 +2734,9 @@
         "applicationUrl": "https://admission.jnu.ac.bd",
         "opensAt": "2026-11-25T12:00:00+06:00",
         "closesAt": "2026-12-10T23:59:00+06:00",
-        "feeBDT": 1212,
-        "feeNote": "সার্ভিস চার্জসহ মোট আবেদন ফি 1,212 টাকা।"
+        "feeBDT": 1200,
+        "feeNote": "মূল আবেদন ফি 1,200 টাকা; bKash/Rocket/RupaliCash payment-channel service charge অতিরিক্ত (পরিমাণ নির্দিষ্ট নয়)।",
+        "status": "pending_review"
       },
       "exam": {
         "startsAt": "2027-01-15T10:00:00+06:00",
@@ -2698,7 +2744,7 @@
         "dateOnly": "2027-01-15",
         "admitCard": {
           "availableFrom": "2026-12-18T00:00:00+06:00",
-          "availableUntil": "2026-12-25T23:59:00+06:00",
+          "availableUntil": "2026-12-25T12:01:00+06:00",
           "url": "https://admission.jnu.ac.bd"
         }
       },
@@ -2706,8 +2752,8 @@
         "JnU-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T16:00:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-09T08:53:56+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -2726,9 +2772,21 @@
             "supports": [
               "2026–27 admission facts and latest update recorded in this record"
             ]
+          },
+          {
+            "sourceId": "src-jnu-prospectus-2026-11-25",
+            "supports": [
+              "official prospectus confirms unit eligibility, base fee, subject prerequisites, documents, subject choice, auto-migration and quota criteria"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admission-portal",
+            "supports": [
+              "current official portal confirms unit GPA and admit-card window; application deadline time and quota process conflict with signed prospectus/circular"
+            ]
           }
         ],
-        "changeNote": "Final guideline/reporting confirms 2026 HSC only and no second-time entry; 2026 supplementary candidates with up to two failed subjects may apply subject to result and unit eligibility."
+        "changeNote": "৯ ডিসেম্বর ২০২৬-এর অফিসিয়াল prospectus ও live portal পুনরায় যাচাই: B/D unit-এর পৃথক GPA minimum ৩.০০ (আগের ২.৭৫ ভুল), E unit minimum ২.৭৫ (আগের ২.৫০ ভুল); A–D base application fee ১,২০০ টাকা এবং E ১,৫০০ টাকা, payment-channel service charge অতিরিক্ত—আগের ১,২১২/১,৫১৫ টাকা মোট ধরে নেওয়া হয়েছিল। Signed circular deadline ১০ ডিসেম্বর ২৩:৫৯, কিন্তু live portal ১১:০০ AM দেখায়; deadline time Pending Review। Prospectus quota আবেদন initial application-এ উল্লেখ করতে বলে, live portal ফলের পর subject choice-এ আবেদন করতে বলে; quota process Pending Review। Subject choice ও auto-migration process prospectus-এ আছে, কিন্তু result/merit/waiting-list/migration/final admission dates নেই।"
       },
       "eligibility": {
         "eligibleSscYears": [
@@ -2741,7 +2799,7 @@
         "notes": [
           "SSC passing years: 2023 or 2024; HSC passing year: 2026 only. HSC 2025 candidates are not eligible; second-time admission is not allowed.",
           "২০২৬ HSC supplementary candidates with up to two failed subjects may apply after taking the supplementary examination, subject to passing and fulfilling the relevant unit eligibility.",
-          "Unit B: combined GPA 6.00, minimum 2.75 separately.",
+          "Unit B: combined GPA 6.00, minimum 3.00 separately.",
           "Quota আবেদন subject choice-এর সময়; minimum 24/72 এবং প্রতিটি বিষয়ে অন্তত 25% pass শর্ত 29 November 2026 quota update-এ উল্লেখিত।"
         ],
         "secondTimeAllowed": false,
@@ -2759,8 +2817,9 @@
         "applicationUrl": "https://admission.jnu.ac.bd",
         "opensAt": "2026-11-25T12:00:00+06:00",
         "closesAt": "2026-12-10T23:59:00+06:00",
-        "feeBDT": 1212,
-        "feeNote": "সার্ভিস চার্জসহ মোট আবেদন ফি 1,212 টাকা।"
+        "feeBDT": 1200,
+        "feeNote": "মূল আবেদন ফি 1,200 টাকা; bKash/Rocket/RupaliCash payment-channel service charge অতিরিক্ত (পরিমাণ নির্দিষ্ট নয়)।",
+        "status": "pending_review"
       },
       "exam": {
         "startsAt": "2027-01-22T10:00:00+06:00",
@@ -2768,7 +2827,7 @@
         "dateOnly": "2027-01-22",
         "admitCard": {
           "availableFrom": "2026-12-18T00:00:00+06:00",
-          "availableUntil": "2026-12-25T23:59:00+06:00",
+          "availableUntil": "2026-12-25T12:01:00+06:00",
           "url": "https://admission.jnu.ac.bd"
         }
       },
@@ -2776,8 +2835,8 @@
         "JnU-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T16:00:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-09T08:53:56+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -2796,9 +2855,21 @@
             "supports": [
               "2026–27 admission facts and latest update recorded in this record"
             ]
+          },
+          {
+            "sourceId": "src-jnu-prospectus-2026-11-25",
+            "supports": [
+              "official prospectus confirms unit eligibility, base fee, subject prerequisites, documents, subject choice, auto-migration and quota criteria"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admission-portal",
+            "supports": [
+              "current official portal confirms unit GPA and admit-card window; application deadline time and quota process conflict with signed prospectus/circular"
+            ]
           }
         ],
-        "changeNote": "Final guideline/reporting confirms 2026 HSC only and no second-time entry; 2026 supplementary candidates with up to two failed subjects may apply subject to result and unit eligibility."
+        "changeNote": "৯ ডিসেম্বর ২০২৬-এর অফিসিয়াল prospectus ও live portal পুনরায় যাচাই: B/D unit-এর পৃথক GPA minimum ৩.০০ (আগের ২.৭৫ ভুল), E unit minimum ২.৭৫ (আগের ২.৫০ ভুল); A–D base application fee ১,২০০ টাকা এবং E ১,৫০০ টাকা, payment-channel service charge অতিরিক্ত—আগের ১,২১২/১,৫১৫ টাকা মোট ধরে নেওয়া হয়েছিল। Signed circular deadline ১০ ডিসেম্বর ২৩:৫৯, কিন্তু live portal ১১:০০ AM দেখায়; deadline time Pending Review। Prospectus quota আবেদন initial application-এ উল্লেখ করতে বলে, live portal ফলের পর subject choice-এ আবেদন করতে বলে; quota process Pending Review। Subject choice ও auto-migration process prospectus-এ আছে, কিন্তু result/merit/waiting-list/migration/final admission dates নেই।"
       },
       "eligibility": {
         "eligibleSscYears": [
@@ -2829,8 +2900,9 @@
         "applicationUrl": "https://admission.jnu.ac.bd",
         "opensAt": "2026-11-25T12:00:00+06:00",
         "closesAt": "2026-12-10T23:59:00+06:00",
-        "feeBDT": 1212,
-        "feeNote": "সার্ভিস চার্জসহ মোট আবেদন ফি 1,212 টাকা।"
+        "feeBDT": 1200,
+        "feeNote": "মূল আবেদন ফি 1,200 টাকা; bKash/Rocket/RupaliCash payment-channel service charge অতিরিক্ত (পরিমাণ নির্দিষ্ট নয়)।",
+        "status": "pending_review"
       },
       "exam": {
         "startsAt": "2027-01-23T10:00:00+06:00",
@@ -2838,7 +2910,7 @@
         "dateOnly": "2027-01-23",
         "admitCard": {
           "availableFrom": "2026-12-18T00:00:00+06:00",
-          "availableUntil": "2026-12-25T23:59:00+06:00",
+          "availableUntil": "2026-12-25T12:01:00+06:00",
           "url": "https://admission.jnu.ac.bd"
         }
       },
@@ -2846,8 +2918,8 @@
         "JnU-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T16:00:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-09T08:53:56+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -2866,9 +2938,21 @@
             "supports": [
               "2026–27 admission facts and latest update recorded in this record"
             ]
+          },
+          {
+            "sourceId": "src-jnu-prospectus-2026-11-25",
+            "supports": [
+              "official prospectus confirms unit eligibility, base fee, subject prerequisites, documents, subject choice, auto-migration and quota criteria"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-admission-portal",
+            "supports": [
+              "current official portal confirms unit GPA and admit-card window; application deadline time and quota process conflict with signed prospectus/circular"
+            ]
           }
         ],
-        "changeNote": "Final guideline/reporting confirms 2026 HSC only and no second-time entry; 2026 supplementary candidates with up to two failed subjects may apply subject to result and unit eligibility."
+        "changeNote": "৯ ডিসেম্বর ২০২৬-এর অফিসিয়াল prospectus ও live portal পুনরায় যাচাই: B/D unit-এর পৃথক GPA minimum ৩.০০ (আগের ২.৭৫ ভুল), E unit minimum ২.৭৫ (আগের ২.৫০ ভুল); A–D base application fee ১,২০০ টাকা এবং E ১,৫০০ টাকা, payment-channel service charge অতিরিক্ত—আগের ১,২১২/১,৫১৫ টাকা মোট ধরে নেওয়া হয়েছিল। Signed circular deadline ১০ ডিসেম্বর ২৩:৫৯, কিন্তু live portal ১১:০০ AM দেখায়; deadline time Pending Review। Prospectus quota আবেদন initial application-এ উল্লেখ করতে বলে, live portal ফলের পর subject choice-এ আবেদন করতে বলে; quota process Pending Review। Subject choice ও auto-migration process prospectus-এ আছে, কিন্তু result/merit/waiting-list/migration/final admission dates নেই।"
       },
       "eligibility": {
         "eligibleSscYears": [
@@ -2881,7 +2965,7 @@
         "notes": [
           "SSC passing years: 2023 or 2024; HSC passing year: 2026 only. HSC 2025 candidates are not eligible; second-time admission is not allowed.",
           "২০২৬ HSC supplementary candidates with up to two failed subjects may apply after taking the supplementary examination, subject to passing and fulfilling the relevant unit eligibility.",
-          "Unit D: combined GPA 6.00, minimum 2.75 separately.",
+          "Unit D: combined GPA 6.00, minimum 3.00 separately.",
           "Quota আবেদন subject choice-এর সময়; minimum 24/72 এবং প্রতিটি বিষয়ে অন্তত 25% pass শর্ত 29 November 2026 quota update-এ উল্লেখিত।"
         ],
         "secondTimeAllowed": false,
@@ -5964,7 +6048,7 @@
       "dateOnly": "2026-11-25",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:53:56+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -5983,6 +6067,12 @@
             "supports": [
               "2026–27 admission facts and latest update recorded in this record"
             ]
+          },
+          {
+            "sourceId": "src-jnu-prospectus-2026-11-25",
+            "supports": [
+              "official prospectus confirms 25 Nov 2026 application period and process"
+            ]
           }
         ],
         "changeNote": "Signed circular, official 25 Nov inauguration and 26 Nov reporting confirm actual application opening at noon on 25 Nov; 22 Nov portal timestamp was stale."
@@ -5997,23 +6087,29 @@
       "startsAt": "2026-12-10T23:59:00+06:00",
       "dateOnly": "2026-12-10",
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-09T08:53:56+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
             "supports": [
-              "2026–27 admission information",
-              "published dates and admission process"
+              "signed circular states application deadline 10 Dec 2026 23:59"
             ]
           },
           {
             "sourceId": "src-jnu-admission-portal",
             "supports": [
-              "official admission portal confirms application portal opening date"
+              "live portal displays 11:00 AM under 10 Dec application period"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-prospectus-2026-11-25",
+            "supports": [
+              "official prospectus confirms application period through 10 Dec but circular/portal time conflict remains"
             ]
           }
-        ]
+        ],
+        "changeNote": "Signed 11 Nov admission circular says application ends 10 Dec 2026 at 23:59; current official admission portal displays 11:00 AM under the same 10 Dec application period. The exact deadline time is unresolved. Keep date 10 Dec, but do not treat either time as verified until an official clarification."
       }
     },
     {
@@ -6027,7 +6123,7 @@
       "dateOnly": "2027-01-01",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:53:56+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -6040,6 +6136,12 @@
             "sourceId": "src-jnu-admission-portal",
             "supports": [
               "official admission portal confirms application portal opening date"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-prospectus-2026-11-25",
+            "supports": [
+              "official prospectus confirms unit exam date and time"
             ]
           }
         ]
@@ -6056,7 +6158,7 @@
       "dateOnly": "2027-01-08",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:53:56+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -6069,6 +6171,12 @@
             "sourceId": "src-jnu-admission-portal",
             "supports": [
               "official admission portal confirms application portal opening date"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-prospectus-2026-11-25",
+            "supports": [
+              "official prospectus confirms unit exam date and time"
             ]
           }
         ]
@@ -6085,7 +6193,7 @@
       "dateOnly": "2027-01-15",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:53:56+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -6098,6 +6206,12 @@
             "sourceId": "src-jnu-admission-portal",
             "supports": [
               "official admission portal confirms application portal opening date"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-prospectus-2026-11-25",
+            "supports": [
+              "official prospectus confirms unit exam date and time"
             ]
           }
         ]
@@ -6114,7 +6228,7 @@
       "dateOnly": "2027-01-22",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:53:56+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -6127,6 +6241,12 @@
             "sourceId": "src-jnu-admission-portal",
             "supports": [
               "official admission portal confirms application portal opening date"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-prospectus-2026-11-25",
+            "supports": [
+              "official prospectus confirms unit exam date and time"
             ]
           }
         ]
@@ -6143,7 +6263,7 @@
       "dateOnly": "2027-01-23",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:53:56+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -6156,6 +6276,12 @@
             "sourceId": "src-jnu-admission-portal",
             "supports": [
               "official admission portal confirms application portal opening date"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-prospectus-2026-11-25",
+            "supports": [
+              "official prospectus confirms unit exam date and time"
             ]
           }
         ]
@@ -8368,16 +8494,29 @@
       "appliesToAllUnits": true,
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T16:21:00+06:00",
+        "lastVerifiedAt": "2026-12-09T08:53:56+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-official-application-inauguration-2026-11-29",
             "supports": [
               "admission portal and process context"
             ]
+          },
+          {
+            "sourceId": "src-jnu-admission-portal",
+            "supports": [
+              "official portal lists admit-card download 18–25 Dec and displays 12:01 PM"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-prospectus-2026-11-25",
+            "supports": [
+              "official prospectus describes admit-card download rules"
+            ]
           }
         ]
-      }
+      },
+      "description": "অফিসিয়াল portal: ১৮–২৫ ডিসেম্বর ২০২৬; portal-এ ২৫ ডিসেম্বর ১২:০১ PM সময় দেখানো হয়েছে।"
     },
     {
       "id": "MBBS-ATTENDANCE-SHEET",
@@ -9082,7 +9221,7 @@
       "cycleId": "JnU-2026-27",
       "sourceId": "src-jnu-admission-portal",
       "title": "JnU quota/subject-choice guideline update — 29 November 2026",
-      "summary": "২৫ নভেম্বর ২০২৬-এর portal-based ভর্তি নির্দেশিকা অনুযায়ী quota আবেদন subject choice-এর সময় করতে হবে। ন্যূনতম ২৪/৭২ নম্বর এবং প্রতিটি বিষয়ে অন্তত ২৫% বা ৬ নম্বর (যেটি বেশি) পেতে হবে। FFQ: ৫%; ক্ষুদ্র নৃ-গোষ্ঠী ও হরিজন-দলিত SEQ/HDQ: ১%। HSC passing year 2026 এবং ২৫ নভেম্বর দুপুরে আবেদন শুরুর তথ্য আলাদা স্বাক্ষরিত ভর্তি নির্দেশিকা ও বিশ্ববিদ্যালয়ের উদ্বোধনী বিজ্ঞপ্তিতে নিশ্চিত; এ বিষয়ে পুরোনো কোনো অমিল আর প্রযোজ্য নয়। নির্দেশিকার PDF admission.jnu.ac.bd পোর্টাল-ভিত্তিক; সাধারণ notice archive-এ আলাদা public PDF link নেই।",
+      "summary": "২৫ নভেম্বরের অফিসিয়াল prospectus: quota পেতে ভর্তি পরীক্ষায় ন্যূনতম ২৪/৭২ এবং কোনো বিষয়ে ২৫%-এর কম নয়; FFQ ৫%, SEQ/HDQ ১%, PDO ০.৫%, Ward/Sports-এ আলাদা reserved seat উল্লেখ নেই। Prospectus বলে quota initial application-এ উল্লেখ করতে হবে; live official portal notice বলে ফল প্রকাশের পর subject choice-এর সময় quota আবেদন হবে এবং initial application-এ প্রয়োজন নেই। দুই Tier 1 নির্দেশনার এই সরাসরি বিরোধ নিষ্পত্তি হয়নি; Pending Review।",
       "publishedAt": "2026-11-29T00:00:00+06:00",
       "reviewStatus": "needs_review"
     },
@@ -9202,6 +9341,15 @@
       "summary": "Applications closed 3 Dec 2026 and fee payment closed 4 Dec 2026; no extension. BSS, citing DGME, reports 93,519 fee-paid applicants across public/private MBBS and BDS. Attendance sheets are available to relevant exam-centre heads 15–17 Dec; candidate admit-card window is 14–17 Dec.",
       "publishedAt": "2026-12-05T00:00:00+06:00",
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "JnU-APPLICATION-DEADLINE-TIME-CONFLICT-2026-12-09",
+      "cycleId": "JnU-2026-27",
+      "sourceId": "src-jnu-admission-portal",
+      "title": "JnU 2026–27 application deadline time conflict — 10 December",
+      "summary": "Signed 11 Nov circular states 10 Dec 2026 23:59; current official portal displays 11:00 AM under the same application period. The date is confirmed, but the exact closing time is Pending Review until an official clarification.",
+      "publishedAt": null,
+      "reviewStatus": "needs_review"
     }
   ],
   "sources": [
@@ -9234,8 +9382,8 @@
       "label": "Jagannath University official 2026–27 admission circular",
       "sourceType": "official_university_notice",
       "url": "https://jnu.ac.bd/assets/notice/9ea6d52bc7a947d600093ba06052e3cc.pdf",
-      "retrievedAt": "2026-11-30T13:05:11+06:00",
-      "documentReference": "Signed 11 Nov circular: English section says SSC 2023/24 and HSC 2026, Bengali section says HSC 2025; circular says opening 25 Nov 12:00 while portal reports 22 Nov 10:00; unit fees and test schedule."
+      "retrievedAt": "2026-12-09T08:53:56+06:00",
+      "documentReference": "Signed 11 Nov circular has HSC-year and E-fee numeric/wording conflicts; 25 Nov official prospectus resolves HSC 2026 and E base fee BDT 1,500. Circular deadline 10 Dec 23:59 conflicts with live portal 11:00 AM."
     },
     {
       "id": "src-kuet-portal",
@@ -9470,8 +9618,8 @@
       "label": "Jagannath University official 2026–27 admission portal",
       "sourceType": "official_admission_portal",
       "url": "https://admission.jnu.ac.bd/",
-      "retrievedAt": "2026-11-29T00:53:00+06:00",
-      "documentReference": "Official admission portal last checked 29 Nov: application portal reports opening 22 Nov 2026 at 10:00 AM; conflicts with signed circular's 25 Nov 2026 at 12:00 PM. Live fetch on 30 Nov timed out. Quota guideline (25 Nov): min 24/72; 25% or 6 per subject; FFQ 5%; ethnic-minority/Harijan-Dalit 1%."
+      "retrievedAt": "2026-12-09T08:53:56+06:00",
+      "documentReference": "Official portal 9 Dec: application until 10 Dec (shows 11:00 AM, conflicting with signed circular 23:59); admit card 18–25 Dec (12:01 PM shown); unit GPAs; quota notice says apply after result, conflicting with prospectus."
     },
     {
       "id": "src-cuet-admission-page",
@@ -9850,7 +9998,7 @@
       "label": "Jagannath University official news — 2026–27 online admission application inaugurated 25 November (published 29 November 2026)",
       "url": "https://jnu.ac.bd/newsite/newsdetails/139385",
       "sourceType": "official_university_notice",
-      "retrievedAt": "2026-12-06T16:00:00+06:00",
+      "retrievedAt": "2026-12-09T08:53:56+06:00",
       "documentReference": "Official JnU news confirms the 2026–27 application inauguration on 25 November 2026. The 26 November report confirms noon opening and HSC 2026 eligibility; the older 22 November portal timestamp and conflicting HSC-year entry are superseded."
     },
     {
@@ -9932,6 +10080,14 @@
       "url": "https://www.butex.edu.bd/admissions/",
       "retrievedAt": "2026-12-09T08:49:00+06:00",
       "documentReference": "Official page lists the 2026–27 circular and 30 Nov start-date change; FAQ still says the circular will be published soon. No later 2026–27 amendment is listed on this page."
+    },
+    {
+      "id": "src-jnu-prospectus-2026-11-25",
+      "label": "Jagannath University official 2026–27 undergraduate admission prospectus (25 November 2026)",
+      "sourceType": "official_admission_portal",
+      "url": "https://jnuadmission.com/notices/35/pdf",
+      "retrievedAt": "2026-12-09T08:53:56+06:00",
+      "documentReference": "Official 25 Nov 2026 12-page prospectus: HSC 2026, unit-wise GPA, A–D base fee BDT 1,200 and E BDT 1,500 plus service charge, subject choice/auto-migration, documents and quota threshold. Prospectus requires quota declaration at application."
     }
   ]
 }
