@@ -100,6 +100,15 @@ test("CoU and JnU unit seat totals and updated fee/eligibility notes are consist
  assert.equal(event("JnU-CLASSES-START").dateOnly,"2027-04-04");
  assert.equal(by("admissionCycles","JnU-2026-27").verification.status,"officially_confirmed");
  assert.equal(event("JnU-APP-OPEN").startsAt,"2026-11-25T12:00:00+06:00");
+ assert.equal(detail("JnU-A-2026-27").application.feeBDT,1200);
+ assert.equal(detail("JnU-E-2026-27").application.feeBDT,1500);
+ assert.equal(detail("JnU-B-2026-27").eligibility.notes.join(" ").includes("minimum 3.00 separately"),true);
+ assert.equal(detail("JnU-E-2026-27").eligibility.notes.join(" ").includes("minimum 2.75 separately"),true);
+ assert.equal(event("JnU-APP-DEADLINE").verification.status,"pending_review");
+ assert.equal(detail("JnU-A-2026-27").exam.admitCard.availableUntil,"2026-12-25T12:01:00+06:00");
+ assert.equal(by("notices","JnU-QUOTA-GUIDELINE-2026-11-29").reviewStatus,"needs_review");
+ assert.equal(by("notices","JnU-APPLICATION-DEADLINE-TIME-CONFLICT-2026-12-09").reviewStatus,"needs_review");
+ assert.ok(data.sources.some(x=>x.id==="src-jnu-prospectus-2026-11-25"));
  assert.deepEqual(detail("JnU-A-2026-27").eligibility.eligibleHscYears,[2026]);
  assert.equal(detail("JnU-A-2026-27").eligibility.secondTimeAllowed,false);
 });
