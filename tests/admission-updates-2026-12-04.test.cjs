@@ -41,7 +41,12 @@ test("BUET's 22 November final circular confirms the revised exam and applicatio
 
 test("RUET official signed circular confirms published milestones while tentative dates stay provisional",()=>{
  assert.equal(by("admissionCycles","RUET-2026-27").verification.status,"officially_confirmed");
- assert.equal(detail("RUET-ALL-2026-27").verification.status,"officially_confirmed");
+ assert.equal(detail("RUET-ALL-2026-27").verification.status,"authority_announced");
+ assert.equal(detail("RUET-ALL-2026-27").application.feeBDT,undefined);
+ assert.match(detail("RUET-ALL-2026-27").application.feeNote,/Pending Review/);
+ assert.equal(by("notices","RUET-FULL-CIRCULAR-2026-12-03").reviewStatus,"reviewed");
+ assert.equal(by("notices","RUET-POST-TEST-STAGES-2026-27").reviewStatus,"needs_review");
+ assert.ok(data.sources.some(x=>x.id==="src-ruet-current-admission-portal"&&x.sourceType==="official_admission_portal"));
  assert.ok(data.sources.some(x=>x.id==="src-ruet-official-circular-2026-12-02" && x.sourceType==="official_university_notice"));
  assert.equal(data.circulars.find(x=>x.id==="RUET-CIRCULAR-2026-27").documentUrl,"https://admission.ruet.ac.bd/notices/uploads/2026/02-12-26_Admission_Notice-2026-27_compressed-1-6349d0.pdf");
  assert.equal(detail("RUET-ALL-2026-27").seats,1235);
