@@ -103,6 +103,8 @@ test("CoU and JnU unit seat totals and updated fee/eligibility notes are consist
  assert.equal(detail("JnU-A-2026-27").application.feeBDT,1200);
  assert.equal(detail("JnU-E-2026-27").application.feeBDT,1500);
  assert.equal(detail("JnU-B-2026-27").eligibility.notes.join(" ").includes("minimum 3.00 separately"),true);
+ assert.equal(detail("JnU-D-2026-27").eligibility.notes.join(" ").includes("minimum 3.00 separately"),true);
+ assert.equal(detail("JnU-A-2026-27").application.status,"pending_review");
  assert.equal(detail("JnU-E-2026-27").eligibility.notes.join(" ").includes("minimum 2.75 separately"),true);
  assert.equal(event("JnU-APP-DEADLINE").verification.status,"pending_review");
  assert.equal(detail("JnU-A-2026-27").exam.admitCard.availableUntil,"2026-12-25T12:01:00+06:00");
