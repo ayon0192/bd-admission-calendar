@@ -63,7 +63,7 @@
       "institutionGroup": "general_public_university",
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-06T21:46:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -88,7 +88,7 @@
             ]
           }
         ],
-        "changeNote": "৬ ডিসেম্বর ২০২৬-এর প্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত এবং ডিন ও সহ-উপাচার্যের নিশ্চিতকরণ অনুযায়ী A/B/C/D, B-1/B-2 ও D-1 ইউনিটের GPA যোগ্যতা যুক্ত করা হয়েছে। পোষ্য কোটা বহাল। আসনসংখ্যা ৮ ডিসেম্বরের সভায় চূড়ান্ত হবে—তাই এখনো নির্ধারিত নয়। আবেদন শুরুর তারিখ ১০ বনাম ২০ ডিসেম্বরের প্রতিবেদনগত অমিল ও অফিসিয়াল পোর্টালের maintenance-এর কারণে Pending Review রাখা হয়েছে।"
+        "changeNote": "১০ ডিসেম্বর ২০২৬-এ অফিসিয়াল admission portal সরাসরি যাচাই: আবেদন ১০ ডিসেম্বর বিকাল ৪:০০টা–১০ জানুয়ারি রাত ১১:৫৯; ফি/সংশোধন ১২ জানুয়ারি রাত ১১:৫৯ পর্যন্ত; ইউনিটভিত্তিক পরীক্ষার প্রকাশিত তারিখে সকাল ১০:৩০-এ পরীক্ষা। ১০ বনাম ২০ ডিসেম্বরের দ্বন্দ্ব নিষ্পত্তি হয়েছে। GPA, পোষ্য কোটা ও আসনসংখ্যার পূর্ণাঙ্গ অফিসিয়াল circular না থাকায় cycle-level status Pending Review।"
       },
       "officialWebsite": "https://cu.ac.bd",
       "admissionWebsite": "https://admission.cu.ac.bd"
@@ -232,7 +232,7 @@
       "institutionGroup": "general_public_university",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -257,9 +257,27 @@
             "supports": [
               "Tier 3 report: 1,070 seats, unit-wise seats, revised GPA and BDT 1,000 fee; not primary verification"
             ]
+          },
+          {
+            "sourceId": "src-cou-application-delay-tbs-2026-12-09",
+            "supports": [
+              "Registrar confirms application dates 15–31 December"
+            ]
+          },
+          {
+            "sourceId": "src-cou-application-delay-shomoyeralo-2026-12-09",
+            "supports": [
+              "Registrar confirms application dates 15–31 December"
+            ]
+          },
+          {
+            "sourceId": "src-cou-b-time-dailyadin-2026-12-09",
+            "supports": [
+              "Acting Registrar confirms B Unit 15:30"
+            ]
           }
         ],
-        "changeNote": "১১ নভেম্বর ২০২৬-এর স্বাক্ষরিত অফিসিয়াল প্রেস বিজ্ঞপ্তি সরাসরি ১০–৩১ ডিসেম্বর আবেদন নিশ্চিত করে; ২৪ সেপ্টেম্বরের স্বাক্ষরিত বিজ্ঞপ্তি A/B/C ইউনিটের পরীক্ষার তারিখ ও সময় নিশ্চিত করে। ৯ ডিসেম্বরের অফিসিয়াল Undergraduate Admission index-এ ২০২৬–২৭-এর পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি নেই। ১,০৭০ আসন, সংশোধিত GPA ও ১,০০০ টাকা ফি TBS Graduates-এর Tier 3 প্রতিবেদনের ভিত্তিতে authority_announced; Tier 1 circular না পাওয়া পর্যন্ত Verified নয়। ফল, মেধাতালিকা, বিষয় বণ্টন, migration ও চূড়ান্ত ভর্তি-সময়সীমা অমীমাংসিত।"
+        "changeNote": "৯ ডিসেম্বর ২০২৬ ভারপ্রাপ্ত রেজিস্ট্রার নূরুল করিম চৌধুরীর বক্তব্য একাধিক সংবাদমাধ্যমে প্রকাশিত: আবেদন ১৫–৩১ ডিসেম্বর (১০ ডিসেম্বরের আগের তারিখ superseded); B ইউনিট ৬ ফেব্রুয়ারি ২০২৭ বিকাল ৩:৩০-এ শুরু হবে (আগের ৩:০০ সংশোধিত)। নতুন signed circular official notices index-এ নেই; পরিবর্তনগুলো authority_announced।"
       },
       "officialWebsite": "https://www.cou.ac.bd/",
       "admissionWebsite": "https://www.cou.ac.bd/"
@@ -350,7 +368,7 @@
       "institutionGroup": "engineering_university",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-date-bss",
@@ -376,9 +394,15 @@
             "supports": [
               "official portal confirms current 2026–27 application, fee-payment deadline, shortlist, seat-plan, admit-card, exam and tentative result schedule"
             ]
+          },
+          {
+            "sourceId": "src-ruet-official-fees-2026-12-02",
+            "supports": [
+              "official RUET group fees; PDF-version schedule/seat discrepancy"
+            ]
           }
         ],
-        "changeNote": "২ ডিসেম্বরের স্বাক্ষরিত ভর্তি বিজ্ঞপ্তি ও ৯ ডিসেম্বর পুনরায় দেখা অফিসিয়াল admission portal সরাসরি ২০২৬–২৭ সময়সূচি নিশ্চিত করে। ফি-র পরিমাণ অফিসিয়াল circular/portal-এ উল্লেখ নেই; detail record-এ Pending Review/authority_announced রাখা হয়েছে।"
+        "changeNote": "২ ডিসেম্বরের স্বাক্ষরিত ভর্তি বিজ্ঞপ্তি ও ৯ ডিসেম্বর পুনরায় দেখা অফিসিয়াল admission portal সরাসরি ২০২৬–২৭ সময়সূচি নিশ্চিত করে। ফি-র পরিমাণ অফিসিয়াল circular/portal-এ উল্লেখ নেই; detail record-এ Pending Review/authority_announced রাখা হয়েছে। RUET CSE-hosted PDF confirms Group ক 1,500 and Group খ 1,700 fees, but prints 3 January and 1,232 seats while live portal lists 7 January; discrepancy retained."
       },
       "officialWebsite": "https://ruet.ac.bd",
       "admissionWebsite": "https://admission.ruet.ac.bd"
@@ -537,8 +561,8 @@
       "shortName": "Armed Forces Medical College",
       "institutionGroup": "specialized_public_institution",
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:41:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-afmc-instructions-2026-27",
@@ -559,9 +583,15 @@
               "application and admission test schedule",
               "eligibility and application fee"
             ]
+          },
+          {
+            "sourceId": "src-afmc-teletalk-instruction-2026-27",
+            "supports": [
+              "Teletalk official instructions; note AFMC.edu.bd PDF discrepancy"
+            ]
           }
         ],
-        "changeNote": "২০২৬–২৭ AFMC/Army/Navy Medical নির্দেশিকা পুনরায় যাচাই: আবেদনের শেষ সময় ৮ ডিসেম্বর ২০২৬ রাত ১১:৫৯; আগের ৪ জানুয়ারি ২০২৭ তারিখটি একই PDF-এর ২০২৫–২৬ সালের পুরোনো পদ্ধতি-অনুচ্ছেদ থেকে ভুলভাবে নেওয়া হয়েছিল।"
+        "changeNote": "Teletalk-হোস্টেড অফিসিয়াল ২০২৬–২৭ নির্দেশিকায় আবেদন ৪ জানুয়ারি ২০২৭ রাত ১১:৫৯ পর্যন্ত। কিন্তু AFMC.edu.bd-হোস্টেড official PDF copy-র schedule block-এ ৮ ডিসেম্বর লেখা; সরকারি কপির অমিলের কারণে ৪ জানুয়ারির তারিখ authority_announced রাখা হয়েছে।"
       },
       "officialWebsite": "https://www.afmc.edu.bd",
       "admissionWebsite": "https://afmc.teletalk.com.bd/"
@@ -615,15 +645,28 @@
       "institutionGroup": "admission_cluster",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
               "2026–27 revised admission circular / notice and the fields recorded here"
             ]
+          },
+          {
+            "sourceId": "src-gst-pstu-official-notice-2026-12-09",
+            "supports": [
+              "PSTU official portal confirms revised application window"
+            ]
+          },
+          {
+            "sourceId": "src-gst-neu-signed-circular-2026-27",
+            "supports": [
+              "signed GST committee circular confirms unit exam dates and drawing time"
+            ]
           }
-        ]
+        ],
+        "changeNote": "৯ ডিসেম্বর ২০২৬ PSTU-এর অফিসিয়াল GST ভর্তি পোর্টালে আবেদন ১৫ ডিসেম্বর দুপুর ১২টা–১৫ জানুয়ারি রাত ১১:৫৯ প্রকাশিত। GST কমিটির স্বাক্ষরিত, Netrokona University-তে হোস্ট করা বিজ্ঞপ্তিতে C ১৯ মার্চ, B ২০ মার্চ, A ২৭ মার্চ এবং আর্কিটেকচার ড্রয়িং ২৭ মার্চ বিকাল ৩টা–৪টা নিশ্চিত। ৫ ডিসেম্বরের পুরোনো সূচি superseded।"
       },
       "officialWebsite": "https://gstadmission.ac.bd/",
       "admissionWebsite": "https://gstadmission.ac.bd/"
@@ -789,7 +832,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-06T21:46:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -814,7 +857,7 @@
             ]
           }
         ],
-        "changeNote": "৬ ডিসেম্বর ২০২৬-এর প্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত এবং ডিন ও সহ-উপাচার্যের নিশ্চিতকরণ অনুযায়ী A/B/C/D, B-1/B-2 ও D-1 ইউনিটের GPA যোগ্যতা যুক্ত করা হয়েছে। পোষ্য কোটা বহাল। আসনসংখ্যা ৮ ডিসেম্বরের সভায় চূড়ান্ত হবে—তাই এখনো নির্ধারিত নয়। আবেদন শুরুর তারিখ ১০ বনাম ২০ ডিসেম্বরের প্রতিবেদনগত অমিল ও অফিসিয়াল পোর্টালের maintenance-এর কারণে Pending Review রাখা হয়েছে।"
+        "changeNote": "১০ ডিসেম্বর ২০২৬-এ অফিসিয়াল admission portal সরাসরি যাচাই: আবেদন ১০ ডিসেম্বর বিকাল ৪:০০টা–১০ জানুয়ারি রাত ১১:৫৯; ফি/সংশোধন ১২ জানুয়ারি রাত ১১:৫৯ পর্যন্ত; ইউনিটভিত্তিক পরীক্ষা সকাল ১০:৩০-এ। আগের ১০ ডিসেম্বর বনাম ২০ ডিসেম্বরের দ্বন্দ্ব অফিসিয়াল পোর্টাল ১০ ডিসেম্বর নিশ্চিত করে নিষ্পত্তি করেছে। ভর্তি কমিটি/ডিনের ৬ ডিসেম্বরের তথ্য অনুযায়ী পোষ্য কোটা বহাল; GPA যোগ্যতা ও চূড়ান্ত আসনসংখ্যা পৃথকভাবে যাচাইাধীন।"
       },
       "notices": [
         "SC-STAY-VACATED-2026-11-23"
@@ -971,7 +1014,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -996,12 +1039,32 @@
             "supports": [
               "Tier 3 report: 1,070 seats, unit-wise seats, revised GPA and BDT 1,000 fee; not primary verification"
             ]
+          },
+          {
+            "sourceId": "src-cou-application-delay-tbs-2026-12-09",
+            "supports": [
+              "Registrar confirms revised application window 15–31 December"
+            ]
+          },
+          {
+            "sourceId": "src-cou-application-delay-shomoyeralo-2026-12-09",
+            "supports": [
+              "Registrar confirms revised application window 15–31 December"
+            ]
+          },
+          {
+            "sourceId": "src-cou-b-time-dailyadin-2026-12-09",
+            "supports": [
+              "Acting Registrar confirms 6 February B Unit starts 15:30"
+            ]
           }
         ],
-        "changeNote": "১১ নভেম্বর ২০২৬-এর স্বাক্ষরিত অফিসিয়াল প্রেস বিজ্ঞপ্তি সরাসরি ১০–৩১ ডিসেম্বর আবেদন নিশ্চিত করে; ২৪ সেপ্টেম্বরের স্বাক্ষরিত বিজ্ঞপ্তি A/B/C ইউনিটের পরীক্ষার তারিখ ও সময় নিশ্চিত করে। ৯ ডিসেম্বরের অফিসিয়াল Undergraduate Admission index-এ ২০২৬–২৭-এর পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি নেই। ১,০৭০ আসন, সংশোধিত GPA ও ১,০০০ টাকা ফি TBS Graduates-এর Tier 3 প্রতিবেদনের ভিত্তিতে authority_announced; Tier 1 circular না পাওয়া পর্যন্ত Verified নয়। ফল, মেধাতালিকা, বিষয় বণ্টন, migration ও চূড়ান্ত ভর্তি-সময়সীমা অমীমাংসিত।"
+        "changeNote": "৯ ডিসেম্বর ২০২৬ ভারপ্রাপ্ত রেজিস্ট্রার নূরুল করিম চৌধুরীর বক্তব্য একাধিক সংবাদমাধ্যমে প্রকাশিত: আবেদন ১৫–৩১ ডিসেম্বর (১০ ডিসেম্বরের আগের তারিখ superseded); B ইউনিট ৬ ফেব্রুয়ারি ২০২৭ বিকাল ৩:৩০-এ শুরু হবে (আগের ৩:০০ সংশোধিত)। নতুন signed circular official notices index-এ নেই; পরিবর্তনগুলো authority_announced।"
       },
       "notices": [
-        "SC-STAY-VACATED-2026-11-23"
+        "SC-STAY-VACATED-2026-11-23",
+        "COU-APP-START-ANNOUNCEMENT-2026-27",
+        "COU-B-UNIT-TIME-UPDATE-2026-12-09"
       ],
       "seats": 1070,
       "seatNote": "A 360 + B 470 + C 240 = মোট ১,০৭০ আসন (প্রদত্ত আপডেট)।"
@@ -1299,8 +1362,8 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:41:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-afmc-instructions-2026-27",
@@ -1321,9 +1384,15 @@
               "application and admission test schedule",
               "eligibility and application fee"
             ]
+          },
+          {
+            "sourceId": "src-afmc-teletalk-instruction-2026-27",
+            "supports": [
+              "Teletalk official instructions; note AFMC.edu.bd PDF discrepancy"
+            ]
           }
         ],
-        "changeNote": "২০২৬–২৭ AFMC/Army/Navy Medical নির্দেশিকা পুনরায় যাচাই: আবেদনের শেষ সময় ৮ ডিসেম্বর ২০২৬ রাত ১১:৫৯; আগের ৪ জানুয়ারি ২০২৭ তারিখটি একই PDF-এর ২০২৫–২৬ সালের পুরোনো পদ্ধতি-অনুচ্ছেদ থেকে ভুলভাবে নেওয়া হয়েছিল।"
+        "changeNote": "Teletalk-হোস্টেড অফিসিয়াল ২০২৬–২৭ নির্দেশিকায় আবেদন ৪ জানুয়ারি ২০২৭ রাত ১১:৫৯ পর্যন্ত। কিন্তু AFMC.edu.bd-হোস্টেড official PDF copy-র schedule block-এ ৮ ডিসেম্বর লেখা; সরকারি কপির অমিলের কারণে ৪ জানুয়ারির তারিখ authority_announced রাখা হয়েছে।"
       },
       "notices": []
     },
@@ -1375,18 +1444,32 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
               "2026–27 revised admission circular / notice and the fields recorded here"
             ]
+          },
+          {
+            "sourceId": "src-gst-pstu-official-notice-2026-12-09",
+            "supports": [
+              "PSTU official portal confirms revised application window"
+            ]
+          },
+          {
+            "sourceId": "src-gst-neu-signed-circular-2026-27",
+            "supports": [
+              "signed GST committee circular confirms unit exam dates and drawing time"
+            ]
           }
-        ]
+        ],
+        "changeNote": "৯ ডিসেম্বর ২০২৬ PSTU-এর অফিসিয়াল GST ভর্তি পোর্টালে আবেদন ১৫ ডিসেম্বর দুপুর ১২টা–১৫ জানুয়ারি রাত ১১:৫৯ প্রকাশিত। GST কমিটির স্বাক্ষরিত, Netrokona University-তে হোস্ট করা বিজ্ঞপ্তিতে C ১৯ মার্চ, B ২০ মার্চ, A ২৭ মার্চ এবং আর্কিটেকচার ড্রয়িং ২৭ মার্চ বিকাল ৩টা–৪টা নিশ্চিত। ৫ ডিসেম্বরের পুরোনো সূচি superseded।"
       },
       "notices": [
-        "SC-STAY-VACATED-2026-11-23"
+        "SC-STAY-VACATED-2026-11-23",
+        "GST-PORTAL-SCHEDULE-UPDATE-2026-12-09"
       ]
     },
     {
@@ -3204,18 +3287,23 @@
         "closesOn": "2027-01-10",
         "feePaymentDeadlineOn": "2027-01-12",
         "feeBDT": 1000,
-        "status": "pending_review",
-        "statusNote": "আপাতত ১০ ডিসেম্বর ২০২৬ আবেদন শুরুর তারিখ প্রদর্শিত হচ্ছে; অফিসিয়াল পোর্টাল maintenance-এ থাকায় তারিখটি Pending Review।",
-        "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।"
+        "status": "officially_confirmed",
+        "statusNote": "অফিশিয়াল admission portal-এ ১০ ডিসেম্বর ২০২৬ বিকাল ৪:০০ থেকে ১০ জানুয়ারি ২০২৭ রাত ১১:৫৯ পর্যন্ত আবেদন এবং ১২ জানুয়ারি রাত ১১:৫৯ পর্যন্ত ফি/সংশোধনের সময় নিশ্চিত।",
+        "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।",
+        "opensOn": "2026-12-10",
+        "opensAt": "2026-12-10T16:00:00+06:00",
+        "closesAt": "2027-01-10T23:59:00+06:00",
+        "feePaymentDeadlineAt": "2027-01-12T23:59:00+06:00"
       },
       "exam": {
         "dateOnly": "2027-01-30",
-        "venue": "Main-unit exam centres: University of Chittagong (CU), University of Dhaka (DU), and University of Rajshahi (RU)."
+        "venue": "Main-unit exam centres: University of Chittagong (CU), University of Dhaka (DU), and University of Rajshahi (RU).",
+        "startsAt": "2027-01-30T10:30:00+06:00"
       },
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-06T21:46:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3265,18 +3353,23 @@
         "closesOn": "2027-01-10",
         "feePaymentDeadlineOn": "2027-01-12",
         "feeBDT": 1000,
-        "status": "pending_review",
-        "statusNote": "আপাতত ১০ ডিসেম্বর ২০২৬ আবেদন শুরুর তারিখ প্রদর্শিত হচ্ছে; অফিসিয়াল পোর্টাল maintenance-এ থাকায় তারিখটি Pending Review।",
-        "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।"
+        "status": "officially_confirmed",
+        "statusNote": "অফিশিয়াল admission portal-এ ১০ ডিসেম্বর ২০২৬ বিকাল ৪:০০ থেকে ১০ জানুয়ারি ২০২৭ রাত ১১:৫৯ পর্যন্ত আবেদন এবং ১২ জানুয়ারি রাত ১১:৫৯ পর্যন্ত ফি/সংশোধনের সময় নিশ্চিত।",
+        "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।",
+        "opensOn": "2026-12-10",
+        "opensAt": "2026-12-10T16:00:00+06:00",
+        "closesAt": "2027-01-10T23:59:00+06:00",
+        "feePaymentDeadlineAt": "2027-01-12T23:59:00+06:00"
       },
       "exam": {
         "dateOnly": "2027-02-05",
-        "venue": "Main-unit exam centres: University of Chittagong (CU), University of Dhaka (DU), and University of Rajshahi (RU)."
+        "venue": "Main-unit exam centres: University of Chittagong (CU), University of Dhaka (DU), and University of Rajshahi (RU).",
+        "startsAt": "2027-02-05T10:30:00+06:00"
       },
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-06T21:46:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3327,18 +3420,23 @@
         "closesOn": "2027-01-10",
         "feePaymentDeadlineOn": "2027-01-12",
         "feeBDT": 1000,
-        "status": "pending_review",
-        "statusNote": "আপাতত ১০ ডিসেম্বর ২০২৬ আবেদন শুরুর তারিখ প্রদর্শিত হচ্ছে; অফিসিয়াল পোর্টাল maintenance-এ থাকায় তারিখটি Pending Review।",
-        "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।"
+        "status": "officially_confirmed",
+        "statusNote": "অফিশিয়াল admission portal-এ ১০ ডিসেম্বর ২০২৬ বিকাল ৪:০০ থেকে ১০ জানুয়ারি ২০২৭ রাত ১১:৫৯ পর্যন্ত আবেদন এবং ১২ জানুয়ারি রাত ১১:৫৯ পর্যন্ত ফি/সংশোধনের সময় নিশ্চিত।",
+        "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।",
+        "opensOn": "2026-12-10",
+        "opensAt": "2026-12-10T16:00:00+06:00",
+        "closesAt": "2027-01-10T23:59:00+06:00",
+        "feePaymentDeadlineAt": "2027-01-12T23:59:00+06:00"
       },
       "exam": {
         "dateOnly": "2027-01-29",
-        "venue": "Main-unit exam centres: University of Chittagong (CU), University of Dhaka (DU), and University of Rajshahi (RU)."
+        "venue": "Main-unit exam centres: University of Chittagong (CU), University of Dhaka (DU), and University of Rajshahi (RU).",
+        "startsAt": "2027-01-29T10:30:00+06:00"
       },
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-06T21:46:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3390,18 +3488,23 @@
         "closesOn": "2027-01-10",
         "feePaymentDeadlineOn": "2027-01-12",
         "feeBDT": 1000,
-        "status": "pending_review",
-        "statusNote": "আপাতত ১০ ডিসেম্বর ২০২৬ আবেদন শুরুর তারিখ প্রদর্শিত হচ্ছে; অফিসিয়াল পোর্টাল maintenance-এ থাকায় তারিখটি Pending Review।",
-        "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।"
+        "status": "officially_confirmed",
+        "statusNote": "অফিশিয়াল admission portal-এ ১০ ডিসেম্বর ২০২৬ বিকাল ৪:০০ থেকে ১০ জানুয়ারি ২০২৭ রাত ১১:৫৯ পর্যন্ত আবেদন এবং ১২ জানুয়ারি রাত ১১:৫৯ পর্যন্ত ফি/সংশোধনের সময় নিশ্চিত।",
+        "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।",
+        "opensOn": "2026-12-10",
+        "opensAt": "2026-12-10T16:00:00+06:00",
+        "closesAt": "2027-01-10T23:59:00+06:00",
+        "feePaymentDeadlineAt": "2027-01-12T23:59:00+06:00"
       },
       "exam": {
         "dateOnly": "2027-02-06",
-        "venue": "Main-unit exam centres: University of Chittagong (CU), University of Dhaka (DU), and University of Rajshahi (RU)."
+        "venue": "Main-unit exam centres: University of Chittagong (CU), University of Dhaka (DU), and University of Rajshahi (RU).",
+        "startsAt": "2027-02-06T10:30:00+06:00"
       },
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-06T21:46:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3451,19 +3554,24 @@
         "closesOn": "2027-01-10",
         "feePaymentDeadlineOn": "2027-01-12",
         "feeBDT": 1000,
-        "status": "pending_review",
-        "statusNote": "আপাতত ১০ ডিসেম্বর ২০২৬ আবেদন শুরুর তারিখ প্রদর্শিত হচ্ছে; অফিসিয়াল পোর্টাল maintenance-এ থাকায় তারিখটি Pending Review।",
-        "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।"
+        "status": "officially_confirmed",
+        "statusNote": "অফিশিয়াল admission portal-এ ১০ ডিসেম্বর ২০২৬ বিকাল ৪:০০ থেকে ১০ জানুয়ারি ২০২৭ রাত ১১:৫৯ পর্যন্ত আবেদন এবং ১২ জানুয়ারি রাত ১১:৫৯ পর্যন্ত ফি/সংশোধনের সময় নিশ্চিত।",
+        "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।",
+        "opensOn": "2026-12-10",
+        "opensAt": "2026-12-10T16:00:00+06:00",
+        "closesAt": "2027-01-10T23:59:00+06:00",
+        "feePaymentDeadlineAt": "2027-01-12T23:59:00+06:00"
       },
       "exam": {
         "dateOnly": "2027-02-03",
         "venue": "University of Chittagong campus only",
-        "centerPolicy": "B1/B2/D1 sub-unit examinations are held only on the CU campus (user-supplied update)."
+        "centerPolicy": "B1/B2/D1 sub-unit examinations are held only on the CU campus (user-supplied update).",
+        "startsAt": "2027-02-03T10:30:00+06:00"
       },
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-06T21:46:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3506,19 +3614,24 @@
         "closesOn": "2027-01-10",
         "feePaymentDeadlineOn": "2027-01-12",
         "feeBDT": 1000,
-        "status": "pending_review",
-        "statusNote": "আপাতত ১০ ডিসেম্বর ২০২৬ আবেদন শুরুর তারিখ প্রদর্শিত হচ্ছে; অফিসিয়াল পোর্টাল maintenance-এ থাকায় তারিখটি Pending Review।",
-        "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।"
+        "status": "officially_confirmed",
+        "statusNote": "অফিশিয়াল admission portal-এ ১০ ডিসেম্বর ২০২৬ বিকাল ৪:০০ থেকে ১০ জানুয়ারি ২০২৭ রাত ১১:৫৯ পর্যন্ত আবেদন এবং ১২ জানুয়ারি রাত ১১:৫৯ পর্যন্ত ফি/সংশোধনের সময় নিশ্চিত।",
+        "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।",
+        "opensOn": "2026-12-10",
+        "opensAt": "2026-12-10T16:00:00+06:00",
+        "closesAt": "2027-01-10T23:59:00+06:00",
+        "feePaymentDeadlineAt": "2027-01-12T23:59:00+06:00"
       },
       "exam": {
         "dateOnly": "2027-02-04",
         "venue": "University of Chittagong campus only",
-        "centerPolicy": "B1/B2/D1 sub-unit examinations are held only on the CU campus (user-supplied update)."
+        "centerPolicy": "B1/B2/D1 sub-unit examinations are held only on the CU campus (user-supplied update).",
+        "startsAt": "2027-02-04T10:30:00+06:00"
       },
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-06T21:46:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3561,19 +3674,24 @@
         "closesOn": "2027-01-10",
         "feePaymentDeadlineOn": "2027-01-12",
         "feeBDT": 1000,
-        "status": "pending_review",
-        "statusNote": "আপাতত ১০ ডিসেম্বর ২০২৬ আবেদন শুরুর তারিখ প্রদর্শিত হচ্ছে; অফিসিয়াল পোর্টাল maintenance-এ থাকায় তারিখটি Pending Review।",
-        "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।"
+        "status": "officially_confirmed",
+        "statusNote": "অফিশিয়াল admission portal-এ ১০ ডিসেম্বর ২০২৬ বিকাল ৪:০০ থেকে ১০ জানুয়ারি ২০২৭ রাত ১১:৫৯ পর্যন্ত আবেদন এবং ১২ জানুয়ারি রাত ১১:৫৯ পর্যন্ত ফি/সংশোধনের সময় নিশ্চিত।",
+        "feeNote": "প্রতি ইউনিট আবেদন ফি ১,০০০ টাকা।",
+        "opensOn": "2026-12-10",
+        "opensAt": "2026-12-10T16:00:00+06:00",
+        "closesAt": "2027-01-10T23:59:00+06:00",
+        "feePaymentDeadlineAt": "2027-01-12T23:59:00+06:00"
       },
       "exam": {
         "dateOnly": "2027-02-08",
         "venue": "University of Chittagong campus only",
-        "centerPolicy": "B1/B2/D1 sub-unit examinations are held only on the CU campus (user-supplied update)."
+        "centerPolicy": "B1/B2/D1 sub-unit examinations are held only on the CU campus (user-supplied update).",
+        "startsAt": "2027-02-08T10:30:00+06:00"
       },
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-06T21:46:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3861,10 +3979,12 @@
       "unitGroup": "A Unit",
       "application": {
         "applicationUrl": "https://www.cou.ac.bd/",
-        "opensOn": "2026-12-10",
+        "opensOn": "2026-12-15",
         "closesOn": "2026-12-31",
         "feeBDT": 1000,
-        "feeNote": "আবেদন ফি ১,০০০ টাকা।"
+        "feeNote": "আবেদন ফি ১,০০০ টাকা।",
+        "status": "authority_announced",
+        "statusNote": "৯ ডিসেম্বর ২০২৬ ভারপ্রাপ্ত রেজিস্ট্রারের বক্তব্য অনুযায়ী আবেদন ১৫–৩১ ডিসেম্বর; সংশোধিত signed circular প্রকাশের অপেক্ষায়।"
       },
       "exam": {
         "dateOnly": "2027-02-05",
@@ -3877,7 +3997,7 @@
       ],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -3902,6 +4022,18 @@
             "sourceId": "src-cou-admission-index",
             "supports": [
               "official admission index checked 9 Dec 2026; full 2026–27 undergraduate circular not listed"
+            ]
+          },
+          {
+            "sourceId": "src-cou-application-delay-tbs-2026-12-09",
+            "supports": [
+              "Registrar confirms 15–31 December"
+            ]
+          },
+          {
+            "sourceId": "src-cou-application-delay-shomoyeralo-2026-12-09",
+            "supports": [
+              "Registrar confirms 15 December start"
             ]
           }
         ],
@@ -3922,14 +4054,16 @@
       "unitGroup": "B Unit",
       "application": {
         "applicationUrl": "https://www.cou.ac.bd/",
-        "opensOn": "2026-12-10",
+        "opensOn": "2026-12-15",
         "closesOn": "2026-12-31",
         "feeBDT": 1000,
-        "feeNote": "আবেদন ফি ১,০০০ টাকা।"
+        "feeNote": "আবেদন ফি ১,০০০ টাকা।",
+        "status": "authority_announced",
+        "statusNote": "৯ ডিসেম্বর ২০২৬ ভারপ্রাপ্ত রেজিস্ট্রারের বক্তব্য অনুযায়ী আবেদন ১৫–৩১ ডিসেম্বর; সংশোধিত signed circular প্রকাশের অপেক্ষায়।"
       },
       "exam": {
         "dateOnly": "2027-02-06",
-        "startsAt": "2027-02-06T15:00:00+06:00",
+        "startsAt": "2027-02-06T15:30:00+06:00",
         "venue": "Comilla University (CoU), University of Chittagong (CU), and University of Rajshahi (RU).",
         "durationMinutes": 60
       },
@@ -3938,7 +4072,7 @@
       ],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -3964,9 +4098,27 @@
             "supports": [
               "official admission index checked 9 Dec 2026; full 2026–27 undergraduate circular not listed"
             ]
+          },
+          {
+            "sourceId": "src-cou-application-delay-tbs-2026-12-09",
+            "supports": [
+              "Registrar confirms 15–31 December"
+            ]
+          },
+          {
+            "sourceId": "src-cou-application-delay-shomoyeralo-2026-12-09",
+            "supports": [
+              "Registrar confirms 15 December start"
+            ]
+          },
+          {
+            "sourceId": "src-cou-b-time-dailyadin-2026-12-09",
+            "supports": [
+              "Acting Registrar confirms B Unit test time 15:30"
+            ]
           }
         ],
-        "changeNote": "১১ নভেম্বর ২০২৬-এর স্বাক্ষরিত অফিসিয়াল প্রেস বিজ্ঞপ্তি সরাসরি ১০–৩১ ডিসেম্বর আবেদন নিশ্চিত করে; ২৪ সেপ্টেম্বরের স্বাক্ষরিত বিজ্ঞপ্তি A/B/C ইউনিটের পরীক্ষার তারিখ ও সময় নিশ্চিত করে। ৯ ডিসেম্বরের অফিসিয়াল Undergraduate Admission index-এ ২০২৬–২৭-এর পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি নেই। ১,০৭০ আসন, সংশোধিত GPA ও ১,০০০ টাকা ফি TBS Graduates-এর Tier 3 প্রতিবেদনের ভিত্তিতে authority_announced; Tier 1 circular না পাওয়া পর্যন্ত Verified নয়। ফল, মেধাতালিকা, বিষয় বণ্টন, migration ও চূড়ান্ত ভর্তি-সময়সীমা অমীমাংসিত।"
+        "changeNote": "১১ নভেম্বর ২০২৬-এর স্বাক্ষরিত অফিসিয়াল প্রেস বিজ্ঞপ্তি সরাসরি ১০–৩১ ডিসেম্বর আবেদন নিশ্চিত করে; ২৪ সেপ্টেম্বরের স্বাক্ষরিত বিজ্ঞপ্তি A/B/C ইউনিটের পরীক্ষার তারিখ ও সময় নিশ্চিত করে। ৯ ডিসেম্বরের অফিসিয়াল Undergraduate Admission index-এ ২০২৬–২৭-এর পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি নেই। ১,০৭০ আসন, সংশোধিত GPA ও ১,০০০ টাকা ফি TBS Graduates-এর Tier 3 প্রতিবেদনের ভিত্তিতে authority_announced; Tier 1 circular না পাওয়া পর্যন্ত Verified নয়। ফল, মেধাতালিকা, বিষয় বণ্টন, migration ও চূড়ান্ত ভর্তি-সময়সীমা অমীমাংসিত। ৯ ডিসেম্বরের বক্তব্যে B ইউনিট ৩:৩০-এ নির্ধারণ করা হয়েছে; revised signed notice অপেক্ষমাণ।"
       },
       "seats": 470,
       "eligibility": {
@@ -3983,10 +4135,12 @@
       "unitGroup": "C Unit",
       "application": {
         "applicationUrl": "https://www.cou.ac.bd/",
-        "opensOn": "2026-12-10",
+        "opensOn": "2026-12-15",
         "closesOn": "2026-12-31",
         "feeBDT": 1000,
-        "feeNote": "আবেদন ফি ১,০০০ টাকা।"
+        "feeNote": "আবেদন ফি ১,০০০ টাকা।",
+        "status": "authority_announced",
+        "statusNote": "৯ ডিসেম্বর ২০২৬ ভারপ্রাপ্ত রেজিস্ট্রারের বক্তব্য অনুযায়ী আবেদন ১৫–৩১ ডিসেম্বর; সংশোধিত signed circular প্রকাশের অপেক্ষায়।"
       },
       "exam": {
         "dateOnly": "2027-02-07",
@@ -3999,7 +4153,7 @@
       ],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -4024,6 +4178,18 @@
             "sourceId": "src-cou-admission-index",
             "supports": [
               "official admission index checked 9 Dec 2026; full 2026–27 undergraduate circular not listed"
+            ]
+          },
+          {
+            "sourceId": "src-cou-application-delay-tbs-2026-12-09",
+            "supports": [
+              "Registrar confirms 15–31 December"
+            ]
+          },
+          {
+            "sourceId": "src-cou-application-delay-shomoyeralo-2026-12-09",
+            "supports": [
+              "Registrar confirms 15 December start"
             ]
           }
         ],
@@ -4046,7 +4212,7 @@
         "applicationUrl": "https://admission.ruet.ac.bd/",
         "opensAt": "2026-12-12T10:00:00+06:00",
         "closesAt": "2027-01-07T17:00:00+06:00",
-        "feeNote": "অফিসিয়াল circular ও current portal-এ আবেদন ফি-র পরিমাণ উল্লেখ নেই। ১,৫০০/১,৭০০ টাকার তথ্য কেবল Tier 3 প্রতিবেদনে পাওয়া; প্রাথমিক প্রমাণ না পাওয়া পর্যন্ত Pending Review।",
+        "feeNote": "আবেদন ফি: গ্রুপ ‘ক’ ১,৫০০ টাকা; গ্রুপ ‘খ’ (স্থাপত্যসহ) ১,৭০০ টাকা (+ সার্ভিস চার্জ)। উৎস: RUET-এর CSE subdomain-এ হোস্ট করা ২০২৬–২৭ স্বাক্ষরিত ভর্তি বিজ্ঞপ্তির fee section। এই PDF সংস্করণে ৩ জানুয়ারি শেষ তারিখ ও ১,২৩২ আসন লেখা; live admission portal-এ ৭ জানুয়ারি ও বর্তমান ডেটাসেটে ১,২৩৫ আসন—এই দ্বন্দ্বে তারিখ/আসন Pending Review-এ থাকবে।",
         "feePaymentDeadlineAt": "2027-01-10T12:00:00+06:00",
         "status": "pending_review"
       },
@@ -4089,7 +4255,7 @@
       ],
       "verification": {
         "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-date-bss",
@@ -4126,12 +4292,18 @@
             "supports": [
               "official portal confirms all published schedule milestones and exact times; it does not state the application fee amount"
             ]
+          },
+          {
+            "sourceId": "src-ruet-official-fees-2026-12-02",
+            "supports": [
+              "official university-hosted fee section confirms Group ক 1,500 and Group খ 1,700 plus service charge; PDF schedule/seat values conflict"
+            ]
           }
         ],
-        "changeNote": "অফিসিয়াল signed circular ও current admission portal আবেদন, fee-payment deadline, eligibility, shortlist, seat-plan, admit-card, পরীক্ষা ও tentative result-এর সময়সূচি নিশ্চিত করে। তবে application fee amount (১,৫০০/১,৭০০ টাকা) official circular/portal-এ নেই; কেবল Tier 3 প্রতিবেদনে পাওয়া, তাই Verified নয় এবং Pending Review। Merit/waiting-list, subject allocation, migration ও final admission timetable প্রকাশিত উৎসে নেই।"
+        "changeNote": "অফিসিয়াল signed circular ও current admission portal আবেদন, fee-payment deadline, eligibility, shortlist, seat-plan, admit-card, পরীক্ষা ও tentative result-এর সময়সূচি নিশ্চিত করে। তবে application fee amount (১,৫০০/১,৭০০ টাকা) official circular/portal-এ নেই; কেবল Tier 3 প্রতিবেদনে পাওয়া, তাই Verified নয় এবং Pending Review। Merit/waiting-list, subject allocation, migration ও final admission timetable প্রকাশিত উৎসে নেই। RUET CSE-domain PDF confirms group fees but prints 3 January and 1,232 seats, conflicting with the live portal's 7 January and 1,235 seats; flagged for review."
       },
       "seats": 1235,
-      "seatNote": "RUET 2026–27 reported full circular: 1,235 undergraduate seats.",
+      "seatNote": "Current admission dataset/portal record: 1,235 seats. A RUET CSE-hosted signed PDF version states 1,232 (1,230+2); conflicting official-hosted figures are flagged for recheck; 1,235 is retained pending reconciliation.",
       "eligibility": {
         "eligibleSscYears": [
           2023,
@@ -4860,10 +5032,11 @@
       "unitGroup": "Unit B — Humanities",
       "application": {
         "status": "officially_confirmed",
-        "opensOn": "2026-12-09",
-        "closesOn": "2027-01-10",
-        "opensAt": "2026-12-09T12:00:00+06:00",
-        "closesAt": "2027-01-10T23:59:00+06:00"
+        "opensOn": "2026-12-15",
+        "closesOn": "2027-01-15",
+        "opensAt": "2026-12-15T12:00:00+06:00",
+        "closesAt": "2027-01-15T23:59:00+06:00",
+        "statusNote": "৯ ডিসেম্বর PSTU-এর অফিসিয়াল GST ভর্তি পোর্টালে ১৫ ডিসেম্বর ২০২৬ দুপুর ১২:০০–১৫ জানুয়ারি ২০২৭ রাত ১১:৫৯ সময়সীমা প্রকাশিত।"
       },
       "exam": {
         "dateOnly": "2027-03-20",
@@ -4875,12 +5048,24 @@
       "circularIds": [],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
               "2026–27 revised admission circular / notice and the fields recorded here"
+            ]
+          },
+          {
+            "sourceId": "src-gst-pstu-official-notice-2026-12-09",
+            "supports": [
+              "PSTU official portal confirms revised application window"
+            ]
+          },
+          {
+            "sourceId": "src-gst-neu-signed-circular-2026-27",
+            "supports": [
+              "signed GST committee circular supports unit examination timetable"
             ]
           }
         ]
@@ -4912,10 +5097,11 @@
       "unitGroup": "Unit C — Business Studies",
       "application": {
         "status": "officially_confirmed",
-        "opensOn": "2026-12-09",
-        "closesOn": "2027-01-10",
-        "opensAt": "2026-12-09T12:00:00+06:00",
-        "closesAt": "2027-01-10T23:59:00+06:00"
+        "opensOn": "2026-12-15",
+        "closesOn": "2027-01-15",
+        "opensAt": "2026-12-15T12:00:00+06:00",
+        "closesAt": "2027-01-15T23:59:00+06:00",
+        "statusNote": "৯ ডিসেম্বর PSTU-এর অফিসিয়াল GST ভর্তি পোর্টালে ১৫ ডিসেম্বর ২০২৬ দুপুর ১২:০০–১৫ জানুয়ারি ২০২৭ রাত ১১:৫৯ সময়সীমা প্রকাশিত।"
       },
       "exam": {
         "dateOnly": "2027-03-19",
@@ -4927,12 +5113,24 @@
       "circularIds": [],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
               "2026–27 revised admission circular / notice and the fields recorded here"
+            ]
+          },
+          {
+            "sourceId": "src-gst-pstu-official-notice-2026-12-09",
+            "supports": [
+              "PSTU official portal confirms revised application window"
+            ]
+          },
+          {
+            "sourceId": "src-gst-neu-signed-circular-2026-27",
+            "supports": [
+              "signed GST committee circular supports unit examination timetable"
             ]
           }
         ]
@@ -4964,15 +5162,16 @@
       "unitGroup": "Unit D — Architecture",
       "application": {
         "status": "officially_confirmed",
-        "opensOn": "2026-12-09",
-        "closesOn": "2027-01-10",
-        "opensAt": "2026-12-09T12:00:00+06:00",
-        "closesAt": "2027-01-10T23:59:00+06:00"
+        "opensOn": "2026-12-15",
+        "closesOn": "2027-01-15",
+        "opensAt": "2026-12-15T12:00:00+06:00",
+        "closesAt": "2027-01-15T23:59:00+06:00",
+        "statusNote": "৯ ডিসেম্বর PSTU-এর অফিসিয়াল GST ভর্তি পোর্টালে ১৫ ডিসেম্বর ২০২৬ দুপুর ১২:০০–১৫ জানুয়ারি ২০২৭ রাত ১১:৫৯ সময়সীমা প্রকাশিত।"
       },
       "exam": {
         "dateOnly": "2027-03-27",
-        "startsAt": "2027-03-27T15:30:00+06:00",
-        "endsAt": "2027-03-27T16:30:00+06:00",
+        "startsAt": "2027-03-27T15:00:00+06:00",
+        "endsAt": "2027-03-27T16:00:00+06:00",
         "format": "Architecture drawing practical",
         "durationMinutes": 60,
         "negativeMarkPerWrongAnswer": 0.25,
@@ -4981,12 +5180,24 @@
       "circularIds": [],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
               "2026–27 revised admission circular / notice and the fields recorded here"
+            ]
+          },
+          {
+            "sourceId": "src-gst-pstu-official-notice-2026-12-09",
+            "supports": [
+              "PSTU official portal confirms revised application window"
+            ]
+          },
+          {
+            "sourceId": "src-gst-neu-signed-circular-2026-27",
+            "supports": [
+              "signed GST committee circular supports unit examination timetable"
             ]
           }
         ]
@@ -5018,27 +5229,40 @@
       "unitGroup": "Unit A — Science",
       "application": {
         "status": "officially_confirmed",
-        "opensOn": "2026-12-09",
-        "closesOn": "2027-01-10",
-        "opensAt": "2026-12-09T12:00:00+06:00",
-        "closesAt": "2027-01-10T23:59:00+06:00"
+        "opensOn": "2026-12-15",
+        "closesOn": "2027-01-15",
+        "opensAt": "2026-12-15T12:00:00+06:00",
+        "closesAt": "2027-01-15T23:59:00+06:00",
+        "statusNote": "৯ ডিসেম্বর PSTU-এর অফিসিয়াল GST ভর্তি পোর্টালে ১৫ ডিসেম্বর ২০২৬ দুপুর ১২:০০–১৫ জানুয়ারি ২০২৭ রাত ১১:৫৯ সময়সীমা প্রকাশিত।"
       },
       "exam": {
-        "dateOnly": "2027-03-21",
-        "startsAt": "2027-03-21T11:00:00+06:00",
-        "endsAt": "2027-03-21T12:00:00+06:00",
+        "dateOnly": "2027-03-27",
+        "startsAt": "2027-03-27T11:00:00+06:00",
+        "endsAt": "2027-03-27T12:00:00+06:00",
         "negativeMarkPerWrongAnswer": 0.25,
         "passMarks": 30
       },
       "circularIds": [],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
               "2026–27 revised admission circular / notice and the fields recorded here"
+            ]
+          },
+          {
+            "sourceId": "src-gst-pstu-official-notice-2026-12-09",
+            "supports": [
+              "PSTU official portal confirms revised application window"
+            ]
+          },
+          {
+            "sourceId": "src-gst-neu-signed-circular-2026-27",
+            "supports": [
+              "signed GST committee circular supports unit examination timetable"
             ]
           }
         ]
@@ -5100,11 +5324,11 @@
       "application": {
         "applicationUrl": "http://afmc.teletalk.com.bd",
         "opensAt": "2026-11-29T12:00:00+06:00",
-        "closesAt": "2026-12-08T23:59:00+06:00",
+        "closesAt": "2027-01-04T23:59:00+06:00",
         "feeBDT": 1000,
         "feePaymentDeadlineNote": "অনলাইনে আবেদন করার পরবর্তী ২৪ ঘণ্টার মধ্যে প্রিপেইড টেলিটক দিয়ে ফি জমা দিতে হবে।",
         "notes": [
-          "কোনো পরীক্ষাকেন্দ্রের আসন পূর্ণ হয়ে গেলে ৮ ডিসেম্বর ২০২৬-এর আগেই ওই কেন্দ্রের জন্য আবেদন বন্ধ হতে পারে; কেন্দ্র নির্বাচন করার আগে portal-এর availability দেখুন।",
+          "কোনো পরীক্ষাকেন্দ্রের আসন পূর্ণ হয়ে গেলে ৪ জানুয়ারি ২০২৭-এর আগেই ওই কেন্দ্রের জন্য আবেদন বন্ধ হতে পারে; কেন্দ্র নির্বাচন করার আগে portal-এর availability দেখুন।",
           "ছবি: ৩০০×৩০০ পিক্সেল, সর্বোচ্চ ১০০ KB, JPG/JPEG; স্বাক্ষর: ৩০০×৮০ পিক্সেল, সর্বোচ্চ ৬০ KB, JPG/JPEG। আবেদন কপি ও User ID সংরক্ষণ করতে হবে।",
           "আবেদনের সময় পছন্দক্রমে দুটি সেনানিবাস পরীক্ষা কেন্দ্র দিতে হবে; কোনো কেন্দ্রের নির্ধারিত ধারণক্ষমতা পূর্ণ হলে ৮ ডিসেম্বরের আগেই ওই কেন্দ্রের আবেদন বন্ধ হতে পারে।"
         ]
@@ -5145,8 +5369,8 @@
         "AFMC-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:41:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-afmc-instructions-2026-27",
@@ -5170,9 +5394,15 @@
               "official AFMC circular: admit-card download starts 12 January 2027; event period runs through 15 January",
               "early closure of individual exam-centre applications when capacity is filled"
             ]
+          },
+          {
+            "sourceId": "src-afmc-teletalk-instruction-2026-27",
+            "supports": [
+              "Teletalk-hosted official instruction gives 4 January 2027 23:59 deadline"
+            ]
           }
         ],
-        "changeNote": "AFMC-এর ২০২৬–২৭ অফিসিয়াল নির্দেশিকার স্পষ্ট schedule block অনুযায়ী আবেদন শেষ ৮ ডিসেম্বর ২০২৬ রাত ১১:৫৯; আগের ৪ জানুয়ারি ২০২৭ তারিখটি ২০২৫–২৬ সালের stale procedure paragraph। Admit card ১২ জানুয়ারি সকাল ১০টা থেকে; পরীক্ষা ১৫ জানুয়ারি ১০:০০–১১:১৫। ফল/মেধাতালিকা/চূড়ান্ত ভর্তি-ফি সময়সূচি এই নির্দেশিকায় নির্দিষ্ট নয়।"
+        "changeNote": "Teletalk-হোস্টেড অফিসিয়াল ২০২৬–২৭ নির্দেশিকায় আবেদন ৪ জানুয়ারি ২০২৭ রাত ১১:৫৯ পর্যন্ত। কিন্তু AFMC.edu.bd-হোস্টেড official PDF copy-র schedule block-এ ৮ ডিসেম্বর লেখা; সরকারি কপির অমিলের কারণে ৪ জানুয়ারির তারিখ authority_announced রাখা হয়েছে।"
       }
     },
     {
@@ -6526,18 +6756,31 @@
       "type": "application_open",
       "title": "কুমিল্লা বিশ্ববিদ্যালয় ২০২৬–২৭ ভর্তি আবেদন শুরু",
       "appliesToAllUnits": true,
-      "dateOnly": "2026-12-10",
+      "dateOnly": "2026-12-15",
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-application-press",
             "supports": [
               "official application period 10–31 December 2026"
             ]
+          },
+          {
+            "sourceId": "src-cou-application-delay-tbs-2026-12-09",
+            "supports": [
+              "Registrar confirms 15–31 December"
+            ]
+          },
+          {
+            "sourceId": "src-cou-application-delay-shomoyeralo-2026-12-09",
+            "supports": [
+              "Registrar confirms 15 December"
+            ]
           }
-        ]
+        ],
+        "changeNote": "৯ ডিসেম্বর ২০২৬ ভারপ্রাপ্ত রেজিস্ট্রার নূরুল করিম চৌধুরীর বক্তব্য একাধিক সংবাদমাধ্যমে প্রকাশিত: আবেদন ১৫–৩১ ডিসেম্বর (১০ ডিসেম্বরের আগের তারিখ superseded); B ইউনিট ৬ ফেব্রুয়ারি ২০২৭ বিকাল ৩:৩০-এ শুরু হবে (আগের ৩:০০ সংশোধিত)। নতুন signed circular official notices index-এ নেই; পরিবর্তনগুলো authority_announced।"
       }
     },
     {
@@ -6548,8 +6791,8 @@
       "appliesToAllUnits": true,
       "dateOnly": "2026-12-10",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-06T23:00:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -6573,9 +6816,10 @@
             ]
           }
         ],
-        "changeNote": "৬ ডিসেম্বর ২০২৬-এর মুক্তকণ্ঠ প্রতিবেদনে ১০ ডিসেম্বর আবেদন শুরুর কথা জানানো হয়েছে। ১২ নভেম্বরের TBS প্রতিবেদনে ২০ ডিসেম্বর বলা হয়েছিল এবং অফিসিয়াল admission portal maintenance-এ থাকায় ১০ ডিসেম্বরকে আপাতত প্রদর্শিত তারিখ হিসেবে রাখা হয়েছে; যাচাই-অবস্থা Pending Review।"
+        "changeNote": "আগের তথ্য/সংবাদে ১০ ডিসেম্বর বনাম ২০ ডিসেম্বরের বিভ্রান্তি ছিল; চট্টগ্রাম বিশ্ববিদ্যালয়ের অফিসিয়াল live admission portal ১০ ডিসেম্বর ২০২৬ বিকাল ৪:০০টায় আবেদন শুরুর বিষয়টি নিশ্চিত করেছে। আবেদনের শেষ সময় ১০ জানুয়ারি রাত ১১:৫৯ এবং ফি/সংশোধনের শেষ সময় ১২ জানুয়ারি রাত ১১:৫৯।"
       },
-      "description": "৬ ডিসেম্বরের মুক্তকণ্ঠ প্রতিবেদনে আবেদন শুরুর তারিখ ১০ ডিসেম্বর ২০২৬ বলা হয়েছে। অফিসিয়াল পোর্টাল চালু হয়ে বিজ্ঞপ্তি যাচাই না হওয়া পর্যন্ত তারিখটি Pending Review থাকবে।"
+      "description": "৬ ডিসেম্বরের মুক্তকণ্ঠ প্রতিবেদনে আবেদন শুরুর তারিখ ১০ ডিসেম্বর ২০২৬ বলা হয়েছে। অফিসিয়াল পোর্টাল চালু হয়ে বিজ্ঞপ্তি যাচাই না হওয়া পর্যন্ত তারিখটি Pending Review থাকবে।",
+      "startsAt": "2026-12-10T16:00:00+06:00"
     },
     {
       "id": "CU-APP-DEADLINE",
@@ -6585,8 +6829,8 @@
       "appliesToAllUnits": true,
       "dateOnly": "2027-01-10",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -6602,8 +6846,9 @@
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
-      }
+        "changeNote": "চট্টগ্রাম বিশ্ববিদ্যালয়ের অফিসিয়াল live admission portal ১০ ডিসেম্বর ২০২৬-এ সময়সূচি নিশ্চিত করেছে।"
+      },
+      "startsAt": "2027-01-10T23:59:00+06:00"
     },
     {
       "id": "CU-FEE-DEADLINE",
@@ -6613,8 +6858,8 @@
       "appliesToAllUnits": true,
       "dateOnly": "2027-01-12",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -6630,8 +6875,9 @@
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
-      }
+        "changeNote": "চট্টগ্রাম বিশ্ববিদ্যালয়ের অফিসিয়াল live admission portal ১০ ডিসেম্বর ২০২৬-এ সময়সূচি নিশ্চিত করেছে।"
+      },
+      "startsAt": "2027-01-12T23:59:00+06:00"
     },
     {
       "id": "CU-A-EXAM",
@@ -6641,8 +6887,8 @@
       "admissionDetailId": "CU-A-2026-27",
       "dateOnly": "2027-01-30",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -6658,8 +6904,9 @@
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
-      }
+        "changeNote": "অফিশিয়াল CU admission portal সংশ্লিষ্ট ইউনিট/উপ-ইউনিটের পরীক্ষার তারিখ ও সকাল ১০:৩০ শুরুর সময় প্রকাশ করেছে।"
+      },
+      "startsAt": "2027-01-30T10:30:00+06:00"
     },
     {
       "id": "CU-B-EXAM",
@@ -6669,8 +6916,8 @@
       "admissionDetailId": "CU-B-2026-27",
       "dateOnly": "2027-02-05",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -6686,8 +6933,9 @@
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
-      }
+        "changeNote": "অফিশিয়াল CU admission portal সংশ্লিষ্ট ইউনিট/উপ-ইউনিটের পরীক্ষার তারিখ ও সকাল ১০:৩০ শুরুর সময় প্রকাশ করেছে।"
+      },
+      "startsAt": "2027-02-05T10:30:00+06:00"
     },
     {
       "id": "CU-C-EXAM",
@@ -6697,8 +6945,8 @@
       "admissionDetailId": "CU-C-2026-27",
       "dateOnly": "2027-01-29",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -6714,8 +6962,9 @@
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
-      }
+        "changeNote": "অফিশিয়াল CU admission portal সংশ্লিষ্ট ইউনিট/উপ-ইউনিটের পরীক্ষার তারিখ ও সকাল ১০:৩০ শুরুর সময় প্রকাশ করেছে।"
+      },
+      "startsAt": "2027-01-29T10:30:00+06:00"
     },
     {
       "id": "CU-D-EXAM",
@@ -6725,8 +6974,8 @@
       "admissionDetailId": "CU-D-2026-27",
       "dateOnly": "2027-02-06",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -6742,8 +6991,9 @@
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
-      }
+        "changeNote": "অফিশিয়াল CU admission portal সংশ্লিষ্ট ইউনিট/উপ-ইউনিটের পরীক্ষার তারিখ ও সকাল ১০:৩০ শুরুর সময় প্রকাশ করেছে।"
+      },
+      "startsAt": "2027-02-06T10:30:00+06:00"
     },
     {
       "id": "CU-B1-EXAM",
@@ -6753,8 +7003,8 @@
       "admissionDetailId": "CU-B1-2026-27",
       "dateOnly": "2027-02-03",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -6770,8 +7020,9 @@
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
-      }
+        "changeNote": "অফিশিয়াল CU admission portal সংশ্লিষ্ট ইউনিট/উপ-ইউনিটের পরীক্ষার তারিখ ও সকাল ১০:৩০ শুরুর সময় প্রকাশ করেছে।"
+      },
+      "startsAt": "2027-02-03T10:30:00+06:00"
     },
     {
       "id": "CU-B2-EXAM",
@@ -6781,8 +7032,8 @@
       "admissionDetailId": "CU-B2-2026-27",
       "dateOnly": "2027-02-04",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -6798,8 +7049,9 @@
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
-      }
+        "changeNote": "অফিশিয়াল CU admission portal সংশ্লিষ্ট ইউনিট/উপ-ইউনিটের পরীক্ষার তারিখ ও সকাল ১০:৩০ শুরুর সময় প্রকাশ করেছে।"
+      },
+      "startsAt": "2027-02-04T10:30:00+06:00"
     },
     {
       "id": "CU-D1-EXAM",
@@ -6809,8 +7061,8 @@
       "admissionDetailId": "CU-D1-2026-27",
       "dateOnly": "2027-02-08",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -6826,8 +7078,9 @@
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
-      }
+        "changeNote": "অফিশিয়াল CU admission portal সংশ্লিষ্ট ইউনিট/উপ-ইউনিটের পরীক্ষার তারিখ ও সকাল ১০:৩০ শুরুর সময় প্রকাশ করেছে।"
+      },
+      "startsAt": "2027-02-08T10:30:00+06:00"
     },
     {
       "id": "KU-A-EXAM",
@@ -7131,19 +7384,26 @@
       "type": "admission_test",
       "title": "কুমিল্লা বিশ্ববিদ্যালয় B Unit ভর্তি পরীক্ষা",
       "admissionDetailId": "CoU-B-2026-27",
-      "startsAt": "2027-02-06T15:00:00+06:00",
+      "startsAt": "2027-02-06T15:30:00+06:00",
       "dateOnly": "2027-02-06",
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
             "supports": [
               "official unit-wise test date and time"
             ]
+          },
+          {
+            "sourceId": "src-cou-b-time-dailyadin-2026-12-09",
+            "supports": [
+              "Acting Registrar confirms revised 15:30 start"
+            ]
           }
-        ]
+        ],
+        "changeNote": "৯ ডিসেম্বর ২০২৬ ভারপ্রাপ্ত রেজিস্ট্রার নূরুল করিম চৌধুরীর বক্তব্য একাধিক সংবাদমাধ্যমে প্রকাশিত: আবেদন ১৫–৩১ ডিসেম্বর (১০ ডিসেম্বরের আগের তারিখ superseded); B ইউনিট ৬ ফেব্রুয়ারি ২০২৭ বিকাল ৩:৩০-এ শুরু হবে (আগের ৩:০০ সংশোধিত)। নতুন signed circular official notices index-এ নেই; পরিবর্তনগুলো authority_announced।"
       }
     },
     {
@@ -7182,6 +7442,12 @@
             "sourceId": "src-cou-application-press",
             "supports": [
               "official application period 10–31 December 2026"
+            ]
+          },
+          {
+            "sourceId": "src-cou-application-delay-tbs-2026-12-09",
+            "supports": [
+              "Registrar confirms 31 December deadline"
             ]
           }
         ]
@@ -7561,19 +7827,26 @@
       "title": "GST Architecture drawing practical",
       "admissionDetailId": "GST-D-2026-27",
       "dateOnly": "2027-03-27",
-      "startsAt": "2027-03-27T15:30:00+06:00",
-      "endsAt": "2027-03-27T16:30:00+06:00",
+      "startsAt": "2027-03-27T15:00:00+06:00",
+      "endsAt": "2027-03-27T16:00:00+06:00",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
               "2026–27 revised admission circular / notice and the fields recorded here"
             ]
+          },
+          {
+            "sourceId": "src-gst-neu-signed-circular-2026-27",
+            "supports": [
+              "signed GST committee notice confirms drawing practical"
+            ]
           }
-        ]
+        ],
+        "changeNote": "৯ ডিসেম্বর ২০২৬ PSTU-এর অফিসিয়াল GST ভর্তি পোর্টালে আবেদন ১৫ ডিসেম্বর দুপুর ১২টা–১৫ জানুয়ারি রাত ১১:৫৯ প্রকাশিত। GST কমিটির স্বাক্ষরিত, Netrokona University-তে হোস্ট করা বিজ্ঞপ্তিতে C ১৯ মার্চ, B ২০ মার্চ, A ২৭ মার্চ এবং আর্কিটেকচার ড্রয়িং ২৭ মার্চ বিকাল ৩টা–৪টা নিশ্চিত। ৫ ডিসেম্বরের পুরোনো সূচি superseded।"
       }
     },
     {
@@ -7582,20 +7855,27 @@
       "type": "admission_test",
       "title": "GST Unit A — Science ভর্তি পরীক্ষা",
       "admissionDetailId": "GST-A-2026-27",
-      "dateOnly": "2027-03-21",
-      "startsAt": "2027-03-21T11:00:00+06:00",
-      "endsAt": "2027-03-21T12:00:00+06:00",
+      "dateOnly": "2027-03-27",
+      "startsAt": "2027-03-27T11:00:00+06:00",
+      "endsAt": "2027-03-27T12:00:00+06:00",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
               "2026–27 revised admission circular / notice and the fields recorded here"
             ]
+          },
+          {
+            "sourceId": "src-gst-neu-signed-circular-2026-27",
+            "supports": [
+              "signed GST committee notice confirms 27 March A Unit exam"
+            ]
           }
-        ]
+        ],
+        "changeNote": "৯ ডিসেম্বর ২০২৬ PSTU-এর অফিসিয়াল GST ভর্তি পোর্টালে আবেদন ১৫ ডিসেম্বর দুপুর ১২টা–১৫ জানুয়ারি রাত ১১:৫৯ প্রকাশিত। GST কমিটির স্বাক্ষরিত, Netrokona University-তে হোস্ট করা বিজ্ঞপ্তিতে C ১৯ মার্চ, B ২০ মার্চ, A ২৭ মার্চ এবং আর্কিটেকচার ড্রয়িং ২৭ মার্চ বিকাল ৩টা–৪টা নিশ্চিত। ৫ ডিসেম্বরের পুরোনো সূচি superseded।"
       }
     },
     {
@@ -7608,7 +7888,7 @@
       "dateOnly": "2026-11-29",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:41:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-afmc-instructions-2026-27",
@@ -7626,6 +7906,12 @@
             "sourceId": "src-afmc-circular",
             "supports": [
               "official admission circular schedule"
+            ]
+          },
+          {
+            "sourceId": "src-afmc-teletalk-instruction-2026-27",
+            "supports": [
+              "official Teletalk instruction supports application/admit-card/test schedule"
             ]
           }
         ]
@@ -7637,32 +7923,26 @@
       "type": "application_deadline",
       "title": "AFMC/Army/Navy Medical অনলাইন আবেদনের শেষ সময়",
       "appliesToAllUnits": true,
-      "startsAt": "2026-12-08T23:59:00+06:00",
-      "dateOnly": "2026-12-08",
+      "startsAt": "2027-01-04T23:59:00+06:00",
+      "dateOnly": "2027-01-04",
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:41:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
-            "sourceId": "src-afmc-instructions-2026-27",
+            "sourceId": "src-afmc-teletalk-instruction-2026-27",
             "supports": [
-              "2026–27 application schedule: 29 November 2026 12:00 to 8 December 2026 23:59",
-              "BDT 1,000 application fee payable within 24 hours of application",
-              "admit-card download 12 January 2027 10:00 through 15 January 2027",
-              "admission test 15 January 2027 10:00–11:15",
-              "academic and physical eligibility conditions",
-              "photo/signature upload requirements and exam-centre selection",
-              "early closure of a full exam-centre application quota"
+              "Teletalk official instruction gives 4 January 2027 23:59"
             ]
           },
           {
-            "sourceId": "src-afmc-circular",
+            "sourceId": "src-afmc-instructions-2026-27",
             "supports": [
-              "official admission circular schedule"
+              "AFMC.edu.bd-hosted official copy shows 8 December; conflicting official source retained"
             ]
           }
         ],
-        "changeNote": "সংশোধন: ২০২৬–২৭ নির্দেশিকার স্পষ্ট schedule block অনুযায়ী শেষ সময় ৮ ডিসেম্বর ২০২৬ রাত ১১:৫৯; ৪ জানুয়ারি ২০২৭ হলো ২০২৫–২৬ সালের পুরোনো procedure text।"
+        "changeNote": "Teletalk-হোস্টেড অফিসিয়াল ২০২৬–২৭ নির্দেশিকায় আবেদন ৪ জানুয়ারি ২০২৭ রাত ১১:৫৯ পর্যন্ত। কিন্তু AFMC.edu.bd-হোস্টেড official PDF copy-র schedule block-এ ৮ ডিসেম্বর লেখা; সরকারি কপির অমিলের কারণে ৪ জানুয়ারির তারিখ authority_announced রাখা হয়েছে।"
       }
     },
     {
@@ -7678,7 +7958,7 @@
       },
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:41:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-afmc-instructions-2026-27",
@@ -7696,6 +7976,12 @@
             "sourceId": "src-afmc-circular",
             "supports": [
               "official admission circular schedule"
+            ]
+          },
+          {
+            "sourceId": "src-afmc-teletalk-instruction-2026-27",
+            "supports": [
+              "official Teletalk instruction supports application/admit-card/test schedule"
             ]
           }
         ]
@@ -7713,7 +7999,7 @@
       "dateOnly": "2027-01-15",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:41:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-afmc-instructions-2026-27",
@@ -7731,6 +8017,12 @@
             "sourceId": "src-afmc-circular",
             "supports": [
               "official admission circular schedule"
+            ]
+          },
+          {
+            "sourceId": "src-afmc-teletalk-instruction-2026-27",
+            "supports": [
+              "official Teletalk instruction supports application/admit-card/test schedule"
             ]
           }
         ]
@@ -8484,45 +8776,59 @@
       "id": "GST-APP-OPEN",
       "cycleId": "GST-2026-27",
       "type": "application_open",
-      "title": "GST 24-university application opens",
+      "title": "GST গুচ্ছের ২০২৬–২৭ আবেদন শুরু",
       "appliesToAllUnits": true,
       "description": "২৪টি বিশ্ববিদ্যালয়ের GST গুচ্ছের প্রাথমিক আবেদন window; পূর্ণ circular প্রকাশিত হলে যাচাই করতে হবে।",
-      "dateOnly": "2026-12-09",
+      "dateOnly": "2026-12-15",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
               "2026–27 revised admission circular / notice and the fields recorded here"
             ]
+          },
+          {
+            "sourceId": "src-gst-pstu-official-notice-2026-12-09",
+            "supports": [
+              "PSTU official portal confirms new application window"
+            ]
           }
-        ]
+        ],
+        "changeNote": "৯ ডিসেম্বর ২০২৬ PSTU-এর অফিসিয়াল GST ভর্তি পোর্টালে আবেদন ১৫ ডিসেম্বর দুপুর ১২টা–১৫ জানুয়ারি রাত ১১:৫৯ প্রকাশিত। GST কমিটির স্বাক্ষরিত, Netrokona University-তে হোস্ট করা বিজ্ঞপ্তিতে C ১৯ মার্চ, B ২০ মার্চ, A ২৭ মার্চ এবং আর্কিটেকচার ড্রয়িং ২৭ মার্চ বিকাল ৩টা–৪টা নিশ্চিত। ৫ ডিসেম্বরের পুরোনো সূচি superseded।"
       },
-      "startsAt": "2026-12-09T12:00:00+06:00"
+      "startsAt": "2026-12-15T12:00:00+06:00"
     },
     {
       "id": "GST-APP-DEADLINE",
       "cycleId": "GST-2026-27",
       "type": "application_deadline",
-      "title": "GST 24-university application deadline",
+      "title": "GST গুচ্ছের ২০২৬–২৭ আবেদনের শেষ সময়",
       "appliesToAllUnits": true,
       "description": "২৪টি বিশ্ববিদ্যালয়ের GST গুচ্ছের প্রাথমিক আবেদনের শেষ তারিখ; পূর্ণ circular প্রকাশিত হলে যাচাই করতে হবে।",
-      "dateOnly": "2027-01-10",
+      "dateOnly": "2027-01-15",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
               "2026–27 revised admission circular / notice and the fields recorded here"
             ]
+          },
+          {
+            "sourceId": "src-gst-pstu-official-notice-2026-12-09",
+            "supports": [
+              "PSTU official portal confirms new application window"
+            ]
           }
-        ]
+        ],
+        "changeNote": "৯ ডিসেম্বর ২০২৬ PSTU-এর অফিসিয়াল GST ভর্তি পোর্টালে আবেদন ১৫ ডিসেম্বর দুপুর ১২টা–১৫ জানুয়ারি রাত ১১:৫৯ প্রকাশিত। GST কমিটির স্বাক্ষরিত, Netrokona University-তে হোস্ট করা বিজ্ঞপ্তিতে C ১৯ মার্চ, B ২০ মার্চ, A ২৭ মার্চ এবং আর্কিটেকচার ড্রয়িং ২৭ মার্চ বিকাল ৩টা–৪টা নিশ্চিত। ৫ ডিসেম্বরের পুরোনো সূচি superseded।"
       },
-      "startsAt": "2027-01-10T23:59:00+06:00"
+      "startsAt": "2027-01-15T23:59:00+06:00"
     },
     {
       "id": "MIST-B-ARCH-DRAWING",
@@ -8783,8 +9089,8 @@
       "documentUrl": "https://afmc.edu.bd/upload/FileUpload/1795701753.pdf",
       "publishedAt": null,
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-29T00:53:00+06:00",
+        "status": "authority_announced",
+        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
         "sources": [
           {
             "sourceId": "src-afmc-circular",
@@ -8792,7 +9098,8 @@
               "official admission circular for 2026–27"
             ]
           }
-        ]
+        ],
+        "changeNote": "Teletalk-হোস্টেড অফিসিয়াল ২০২৬–২৭ নির্দেশিকায় আবেদন ৪ জানুয়ারি ২০২৭ রাত ১১:৫৯ পর্যন্ত। কিন্তু AFMC.edu.bd-হোস্টেড official PDF copy-র schedule block-এ ৮ ডিসেম্বর লেখা; সরকারি কপির অমিলের কারণে ৪ জানুয়ারির তারিখ authority_announced রাখা হয়েছে।"
       }
     },
     {
@@ -8997,9 +9304,9 @@
     {
       "id": "COU-APP-START-ANNOUNCEMENT-2026-27",
       "cycleId": "CoU-2026-27",
-      "sourceId": "src-cou-home",
-      "title": "Comilla University 2026–27 application window and examination schedule",
-      "summary": "The 11 November official press release sets applications for 10–31 December 2026; the official unit-wise schedule sets A Unit on 5 February, B Unit on 6 February and C Unit on 7 February 2027. These dates are published and are not pending announcement.",
+      "sourceId": "src-cou-application-delay-tbs-2026-12-09",
+      "title": "CoU 2026–27 application period revised — starts 15 December",
+      "summary": "The 11 November university release originally said 10–31 December. On 9 December the Registrar (Additional Charge) confirmed applications instead run 15–31 December 2026. Revised signed circular is still awaited; update remains authority-announced.",
       "publishedAt": null,
       "reviewStatus": "reviewed"
     },
@@ -9044,7 +9351,7 @@
       "cycleId": "AFMC-2026-27",
       "sourceId": "src-afmc-circular",
       "title": "AFMC, Army Medical Colleges ও Navy Medical College ২০২৬–২৭ MBBS ভর্তি বিজ্ঞপ্তি",
-      "summary": "২৬ নভেম্বর প্রকাশিত সরকারি বিজ্ঞপ্তিতে আবেদন ২৯ নভেম্বর–৪ জানুয়ারি এবং পরীক্ষা ১৫ জানুয়ারি নির্ধারণ করা হয়েছে।",
+      "summary": "The Teletalk-hosted official 2026–27 instruction lists the application deadline as 4 January 2027 at 23:59; the AFMC.edu.bd-hosted official PDF copy shows 8 December in its schedule block. This primary-source discrepancy remains flagged; status is authority-announced.",
       "publishedAt": null,
       "reviewStatus": "reviewed"
     },
@@ -9294,11 +9601,11 @@
     {
       "id": "CU-APPLICATION-START-CONFLICT-2026-12-04",
       "cycleId": "CU-2026-27",
-      "sourceId": "src-cu-application-start-dec20",
+      "sourceId": "src-cu-admission-portal",
       "title": "CU application start date conflict — 4 December 2026",
-      "summary": "The Daily Star (11 Nov) says applications open 10 December; The Business Standard (12 Nov) says 20 December. Main units are reported to use CU, DU and RU centres; eligible HSC 2026 supplementary candidates with up to two failed subjects may apply. Wait for the official CU portal to resolve the start-date discrepancy.",
+      "summary": "The official live CU admission portal checked on 10 Dec 2026 resolves the earlier 10-vs-20 Dec conflict: applications open 10 Dec at 4:00 PM, close 10 Jan at 11:59 PM, payment/correction closes 12 Jan at 11:59 PM. Unit/sub-unit tests start at 10:30 AM. GPA, quota and final seat details remain Pending Review.",
       "publishedAt": "2026-12-04T00:00:00+06:00",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "GST-24-VARSITY-APP-WINDOW-2026-12-01",
@@ -9341,7 +9648,7 @@
       "cycleId": "GST-2026-27",
       "sourceId": "src-gst-revised-notice-2026-12-05",
       "title": "GST committee-secretary-signed revised admission notice — 5 December 2026",
-      "summary": "Applications: 9 Dec 2026 12:00 to 10 Jan 2027 23:59. C (Business Studies): 19 Mar 2027 11:00–12:00; B (Humanities): 20 Mar 11:00–12:00; A (Science): 21 Mar 11:00–12:00; Architecture drawing practical: 27 Mar 15:30–16:30. Eligibility and marking rules are recorded on the GST unit details.",
+      "summary": "Original 5 December signed schedule listed applications 9 Dec 2026–10 Jan 2027 and A Unit 21 March. Application dates are superseded by PSTU's 9 December official notice (15 Dec–15 Jan), and the A/Architecture test times are recorded from the signed GST committee circular hosted by Netrokona University (A 27 March; drawing 15:00–16:00).",
       "publishedAt": "2026-12-05T00:00:00+06:00",
       "reviewStatus": "reviewed"
     },
@@ -9416,6 +9723,24 @@
       "summary": "Signed 11 Nov circular states 10 Dec 2026 23:59; current official portal displays 11:00 AM under the same application period. The date is confirmed, but the exact closing time is Pending Review until an official clarification.",
       "publishedAt": null,
       "reviewStatus": "needs_review"
+    },
+    {
+      "id": "COU-B-UNIT-TIME-UPDATE-2026-12-09",
+      "cycleId": "CoU-2026-27",
+      "sourceId": "src-cou-b-time-dailyadin-2026-12-09",
+      "title": "CoU B Unit test time revised to 3:30 PM — Acting Registrar statement",
+      "summary": "Original university press release listed 6 February 2027 at 3:00 PM. A 9 December report quoting the Acting Registrar confirms 3:30 PM. Keep authority-announced until a revised signed university notice is available.",
+      "publishedAt": "2026-12-09T00:00:00+06:00",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "GST-PORTAL-SCHEDULE-UPDATE-2026-12-09",
+      "cycleId": "GST-2026-27",
+      "sourceId": "src-gst-pstu-official-notice-2026-12-09",
+      "title": "GST official revised notice — applications 15 December to 15 January",
+      "summary": "PSTU's official admission portal published the revised 2026–27 GST notice on 9 December: applications open 15 December 2026 at 12:00 and close 15 January 2027 at 23:59. The signed GST committee notice hosted by Netrokona University confirms C 19 March, B 20 March, A 27 March and Architecture Drawing 27 March 15:00–16:00.",
+      "publishedAt": "2026-12-09T00:00:00+06:00",
+      "reviewStatus": "reviewed"
     }
   ],
   "sources": [
@@ -9519,9 +9844,9 @@
       "id": "src-cu-admission-portal",
       "label": "University of Chittagong official admission portal",
       "sourceType": "official_admission_portal",
-      "url": "https://admission.cu.ac.bd/",
-      "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "Official admission portal; use alongside the university schedule announcement reported by The Daily Star."
+      "url": "https://admission.cu.ac.bd/?page_id=2",
+      "retrievedAt": "2026-12-10T12:26:00+06:00",
+      "documentReference": "Official CU portal: registration 10 Dec 2026 16:00–10 Jan 2027 23:59; payment/correction 12 Jan 2027 23:59; all seven unit/sub-unit tests begin at 10:30."
     },
     {
       "id": "src-ku-reschedule-bss",
@@ -9560,16 +9885,16 @@
       "label": "Comilla University official press release — unit-wise 2026–27 test dates (24 September 2026)",
       "sourceType": "official_university_notice",
       "url": "https://www.cou.ac.bd/public/upload/news/20260924_1790270649.pdf",
-      "retrievedAt": "2026-12-09T08:49:00+06:00",
-      "documentReference": "Official signed press release: A 5 February 11:00; B 6 February 15:00; C 7 February 11:00."
+      "retrievedAt": "2026-12-10T12:26:00+06:00",
+      "documentReference": "Original signed 24 September schedule lists B Unit 6 February at 15:00; Acting Registrar-attributed 9 December update moves it to 15:30; no revised signed notice found."
     },
     {
       "id": "src-cou-application-press",
       "label": "Comilla University official press release — application period (11 November 2026)",
       "sourceType": "official_university_notice",
       "url": "https://cou.ac.bd/public/upload/news/20261111_1794403520.pdf",
-      "retrievedAt": "2026-12-09T08:49:00+06:00",
-      "documentReference": "Official press release: applications 10–31 December 2026; previously announced test dates remain unchanged."
+      "retrievedAt": "2026-12-10T12:26:00+06:00",
+      "documentReference": "Original signed 11 November release: application start 10 December; superseded by Registrar's 9 December statement moving start to 15 December. Closing remains 31 December."
     },
     {
       "id": "src-ruet-date-bss",
@@ -10128,8 +10453,8 @@
       "label": "AFMC official 2026–27 MBBS admission instructions (26 November 2026)",
       "sourceType": "official_university_notice",
       "url": "https://afmc.edu.bd/upload/FileUpload/1795701854.pdf",
-      "retrievedAt": "2026-12-09T08:41:00+06:00",
-      "documentReference": "Official 2026–27 instructions: application 29 Nov 2026 12:00–8 Dec 2026 23:59; BDT 1,000 fee within 24 hours; admit card 12 Jan 10:00–15 Jan; test 15 Jan 10:00–11:15. Later 2025–26 dates are stale."
+      "retrievedAt": "2026-12-10T12:26:00+06:00",
+      "documentReference": "AFMC.edu.bd-hosted official PDF copy dated 26 Nov lists 8 Dec 2026 23:59 in its schedule block. Teletalk-hosted official instructions list 4 Jan 2027 23:59; current record retains this conflict."
     },
     {
       "id": "src-cou-admission-index",
@@ -10162,6 +10487,62 @@
       "url": "https://admission.ruet.ac.bd/",
       "retrievedAt": "2026-12-09T08:59:46+06:00",
       "documentReference": "Official portal schedule: application 12 Dec 10:00–7 Jan 17:00; fee payment 10 Jan 12:00; eligible list tentative 14 Jan 17:00; seat plan 17 Jan 17:00; admit card 20 Jan 17:00; test 28 Jan 09:30–13:15; result tentative 8 Feb. Fee amount not shown."
+    },
+    {
+      "id": "src-cou-application-delay-tbs-2026-12-09",
+      "label": "TBS Graduates — CoU Registrar confirms 15–31 December application window",
+      "sourceType": "third_party_discovery_only",
+      "url": "https://tbsgraduates.net/campus/cou-reschedules-admission-applications-for-2026-27-session-starts-15-december/",
+      "retrievedAt": "2026-12-10T12:26:00+06:00",
+      "documentReference": "Registrar (Additional Charge) Nurul Karim Chowdhury confirms opening moved from 10 to 15 December; deadline remains 31 December."
+    },
+    {
+      "id": "src-cou-application-delay-shomoyeralo-2026-12-09",
+      "label": "সময়ের আলো — কুবির আবেদন ১৫ ডিসেম্বর থেকে",
+      "sourceType": "third_party_discovery_only",
+      "url": "https://www.shomoyeralo.com/news/400617",
+      "retrievedAt": "2026-12-10T12:26:00+06:00",
+      "documentReference": "Independent report quoting Acting Registrar Nurul Karim Chowdhury: applications 15–31 December 2026."
+    },
+    {
+      "id": "src-cou-b-time-dailyadin-2026-12-09",
+      "label": "দৈনিক এদিন — কুবি B ইউনিট পরীক্ষা বিকাল ৩:৩০টায়",
+      "sourceType": "third_party_discovery_only",
+      "url": "https://www.dailyadin.com/campus/33765",
+      "retrievedAt": "2026-12-10T12:26:00+06:00",
+      "documentReference": "9 Dec report quotes Acting Registrar Nurul Karim Chowdhury confirming B Unit test on 6 February 2027 at 3:30 PM instead of 3:00 PM."
+    },
+    {
+      "id": "src-gst-pstu-official-notice-2026-12-09",
+      "label": "PSTU official admission portal — GST revised application notice, 9 December 2026",
+      "sourceType": "official_university_notice",
+      "url": "https://admission.pstu.ac.bd/notices/gst-2026-2027-academic-session-admission-circular-pstu",
+      "retrievedAt": "2026-12-10T12:26:00+06:00",
+      "documentReference": "PSTU official portal published updated GST 2026–27 notice on 9 Dec: applications 15 Dec 2026 12:00–15 Jan 2027 23:59. Primary source for revised application window."
+    },
+    {
+      "id": "src-gst-neu-signed-circular-2026-27",
+      "label": "GST Integrated Admission Committee signed notice hosted by Netrokona University — exam schedule",
+      "sourceType": "official_university_notice",
+      "url": "https://neu.ac.bd/wp-content/uploads/2026/12/GST-Admission-circular.pdf",
+      "retrievedAt": "2026-12-10T12:26:00+06:00",
+      "documentReference": "Signed GST committee notice hosted on an official member-university domain confirms C 19 Mar, B 20 Mar, A 27 Mar 11:00–12:00 and Architecture Drawing 27 Mar 15:00–16:00. Its older application window is not used."
+    },
+    {
+      "id": "src-afmc-teletalk-instruction-2026-27",
+      "label": "AFMC/Army/Navy Medical official Teletalk 2026–27 admission instructions",
+      "sourceType": "official_university_notice",
+      "url": "https://afmc.teletalk.com.bd/docs/AFMC%20Admission%20Instruction.pdf",
+      "retrievedAt": "2026-12-10T12:26:00+06:00",
+      "documentReference": "Teletalk-hosted official instructions: applications 29 Nov 2026 12:00–4 Jan 2027 23:59; BDT 1,000 within 24 hours; admit card 12–15 Jan; test 15 Jan 10:00–11:15. AFMC.edu.bd-hosted PDF copy displays 8 Dec in its schedule block; official-source discrepancy retained."
+    },
+    {
+      "id": "src-ruet-official-fees-2026-12-02",
+      "label": "RUET CSE official university-hosted 2026–27 admission notice — group-wise fees",
+      "sourceType": "official_university_notice",
+      "url": "https://www.cse.ruet.ac.bd/public/storage/notices/notice-of-undergraduate-admission-2026-27.pdf",
+      "retrievedAt": "2026-12-10T12:26:00+06:00",
+      "documentReference": "RUET-hosted notice fee section: Group ক BDT 1,500; Group খ BDT 1,700. This PDF version also prints 3 Jan deadline and 1,232 seats, conflicting with live portal 7 Jan deadline and 1,235-seat record; use this source for fee evidence only."
     }
   ]
 }

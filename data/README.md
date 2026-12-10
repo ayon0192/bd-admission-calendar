@@ -2,10 +2,10 @@
 
 Canonical structured dataset: `admission-records.json`.
 
-## Coverage at this revision — checked 2 December 2026
+## Coverage at this revision — checked 10 December 2026
 
 - 29 admission-route records and 29 admission-cycle records are retained, including BUP, AAUB, BMU and four separately tracked Army-operated private universities: BAUST Saidpur, BAUET, BAIUST and BAUST Khulna.
-- Current dataset: 69 unit/detail records, 130 calendar events, 13 circular/official-announcement records, 44 notice records (review status tracked) and 73 source records.
+- Current dataset: 55 unit/detail records, 120 calendar events, 15 circular/official-announcement records, 52 notice records (review status tracked) and 99 source records.
 - The 2 December cleanup removed seven unreferenced source entries, including obsolete duplicate portal references; all 73 remaining sources (including one additional official RU application-portal corroboration) are linked from an admission route, cycle, detail, event, circular or notice. MBBS and BDS retain separate event rows because they are independently selectable calendar routes despite sharing DGME's combined schedule.
 - `exam.admitCard.availableFromOn` and `availableUntilOn` are optional date-only fields for official admit-card windows that publish dates but no daily opening/closing time; timed windows continue using the existing timestamp fields.
 - Official circular/portal sources and current-cycle milestones are recorded for DU, RU, JU, JnU, KUET, BUTEX and BMU; JnU's conflicting opening date and HSC-year wording remain Pending Review. Official CoU press releases now confirm its revised application window and unit-wise test schedule.
@@ -124,3 +124,13 @@ The project now tracks these four separately, but the 59-public-university insti
 - BAIUST's Spring 2027 notice-register entry and JnU's 29 Nov inauguration news are recorded without resolving inaccessible/conflicting details.
 - BUET's report-only schedule and SUST's mirrored press-release dates were downgraded to Pending Review. BUET's unsupported 10:00 opening time was removed.
 - JU's revised circular confirms 1,848 seats; the earlier 1,984 discrepancy was a documentation error. RUET's admit-card, seat-plan and result dates remain Pending Review.
+
+
+## Latest audit — 10 December 2026
+
+- Source policy: prefer issuing university admission portals, signed notices and official university-hosted PDFs. Use independent reporting only for a newer registrar statement when no revised signed university notice exists; mark such data `authority_announced`.
+- CU official live portal confirms registration 10 December 2026 at 16:00–10 January 2027 at 23:59, payment/correction through 12 January at 23:59, and all seven unit/sub-unit tests at 10:30. GPA, quota and final seat details remain separately Pending Review.
+- CoU: the Acting Registrar's 9 December statement moves applications to 15–31 December and B Unit to 6 February at 15:30; these are authority-announced pending a revised signed circular.
+- GST: PSTU's official admission portal notice (9 December) confirms applications 15 December 2026 12:00–15 January 2027 23:59. A signed GST committee notice hosted by Netrokona University confirms C 19 March, B 20 March, A 27 March and Architecture Drawing 27 March 15:00–16:00.
+- AFMC: Teletalk-hosted official instructions say applications close 4 January 2027 at 23:59, while AFMC.edu.bd-hosted official PDF copy shows 8 December in its schedule block. Both primary sources are retained and the discrepancy is flagged.
+- RUET: official CSE-domain PDF confirms fees Group ক 1,500 BDT and Group খ 1,700 BDT. That PDF prints 3 January deadline and 1,232 seats, conflicting with live portal 7 January and the current 1,235-seat record.
