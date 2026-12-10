@@ -44,6 +44,8 @@ test("RUET official signed circular confirms published milestones while tentativ
  assert.equal(detail("RUET-ALL-2026-27").verification.status,"authority_announced");
  assert.equal(detail("RUET-ALL-2026-27").application.feeBDT,undefined);
  assert.match(detail("RUET-ALL-2026-27").application.feeNote,/Pending Review/);
+ assert.ok(detail("RUET-ALL-2026-27").application.feeNote.includes("১,৫০০")&&detail("RUET-ALL-2026-27").application.feeNote.includes("১,৭০০"));
+ assert.ok(data.sources.some(x=>x.id==="src-ruet-official-fees-2026-12-02"&&x.sourceType==="official_university_notice"));
  assert.equal(by("notices","RUET-FULL-CIRCULAR-2026-12-03").reviewStatus,"reviewed");
  assert.equal(by("notices","RUET-POST-TEST-STAGES-2026-27").reviewStatus,"needs_review");
  assert.ok(data.sources.some(x=>x.id==="src-ruet-current-admission-portal"&&x.sourceType==="official_admission_portal"));
@@ -98,7 +100,9 @@ test("RU photo verification results and correction window include the late corre
 
 test("CoU and JnU unit seat totals and updated fee/eligibility notes are consistent",()=>{
  assert.equal(["CoU-A-2026-27","CoU-B-2026-27","CoU-C-2026-27"].reduce((n,id)=>n+detail(id).seats,0),1070);
- assert.equal(event("COU-APP-OPEN").dateOnly,"2026-12-10");
+ assert.equal(event("COU-APP-OPEN").dateOnly,"2026-12-15");
+ assert.equal(event("COU-APP-OPEN").verification.status,"authority_announced");
+ assert.equal(event("COU-B-EXAM").startsAt,"2027-02-06T15:30:00+06:00");
  assert.equal(event("COU-APP-DEADLINE").dateOnly,"2026-12-31");
  assert.ok(data.sources.some(x=>x.id==="src-cou-admission-index" && x.sourceType==="official_admission_portal"));
  assert.ok(["CoU-A-2026-27","CoU-B-2026-27","CoU-C-2026-27"].every(id=>detail(id).application.feeBDT===1000));
@@ -123,12 +127,17 @@ test("CoU and JnU unit seat totals and updated fee/eligibility notes are consist
 });
 
 test("CU's conflicting application dates remain explicitly pending review",()=>{
- assert.equal(event("CU-APP-OPEN").verification.status,"pending_review");
-  assert.match(event("CU-APP-OPEN").verification.changeNote,/10 Dec.*20 Dec|10 December.*20 December|১০ ডিসেম্বর.*২০ ডিসেম্বর/);
+ assert.equal(event("CU-APP-OPEN").verification.status,"officially_confirmed");
+ assert.equal(event("CU-APP-OPEN").startsAt,"2026-12-10T16:00:00+06:00");
+ assert.equal(event("CU-APP-DEADLINE").startsAt,"2027-01-10T23:59:00+06:00");
+ assert.equal(event("CU-FEE-DEADLINE").startsAt,"2027-01-12T23:59:00+06:00");
+ assert.match(event("CU-APP-OPEN").verification.changeNote,/১০ ডিসেম্বর.*২০ ডিসেম্বর/);
   assert.equal(detail("CU-A-2026-27").application.feeBDT,1000);
-  assert.equal(detail("CU-A-2026-27").application.status,"pending_review");
+  assert.equal(detail("CU-A-2026-27").application.status,"officially_confirmed");
+ assert.equal(detail("CU-A-2026-27").application.opensAt,"2026-12-10T16:00:00+06:00");
+ assert.equal(detail("CU-A-2026-27").exam.startsAt,"2027-01-30T10:30:00+06:00");
   assert.equal(detail("CU-A-2026-27").application.opensOn,undefined);
- assert.equal(by("notices","CU-APPLICATION-START-CONFLICT-2026-12-04").reviewStatus,"needs_review");
+ assert.equal(by("notices","CU-APPLICATION-START-CONFLICT-2026-12-04").reviewStatus,"reviewed");
  assert.match(detail("CU-A-2026-27").exam.venue,/University of Dhaka/);
 });
 
@@ -146,7 +155,10 @@ test("KUET/BUTEX/GST/AGRI/medical/AFMC updates and source review safeguards are 
  assert.ok(data.sources.some(x=>x.id==="src-butex-admission-index" && x.sourceType==="official_admission_portal"));
  assert.equal(event("GST-APP-OPEN").verification.status,"officially_confirmed");
  assert.equal(event("GST-APP-DEADLINE").verification.status,"officially_confirmed");
- assert.equal(event("GST-APP-DEADLINE").startsAt,"2027-01-10T23:59:00+06:00");
+ assert.equal(event("GST-APP-DEADLINE").startsAt,"2027-01-15T23:59:00+06:00");
+ assert.equal(event("GST-APP-OPEN").startsAt,"2026-12-15T12:00:00+06:00");
+ assert.equal(detail("GST-A-2026-27").exam.dateOnly,"2027-03-27");
+ assert.equal(detail("GST-D-2026-27").exam.startsAt,"2027-03-27T15:00:00+06:00");
  assert.equal(event("GST-C-EXAM").dateOnly,"2027-03-19");
  assert.equal(event("GST-B-EXAM").dateOnly,"2027-03-20");
  assert.equal(event("GST-A-EXAM").dateOnly,"2027-03-21");
@@ -157,10 +169,13 @@ test("KUET/BUTEX/GST/AGRI/medical/AFMC updates and source review safeguards are 
  assert.equal(detail("MBBS-ALL-2026-27").seats,5270);
  assert.equal(detail("BDS-ALL-2026-27").seats,545);
  assert.match(detail("AFMC-ALL-2026-27").application.notes.join(" "),/আসন পূর্ণ/);
- assert.equal(detail("AFMC-ALL-2026-27").application.closesAt,"2026-12-08T23:59:00+06:00");
- assert.equal(event("AFMC-APP-DEADLINE").startsAt,"2026-12-08T23:59:00+06:00");
+ assert.equal(detail("AFMC-ALL-2026-27").application.closesAt,"2027-01-04T23:59:00+06:00");
+ assert.equal(detail("AFMC-ALL-2026-27").verification.status,"authority_announced");
+ assert.equal(event("AFMC-APP-DEADLINE").startsAt,"2027-01-04T23:59:00+06:00");
+ assert.equal(event("AFMC-APP-DEADLINE").verification.status,"authority_announced");
  assert.equal(detail("AFMC-ALL-2026-27").exam.admitCard.availableFrom,"2027-01-12T10:00:00+06:00");
  assert.ok(data.sources.some(x=>x.id==="src-afmc-instructions-2026-27" && x.sourceType==="official_university_notice"));
+ assert.ok(data.sources.some(x=>x.id==="src-afmc-teletalk-instruction-2026-27" && x.sourceType==="official_university_notice"));
  assert.equal(by("notices","SC-STAY-VACATED-2026-11-23").reviewStatus,"reviewed");
 });
 
