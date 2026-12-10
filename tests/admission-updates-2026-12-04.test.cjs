@@ -126,7 +126,7 @@ test("CoU and JnU unit seat totals and updated fee/eligibility notes are consist
  assert.equal(detail("JnU-A-2026-27").eligibility.secondTimeAllowed,false);
 });
 
-test("CU's conflicting application dates remain explicitly pending review",()=>{
+test("CU official portal resolves the conflicting application start date",()=>{
  assert.equal(event("CU-APP-OPEN").verification.status,"officially_confirmed");
  assert.equal(event("CU-APP-OPEN").startsAt,"2026-12-10T16:00:00+06:00");
  assert.equal(event("CU-APP-DEADLINE").startsAt,"2027-01-10T23:59:00+06:00");
@@ -136,7 +136,7 @@ test("CU's conflicting application dates remain explicitly pending review",()=>{
   assert.equal(detail("CU-A-2026-27").application.status,"officially_confirmed");
  assert.equal(detail("CU-A-2026-27").application.opensAt,"2026-12-10T16:00:00+06:00");
  assert.equal(detail("CU-A-2026-27").exam.startsAt,"2027-01-30T10:30:00+06:00");
-  assert.equal(detail("CU-A-2026-27").application.opensOn,undefined);
+  assert.equal(detail("CU-A-2026-27").application.opensOn,"2026-12-10");
  assert.equal(by("notices","CU-APPLICATION-START-CONFLICT-2026-12-04").reviewStatus,"reviewed");
  assert.match(detail("CU-A-2026-27").exam.venue,/University of Dhaka/);
 });
