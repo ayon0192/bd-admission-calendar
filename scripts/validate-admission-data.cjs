@@ -217,6 +217,6 @@ for (const collection of ["universities","admissionCycles","admissionDetails","e
 }
 
 if (requiredDetail("AFMC-ALL-2026-27")?.application?.closesAt !== "2027-01-04T23:59:00+06:00" || byEventId("AFMC-APP-DEADLINE")?.dateOnly !== "2027-01-04" || byEventId("AFMC-APP-DEADLINE")?.verification?.status !== "authority_announced" || !requiredSource("src-afmc-teletalk-instruction-2026-27")?.url?.includes("afmc.teletalk.com.bd/docs/AFMC")) throw new Error("AFMC Teletalk deadline/source conflict missing.");
-if (requiredSource("src-ruet-official-fees-2026-12-02")?.sourceType !== "official_university_notice" || !requiredDetail("RUET-ALL-2026-27")?.application?.feeNote?.includes("১,৫০০") || !requiredDetail("RUET-ALL-2026-27")?.application?.feeNote?.includes("১,৭০০") || !requiredDetail("RUET-ALL-2026-27")?.seatNote?.includes("১,২৩২")) throw new Error("RUET official fee source / discrepancy note missing.");
+if (requiredSource("src-ruet-official-fees-2026-12-02")?.sourceType !== "official_university_notice" || !requiredDetail("RUET-ALL-2026-27")?.application?.feeNote?.includes("১,৫০০") || !requiredDetail("RUET-ALL-2026-27")?.application?.feeNote?.includes("১,৭০০") || !requiredDetail("RUET-ALL-2026-27")?.seatNote?.includes("1,232")) throw new Error("RUET official fee source / discrepancy note missing.");
 
 process.stdout.write("Admission data valid: " + data.universities.length + " routes, " + data.admissionDetails.length + " unit records, " + data.events.length + " events.\n");
