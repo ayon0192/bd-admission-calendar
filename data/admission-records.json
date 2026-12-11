@@ -5362,14 +5362,124 @@
       "circularIds": [],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
+        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
         "sources": [
           {
-            "sourceId": "src-gst-revised-notice-2026-12-05",
+            "sourceId": "src-pust-eligibility-index-2026-12-07",
             "supports": [
-              "2026–27 revised admission circular / notice and the fields recorded here"
+              "PUST undergraduate admission index lists the 2026–27 eligibility notice posted 7 Dec 2026"
+            ]
+          },
+          {
+            "sourceId": "src-pust-eligibility-criteria-2026-2027",
+            "supports": [
+              "21 programme names and seats",
+              "830 total seats; unit totals A 620, B 107, C 103",
+              "programme-specific HSC subject requirements and admission-test subject mark thresholds",
+              "Pharmacy GPA and O/A Level requirements"
             ]
           }
+        ],
+        "changeNote": "PUST-এর স্বাক্ষরিত ২৫ নভেম্বর ২০২৬ বিজ্ঞপ্তি ও ৭ ডিসেম্বর প্রকাশিত অফিসিয়াল ভর্তি নোটিশ সূচি থেকে প্রোগ্রাম, আসন ও প্রোগ্রামভিত্তিক বিষয়-শর্ত যোগ করা হয়েছে। GST-এর সাধারণ আবেদনযোগ্যতা/ফি এবং PUST-এ চূড়ান্ত ভর্তি, কাগজপত্র যাচাই ও ফি জমার তারিখ এই বিজ্ঞপ্তিতে নির্দিষ্ট নয়।"
+      },
+      "seats": 830,
+      "seatNote": "PUST-এর ২০২৬–২৭ অফিসিয়াল প্রোগ্রামভিত্তিক বিজ্ঞপ্তিতে ২১টি প্রোগ্রামে মোট ৮৩০ আসন: A ইউনিট ৬২০, B ইউনিট ১০৭, C ইউনিট ১০৩।",
+      "programmes": [
+        {
+          "name": "Computer Science and Engineering (CSE)",
+          "seats": 40
+        },
+        {
+          "name": "Electrical and Electronic Engineering (EEE)",
+          "seats": 40
+        },
+        {
+          "name": "Electrical, Electronic and Communication Engineering (EECE)",
+          "seats": 40
+        },
+        {
+          "name": "Information and Communication Engineering (ICE)",
+          "seats": 40
+        },
+        {
+          "name": "Civil Engineering (CE)",
+          "seats": 40
+        },
+        {
+          "name": "Architecture (ARCH)",
+          "seats": 30
+        },
+        {
+          "name": "Urban and Regional Planning (URP)",
+          "seats": 40
+        },
+        {
+          "name": "Mathematics (MATH)",
+          "seats": 40
+        },
+        {
+          "name": "Physics (PHY)",
+          "seats": 40
+        },
+        {
+          "name": "Pharmacy (PHARM)",
+          "seats": 40
+        },
+        {
+          "name": "Chemistry (CHE)",
+          "seats": 40
+        },
+        {
+          "name": "Statistics and Data Science (SDS)",
+          "seats": 40
+        },
+        {
+          "name": "Geography and Environment (GE)",
+          "seats": 40
+        },
+        {
+          "name": "Economics (ECO)",
+          "seats": 40
+        },
+        {
+          "name": "Bangla (BAN)",
+          "seats": 40
+        },
+        {
+          "name": "Social Work (SW)",
+          "seats": 40
+        },
+        {
+          "name": "English (ENG)",
+          "seats": 40
+        },
+        {
+          "name": "Public Administration (PAD)",
+          "seats": 40
+        },
+        {
+          "name": "History (HIS)",
+          "seats": 40
+        },
+        {
+          "name": "Business Administration (BA)",
+          "seats": 40
+        },
+        {
+          "name": "Tourism and Hospitality Management (THM)",
+          "seats": 40
+        }
+      ],
+      "eligibility": {
+        "notes": [
+          "এটি প্রোগ্রামভিত্তিক বিষয়-শর্ত; GST-তে প্রাথমিক আবেদনের সাধারণ যোগ্যতা নয়।",
+          "CSE, EEE, EECE, ICE, CE, Architecture ও URP: ভর্তি পরীক্ষায় Physics, Chemistry ও Mathematics-এ অংশগ্রহণ এবং Mathematics-এ কমপক্ষে ২০% নম্বর প্রয়োজন।",
+          "Mathematics: ভর্তি পরীক্ষায় Mathematics-এ কমপক্ষে ২০% নম্বর প্রয়োজন।",
+          "Physics ও Pharmacy: ভর্তি পরীক্ষায় Physics, Chemistry ও Biology-তে অংশগ্রহণ এবং Biology-তে কমপক্ষে ২০% নম্বর প্রয়োজন।",
+          "Pharmacy: HSC/সমমানে Mathematics ও Physics-এ ন্যূনতম GPA ৩.৫০; SSC+HSC মোট GPA (চতুর্থ বিষয়সহ) ন্যূনতম ৮.০০; Chemistry ও Biology-তে ন্যূনতম GPA ৪.০০। O/A Level-এ Chemistry ও Biology-তে B এবং Physics ও Mathematics-এ C প্রয়োজন।",
+          "Chemistry: A ইউনিটের পরীক্ষার্থীর HSC-তে Mathematics থাকতে হবে; ভর্তি পরীক্ষায় Chemistry-তে কমপক্ষে ২০% নম্বর প্রয়োজন।",
+          "Statistics and Data Science এবং Economics: A ইউনিটের পরীক্ষার্থীর HSC-তে Mathematics থাকতে হবে।",
+          "English: ভর্তি পরীক্ষায় English-এ কমপক্ষে ২০% নম্বর প্রয়োজন।"
         ]
       }
     },
@@ -10039,6 +10149,15 @@
       "summary": "আবেদন ১০ ডিসেম্বর ২০২৬–১০ জানুয়ারি ২০২৭; ফল ২২ ফেব্রুয়ারি; বিষয় পছন্দ ২৪–২৬ ফেব্রুয়ারি; চূড়ান্ত ফল ৩ মার্চ; মেধাতালিকা থেকে ভর্তি ২৪–২৫ মার্চ; অপেক্ষমাণ তালিকা থেকে ভর্তি ৩১ মার্চ থেকে। পোর্টালে আবেদন ফি dynamic দেখানো হয়েছে; নির্দিষ্ট অঙ্ক যোগ করা হয়নি।",
       "publishedAt": null,
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "PUST-GST-ELIGIBILITY-2026-27",
+      "cycleId": "PUST-2026-27",
+      "sourceId": "src-pust-eligibility-criteria-2026-2027",
+      "title": "PUST ২০২৬–২৭ GST প্রোগ্রামভিত্তিক আসন ও ভর্তি-শর্ত প্রকাশ",
+      "summary": "২১টি স্নাতক প্রোগ্রামে ৮৩০ আসন; A/B/C ইউনিটভিত্তিক আসন এবং নির্দিষ্ট প্রোগ্রামের HSC বিষয়, GPA ও ভর্তি পরীক্ষার বিষয়ভিত্তিক নম্বরের শর্ত উল্লেখ আছে। GST-এর সাধারণ আবেদনযোগ্যতা এই বিজ্ঞপ্তির বিষয় নয়।",
+      "publishedAt": "2026-12-07T00:00:00+06:00",
+      "reviewStatus": "reviewed"
     }
   ],
   "sources": [
@@ -10849,6 +10968,22 @@
       "url": "https://ku.ac.bd/news-details/2916",
       "retrievedAt": "2026-12-12T03:22:22+06:00",
       "documentReference": "University news confirms undergraduate application opened 10 Dec 2026; Units A/B test on 4 Feb 2027 and Units C/D on 5 Feb 2027."
+    },
+    {
+      "id": "src-pust-eligibility-index-2026-12-07",
+      "label": "PUST official undergraduate admission notice index — 2026–27 programme eligibility notice (posted 7 December 2026)",
+      "sourceType": "official_notice_board",
+      "url": "https://pust.ac.bd/admission/undergraduate",
+      "retrievedAt": "2026-12-12T03:22:22+06:00",
+      "documentReference": "PUST undergraduate admission notice index lists the 2026–27 GST eligibility criteria notice with post date 7 December 2026."
+    },
+    {
+      "id": "src-pust-eligibility-criteria-2026-2027",
+      "label": "PUST signed Registrar notice — 2026–27 programme-wise seat distribution and admission subject criteria (dated 25 November 2026)",
+      "sourceType": "official_university_notice",
+      "url": "https://pust.ac.bd/includes/images/notices/PUST%20GST%20Admission%20Eligibility%20Criteria%202026-2027.pdf",
+      "retrievedAt": "2026-12-12T03:22:22+06:00",
+      "documentReference": "Signed Registrar notice dated 25 November 2026: 21 undergraduate programmes, 830 total seats, unit-wise seat allocation and programme-specific HSC subject/admission-test mark requirements."
     }
   ]
 }
