@@ -164,24 +164,30 @@
       "shortName": "Khulna University",
       "institutionGroup": "general_public_university",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
         "sources": [
-          {
-            "sourceId": "src-ku-reschedule-bss",
-            "supports": [
-              "revised exam dates",
-              "A/B and C/D unit grouping"
-            ]
-          },
           {
             "sourceId": "src-ku-admission-portal",
             "supports": [
-              "official 2026–27 admission portal status"
+              "official 2026–27 application window: 10 Dec 2026 to 10 Jan 2027",
+              "official portal result date: 22 Feb 2027",
+              "official portal choice-submission window: 24–26 Feb 2027",
+              "official portal final result date: 3 Mar 2027",
+              "official portal merit-list admission: 24–25 Mar 2027",
+              "official portal waiting-list admission starts 31 Mar 2027",
+              "official portal unit-wise test times and examination centres; application fee is dynamic"
+            ]
+          },
+          {
+            "sourceId": "src-ku-official-news-admission-2026-12-10",
+            "supports": [
+              "official KU news confirms application opening on 10 Dec 2026",
+              "official KU news confirms A/B unit tests on 4 Feb 2027 and C/D unit tests on 5 Feb 2027"
             ]
           }
         ],
-        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী পরীক্ষা ৪ ফেব্রুয়ারি (A/B) ও ৫ ফেব্রুয়ারি ২০২৭ (C/D); অফিসিয়াল পোর্টালে এখনও “Online Admission Portal Launching Soon”। পূর্ণাঙ্গ সার্কুলার, আবেদনকাল ও যোগ্যতা প্রকাশিত নয়।"
+        "changeNote": "KU's current official undergraduate portal and university news now publish the application window and later selection/admission milestones. Exact dynamic fee, full signed circular, detailed eligibility and final admission/document-verification deadlines remain unresolved."
       },
       "officialWebsite": "https://ku.ac.bd",
       "admissionWebsite": "https://admission.ku.ac.bd"
@@ -944,24 +950,30 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
         "sources": [
-          {
-            "sourceId": "src-ku-reschedule-bss",
-            "supports": [
-              "revised exam dates",
-              "A/B and C/D unit grouping"
-            ]
-          },
           {
             "sourceId": "src-ku-admission-portal",
             "supports": [
-              "official 2026–27 admission portal status"
+              "official 2026–27 application window: 10 Dec 2026 to 10 Jan 2027",
+              "official portal result date: 22 Feb 2027",
+              "official portal choice-submission window: 24–26 Feb 2027",
+              "official portal final result date: 3 Mar 2027",
+              "official portal merit-list admission: 24–25 Mar 2027",
+              "official portal waiting-list admission starts 31 Mar 2027",
+              "official portal unit-wise test times and examination centres; application fee is dynamic"
+            ]
+          },
+          {
+            "sourceId": "src-ku-official-news-admission-2026-12-10",
+            "supports": [
+              "official KU news confirms application opening on 10 Dec 2026",
+              "official KU news confirms A/B unit tests on 4 Feb 2027 and C/D unit tests on 5 Feb 2027"
             ]
           }
         ],
-        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী পরীক্ষা ৪ ফেব্রুয়ারি (A/B) ও ৫ ফেব্রুয়ারি ২০২৭ (C/D); অফিসিয়াল পোর্টালে এখনও “Online Admission Portal Launching Soon”। পূর্ণাঙ্গ সার্কুলার, আবেদনকাল ও যোগ্যতা প্রকাশিত নয়।"
+        "changeNote": "Official KU portal now publishes application 10 Dec 2026–10 Jan 2027, result 22 Feb, choice submission 24–26 Feb, final result 3 Mar, merit admission 24–25 Mar and waiting-list admission from 31 Mar 2027. Full circular, exact fee and final admission/document verification deadline remain unresolved."
       },
       "notices": [
         "SC-STAY-VACATED-2026-11-23"
@@ -3730,31 +3742,42 @@
       "unitGroup": "Unit A",
       "application": {
         "applicationUrl": "https://admission.ku.ac.bd/",
-        "status": "awaiting_official_notice"
+        "status": "officially_confirmed",
+        "opensOn": "2026-12-10",
+        "closesOn": "2027-01-10"
       },
       "exam": {
-        "dateOnly": "2027-02-04"
+        "dateOnly": "2027-02-04",
+        "startsAt": "2027-02-04T10:00:00+06:00",
+        "endsAt": "2027-02-04T11:30:00+06:00",
+        "venue": "Khulna, Dhaka and Rajshahi"
       },
       "circularIds": [],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
         "sources": [
-          {
-            "sourceId": "src-ku-reschedule-bss",
-            "supports": [
-              "revised exam dates",
-              "A/B and C/D unit grouping"
-            ]
-          },
           {
             "sourceId": "src-ku-admission-portal",
             "supports": [
-              "official 2026–27 admission portal status"
+              "official 2026–27 application window: 10 Dec 2026 to 10 Jan 2027",
+              "official portal result date: 22 Feb 2027",
+              "official portal choice-submission window: 24–26 Feb 2027",
+              "official portal final result date: 3 Mar 2027",
+              "official portal merit-list admission: 24–25 Mar 2027",
+              "official portal waiting-list admission starts 31 Mar 2027",
+              "official portal unit-wise test times and examination centres; application fee is dynamic"
+            ]
+          },
+          {
+            "sourceId": "src-ku-official-news-admission-2026-12-10",
+            "supports": [
+              "official KU news confirms application opening on 10 Dec 2026",
+              "official KU news confirms A/B unit tests on 4 Feb 2027 and C/D unit tests on 5 Feb 2027"
             ]
           }
         ],
-        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী পরীক্ষা ৪ ফেব্রুয়ারি (A/B) ও ৫ ফেব্রুয়ারি ২০২৭ (C/D); অফিসিয়াল পোর্টালে এখনও “Online Admission Portal Launching Soon”। পূর্ণাঙ্গ সার্কুলার, আবেদনকাল ও যোগ্যতা প্রকাশিত নয়।"
+        "changeNote": "Official KU portal confirms the common application window and unit-specific test schedule; dynamic fee and detailed eligibility still require the complete signed circular."
       }
     },
     {
@@ -3763,31 +3786,42 @@
       "unitGroup": "Unit B",
       "application": {
         "applicationUrl": "https://admission.ku.ac.bd/",
-        "status": "awaiting_official_notice"
+        "status": "officially_confirmed",
+        "opensOn": "2026-12-10",
+        "closesOn": "2027-01-10"
       },
       "exam": {
-        "dateOnly": "2027-02-04"
+        "dateOnly": "2027-02-04",
+        "startsAt": "2027-02-04T14:30:00+06:00",
+        "endsAt": "2027-02-04T16:30:00+06:00",
+        "venue": "Khulna, Dhaka and Rajshahi"
       },
       "circularIds": [],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
         "sources": [
-          {
-            "sourceId": "src-ku-reschedule-bss",
-            "supports": [
-              "revised exam dates",
-              "A/B and C/D unit grouping"
-            ]
-          },
           {
             "sourceId": "src-ku-admission-portal",
             "supports": [
-              "official 2026–27 admission portal status"
+              "official 2026–27 application window: 10 Dec 2026 to 10 Jan 2027",
+              "official portal result date: 22 Feb 2027",
+              "official portal choice-submission window: 24–26 Feb 2027",
+              "official portal final result date: 3 Mar 2027",
+              "official portal merit-list admission: 24–25 Mar 2027",
+              "official portal waiting-list admission starts 31 Mar 2027",
+              "official portal unit-wise test times and examination centres; application fee is dynamic"
+            ]
+          },
+          {
+            "sourceId": "src-ku-official-news-admission-2026-12-10",
+            "supports": [
+              "official KU news confirms application opening on 10 Dec 2026",
+              "official KU news confirms A/B unit tests on 4 Feb 2027 and C/D unit tests on 5 Feb 2027"
             ]
           }
         ],
-        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী পরীক্ষা ৪ ফেব্রুয়ারি (A/B) ও ৫ ফেব্রুয়ারি ২০২৭ (C/D); অফিসিয়াল পোর্টালে এখনও “Online Admission Portal Launching Soon”। পূর্ণাঙ্গ সার্কুলার, আবেদনকাল ও যোগ্যতা প্রকাশিত নয়।"
+        "changeNote": "Official KU portal confirms the common application window and unit-specific test schedule; dynamic fee and detailed eligibility still require the complete signed circular."
       }
     },
     {
@@ -3796,31 +3830,42 @@
       "unitGroup": "Unit C",
       "application": {
         "applicationUrl": "https://admission.ku.ac.bd/",
-        "status": "awaiting_official_notice"
+        "status": "officially_confirmed",
+        "opensOn": "2026-12-10",
+        "closesOn": "2027-01-10"
       },
       "exam": {
-        "dateOnly": "2027-02-05"
+        "dateOnly": "2027-02-05",
+        "startsAt": "2027-02-05T13:30:00+06:00",
+        "endsAt": "2027-02-05T15:30:00+06:00",
+        "venue": "Khulna, Dhaka and Rajshahi"
       },
       "circularIds": [],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
         "sources": [
-          {
-            "sourceId": "src-ku-reschedule-bss",
-            "supports": [
-              "revised exam dates",
-              "A/B and C/D unit grouping"
-            ]
-          },
           {
             "sourceId": "src-ku-admission-portal",
             "supports": [
-              "official 2026–27 admission portal status"
+              "official 2026–27 application window: 10 Dec 2026 to 10 Jan 2027",
+              "official portal result date: 22 Feb 2027",
+              "official portal choice-submission window: 24–26 Feb 2027",
+              "official portal final result date: 3 Mar 2027",
+              "official portal merit-list admission: 24–25 Mar 2027",
+              "official portal waiting-list admission starts 31 Mar 2027",
+              "official portal unit-wise test times and examination centres; application fee is dynamic"
+            ]
+          },
+          {
+            "sourceId": "src-ku-official-news-admission-2026-12-10",
+            "supports": [
+              "official KU news confirms application opening on 10 Dec 2026",
+              "official KU news confirms A/B unit tests on 4 Feb 2027 and C/D unit tests on 5 Feb 2027"
             ]
           }
         ],
-        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী পরীক্ষা ৪ ফেব্রুয়ারি (A/B) ও ৫ ফেব্রুয়ারি ২০২৭ (C/D); অফিসিয়াল পোর্টালে এখনও “Online Admission Portal Launching Soon”। পূর্ণাঙ্গ সার্কুলার, আবেদনকাল ও যোগ্যতা প্রকাশিত নয়।"
+        "changeNote": "Official KU portal confirms the common application window and unit-specific test schedule; dynamic fee and detailed eligibility still require the complete signed circular."
       }
     },
     {
@@ -3829,31 +3874,42 @@
       "unitGroup": "Unit D",
       "application": {
         "applicationUrl": "https://admission.ku.ac.bd/",
-        "status": "awaiting_official_notice"
+        "status": "officially_confirmed",
+        "opensOn": "2026-12-10",
+        "closesOn": "2027-01-10"
       },
       "exam": {
-        "dateOnly": "2027-02-05"
+        "dateOnly": "2027-02-05",
+        "startsAt": "2027-02-05T10:00:00+06:00",
+        "endsAt": "2027-02-05T12:00:00+06:00",
+        "venue": "Khulna University and Dhaka"
       },
       "circularIds": [],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
         "sources": [
-          {
-            "sourceId": "src-ku-reschedule-bss",
-            "supports": [
-              "revised exam dates",
-              "A/B and C/D unit grouping"
-            ]
-          },
           {
             "sourceId": "src-ku-admission-portal",
             "supports": [
-              "official 2026–27 admission portal status"
+              "official 2026–27 application window: 10 Dec 2026 to 10 Jan 2027",
+              "official portal result date: 22 Feb 2027",
+              "official portal choice-submission window: 24–26 Feb 2027",
+              "official portal final result date: 3 Mar 2027",
+              "official portal merit-list admission: 24–25 Mar 2027",
+              "official portal waiting-list admission starts 31 Mar 2027",
+              "official portal unit-wise test times and examination centres; application fee is dynamic"
+            ]
+          },
+          {
+            "sourceId": "src-ku-official-news-admission-2026-12-10",
+            "supports": [
+              "official KU news confirms application opening on 10 Dec 2026",
+              "official KU news confirms A/B unit tests on 4 Feb 2027 and C/D unit tests on 5 Feb 2027"
             ]
           }
         ],
-        "changeNote": "৫ ডিসেম্বরের প্রদত্ত আপডেট অনুযায়ী পরীক্ষা ৪ ফেব্রুয়ারি (A/B) ও ৫ ফেব্রুয়ারি ২০২৭ (C/D); অফিসিয়াল পোর্টালে এখনও “Online Admission Portal Launching Soon”। পূর্ণাঙ্গ সার্কুলার, আবেদনকাল ও যোগ্যতা প্রকাশিত নয়।"
+        "changeNote": "Official KU portal confirms the common application window and unit-specific test schedule; dynamic fee and detailed eligibility still require the complete signed circular."
       }
     },
     {
@@ -7090,25 +7146,34 @@
       "admissionDetailId": "KU-A-2026-27",
       "dateOnly": "2027-02-04",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
         "sources": [
-          {
-            "sourceId": "src-ku-reschedule-bss",
-            "supports": [
-              "revised exam dates",
-              "A/B and C/D unit grouping"
-            ]
-          },
           {
             "sourceId": "src-ku-admission-portal",
             "supports": [
-              "official 2026–27 admission portal status"
+              "official 2026–27 application window: 10 Dec 2026 to 10 Jan 2027",
+              "official portal result date: 22 Feb 2027",
+              "official portal choice-submission window: 24–26 Feb 2027",
+              "official portal final result date: 3 Mar 2027",
+              "official portal merit-list admission: 24–25 Mar 2027",
+              "official portal waiting-list admission starts 31 Mar 2027",
+              "official portal unit-wise test times and examination centres; application fee is dynamic"
+            ]
+          },
+          {
+            "sourceId": "src-ku-official-news-admission-2026-12-10",
+            "supports": [
+              "official KU news confirms application opening on 10 Dec 2026",
+              "official KU news confirms A/B unit tests on 4 Feb 2027 and C/D unit tests on 5 Feb 2027"
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
-      }
+        "changeNote": "Official KU university news and admission portal confirm the unit-wise examination date/time/centre."
+      },
+      "startsAt": "2027-02-04T10:00:00+06:00",
+      "endsAt": "2027-02-04T11:30:00+06:00",
+      "venue": "Khulna, Dhaka and Rajshahi"
     },
     {
       "id": "KU-B-EXAM",
@@ -7118,25 +7183,34 @@
       "admissionDetailId": "KU-B-2026-27",
       "dateOnly": "2027-02-04",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
         "sources": [
-          {
-            "sourceId": "src-ku-reschedule-bss",
-            "supports": [
-              "revised exam dates",
-              "A/B and C/D unit grouping"
-            ]
-          },
           {
             "sourceId": "src-ku-admission-portal",
             "supports": [
-              "official 2026–27 admission portal status"
+              "official 2026–27 application window: 10 Dec 2026 to 10 Jan 2027",
+              "official portal result date: 22 Feb 2027",
+              "official portal choice-submission window: 24–26 Feb 2027",
+              "official portal final result date: 3 Mar 2027",
+              "official portal merit-list admission: 24–25 Mar 2027",
+              "official portal waiting-list admission starts 31 Mar 2027",
+              "official portal unit-wise test times and examination centres; application fee is dynamic"
+            ]
+          },
+          {
+            "sourceId": "src-ku-official-news-admission-2026-12-10",
+            "supports": [
+              "official KU news confirms application opening on 10 Dec 2026",
+              "official KU news confirms A/B unit tests on 4 Feb 2027 and C/D unit tests on 5 Feb 2027"
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
-      }
+        "changeNote": "Official KU university news and admission portal confirm the unit-wise examination date/time/centre."
+      },
+      "startsAt": "2027-02-04T14:30:00+06:00",
+      "endsAt": "2027-02-04T16:30:00+06:00",
+      "venue": "Khulna, Dhaka and Rajshahi"
     },
     {
       "id": "KU-C-EXAM",
@@ -7146,25 +7220,34 @@
       "admissionDetailId": "KU-C-2026-27",
       "dateOnly": "2027-02-05",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
         "sources": [
-          {
-            "sourceId": "src-ku-reschedule-bss",
-            "supports": [
-              "revised exam dates",
-              "A/B and C/D unit grouping"
-            ]
-          },
           {
             "sourceId": "src-ku-admission-portal",
             "supports": [
-              "official 2026–27 admission portal status"
+              "official 2026–27 application window: 10 Dec 2026 to 10 Jan 2027",
+              "official portal result date: 22 Feb 2027",
+              "official portal choice-submission window: 24–26 Feb 2027",
+              "official portal final result date: 3 Mar 2027",
+              "official portal merit-list admission: 24–25 Mar 2027",
+              "official portal waiting-list admission starts 31 Mar 2027",
+              "official portal unit-wise test times and examination centres; application fee is dynamic"
+            ]
+          },
+          {
+            "sourceId": "src-ku-official-news-admission-2026-12-10",
+            "supports": [
+              "official KU news confirms application opening on 10 Dec 2026",
+              "official KU news confirms A/B unit tests on 4 Feb 2027 and C/D unit tests on 5 Feb 2027"
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
-      }
+        "changeNote": "Official KU university news and admission portal confirm the unit-wise examination date/time/centre."
+      },
+      "startsAt": "2027-02-05T13:30:00+06:00",
+      "endsAt": "2027-02-05T15:30:00+06:00",
+      "venue": "Khulna, Dhaka and Rajshahi"
     },
     {
       "id": "KU-D-EXAM",
@@ -7174,25 +7257,34 @@
       "admissionDetailId": "KU-D-2026-27",
       "dateOnly": "2027-02-05",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
         "sources": [
-          {
-            "sourceId": "src-ku-reschedule-bss",
-            "supports": [
-              "revised exam dates",
-              "A/B and C/D unit grouping"
-            ]
-          },
           {
             "sourceId": "src-ku-admission-portal",
             "supports": [
-              "official 2026–27 admission portal status"
+              "official 2026–27 application window: 10 Dec 2026 to 10 Jan 2027",
+              "official portal result date: 22 Feb 2027",
+              "official portal choice-submission window: 24–26 Feb 2027",
+              "official portal final result date: 3 Mar 2027",
+              "official portal merit-list admission: 24–25 Mar 2027",
+              "official portal waiting-list admission starts 31 Mar 2027",
+              "official portal unit-wise test times and examination centres; application fee is dynamic"
+            ]
+          },
+          {
+            "sourceId": "src-ku-official-news-admission-2026-12-10",
+            "supports": [
+              "official KU news confirms application opening on 10 Dec 2026",
+              "official KU news confirms A/B unit tests on 4 Feb 2027 and C/D unit tests on 5 Feb 2027"
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
-      }
+        "changeNote": "Official KU university news and admission portal confirm the unit-wise examination date/time/centre."
+      },
+      "startsAt": "2027-02-05T10:00:00+06:00",
+      "endsAt": "2027-02-05T12:00:00+06:00",
+      "venue": "Khulna University and Dhaka"
     },
     {
       "id": "SUST-EXAM-DAY-1",
@@ -8939,6 +9031,203 @@
           }
         ]
       }
+    },
+    {
+      "id": "KU-APP-OPEN",
+      "cycleId": "KU-2026-27",
+      "type": "application_open",
+      "title": "খুলনা বিশ্ববিদ্যালয়ে অনলাইন আবেদন শুরু",
+      "appliesToAllUnits": true,
+      "dateOnly": "2026-12-10",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
+        "sources": [
+          {
+            "sourceId": "src-ku-admission-portal",
+            "supports": [
+              "official 2026–27 application window: 10 Dec 2026 to 10 Jan 2027",
+              "official portal result date: 22 Feb 2027",
+              "official portal choice-submission window: 24–26 Feb 2027",
+              "official portal final result date: 3 Mar 2027",
+              "official portal merit-list admission: 24–25 Mar 2027",
+              "official portal waiting-list admission starts 31 Mar 2027",
+              "official portal unit-wise test times and examination centres; application fee is dynamic"
+            ]
+          }
+        ],
+        "changeNote": "Current official KU undergraduate admission portal."
+      }
+    },
+    {
+      "id": "KU-APP-DEADLINE",
+      "cycleId": "KU-2026-27",
+      "type": "application_deadline",
+      "title": "খুলনা বিশ্ববিদ্যালয়ে অনলাইন আবেদনের শেষ সময়",
+      "appliesToAllUnits": true,
+      "dateOnly": "2027-01-10",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
+        "sources": [
+          {
+            "sourceId": "src-ku-admission-portal",
+            "supports": [
+              "official 2026–27 application window: 10 Dec 2026 to 10 Jan 2027",
+              "official portal result date: 22 Feb 2027",
+              "official portal choice-submission window: 24–26 Feb 2027",
+              "official portal final result date: 3 Mar 2027",
+              "official portal merit-list admission: 24–25 Mar 2027",
+              "official portal waiting-list admission starts 31 Mar 2027",
+              "official portal unit-wise test times and examination centres; application fee is dynamic"
+            ]
+          }
+        ],
+        "changeNote": "Current official KU undergraduate admission portal."
+      }
+    },
+    {
+      "id": "KU-RESULT",
+      "cycleId": "KU-2026-27",
+      "type": "result_publication",
+      "title": "খুলনা বিশ্ববিদ্যালয় ভর্তি পরীক্ষার ফল প্রকাশ",
+      "appliesToAllUnits": true,
+      "dateOnly": "2027-02-22",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
+        "sources": [
+          {
+            "sourceId": "src-ku-admission-portal",
+            "supports": [
+              "official 2026–27 application window: 10 Dec 2026 to 10 Jan 2027",
+              "official portal result date: 22 Feb 2027",
+              "official portal choice-submission window: 24–26 Feb 2027",
+              "official portal final result date: 3 Mar 2027",
+              "official portal merit-list admission: 24–25 Mar 2027",
+              "official portal waiting-list admission starts 31 Mar 2027",
+              "official portal unit-wise test times and examination centres; application fee is dynamic"
+            ]
+          }
+        ],
+        "changeNote": "Current official KU undergraduate admission portal."
+      }
+    },
+    {
+      "id": "KU-CHOICE-WINDOW",
+      "cycleId": "KU-2026-27",
+      "type": "other",
+      "title": "বিষয়/বিভাগ পছন্দক্রম জমা",
+      "appliesToAllUnits": true,
+      "dateOnly": "2027-02-24",
+      "dateRange": {
+        "startsOn": "2027-02-24",
+        "endsOn": "2027-02-26"
+      },
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
+        "sources": [
+          {
+            "sourceId": "src-ku-admission-portal",
+            "supports": [
+              "official 2026–27 application window: 10 Dec 2026 to 10 Jan 2027",
+              "official portal result date: 22 Feb 2027",
+              "official portal choice-submission window: 24–26 Feb 2027",
+              "official portal final result date: 3 Mar 2027",
+              "official portal merit-list admission: 24–25 Mar 2027",
+              "official portal waiting-list admission starts 31 Mar 2027",
+              "official portal unit-wise test times and examination centres; application fee is dynamic"
+            ]
+          }
+        ],
+        "changeNote": "Current official KU undergraduate admission portal."
+      }
+    },
+    {
+      "id": "KU-FINAL-RESULT",
+      "cycleId": "KU-2026-27",
+      "type": "result_publication",
+      "title": "খুলনা বিশ্ববিদ্যালয়ের চূড়ান্ত ফল প্রকাশ",
+      "appliesToAllUnits": true,
+      "dateOnly": "2027-03-03",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
+        "sources": [
+          {
+            "sourceId": "src-ku-admission-portal",
+            "supports": [
+              "official 2026–27 application window: 10 Dec 2026 to 10 Jan 2027",
+              "official portal result date: 22 Feb 2027",
+              "official portal choice-submission window: 24–26 Feb 2027",
+              "official portal final result date: 3 Mar 2027",
+              "official portal merit-list admission: 24–25 Mar 2027",
+              "official portal waiting-list admission starts 31 Mar 2027",
+              "official portal unit-wise test times and examination centres; application fee is dynamic"
+            ]
+          }
+        ],
+        "changeNote": "Current official KU undergraduate admission portal."
+      }
+    },
+    {
+      "id": "KU-MERIT-ADMISSION",
+      "cycleId": "KU-2026-27",
+      "type": "other",
+      "title": "মেধাতালিকা থেকে ভর্তি",
+      "appliesToAllUnits": true,
+      "dateOnly": "2027-03-24",
+      "dateRange": {
+        "startsOn": "2027-03-24",
+        "endsOn": "2027-03-25"
+      },
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
+        "sources": [
+          {
+            "sourceId": "src-ku-admission-portal",
+            "supports": [
+              "official 2026–27 application window: 10 Dec 2026 to 10 Jan 2027",
+              "official portal result date: 22 Feb 2027",
+              "official portal choice-submission window: 24–26 Feb 2027",
+              "official portal final result date: 3 Mar 2027",
+              "official portal merit-list admission: 24–25 Mar 2027",
+              "official portal waiting-list admission starts 31 Mar 2027",
+              "official portal unit-wise test times and examination centres; application fee is dynamic"
+            ]
+          }
+        ],
+        "changeNote": "Current official KU undergraduate admission portal."
+      }
+    },
+    {
+      "id": "KU-WAITLIST-ADMISSION",
+      "cycleId": "KU-2026-27",
+      "type": "other",
+      "title": "অপেক্ষমাণ তালিকা থেকে ভর্তি শুরু",
+      "appliesToAllUnits": true,
+      "dateOnly": "2027-03-31",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
+        "sources": [
+          {
+            "sourceId": "src-ku-admission-portal",
+            "supports": [
+              "official 2026–27 application window: 10 Dec 2026 to 10 Jan 2027",
+              "official portal result date: 22 Feb 2027",
+              "official portal choice-submission window: 24–26 Feb 2027",
+              "official portal final result date: 3 Mar 2027",
+              "official portal merit-list admission: 24–25 Mar 2027",
+              "official portal waiting-list admission starts 31 Mar 2027",
+              "official portal unit-wise test times and examination centres; application fee is dynamic"
+            ]
+          }
+        ],
+        "changeNote": "Current official KU undergraduate admission portal."
+      }
     }
   ],
   "examCenters": [],
@@ -9741,6 +10030,15 @@
       "summary": "PSTU's official admission portal published the revised 2026–27 GST notice on 9 December: applications open 15 December 2026 at 12:00 and close 15 January 2027 at 23:59. The signed GST committee notice hosted by Netrokona University confirms C 19 March, B 20 March, A 27 March and Architecture Drawing 27 March 15:00–16:00.",
       "publishedAt": "2026-12-09T00:00:00+06:00",
       "reviewStatus": "reviewed"
+    },
+    {
+      "id": "KU-ADMISSION-PORTAL-DATES-2026-27",
+      "cycleId": "KU-2026-27",
+      "sourceId": "src-ku-admission-portal",
+      "title": "খুলনা বিশ্ববিদ্যালয় ২০২৬–২৭ স্নাতক ভর্তি পোর্টালে আবেদন ও নির্বাচন-ভর্তির সময়সূচি",
+      "summary": "আবেদন ১০ ডিসেম্বর ২০২৬–১০ জানুয়ারি ২০২৭; ফল ২২ ফেব্রুয়ারি; বিষয় পছন্দ ২৪–২৬ ফেব্রুয়ারি; চূড়ান্ত ফল ৩ মার্চ; মেধাতালিকা থেকে ভর্তি ২৪–২৫ মার্চ; অপেক্ষমাণ তালিকা থেকে ভর্তি ৩১ মার্চ থেকে। পোর্টালে আবেদন ফি dynamic দেখানো হয়েছে; নির্দিষ্ট অঙ্ক যোগ করা হয়নি।",
+      "publishedAt": null,
+      "reviewStatus": "reviewed"
     }
   ],
   "sources": [
@@ -9861,8 +10159,8 @@
       "label": "Khulna University official undergraduate admission portal",
       "sourceType": "official_admission_portal",
       "url": "https://admission.ku.ac.bd/",
-      "retrievedAt": "2026-11-23T21:23:00+06:00",
-      "documentReference": "Portal identifies 2026–27 undergraduate admission; application portal was still marked launching soon when checked."
+      "retrievedAt": "2026-12-12T03:22:22+06:00",
+      "documentReference": "Current official 2026–27 undergraduate admission portal: application 10 Dec 2026–10 Jan 2027; result 22 Feb 2027; choice submission 24–26 Feb; final result 3 Mar; merit-list admission 24–25 Mar; waiting-list admission starts 31 Mar; dynamic application fee; unit-wise test schedule and centres."
     },
     {
       "id": "src-sust-reschedule",
@@ -10543,6 +10841,14 @@
       "url": "https://www.cse.ruet.ac.bd/public/storage/notices/notice-of-undergraduate-admission-2026-27.pdf",
       "retrievedAt": "2026-12-10T12:26:00+06:00",
       "documentReference": "RUET-hosted notice fee section: Group ক BDT 1,500; Group খ BDT 1,700. This PDF version also prints 3 Jan deadline and 1,232 seats, conflicting with live portal 7 Jan deadline and 1,235-seat record; use this source for fee evidence only."
+    },
+    {
+      "id": "src-ku-official-news-admission-2026-12-10",
+      "label": "Khulna University official news — first-year undergraduate admission opened and unit-wise test dates (10 December 2026)",
+      "sourceType": "official_university_notice",
+      "url": "https://ku.ac.bd/news-details/2916",
+      "retrievedAt": "2026-12-12T03:22:22+06:00",
+      "documentReference": "University news confirms undergraduate application opened 10 Dec 2026; Units A/B test on 4 Feb 2027 and Units C/D on 5 Feb 2027."
     }
   ]
 }
