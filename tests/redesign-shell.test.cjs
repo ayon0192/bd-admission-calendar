@@ -90,6 +90,20 @@ test("every admission route exposes official institutional and admission portal 
  assert.ok(embedded.every(x=>/^https?:\/\//.test(x.officialWebsite||"")&&/^https?:\/\//.test(x.admissionWebsite||"")));
 });
 
+test("PUST 2026–27 programme seats and subject eligibility match its signed registrar notice",()=>{
+ const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
+ const detail=data.admissionDetails.find(x=>x.id==="PUST-GST-2026-27");
+ assert.equal(detail.seats,830);
+ assert.equal(detail.programmes.length,21);
+ assert.equal(detail.programmes.reduce((n,x)=>n+x.seats,0),830);
+ assert.match(detail.seatNote,/A ইউনিট ৬২০, B ইউনিট ১০৭, C ইউনিট ১০৩/);
+ assert.ok(detail.eligibility.notes.some(x=>x.includes("Pharmacy")&&x.includes("৮.০০")));
+ assert.ok(detail.eligibility.notes.some(x=>x.includes("২০%")));
+ const notice=data.notices.find(x=>x.id==="PUST-GST-ELIGIBILITY-2026-27");
+ assert.equal(notice.reviewStatus,"reviewed");
+ assert.ok(data.sources.find(x=>x.id==="src-pust-eligibility-criteria-2026-2027").url.endsWith(".pdf"));
+});
+
 test("unpublished application windows are explicitly marked independently of exam status",()=>{
  const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
  const ids=["KU-A-2026-27","KU-B-2026-27","KU-C-2026-27","KU-D-2026-27","SUST-ALL-2026-27","CUET-ALL-2026-27","GST-B-2026-27","GST-C-2026-27","GST-D-2026-27","GST-A-2026-27","PUST-GST-2026-27"];
