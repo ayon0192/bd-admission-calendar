@@ -31,8 +31,6 @@ test("theme has exactly one icon-only toggle, no theme select, and persists loca
  assert.match(html,/<button[^>]*id="themeToggle"[^>]*>[\s\S]*?<svg[\s\S]*?<\/button>/);
  assert.doesNotMatch(html,/themeToggleSide/);
  assert.doesNotMatch(html,/themeSelect|themeProfile|paletteProfile/);
- for(const id of ["KU-A-2026-27","KU-B-2026-27","KU-C-2026-27","KU-D-2026-27"]){const detail=data.admissionDetails.find(x=>x.id===id);assert.equal(detail.application.opensOn,"2026-12-10",id);assert.equal(detail.application.closesOn,"2027-01-10",id);}
- assert.equal(data.events.find(x=>x.id==="KU-WAITLIST-ADMISSION").dateOnly,"2027-03-31");
  assert.match(app,/function applyTheme\(\)/);
  assert.match(app,/button\.innerHTML=\(dark\?[\s\S]*?circle cx="12" cy="12"/);
  assert.match(app,/querySelectorAll\("\.theme-toggle"\)/);
@@ -96,6 +94,8 @@ test("unpublished application windows are explicitly marked independently of exa
  const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
  const ids=["KU-A-2026-27","KU-B-2026-27","KU-C-2026-27","KU-D-2026-27","SUST-ALL-2026-27","CUET-ALL-2026-27","GST-B-2026-27","GST-C-2026-27","GST-D-2026-27","GST-A-2026-27","PUST-GST-2026-27"];
  for(const id of ids){const expected=id.startsWith("GST-")||id==="PUST-GST-2026-27"||id.startsWith("KU-")?"officially_confirmed":"awaiting_official_notice";assert.equal(data.admissionDetails.find(x=>x.id===id).application.status,expected,id);}
+ for(const id of ["KU-A-2026-27","KU-B-2026-27","KU-C-2026-27","KU-D-2026-27"]){const detail=data.admissionDetails.find(x=>x.id===id);assert.equal(detail.application.opensOn,"2026-12-10",id);assert.equal(detail.application.closesOn,"2027-01-10",id);}
+ assert.equal(data.events.find(x=>x.id==="KU-WAITLIST-ADMISSION").dateOnly,"2027-03-31");
  assert.match(app,/missingFieldLabel\(a\.status\|\|d\.status,"applicable"\)/);
 });
 
