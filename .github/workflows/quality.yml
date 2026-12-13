@@ -43,6 +43,8 @@ jobs:
           node --check scripts/build-redesigned.cjs
           node --check scripts/check-release.cjs
           node --check scripts/smoke-test.cjs
+          node --check scripts/monitor-sources.mjs
+          node --check scripts/monitor-checks.mjs
 
       - name: Integrate canonical admission dataset
         run: |
