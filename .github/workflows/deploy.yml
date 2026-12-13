@@ -28,7 +28,7 @@ jobs:
     steps:
       - name: Verify workflow status for target commit
         id: gate
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             const { owner, repo } = context.repo;
