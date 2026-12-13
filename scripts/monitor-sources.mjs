@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { execSync } from "node:child_process";
+import { runMonitorChecks } from "./monitor-checks.mjs";
 
 const DATA_PATH = path.resolve("data/admission-records.json");
 const PROPOSALS_PATH = path.resolve(".github/monitor-proposals.json");
@@ -167,30 +168,16 @@ function saveProposals(obj) {
 }
 
 function validateAndTest() {
-  const v = runCmd("node scripts/validate-admission-data.cjs");
-  if (!v.ok) return { ok: false, step: "validate-admission-data" };
-
-  if (fs.existsSync("scripts/integrate-admission-data.cjs")) {
-    const ig = runCmd("node scripts/integrate-admission-data.cjs");
-    if (!ig.ok) return { ok: false, step: "integrate-admission-data" };
-  }
-
-  const pkg = safeJsonParse(fs.readFileSync("package.json", "utf8"));
-  if (pkg?.scripts?.test) {
-    const t = runCmd("npm test");
-    if (!t.ok) return { ok: false, step: "npm test" };
-  }
-
-  const b = runCmd("node scripts/build.cjs");
-  if (!b.ok) return { ok: false, step: "build" };
-
-  return { ok: true };
+  return runMonitorChecks({
+    root: process.cwd(),
+    runCommand: (command) => runCmd(command)
+  });
 }
 
 function revertDataFiles() {
-  runCmd("git checkout -- data/admission-records.json");
-  if (fs.existsSync("assets/js/main-shell.js")) {
-    runCmd("git checkout -- assets/js/main-shell.js");
+  const result = runCmd("git restore -- data/admission-records.json assets/js/main-shell.js");
+  if (!result.ok) {
+    throw new Error("Failed to restore generated admission data after validation error: " + result.error);
   }
 }
 
@@ -211,7 +198,7 @@ async function handleTelegramUndo(data) {
   const check = validateAndTest();
   if (!check.ok) {
     revertDataFiles();
-    await sendTelegram("⚠️ Undo করার সময় Validation-এ আটকে গেছে। হাতে চেক করে নিন।");
+    await sendTelegram(`⚠️ Undo validation-এ আটকে গেছে। ধাপ: <code>${escHtml(check.step)}</code>\nকারণ: <code>${escHtml(check.error || "unknown error")}</code>`);
     return;
   }
   delete proposals[refId];
@@ -255,7 +242,7 @@ async function handleTelegramApprove(data) {
   const check = validateAndTest();
   if (!check.ok) {
     revertDataFiles();
-    await sendTelegram(`❌ অনুমোদিত আপডেটটি Validation (<code>${escHtml(check.step)}</code>)-এ আটকে গেছে।`);
+    await sendTelegram(`❌ অনুমোদিত আপডেটটি Validation (<code>${escHtml(check.step)}</code>)-এ আটকে গেছে।\nকারণ: <code>${escHtml(check.error || "unknown error")}</code>`);
     return;
   }
 
@@ -431,7 +418,7 @@ Return ONLY JSON:
   if (!check.ok) {
     revertDataFiles();
     await sendTelegram(
-      `⚠️ <b>নতুন নিশ্চিত আপডেট (${escHtml(label)}) — অটো-অ্যাড হয়নি</b>\n<i>(Validation ধাপ: <code>${escHtml(check.step)}</code>)</i>\n\n<b>বিষয়:</b> ${escHtml(titleLine)}\n\n<b>যে তথ্যের জন্য মেসেজ পাঠানো হয়েছে:</b>\n${escHtml(factsText)}\n\n🔗 <b>আসল লিংক:</b> ${escHtml(targetUrl || "N/A")}`
+      `⚠️ <b>নতুন নিশ্চিত আপডেট (${escHtml(label)}) — অটো-অ্যাড হয়নি</b>\n<i>(Validation ধাপ: <code>${escHtml(check.step)}</code>)</i>\n<i>কারণ: <code>${escHtml(check.error || "unknown error")}</code></i>\n\n<b>বিষয়:</b> ${escHtml(titleLine)}\n\n<b>যে তথ্যের জন্য মেসেজ পাঠানো হয়েছে:</b>\n${escHtml(factsText)}\n\n🔗 <b>আসল লিংক:</b> ${escHtml(targetUrl || "N/A")}`
     );
     return;
   }
@@ -479,6 +466,16 @@ async function main() {
 
 main().catch(async (err) => {
   console.error(err);
-  await sendTelegram(`⚠️ BDAC Monitor স্ক্রিপ্টে এরর হয়েছে: <code>${escHtml(err.message)}</code>`);
+  let rollbackError = "";
+  try {
+    revertDataFiles();
+  } catch (error) {
+    rollbackError = error?.message || String(error);
+    console.error("Monitor rollback failed:", error);
+  }
+  const detail = rollbackError
+    ? `\nRollback error: <code>${escHtml(rollbackError)}</code>`
+    : "";
+  await sendTelegram(`⚠️ BDAC Monitor স্ক্রিপ্টে এরর হয়েছে: <code>${escHtml(err.message)}</code>${detail}`);
   process.exit(1);
 });
