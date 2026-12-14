@@ -102,10 +102,14 @@ if (data.admissionCycles.find(x => x.id === "BUET-2026-27")?.verification?.statu
     byEventId("BUET-APP-DEADLINE")?.verification?.status !== "officially_confirmed" || byEventId("BUET-FEE-DEADLINE")?.verification?.status !== "officially_confirmed" ||
     byEventId("BUET-SHORTLIST") || byEventId("BUET-RESULT") ||
     byNoticeId("BUET-FINAL-CIRCULAR-2026-11-22")?.reviewStatus !== "reviewed") throw new Error("BUET final circular schedule or milestones are missing or mislabelled.");
-if (data.admissionCycles.find(x => x.id === "SUST-2026-27")?.verification?.status !== "authority_announced" ||
-    data.events.filter(x => x.cycleId === "SUST-2026-27" && x.type === "admission_test").some(x => x.verification?.status !== "authority_announced") ||
-    data.admissionDetails.find(x => x.id === "SUST-ALL-2026-27")?.application?.status !== "awaiting_official_notice" ||
-    byNoticeId("SUST-RESCHEDULE-REPORT-ONLY-2026-27")?.reviewStatus !== "reviewed") throw new Error("SUST 17–18 January authority-announced schedule and unpublished application window must be preserved.");
+const sustDetail = data.admissionDetails.find(x => x.id === "SUST-ALL-2026-27");
+if (data.admissionCycles.find(x => x.id === "SUST-2026-27")?.verification?.status !== "officially_confirmed" ||
+    sustDetail?.application?.status !== "officially_confirmed" || sustDetail?.application?.opensAt !== "2026-12-17T00:00:00+06:00" ||
+    sustDetail?.application?.closesAt !== "2027-01-02T23:59:00+06:00" || sustDetail?.application?.feeNote?.includes("১,২৫০") !== true ||
+    sustDetail?.eligibility?.eligibleHscYears?.includes(2026) !== true || sustDetail?.eligibility?.eligibleSscYears?.includes(2024) !== true ||
+    event("SUST-EXAM-DAY-1")?.startsAt !== "2027-01-17T14:30:00+06:00" || event("SUST-EXAM-DAY-2")?.startsAt !== "2027-01-18T14:30:00+06:00" ||
+    data.events.filter(x => x.cycleId === "SUST-2026-27" && x.type === "admission_test").some(x => x.verification?.status !== "officially_confirmed") ||
+    byNoticeId("SUST-RESCHEDULE-REPORT-ONLY-2026-27")?.reviewStatus !== "reviewed") throw new Error("SUST official 2026–27 application, eligibility, unit-wise fee and exam schedule must be preserved.");
 const juSeatTotal = data.admissionDetails.filter(x => x.cycleId === "JU-2026-27").reduce((n,x) => n + (x.seats || 0), 0);
 if (juSeatTotal !== 1848 || byNoticeId("JU-REVISED-CIRCULAR-2026-27")?.reviewStatus !== "reviewed") throw new Error("JU revised circular total must reconcile to 1,848.");
 if (byNoticeId("JnU-APPLICATION-LAUNCH-NEWS-2026-27")?.reviewStatus !== "reviewed" || data.admissionDetails.filter(x => x.cycleId === "JnU-2026-27").some(x => !["officially_confirmed","pending_review"].includes(x.verification?.status))) throw new Error("JnU official inauguration and final guideline status are incomplete.");
