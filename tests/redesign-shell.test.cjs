@@ -107,7 +107,7 @@ test("PUST 2026–27 programme seats and subject eligibility match its signed re
 test("unpublished application windows are explicitly marked independently of exam status",()=>{
  const data=JSON.parse(fs.readFileSync(path.join(root,"data/admission-records.json"),"utf8"));
  const ids=["KU-A-2026-27","KU-B-2026-27","KU-C-2026-27","KU-D-2026-27","SUST-ALL-2026-27","CUET-ALL-2026-27","GST-B-2026-27","GST-C-2026-27","GST-D-2026-27","GST-A-2026-27","PUST-GST-2026-27"];
- for(const id of ids){const expected=id.startsWith("GST-")||id==="PUST-GST-2026-27"||id.startsWith("KU-")?"officially_confirmed":"awaiting_official_notice";assert.equal(data.admissionDetails.find(x=>x.id===id).application.status,expected,id);}
+ for(const id of ids){const expected=id.startsWith("GST-")||id==="PUST-GST-2026-27"||id.startsWith("KU-")||id==="SUST-ALL-2026-27"?"officially_confirmed":"awaiting_official_notice";assert.equal(data.admissionDetails.find(x=>x.id===id).application.status,expected,id);}
  for(const id of ["KU-A-2026-27","KU-B-2026-27","KU-C-2026-27","KU-D-2026-27"]){const detail=data.admissionDetails.find(x=>x.id===id);assert.equal(detail.application.opensOn,"2026-12-10",id);assert.equal(detail.application.closesOn,"2027-01-10",id);}
  assert.equal(data.events.find(x=>x.id==="KU-WAITLIST-ADMISSION").dateOnly,"2027-03-31");
  assert.match(app,/missingFieldLabel\(a\.status\|\|d\.status,"applicable"\)/);
@@ -123,9 +123,14 @@ test("source reliability and updated BUET/MIST/SUST/JnU schedules are preserved"
  assert.equal(event("BUET-EXAM").dateOnly,"2027-02-01");
  assert.equal(event("BUET-EXAM").verification.status,"officially_confirmed");
  assert.equal(event("BUET-APP-DEADLINE").verification.status,"officially_confirmed");
- assert.equal(data.admissionCycles.find(x=>x.id==="SUST-2026-27").verification.status,"authority_announced");
- assert.ok(data.events.filter(x=>x.cycleId==="SUST-2026-27"&&x.type==="admission_test").every(x=>x.verification.status==="authority_announced"));
- assert.equal(data.admissionDetails.find(x=>x.id==="SUST-ALL-2026-27").application.status,"awaiting_official_notice");
+ assert.equal(data.admissionCycles.find(x=>x.id==="SUST-2026-27").verification.status,"officially_confirmed");
+ assert.ok(data.events.filter(x=>x.cycleId==="SUST-2026-27"&&x.type==="admission_test").every(x=>x.verification.status==="officially_confirmed"));
+ const sust=data.admissionDetails.find(x=>x.id==="SUST-ALL-2026-27");
+ assert.equal(sust.application.status,"officially_confirmed");
+ assert.equal(sust.application.opensOn,"2026-12-17");
+ assert.equal(sust.application.closesAt,"2027-01-02T23:59:00+06:00");
+ assert.equal(event("SUST-EXAM-DAY-1").startsAt,"2027-01-17T14:30:00+06:00");
+ assert.equal(event("SUST-EXAM-DAY-2").startsAt,"2027-01-18T14:30:00+06:00");
  assert.equal(notice("SUST-RESCHEDULE-REPORT-ONLY-2026-27").reviewStatus,"reviewed");
  assert.equal(notice("JU-REVISED-CIRCULAR-2026-27").reviewStatus,"reviewed");
  assert.equal(data.admissionDetails.filter(x=>x.cycleId==="JU-2026-27").reduce((n,x)=>n+(x.seats||0),0),1848);

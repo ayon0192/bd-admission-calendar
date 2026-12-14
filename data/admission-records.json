@@ -985,35 +985,21 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-06T16:00:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T03:04:14+06:00",
         "sources": [
-          {
-            "sourceId": "src-sust-reschedule",
-            "supports": [
-              "2026–27 admission facts and latest update recorded in this record"
-            ]
-          },
-          {
-            "sourceId": "src-sust-reschedule-jagonews-2026-11-01",
-            "supports": [
-              "2026–27 admission facts and latest update recorded in this record"
-            ]
-          },
-          {
-            "sourceId": "src-sust-reschedule-observer-2026-11-01",
-            "supports": [
-              "2026–27 admission facts and latest update recorded in this record"
-            ]
-          },
           {
             "sourceId": "src-sust-official",
             "supports": [
-              "2026–27 admission facts and latest update recorded in this record"
+              "official 2026–27 application window: 17 December 2026 to 2 January 2027 23:59",
+              "official 2026–27 SSC/HSC passing-year and minimum GPA eligibility",
+              "official unit-wise exam dates and times: A unit 17 January 2027 14:30–16:00; B unit 18 January 2027 14:30–16:00",
+              "official application fee by unit/group and stated GCE/Dhaka surcharges",
+              "official admit-card and seat-plan availability begins 72 hours before the relevant exam"
             ]
           }
         ],
-        "changeNote": "১ নভেম্বরের ভারপ্রাপ্ত রেজিস্ট্রার-স্বাক্ষরিত প্রেস বিজ্ঞপ্তি ও স্বাধীন সংবাদ প্রতিবেদন ১৭–১৮ জানুয়ারি পরীক্ষার তারিখ সমর্থন করে; পূর্ণাঙ্গ সার্কুলার/আবেদনের সময় এখনো pending."
+        "changeNote": "SUST-এর নিজস্ব ২০২৬–২৭ ভর্তি পোর্টাল সরাসরি পরীক্ষা করে আবেদন, যোগ্যতা ও ইউনিটভিত্তিক পরীক্ষার সময়সূচি নিশ্চিত করা হয়েছে। ফলাফল, মেধা/অপেক্ষমাণ তালিকা, বিষয় বণ্টন, মাইগ্রেশন ও চূড়ান্ত ভর্তির তারিখ এখনো এই পোর্টালে দেখা যায়নি।"
       },
       "notices": [
         "SC-STAY-VACATED-2026-11-23"
@@ -3917,7 +3903,11 @@
       "cycleId": "SUST-2026-27",
       "unitGroup": "১ম বর্ষ ১ম সেমিস্টার — দুই দিনের পরীক্ষা",
       "application": {
-        "status": "awaiting_official_notice"
+        "applicationUrl": "https://admission.sust.edu.bd/",
+        "closesAt": "2027-01-02T23:59:00+06:00",
+        "status": "officially_confirmed",
+        "feeNote": "A Unit Group 1 ও B Unit: ১,২৫০ টাকা; A Unit Group 2 (Architecture): ১,৪০০ টাকা। GCE (A-Level/IAL) প্রার্থীর প্রতি ইউনিটে অতিরিক্ত ৫০০ টাকা এবং ঢাকা কেন্দ্রের জন্য প্রতি ইউনিটে অতিরিক্ত ৩০০ টাকা।",
+        "opensOn": "2026-12-17"
       },
       "exam": {
         "dateOnly": "2027-01-17",
@@ -3925,39 +3915,42 @@
           "startsOn": "2027-01-17",
           "endsOn": "2027-01-18"
         },
-        "note": "Unit-wise date allocation not yet announced."
+        "note": "A Unit Group 1 ও Architecture Group 2: ১৭ জানুয়ারি ২০২৭, ১৪:৩০–১৬:০০; Architecture-এ অতিরিক্ত ১ ঘণ্টার drawing exam। B Unit: ১৮ জানুয়ারি ২০২৭, ১৪:৩০–১৬:০০। Admit card ও seat plan সংশ্লিষ্ট পরীক্ষার ৭২ ঘণ্টা আগে থেকে ডাউনলোডযোগ্য।"
       },
       "circularIds": [],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-06T16:00:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T03:04:14+06:00",
         "sources": [
-          {
-            "sourceId": "src-sust-reschedule",
-            "supports": [
-              "2026–27 admission facts and latest update recorded in this record"
-            ]
-          },
-          {
-            "sourceId": "src-sust-reschedule-jagonews-2026-11-01",
-            "supports": [
-              "2026–27 admission facts and latest update recorded in this record"
-            ]
-          },
-          {
-            "sourceId": "src-sust-reschedule-observer-2026-11-01",
-            "supports": [
-              "2026–27 admission facts and latest update recorded in this record"
-            ]
-          },
           {
             "sourceId": "src-sust-official",
             "supports": [
-              "2026–27 admission facts and latest update recorded in this record"
+              "official 2026–27 application window: 17 December 2026 to 2 January 2027 23:59",
+              "official 2026–27 SSC/HSC passing-year and minimum GPA eligibility",
+              "official unit-wise exam dates and times: A unit 17 January 2027 14:30–16:00; B unit 18 January 2027 14:30–16:00",
+              "official application fee by unit/group and stated GCE/Dhaka surcharges",
+              "official admit-card and seat-plan availability begins 72 hours before the relevant exam"
             ]
           }
         ],
-        "changeNote": "১ নভেম্বরের ভারপ্রাপ্ত রেজিস্ট্রার-স্বাক্ষরিত প্রেস বিজ্ঞপ্তি এবং স্বাধীন সংবাদ প্রতিবেদন ১৭–১৮ জানুয়ারি ২০২৭-এর পরীক্ষার সময়সূচি সমর্থন করে। পূর্ণাঙ্গ সার্কুলার ও আবেদনের সময়সূচি এখনও আলাদাভাবে প্রকাশের অপেক্ষায়।"
+        "changeNote": "সরাসরি অফিসিয়াল পোর্টাল থেকে আবেদন সময়, যোগ্যতা, গ্রুপভিত্তিক পরীক্ষা, ফি ও admit-card availability যাচাই করা হয়েছে; ফলাফল ও পরবর্তী ভর্তি-জীবনচক্রের সময়সূচি এখনো পোর্টালে নেই।"
+      },
+      "eligibility": {
+        "eligibleSscYears": [
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "secondTimeAllowed": true,
+        "notes": [
+          "SSC/সমমান: ২০২৩ বা ২০২৪ সালে উত্তীর্ণ; ন্যূনতম GPA 3.00.",
+          "HSC/সমমান: ২০২৫ বা ২০২৬ সালে উত্তীর্ণ; ন্যূনতম GPA 3.00.",
+          "GCE O-Level: অন্তত ৫টি বিষয়ে পাস, অন্তত ২টিতে B; A-Level/IAL: অন্তত ৩টি বিষয়ে পাস, অন্তত ১টিতে B.",
+          "Diploma-in-Engineering-এর SSC/সমমান পাসের বছর ২০২১ বা ২০২২ হতে হবে।"
+        ]
       }
     },
     {
@@ -7404,36 +7397,24 @@
       "admissionDetailId": "SUST-ALL-2026-27",
       "dateOnly": "2027-01-17",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-06T16:00:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T03:04:14+06:00",
         "sources": [
-          {
-            "sourceId": "src-sust-reschedule",
-            "supports": [
-              "2026–27 admission facts and latest update recorded in this record"
-            ]
-          },
-          {
-            "sourceId": "src-sust-reschedule-jagonews-2026-11-01",
-            "supports": [
-              "2026–27 admission facts and latest update recorded in this record"
-            ]
-          },
-          {
-            "sourceId": "src-sust-reschedule-observer-2026-11-01",
-            "supports": [
-              "2026–27 admission facts and latest update recorded in this record"
-            ]
-          },
           {
             "sourceId": "src-sust-official",
             "supports": [
-              "2026–27 admission facts and latest update recorded in this record"
+              "official 2026–27 application window: 17 December 2026 to 2 January 2027 23:59",
+              "official 2026–27 SSC/HSC passing-year and minimum GPA eligibility",
+              "official unit-wise exam dates and times: A unit 17 January 2027 14:30–16:00; B unit 18 January 2027 14:30–16:00",
+              "official application fee by unit/group and stated GCE/Dhaka surcharges",
+              "official admit-card and seat-plan availability begins 72 hours before the relevant exam"
             ]
           }
         ],
-        "changeNote": "১ নভেম্বরের SUST press release signed by Acting Registrar and independently reported by Jago News and The Daily Observer."
-      }
+        "changeNote": "SUST official admission portal directly confirms unit-wise exam date and time."
+      },
+      "startsAt": "2027-01-17T14:30:00+06:00",
+      "endsAt": "2027-01-17T16:00:00+06:00"
     },
     {
       "id": "SUST-EXAM-DAY-2",
@@ -7443,36 +7424,24 @@
       "admissionDetailId": "SUST-ALL-2026-27",
       "dateOnly": "2027-01-18",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-06T16:00:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T03:04:14+06:00",
         "sources": [
-          {
-            "sourceId": "src-sust-reschedule",
-            "supports": [
-              "2026–27 admission facts and latest update recorded in this record"
-            ]
-          },
-          {
-            "sourceId": "src-sust-reschedule-jagonews-2026-11-01",
-            "supports": [
-              "2026–27 admission facts and latest update recorded in this record"
-            ]
-          },
-          {
-            "sourceId": "src-sust-reschedule-observer-2026-11-01",
-            "supports": [
-              "2026–27 admission facts and latest update recorded in this record"
-            ]
-          },
           {
             "sourceId": "src-sust-official",
             "supports": [
-              "2026–27 admission facts and latest update recorded in this record"
+              "official 2026–27 application window: 17 December 2026 to 2 January 2027 23:59",
+              "official 2026–27 SSC/HSC passing-year and minimum GPA eligibility",
+              "official unit-wise exam dates and times: A unit 17 January 2027 14:30–16:00; B unit 18 January 2027 14:30–16:00",
+              "official application fee by unit/group and stated GCE/Dhaka surcharges",
+              "official admit-card and seat-plan availability begins 72 hours before the relevant exam"
             ]
           }
         ],
-        "changeNote": "১ নভেম্বরের SUST press release signed by Acting Registrar and independently reported by Jago News and The Daily Observer."
-      }
+        "changeNote": "SUST official admission portal directly confirms unit-wise exam date and time."
+      },
+      "startsAt": "2027-01-18T14:30:00+06:00",
+      "endsAt": "2027-01-18T16:00:00+06:00"
     },
     {
       "id": "BUET-APP-OPEN",
@@ -10291,11 +10260,11 @@
     },
     {
       "id": "src-sust-official",
-      "label": "SUST official 2026–27 admission portal — full circular not yet published",
+      "label": "SUST official 2026–27 admission portal — current application, eligibility and unit-wise exam schedule",
       "sourceType": "official_admission_portal",
       "url": "https://admission.sust.edu.bd/",
-      "retrievedAt": "2026-12-06T16:00:00+06:00",
-      "documentReference": "As of 5 Dec 2026 the admission portal still displays the 2025–26 session; no 2026–27 full circular or application window is visible. Keep application status awaiting_official_notice."
+      "retrievedAt": "2026-12-15T03:04:14+06:00",
+      "documentReference": "Directly inspected 15 Dec 2026: application 17 Dec 2026–2 Jan 2027 23:59; GPA 3.00 eligibility; A Unit 17 Jan and B Unit 18 Jan (14:30–16:00); fees BDT 1,250/1,400 plus stated GCE/Dhaka surcharges; admit card and seat plan 72 hours before each exam."
     },
     {
       "id": "src-cou-exam-press",
