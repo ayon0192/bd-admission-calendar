@@ -104,7 +104,7 @@ if (data.admissionCycles.find(x => x.id === "BUET-2026-27")?.verification?.statu
     byNoticeId("BUET-FINAL-CIRCULAR-2026-11-22")?.reviewStatus !== "reviewed") throw new Error("BUET final circular schedule or milestones are missing or mislabelled.");
 const sustDetail = data.admissionDetails.find(x => x.id === "SUST-ALL-2026-27");
 if (data.admissionCycles.find(x => x.id === "SUST-2026-27")?.verification?.status !== "officially_confirmed" ||
-    sustDetail?.application?.status !== "officially_confirmed" || sustDetail?.application?.opensAt !== "2026-12-17T00:00:00+06:00" ||
+    sustDetail?.application?.status !== "officially_confirmed" || sustDetail?.application?.opensOn !== "2026-12-17" ||
     sustDetail?.application?.closesAt !== "2027-01-02T23:59:00+06:00" || sustDetail?.application?.feeNote?.includes("১,২৫০") !== true ||
     sustDetail?.eligibility?.eligibleHscYears?.includes(2026) !== true || sustDetail?.eligibility?.eligibleSscYears?.includes(2024) !== true ||
     event("SUST-EXAM-DAY-1")?.startsAt !== "2027-01-17T14:30:00+06:00" || event("SUST-EXAM-DAY-2")?.startsAt !== "2027-01-18T14:30:00+06:00" ||
