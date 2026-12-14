@@ -3904,10 +3904,10 @@
       "unitGroup": "১ম বর্ষ ১ম সেমিস্টার — দুই দিনের পরীক্ষা",
       "application": {
         "applicationUrl": "https://admission.sust.edu.bd/",
-        "opensAt": "2026-12-17T00:00:00+06:00",
         "closesAt": "2027-01-02T23:59:00+06:00",
         "status": "officially_confirmed",
-        "feeNote": "A Unit Group 1 ও B Unit: ১,২৫০ টাকা; A Unit Group 2 (Architecture): ১,৪০০ টাকা। GCE (A-Level/IAL) প্রার্থীর প্রতি ইউনিটে অতিরিক্ত ৫০০ টাকা এবং ঢাকা কেন্দ্রের জন্য প্রতি ইউনিটে অতিরিক্ত ৩০০ টাকা।"
+        "feeNote": "A Unit Group 1 ও B Unit: ১,২৫০ টাকা; A Unit Group 2 (Architecture): ১,৪০০ টাকা। GCE (A-Level/IAL) প্রার্থীর প্রতি ইউনিটে অতিরিক্ত ৫০০ টাকা এবং ঢাকা কেন্দ্রের জন্য প্রতি ইউনিটে অতিরিক্ত ৩০০ টাকা।",
+        "opensOn": "2026-12-17"
       },
       "exam": {
         "dateOnly": "2027-01-17",
