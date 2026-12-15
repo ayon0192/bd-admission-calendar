@@ -7,7 +7,7 @@ const APP_SHELL = [
   "./assets/js/main-shell.js?v=20261202-medical-fee-deadline-1",
   "./assets/css/ai-assistant.css?v=20261129-ai-no-select-1",
   "./assets/js/ai-assistant.js?v=20261129-ai-no-select-1",
-  "./assets/css/release-updates.css?v=20261128-polling-1",
+  "./assets/css/release-updates.css?v=20261215-red-update-1",
   "./assets/js/release-updates.js?v=20261128-polling-1",
   "./assets/js/theme-init.js",
   "./assets/fonts/tiro-bangla-400.woff2",
