@@ -61,7 +61,7 @@ function check(root = path.resolve(__dirname, "..")) {
   const mainJsVersion = html.match(/main-shell\.js\?v=([^"']+)/)?.[1];
   require(Boolean(mainCssVersion && mainJsVersion && sw.includes("main-shell.css?v="+mainCssVersion) && sw.includes("main-shell.js?v="+mainJsVersion)), "Service-worker cache must use the same current redesigned assets as HTML.");
   require(sw.includes("assets/css/ai-assistant.css?v=20261129-ai-no-select-1") && sw.includes("assets/js/ai-assistant.js?v=20261129-ai-no-select-1"), "Service worker must cache the assistant UI assets.");
-  require(sw.includes("assets/css/release-updates.css?v=20261128-polling-1") && sw.includes("assets/js/release-updates.js?v=20261128-polling-1"), "Service worker must cache the release update assets.");
+  require(sw.includes("assets/css/release-updates.css?v=20261215-red-update-1") && sw.includes("assets/js/release-updates.js?v=20261128-polling-1"), "Service worker must cache the release update assets.");
   require(!/connect-src[^\n]*wss:/i.test(headers), "CSP must not allow an unused WebSocket backend.");
   require(sw.includes("admission-records.json") && sw.includes("DATA_CACHE"), "Service worker must cache admission dataset network-first.");
   if (errors.length) throw new Error("Release policy failed:\n- " + errors.join("\n- "));
