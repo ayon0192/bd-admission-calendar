@@ -32,7 +32,7 @@ function buildSite() {
   fs.copyFileSync(path.join(ROOT, "data", "admission-records.json"), dataOut);
   const htmlPath = path.join(DIST, "index.html");
   let htmlWithReleaseClient = fs.readFileSync(htmlPath, "utf8");
-  const releaseCssLink = '<link rel="stylesheet" href="assets/css/release-updates.css?v=20261128-polling-1">';
+  const releaseCssLink = '<link rel="stylesheet" href="assets/css/release-updates.css?v=20261215-red-update-1">';
   const releaseJsTag = '<script src="assets/js/release-updates.js?v=20261128-polling-1" defer></script>';
   if (!htmlWithReleaseClient.includes("release-updates.css")) {
     if (!htmlWithReleaseClient.includes("</head>")) throw new Error("Could not add release update stylesheet to production HTML.");
