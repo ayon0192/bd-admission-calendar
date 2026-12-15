@@ -22,7 +22,7 @@ test("service worker caches the redesigned shell, AI, owner-select and release a
  assert.match(sw, /admission-records\.json/);
  assert.match(sw, /event\.waitUntil\(networkPromise\)/);
  assert.match(sw, /X-Calendar-Cache/);
- assert.match(sw, /release-updates\.css\?v=20261128-polling-1/);
+ assert.match(sw, /release-updates\.css\?v=20261215-red-update-1/);
  assert.match(sw, /release-updates\.js\?v=20261128-polling-1/);
  assert.match(sw, /ai-assistant\.css\?v=20261129-ai-no-select-1/);
  assert.match(sw, /ai-assistant\.js\?v=20261129-ai-no-select-1/);
