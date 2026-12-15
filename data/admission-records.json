@@ -9585,9 +9585,14 @@
         "lastVerifiedAt": "2026-12-15T09:55:00+06:00",
         "sources": [
           {
+            "sourceId": "src-ruet-current-admission-portal",
+            "supports": [
+              "official admission portal application opening date and time"
+            ]
+          },
+          {
             "sourceId": "src-ruet-official-prospectus-2026-27",
             "supports": [
-              "application opens 12 Dec 2026 at 10:00",
               "official prospectus schedule"
             ]
           }
