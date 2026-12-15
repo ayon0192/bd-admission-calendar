@@ -3993,14 +3993,30 @@
         },
         "negativeMarkPerWrongAnswer": 0.25,
         "totalMarks": 100,
-        "format": "MCQ60+written40; Architecture extra 50-mark drawing."
+        "format": "MCQ60+written40; Architecture extra 50-mark drawing.",
+        "durationMinutes": 90,
+        "drawingDurationMinutes": 60,
+        "subjectMarks": {
+          "mcq": {
+            "Mathematics": 20,
+            "Physics": 20,
+            "Chemistry": 20
+          },
+          "written": {
+            "Mathematics": 10,
+            "Physics": 10,
+            "Chemistry": 10,
+            "English": 5,
+            "ICT": 5
+          }
+        }
       },
       "circularIds": [
         "KU-UNIT-A-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -4044,6 +4060,12 @@
             "sourceId": "src-ku-quota-2026-12-11",
             "supports": [
               "quota and BKSP seats"
+            ]
+          },
+          {
+            "sourceId": "src-ku-unit-a-circular-2026-12-14",
+            "supports": [
+              "official unit-specific circular: eligibility, programme seats and exam format"
             ]
           }
         ],
@@ -4091,7 +4113,6 @@
           2024
         ],
         "eligibleHscYears": [
-          2025,
           2026
         ],
         "requiredHscGroup": "Science",
@@ -4102,7 +4123,8 @@
           "Mathematics"
         ],
         "notes": [
-          "Science stream; combined SSC+HSC GPA 8.00; HSC Physics, Chemistry and Mathematics required."
+          "Science stream; combined SSC+HSC GPA 8.00; HSC Physics, Chemistry and Mathematics required.",
+          "The official A Unit circular extraction clearly identifies HSC 2026; OCR of the additional-year wording is ambiguous, so other HSC years are not asserted here."
         ]
       }
     },
@@ -4132,14 +4154,35 @@
         "writtenMarks": 36,
         "negativeMarkPerWrongAnswer": 0.25,
         "totalMarks": 100,
-        "format": "MCQ64+written36; 30-minute identity/OMR check first."
+        "format": "MCQ64+written36; 30-minute identity/OMR check first.",
+        "durationMinutes": 90,
+        "subjectMarks": {
+          "mcq": {
+            "Biology": 20,
+            "Chemistry": 12,
+            "Mathematics": 10,
+            "Physics": 12,
+            "English": 10
+          },
+          "written": {
+            "Biology": 10,
+            "Chemistry": 8,
+            "Mathematics": 5,
+            "Physics": 8,
+            "English": 5
+          }
+        },
+        "testSession": {
+          "startsAt": "2027-02-04T15:00:00+06:00",
+          "endsAt": "2027-02-04T16:30:00+06:00"
+        }
       },
       "circularIds": [
         "KU-UNIT-B-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -4183,6 +4226,12 @@
             "sourceId": "src-ku-quota-2026-12-11",
             "supports": [
               "quota and BKSP seats"
+            ]
+          },
+          {
+            "sourceId": "src-ku-unit-b-circular-2026-12-14",
+            "supports": [
+              "official unit-specific circular: eligibility, programme seats and exam format"
             ]
           }
         ],
@@ -4268,14 +4317,30 @@
           "marks": 50,
           "onlyFor": "Fine Arts"
         },
-        "format": "MCQ60+written40; Fine Arts extra 50-mark drawing."
+        "format": "MCQ60+written40; Fine Arts extra 50-mark drawing.",
+        "durationMinutes": 90,
+        "subjectMarks": {
+          "mcq": {
+            "Bangla": 10,
+            "English": 25,
+            "GeneralKnowledge": 25
+          },
+          "written": {
+            "Bangla": 10,
+            "English": 30
+          }
+        },
+        "testSession": {
+          "startsAt": "2027-02-05T14:00:00+06:00",
+          "endsAt": "2027-02-05T15:30:00+06:00"
+        }
       },
       "circularIds": [
         "KU-UNIT-C-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -4319,6 +4384,12 @@
             "sourceId": "src-ku-quota-2026-12-11",
             "supports": [
               "quota and BKSP seats"
+            ]
+          },
+          {
+            "sourceId": "src-ku-unit-c-circular-2026-12-14",
+            "supports": [
+              "official unit-specific circular: eligibility, programme seats and exam format"
             ]
           }
         ],
@@ -4418,14 +4489,29 @@
         "questionPaperLanguage": "English",
         "minimumMcqPercent": 30,
         "minimumEnglishLanguageGrammarPercent": 30,
-        "format": "MCQ80+written20; first 30 minutes identity check; English-only paper."
+        "format": "MCQ80+written20; first 30 minutes identity check; English-only paper.",
+        "durationMinutes": 90,
+        "subjectMarks": {
+          "mcq": {
+            "EnglishLanguageAndGrammar": 50,
+            "SubjectBased": 15,
+            "GeneralKnowledge": 15
+          },
+          "written": {
+            "EnglishComposition": 20
+          }
+        },
+        "testSession": {
+          "startsAt": "2027-02-05T10:30:00+06:00",
+          "endsAt": "2027-02-05T12:00:00+06:00"
+        }
       },
       "circularIds": [
         "KU-UNIT-D-CIRCULAR-2026-27"
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -4469,6 +4555,12 @@
             "sourceId": "src-ku-quota-2026-12-11",
             "supports": [
               "quota and BKSP seats"
+            ]
+          },
+          {
+            "sourceId": "src-ku-unit-d-circular-2026-12-14",
+            "supports": [
+              "official unit-specific circular: eligibility, programme seats and exam format"
             ]
           }
         ],
@@ -4649,7 +4741,6 @@
         "questionCount": 100,
         "totalMarks": 100,
         "negativeMarkPerWrongAnswer": 0.25,
-        "passMark": 33,
         "format": "100 MCQ; 60 minutes; −0.25 per wrong answer; pass mark 33."
       },
       "circularIds": [
@@ -4787,7 +4878,6 @@
         "questionCount": 100,
         "totalMarks": 100,
         "negativeMarkPerWrongAnswer": 0.25,
-        "passMark": 33,
         "format": "100 MCQ; 60 minutes; −0.25 per wrong answer; pass mark 33."
       },
       "circularIds": [
@@ -4938,7 +5028,6 @@
         "questionCount": 100,
         "totalMarks": 100,
         "negativeMarkPerWrongAnswer": 0.25,
-        "passMark": 33,
         "format": "100 MCQ; 60 minutes; −0.25 per wrong answer; pass mark 33."
       },
       "circularIds": [
@@ -5078,20 +5167,20 @@
             "খ"
           ],
           "startsAt": "2027-01-28T09:30:00+06:00",
-          "endsAt": "2027-01-28T12:00:00+06:00",
-          "format": "MCQ",
-          "durationMinutes": 150
+          "endsAt": "2027-01-28T12:00:00+06:00"
         },
         "groupKhaDrawingSession": {
-          "groups": [
-            "খ"
-          ],
           "startsAt": "2027-01-28T12:15:00+06:00",
           "endsAt": "2027-01-28T13:15:00+06:00",
-          "format": "মুক্তহস্ত অঙ্কন ও দৃষ্টিগত/স্থানিক ধীশক্তি পরীক্ষা",
-          "durationMinutes": 60
+          "marks": 200,
+          "components": [
+            "Freehand Drawing",
+            "Visual Spatial Intelligence"
+          ]
         },
-        "negativeMarkingPercent": 25
+        "negativeMarkingPercent": 25,
+        "mcqTotalMarks": 400,
+        "groupKhaDrawingMarks": 200
       },
       "circularIds": [
         "RUET-CIRCULAR-2026-27",
@@ -5236,7 +5325,7 @@
           "seats": 30
         },
         {
-          "name": "Glass and Ceramic Engineering",
+          "name": "Ceramic and Metallurgical Engineering",
           "seats": 60
         }
       ]
@@ -8128,7 +8217,7 @@
       "dateOnly": "2027-02-04",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -8154,6 +8243,12 @@
             "sourceId": "src-ku-exam-schedule-2026-12-11",
             "supports": [
               "unit-wise exam times"
+            ]
+          },
+          {
+            "sourceId": "src-ku-unit-a-circular-2026-12-14",
+            "supports": [
+              "official unit circular confirms time and format"
             ]
           }
         ],
@@ -8172,7 +8267,7 @@
       "dateOnly": "2027-02-04",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -8198,6 +8293,12 @@
             "sourceId": "src-ku-exam-schedule-2026-12-11",
             "supports": [
               "unit-wise exam times"
+            ]
+          },
+          {
+            "sourceId": "src-ku-unit-b-circular-2026-12-14",
+            "supports": [
+              "official unit circular confirms time and format"
             ]
           }
         ],
@@ -8216,7 +8317,7 @@
       "dateOnly": "2027-02-05",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -8242,6 +8343,12 @@
             "sourceId": "src-ku-exam-schedule-2026-12-11",
             "supports": [
               "unit-wise exam times"
+            ]
+          },
+          {
+            "sourceId": "src-ku-unit-c-circular-2026-12-14",
+            "supports": [
+              "official unit circular confirms time and format"
             ]
           }
         ],
@@ -8260,7 +8367,7 @@
       "dateOnly": "2027-02-05",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -8286,6 +8393,12 @@
             "sourceId": "src-ku-exam-schedule-2026-12-11",
             "supports": [
               "unit-wise exam times"
+            ]
+          },
+          {
+            "sourceId": "src-ku-unit-d-circular-2026-12-14",
+            "supports": [
+              "official unit circular confirms time and format"
             ]
           }
         ],
@@ -8585,48 +8698,22 @@
       "id": "RUET-EXAM",
       "cycleId": "RUET-2026-27",
       "type": "admission_test",
-      "title": "RUET admission test — RUET and BUET centres",
+      "title": "RUET ভর্তি পরীক্ষা — Group Ka ও Kha",
       "admissionDetailId": "RUET-ALL-2026-27",
       "dateOnly": "2027-01-28",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
-            "sourceId": "src-ruet-current-admission-portal",
+            "sourceId": "src-ruet-official-prospectus-2026-27",
             "supports": [
-              "official admission portal confirms current published date/time and status"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-date-bss",
-            "supports": [
-              "Steering Committee decision and test date"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-notices",
-            "supports": [
-              "official university notice portal",
-              "official RUET notice archive"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-full-circular-report",
-            "supports": [
-              "3 Dec 2026 signed full circular reported by The Daily Campus",
-              "application, fee, shortlist, seat-plan, admit-card and result dates",
-              "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-official-circular-2026-12-02",
-            "supports": [
-              "official signed circular and current admission portal schedule"
+              "Group Ka/Kha MCQ 09:30–12:00; Group Kha drawing/visual spatial 12:15–13:15",
+              "official prospectus schedule"
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "Updated from the current official RUET 2026–27 prospectus."
       },
       "appliesToAllUnits": false,
       "startsAt": "2027-01-28T09:30:00+06:00",
@@ -9490,47 +9577,22 @@
       "id": "RUET-APP-OPEN",
       "cycleId": "RUET-2026-27",
       "type": "application_open",
-      "title": "RUET online application opens",
+      "title": "RUET অনলাইন আবেদন শুরু",
       "appliesToAllUnits": false,
       "dateOnly": "2026-12-12",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
-            "sourceId": "src-ruet-current-admission-portal",
+            "sourceId": "src-ruet-official-prospectus-2026-27",
             "supports": [
-              "official admission portal confirms current published date/time and status"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-application-window-bss",
-            "supports": [
-              "Steering Committee decision: application opening date 12 December 2026"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-notices",
-            "supports": [
-              "official admission portal"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-full-circular-report",
-            "supports": [
-              "3 Dec 2026 signed full circular reported by The Daily Campus",
-              "application, fee, shortlist, seat-plan, admit-card and result dates",
-              "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-official-circular-2026-12-02",
-            "supports": [
-              "official signed circular and current admission portal schedule"
+              "application opens 12 Dec 2026 at 10:00",
+              "official prospectus schedule"
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "Updated from the current official RUET 2026–27 prospectus."
       },
       "admissionDetailId": "RUET-ALL-2026-27",
       "startsAt": "2026-12-12T10:00:00+06:00"
@@ -9539,47 +9601,22 @@
       "id": "RUET-APP-DEADLINE",
       "cycleId": "RUET-2026-27",
       "type": "application_deadline",
-      "title": "RUET online application deadline",
+      "title": "RUET অনলাইন আবেদনের শেষ সময়",
       "appliesToAllUnits": false,
       "dateOnly": "2027-01-07",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
-            "sourceId": "src-ruet-current-admission-portal",
+            "sourceId": "src-ruet-official-prospectus-2026-27",
             "supports": [
-              "official admission portal confirms current published date/time and status"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-application-window-bss",
-            "supports": [
-              "Steering Committee decision: application closing date 7 January 2027"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-notices",
-            "supports": [
-              "official admission portal"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-full-circular-report",
-            "supports": [
-              "3 Dec 2026 signed full circular reported by The Daily Campus",
-              "application, fee, shortlist, seat-plan, admit-card and result dates",
-              "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-official-circular-2026-12-02",
-            "supports": [
-              "official signed circular and current admission portal schedule"
+              "application closes 7 Jan 2027 at 17:00",
+              "official prospectus schedule"
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "Updated from the current official RUET 2026–27 prospectus."
       },
       "admissionDetailId": "RUET-ALL-2026-27",
       "startsAt": "2027-01-07T17:00:00+06:00"
@@ -9588,183 +9625,119 @@
       "id": "RUET-FEE-DEADLINE",
       "cycleId": "RUET-2026-27",
       "type": "fee_payment_deadline",
-      "title": "RUET application fee payment deadline",
+      "title": "RUET ভর্তি পরীক্ষার ফি জমার শেষ সময়",
       "appliesToAllUnits": false,
       "admissionDetailId": "RUET-ALL-2026-27",
       "startsAt": "2027-01-10T12:00:00+06:00",
       "dateOnly": "2027-01-10",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
-            "sourceId": "src-ruet-current-admission-portal",
+            "sourceId": "src-ruet-official-prospectus-2026-27",
             "supports": [
-              "official admission portal confirms current published date/time and status"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-full-circular-report",
-            "supports": [
-              "3 Dec 2026 signed full circular reported by The Daily Campus",
-              "application, fee, shortlist, seat-plan, admit-card and result dates",
-              "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-official-circular-2026-12-02",
-            "supports": [
-              "official signed circular and current admission portal schedule"
+              "application fee payment deadline 10 Jan 2027 at 12:00",
+              "official prospectus schedule"
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "Updated from the current official RUET 2026–27 prospectus."
       }
     },
     {
       "id": "RUET-SHORTLIST",
       "cycleId": "RUET-2026-27",
-      "type": "other",
-      "title": "RUET eligible applicants list — up to 18,000 candidates",
+      "type": "shortlist",
+      "title": "RUET ভর্তি পরীক্ষার যোগ্য প্রার্থীর তালিকা প্রকাশ (সম্ভাব্য)",
       "appliesToAllUnits": false,
       "admissionDetailId": "RUET-ALL-2026-27",
       "startsAt": "2027-01-14T17:00:00+06:00",
       "dateOnly": "2027-01-14",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
-            "sourceId": "src-ruet-current-admission-portal",
+            "sourceId": "src-ruet-official-prospectus-2026-27",
             "supports": [
-              "official admission portal confirms current published date/time and status"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-full-circular-report",
-            "supports": [
-              "3 Dec 2026 signed full circular reported by The Daily Campus",
-              "application, fee, shortlist, seat-plan, admit-card and result dates",
-              "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-official-circular-2026-12-02",
-            "supports": [
-              "official signed circular and current admission portal schedule"
+              "prospectus labels shortlist publication date as probable",
+              "official prospectus schedule"
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "Updated from the current official RUET 2026–27 prospectus."
       }
     },
     {
       "id": "RUET-SEAT-PLAN",
       "cycleId": "RUET-2026-27",
-      "type": "other",
-      "title": "RUET admission test seat plan publication",
+      "type": "seat_plan",
+      "title": "RUET ভর্তি পরীক্ষার আসন বিন্যাস প্রকাশ",
       "appliesToAllUnits": false,
       "admissionDetailId": "RUET-ALL-2026-27",
       "startsAt": "2027-01-17T17:00:00+06:00",
       "dateOnly": "2027-01-17",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
-            "sourceId": "src-ruet-current-admission-portal",
+            "sourceId": "src-ruet-official-prospectus-2026-27",
             "supports": [
-              "official admission portal confirms current published date/time and status"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-full-circular-report",
-            "supports": [
-              "3 Dec 2026 signed full circular reported by The Daily Campus",
-              "application, fee, shortlist, seat-plan, admit-card and result dates",
-              "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-official-circular-2026-12-02",
-            "supports": [
-              "official signed circular and current admission portal schedule"
+              "seat plan publication 17 Jan 2027 at 17:00",
+              "official prospectus schedule"
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "Updated from the current official RUET 2026–27 prospectus."
       }
     },
     {
       "id": "RUET-ADMIT-OPEN",
       "cycleId": "RUET-2026-27",
       "type": "admit_card_open",
-      "title": "RUET admit card download opens",
+      "title": "RUET প্রবেশপত্র ডাউনলোড শুরু",
       "appliesToAllUnits": false,
       "admissionDetailId": "RUET-ALL-2026-27",
       "startsAt": "2027-01-20T17:00:00+06:00",
       "dateOnly": "2027-01-20",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
-            "sourceId": "src-ruet-current-admission-portal",
+            "sourceId": "src-ruet-official-prospectus-2026-27",
             "supports": [
-              "official admission portal confirms current published date/time and status"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-full-circular-report",
-            "supports": [
-              "3 Dec 2026 signed full circular reported by The Daily Campus",
-              "application, fee, shortlist, seat-plan, admit-card and result dates",
-              "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-official-circular-2026-12-02",
-            "supports": [
-              "official signed circular and current admission portal schedule"
+              "admit card download starts 20 Jan 2027 at 17:00",
+              "official prospectus schedule"
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "Updated from the current official RUET 2026–27 prospectus."
       }
     },
     {
       "id": "RUET-RESULT",
       "cycleId": "RUET-2026-27",
-      "type": "result_publication",
-      "title": "RUET merit list (tentative)",
+      "type": "result",
+      "title": "RUET ভর্তি পরীক্ষার ফল প্রকাশ (সম্ভাব্য)",
       "appliesToAllUnits": true,
       "description": "সম্ভাব্য ফল প্রকাশের তারিখ; ফল প্রকাশের সরকারি নিশ্চিতকরণ অপেক্ষমাণ।",
       "dateOnly": "2027-02-08",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
-            "sourceId": "src-ruet-current-admission-portal",
+            "sourceId": "src-ruet-official-prospectus-2026-27",
             "supports": [
-              "official admission portal confirms current published date/time and status"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-full-circular-report",
-            "supports": [
-              "3 Dec 2026 signed full circular reported by The Daily Campus",
-              "application, fee, shortlist, seat-plan, admit-card and result dates",
-              "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-official-circular-2026-12-02",
-            "supports": [
-              "official signed circular and current admission portal schedule"
+              "prospectus labels result publication date as probable",
+              "official prospectus schedule"
             ]
           }
-        ]
+        ],
+        "changeNote": "Updated from the current official RUET 2026–27 prospectus."
       }
     },
     {
@@ -10808,12 +10781,18 @@
       "publishedAt": "2026-12-14T00:00:00+06:00",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
             "supports": [
               "official unit circular listed in admission portal"
+            ]
+          },
+          {
+            "sourceId": "src-ku-unit-a-circular-2026-12-14",
+            "supports": [
+              "official unit-specific 2026–27 circular"
             ]
           }
         ]
@@ -10827,12 +10806,18 @@
       "publishedAt": "2026-12-14T00:00:00+06:00",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
             "supports": [
               "official unit circular listed in admission portal"
+            ]
+          },
+          {
+            "sourceId": "src-ku-unit-b-circular-2026-12-14",
+            "supports": [
+              "official unit-specific 2026–27 circular"
             ]
           }
         ]
@@ -10846,12 +10831,18 @@
       "publishedAt": "2026-12-14T00:00:00+06:00",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
             "supports": [
               "official unit circular listed in admission portal"
+            ]
+          },
+          {
+            "sourceId": "src-ku-unit-c-circular-2026-12-14",
+            "supports": [
+              "official unit-specific 2026–27 circular"
             ]
           }
         ]
@@ -10865,12 +10856,18 @@
       "publishedAt": "2026-12-14T00:00:00+06:00",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
             "supports": [
               "official unit circular listed in admission portal"
+            ]
+          },
+          {
+            "sourceId": "src-ku-unit-d-circular-2026-12-14",
+            "supports": [
+              "official unit-specific 2026–27 circular"
             ]
           }
         ]
@@ -11090,7 +11087,7 @@
       "cycleId": "RUET-2026-27",
       "sourceId": "src-ruet-official-prospectus-2026-27",
       "title": "RUET admit-card, seat-plan and result dates await official publication",
-      "summary": "Official RUET portal and 9 Dec prospectus checked 15 Dec: no post-test merit/waiting-list, department allocation, migration or final-admission dates published.",
+      "summary": "Official RUET prospectus and portal checked 15 Dec: pre-test milestones are transcribed; post-test merit/waiting-list, department allocation, migration and final-admission dates are not published.",
       "publishedAt": null,
       "reviewStatus": "reviewed"
     },
@@ -12258,8 +12255,8 @@
       "label": "Comilla University official 2026–27 undergraduate admission guideline",
       "sourceType": "official_university_notice",
       "url": "https://www.cou.ac.bd/storage/app/public/upload/admission/1797235776.pdf",
-      "retrievedAt": "2026-12-15T09:29:48+06:00",
-      "documentReference": "Official guideline: application 15–31 Dec; unit-wise eligibility, 1,060 general +116 quota seats, fees, MCQ pattern, pass mark 33; admit-card date to be announced."
+      "retrievedAt": "2026-12-15T09:45:00+06:00",
+      "documentReference": "Official guideline confirms 15–31 Dec application; unit GPA/subject eligibility; 1,060 general +116 quota seats; fee BDT 1,000/1,150; 100-MCQ test, 60 minutes, −0.25 per wrong answer; unit exam dates/times. No general pass mark is stated; admit-card dates to be announced."
     },
     {
       "id": "src-cou-official-admission-notice-2026-12-13",
@@ -12290,8 +12287,8 @@
       "label": "RUET official 2026–27 undergraduate prospectus",
       "sourceType": "official_university_notice",
       "url": "https://admission.ruet.ac.bd/notices/uploads/2026/Prospectus_Bangla_2026-2027-0337f8.pdf",
-      "retrievedAt": "2026-12-15T09:29:48+06:00",
-      "documentReference": "Official prospectus: 1,230 general +5 reserved=1,235 seats; Group Ka/Kha fee 1,500/1,700; top-18,000 shortlist; 400-mark MCQ, 200-mark Group Kha drawing; 25% negative marking."
+      "retrievedAt": "2026-12-15T09:45:00+06:00",
+      "documentReference": "Official RUET prospectus: SSC 2023/24 GPA≥4.00; HSC 2026 Higher Math+Physics+Chemistry total GP≥13 and each≥4; 1,230 programme seats +5 reserved=1,235; Group Ka/Kha fees 1,500/1,700; top 18,000 shortlist; application 12 Dec 10:00–7 Jan 17:00; fee deadline 10 Jan 12:00; shortlist 14 Jan probable; seat plan 17 Jan 17:00; admit card 20 Jan 17:00; exam 28 Jan; result 8 Feb probable; MCQ 400 marks and Group Kha additional 200 drawing/visual-spatial; 25% negative marking."
     },
     {
       "id": "src-cu-admission-circular-index-2026-12-15",
@@ -12332,6 +12329,38 @@
       "url": "https://admission.ku.ac.bd/api/public/notices/6/document",
       "retrievedAt": "2026-12-15T09:29:48+06:00",
       "documentReference": "29 tribal and 29 freedom-fighter seats included in 1,109; BKSP seats additional."
+    },
+    {
+      "id": "src-ku-unit-a-circular-2026-12-14",
+      "label": "KU Science, Engineering and Technology School Unit A circular",
+      "sourceType": "official_university_notice",
+      "url": "https://admission.ku.ac.bd/api/public/circulars/A",
+      "retrievedAt": "2026-12-15T09:45:00+06:00",
+      "documentReference": "2023/2024 SSC; 2026 HSC line legible, while OCR of the alternative HSC year phrase is ambiguous. Combined SSC+HSC GPA 8.00; HSC Physics, Chemistry and Mathematics. 327 seats across 8 disciplines, plus 1 BKSP seat. MCQ 60 + written 40; Architecture extra 50 drawing; 0.25 negative MCQ."
+    },
+    {
+      "id": "src-ku-unit-b-circular-2026-12-14",
+      "label": "KU Life Science School Unit B circular",
+      "sourceType": "official_university_notice",
+      "url": "https://admission.ku.ac.bd/api/public/circulars/B",
+      "retrievedAt": "2026-12-15T09:45:00+06:00",
+      "documentReference": "2023/2024 SSC and 2025/2026 HSC; combined GPA 8.00; HSC Biology, Chemistry, Mathematics and Physics. 280 seats across 7 disciplines plus 1 additional BKSP seat. MCQ64 + written36; 50-min MCQ and 40-min written; 0.25 negative MCQ."
+    },
+    {
+      "id": "src-ku-unit-c-circular-2026-12-14",
+      "label": "KU Arts, Humanities, Social Science, Law, Education and Fine Arts Unit C circular",
+      "sourceType": "official_university_notice",
+      "url": "https://admission.ku.ac.bd/api/public/circulars/C",
+      "retrievedAt": "2026-12-15T09:45:00+06:00",
+      "documentReference": "2023/2024 SSC and 2025/2026 HSC; any stream; combined GPA 7.00. 415 seats across 12 disciplines; one additional BKSP seat per school. MCQ60 + written40; Fine Arts extra 50 drawing/design; 25% negative MCQ."
+    },
+    {
+      "id": "src-ku-unit-d-circular-2026-12-14",
+      "label": "KU Management and Business Administration School Unit D circular",
+      "sourceType": "official_university_notice",
+      "url": "https://admission.ku.ac.bd/api/public/circulars/D",
+      "retrievedAt": "2026-12-15T09:45:00+06:00",
+      "documentReference": "2023/2024 SSC and 2025/2026 HSC; any stream; each GPA 3.25; HSC English GP 3.00. 87 seats across 2 disciplines plus 1 additional BKSP seat. MCQ80 + written20; 90-min test, 25% negative marking, English-only paper."
     }
   ]
 }
