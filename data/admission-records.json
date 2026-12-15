@@ -38,7 +38,7 @@
       "admissionWebsite": "https://admission.ru.ac.bd",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-02T16:04:00+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
@@ -51,6 +51,12 @@
             "sourceId": "src-ru-application-portal",
             "supports": [
               "Official application portal independently corroborates the 2026–27 unit examination dates."
+            ]
+          },
+          {
+            "sourceId": "src-ru-unit-conditions",
+            "supports": [
+              "official unit/department conditions PDF"
             ]
           }
         ]
@@ -165,7 +171,7 @@
       "institutionGroup": "general_public_university",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -176,7 +182,8 @@
               "official portal final result date: 3 Mar 2027",
               "official portal merit-list admission: 24–25 Mar 2027",
               "official portal waiting-list admission starts 31 Mar 2027",
-              "official portal unit-wise test times and examination centres; application fee is dynamic"
+              "official portal unit-wise test times and examination centres; application fee is dynamic",
+              "official portal"
             ]
           },
           {
@@ -185,9 +192,15 @@
               "official KU news confirms application opening on 10 Dec 2026",
               "official KU news confirms A/B unit tests on 4 Feb 2027 and C/D unit tests on 5 Feb 2027"
             ]
+          },
+          {
+            "sourceId": "src-ku-seat-distribution-2026-12-11",
+            "supports": [
+              "seat allocation"
+            ]
           }
         ],
-        "changeNote": "KU's current official undergraduate portal and university news now publish the application window and later selection/admission milestones. Exact dynamic fee, full signed circular, detailed eligibility and final admission/document-verification deadlines remain unresolved."
+        "changeNote": "Official KU portal and unit circulars checked 15 Dec; seats, eligibility, exam pattern, quotas and class start transcribed."
       },
       "officialWebsite": "https://ku.ac.bd",
       "admissionWebsite": "https://admission.ku.ac.bd"
@@ -237,8 +250,8 @@
       "shortName": "Comilla University",
       "institutionGroup": "general_public_university",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -281,9 +294,21 @@
             "supports": [
               "Acting Registrar confirms B Unit 15:30"
             ]
+          },
+          {
+            "sourceId": "src-cou-official-guideline-2026-12-15",
+            "supports": [
+              "official guideline"
+            ]
+          },
+          {
+            "sourceId": "src-cou-official-admission-notice-2026-12-13",
+            "supports": [
+              "official notice"
+            ]
           }
         ],
-        "changeNote": "৯ ডিসেম্বর ২০২৬ ভারপ্রাপ্ত রেজিস্ট্রার নূরুল করিম চৌধুরীর বক্তব্য একাধিক সংবাদমাধ্যমে প্রকাশিত: আবেদন ১৫–৩১ ডিসেম্বর (১০ ডিসেম্বরের আগের তারিখ superseded); B ইউনিট ৬ ফেব্রুয়ারি ২০২৭ বিকাল ৩:৩০-এ শুরু হবে (আগের ৩:০০ সংশোধিত)। নতুন signed circular official notices index-এ নেই; পরিবর্তনগুলো authority_announced।"
+        "changeNote": "Official CoU index lists the 2026–27 guideline and signed admission notice; previous seat/GPA figures are superseded."
       },
       "officialWebsite": "https://www.cou.ac.bd/",
       "admissionWebsite": "https://www.cou.ac.bd/"
@@ -374,7 +399,7 @@
       "institutionGroup": "engineering_university",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-date-bss",
@@ -405,6 +430,12 @@
             "sourceId": "src-ruet-official-fees-2026-12-02",
             "supports": [
               "official RUET group fees; PDF-version schedule/seat discrepancy"
+            ]
+          },
+          {
+            "sourceId": "src-ruet-official-prospectus-2026-27",
+            "supports": [
+              "official prospectus"
             ]
           }
         ],
@@ -780,7 +811,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T16:00:00+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-ru-portal",
@@ -811,6 +842,12 @@
             "supports": [
               "2026–27 admission facts and latest update recorded in this record"
             ]
+          },
+          {
+            "sourceId": "src-ru-unit-conditions",
+            "supports": [
+              "official unit/department conditions PDF"
+            ]
           }
         ],
         "changeNote": "১ ডিসেম্বর RU জনসংযোগ দপ্তর-উদ্ধৃত তথ্য অনুযায়ী ২,৭১,৪৭৪টি আবেদন: A ১,২২,৯৫২; B ৩২,১৬৬; C ১,১৬,৩৫৬। HSC ২০২৬ পুনঃনিরীক্ষণ/সম্পূরক ফলের পর ৭ দিনের মধ্যে আবেদন-সুবিধা অফিসিয়াল FAQ-তে আছে।"
@@ -838,7 +875,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -860,6 +897,12 @@
               "পোষ্য কোটা বহাল থাকার তথ্য",
               "৮ ডিসেম্বরের সভায় আসনসংখ্যা চূড়ান্ত হওয়ার কথা",
               "আবেদন শুরুর তারিখ এখনো অমীমাংসিত"
+            ]
+          },
+          {
+            "sourceId": "src-cu-admission-circular-index-2026-12-15",
+            "supports": [
+              "portal lists Admission Circular, Prospectus, Schedule and GCE guideline"
             ]
           }
         ],
@@ -905,7 +948,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-09T08:53:56+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -936,6 +979,12 @@
             "supports": [
               "current official portal shows application until 10 Dec 11:00 AM and quota notice; conflicts with prospectus/circular"
             ]
+          },
+          {
+            "sourceId": "src-jnu-portal-payment-extension-2026-12-11",
+            "supports": [
+              "official portal payment extension"
+            ]
           }
         ],
         "changeNote": "৯ ডিসেম্বর ২০২৬-এর অফিসিয়াল prospectus ও live portal পুনরায় যাচাই: B/D unit-এর পৃথক GPA minimum ৩.০০ (আগের ২.৭৫ ভুল), E unit minimum ২.৭৫ (আগের ২.৫০ ভুল); A–D base application fee ১,২০০ টাকা এবং E ১,৫০০ টাকা, payment-channel service charge অতিরিক্ত—আগের ১,২১২/১,৫১৫ টাকা মোট ধরে নেওয়া হয়েছিল। Signed circular deadline ১০ ডিসেম্বর ২৩:৫৯, কিন্তু live portal ১১:০০ AM দেখায়; deadline time Pending Review। Prospectus quota আবেদন initial application-এ উল্লেখ করতে বলে, live portal ফলের পর subject choice-এ আবেদন করতে বলে; quota process Pending Review। Subject choice ও auto-migration process prospectus-এ আছে, কিন্তু result/merit/waiting-list/migration/final admission dates নেই।"
@@ -951,7 +1000,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -962,7 +1011,8 @@
               "official portal final result date: 3 Mar 2027",
               "official portal merit-list admission: 24–25 Mar 2027",
               "official portal waiting-list admission starts 31 Mar 2027",
-              "official portal unit-wise test times and examination centres; application fee is dynamic"
+              "official portal unit-wise test times and examination centres; application fee is dynamic",
+              "official portal"
             ]
           },
           {
@@ -971,13 +1021,49 @@
               "official KU news confirms application opening on 10 Dec 2026",
               "official KU news confirms A/B unit tests on 4 Feb 2027 and C/D unit tests on 5 Feb 2027"
             ]
+          },
+          {
+            "sourceId": "src-ku-exam-schedule-2026-12-11",
+            "supports": [
+              "exam schedule"
+            ]
+          },
+          {
+            "sourceId": "src-ku-seat-distribution-2026-12-11",
+            "supports": [
+              "seat distribution"
+            ]
+          },
+          {
+            "sourceId": "src-ku-marks-pattern-2026-12-11",
+            "supports": [
+              "marks pattern"
+            ]
+          },
+          {
+            "sourceId": "src-ku-quota-2026-12-11",
+            "supports": [
+              "quota"
+            ]
           }
         ],
-        "changeNote": "Official KU portal now publishes application 10 Dec 2026–10 Jan 2027, result 22 Feb, choice submission 24–26 Feb, final result 3 Mar, merit admission 24–25 Mar and waiting-list admission from 31 Mar 2027. Full circular, exact fee and final admission/document verification deadline remain unresolved."
+        "changeNote": "Official KU portal and Dec 11/14 circulars confirm 1,109 seats, eligibility, programmes, exam pattern, quotas and class start 18 July 2027."
       },
       "notices": [
         "SC-STAY-VACATED-2026-11-23"
-      ]
+      ],
+      "seatAllocation": {
+        "totalSeats": 1109,
+        "generalSeats": 1051,
+        "reservedSeats": 58,
+        "bkspSeatsAdditional": 8,
+        "byUnit": {
+          "A": 327,
+          "B": 280,
+          "C": 415,
+          "D": 87
+        }
+      }
     },
     {
       "id": "SUST-2026-27",
@@ -986,7 +1072,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-15T03:04:14+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-sust-official",
@@ -995,7 +1081,8 @@
               "official 2026–27 SSC/HSC passing-year and minimum GPA eligibility",
               "official unit-wise exam dates and times: A unit 17 January 2027 14:30–16:00; B unit 18 January 2027 14:30–16:00",
               "official application fee by unit/group and stated GCE/Dhaka surcharges",
-              "official admit-card and seat-plan availability begins 72 hours before the relevant exam"
+              "official admit-card and seat-plan availability begins 72 hours before the relevant exam",
+              "official application dates and exam schedule"
             ]
           }
         ],
@@ -1011,8 +1098,8 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -1055,9 +1142,21 @@
             "supports": [
               "Acting Registrar confirms 6 February B Unit starts 15:30"
             ]
+          },
+          {
+            "sourceId": "src-cou-official-guideline-2026-12-15",
+            "supports": [
+              "full 2026–27 guideline"
+            ]
+          },
+          {
+            "sourceId": "src-cou-official-admission-notice-2026-12-13",
+            "supports": [
+              "signed admission notice"
+            ]
           }
         ],
-        "changeNote": "৯ ডিসেম্বর ২০২৬ ভারপ্রাপ্ত রেজিস্ট্রার নূরুল করিম চৌধুরীর বক্তব্য একাধিক সংবাদমাধ্যমে প্রকাশিত: আবেদন ১৫–৩১ ডিসেম্বর (১০ ডিসেম্বরের আগের তারিখ superseded); B ইউনিট ৬ ফেব্রুয়ারি ২০২৭ বিকাল ৩:৩০-এ শুরু হবে (আগের ৩:০০ সংশোধিত)। নতুন signed circular official notices index-এ নেই; পরিবর্তনগুলো authority_announced।"
+        "changeNote": "Official CoU guideline and signed notice confirm 1,060 general seats plus 116 quota seats, eligibility, fees and unit exams."
       },
       "notices": [
         "SC-STAY-VACATED-2026-11-23",
@@ -1065,7 +1164,24 @@
         "COU-B-UNIT-TIME-UPDATE-2026-12-09"
       ],
       "seats": 1070,
-      "seatNote": "A 360 + B 470 + C 240 = মোট ১,০৭০ আসন (প্রদত্ত আপডেট)।"
+      "seatNote": "A 360 + B 470 + C 240 = মোট ১,০৭০ আসন (প্রদত্ত আপডেট)।",
+      "seatAllocation": {
+        "generalSeats": 1060,
+        "quotaSeatsAdditional": 116,
+        "totalIncludingQuota": 1176,
+        "byUnit": {
+          "A": 350,
+          "B": 470,
+          "C": 240
+        },
+        "quotaBreakdown": {
+          "freedomFighterChildren": 53,
+          "ethnicMinority": 19,
+          "personsWithDisabilities": 6,
+          "ward": 19,
+          "BKSP": 19
+        }
+      }
     },
     {
       "id": "PUST-2026-27",
@@ -1157,7 +1273,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-date-bss",
@@ -1199,6 +1315,12 @@
             "sourceId": "src-ruet-current-admission-portal",
             "supports": [
               "official portal confirms current 2026–27 admission schedule and exact published times"
+            ]
+          },
+          {
+            "sourceId": "src-ruet-official-prospectus-2026-27",
+            "supports": [
+              "official prospectus resolves seat discrepancy and confirms fees"
             ]
           }
         ],
@@ -1898,14 +2020,18 @@
         "durationMinutes": 60,
         "format": "MCQ; 80 questions; 100 marks; 0.25 negative mark per wrong answer; pass mark 40.",
         "venue": "Rajshahi, Dhaka, Chattogram, Khulna, Rangpur, Sylhet, Mymensingh and Barishal regional centres.",
-        "note": "Unit A test: 20 Feb 2027, two shifts 11:00–12:00 and 14:00–15:00. Choose one exam zone during application; selected zone cannot be changed. Department-specific subject conditions remain in the official PDF."
+        "note": "A Unit: 80 MCQ, 100 marks, 60 min; Bangla35, English35, GK30; pass40, −0.25 wrong. Some departments require English written/practical tests.",
+        "questionCount": 80,
+        "totalMarks": 100,
+        "passMark": 40,
+        "negativeMarkPerWrongAnswer": 0.25
       },
       "circularIds": [
         "RU-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-06T16:00:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-ru-admission-notice",
@@ -1916,7 +2042,8 @@
           {
             "sourceId": "src-ru-unit-conditions",
             "supports": [
-              "2026–27 admission facts and latest update recorded in this record"
+              "2026–27 admission facts and latest update recorded in this record",
+              "official unit-wise conditions and subject requirements"
             ]
           },
           {
@@ -1932,7 +2059,7 @@
             ]
           }
         ],
-        "changeNote": "Unit/department subject-prerequisite transcription remains incomplete; general eligibility, supplementary exception, application counts and exam conditions are recorded."
+        "changeNote": "Official RU unit/department conditions PDF checked 15 Dec 2026; A/B/C patterns, pass marks, subject choices and department-specific conditions transcribed."
       },
       "seats": 1876,
       "seatNote": "Arts 921 + Law 160 + Social Science 620 + Fine Arts 125 + IER 50 = 1,876; all units total 3,956.",
@@ -1945,7 +2072,8 @@
           "HSC/সমমান ২০২৫ বা ২০২৬। মানবিক ও ব্যবসায় শিক্ষা: SSC ও HSC-তে পৃথকভাবে GPA 3.00 এবং মোট GPA 6.50; বিজ্ঞান: প্রতিটিতে GPA 3.50 এবং মোট GPA 7.50 (চতুর্থ বিষয়সহ)।",
           "GCE: O-Level-এ ৫টি বিষয় ও A-Level-এ অন্তত ২টি বিষয়; ৭ বিষয়ের মধ্যে কমপক্ষে ৪টি B এবং ৩টি C গ্রেড, কোনো E নয়। Diploma-in-Engineering, HSC Vocational, BFA preliminary ও সমমানের জন্য সংশ্লিষ্ট শর্ত প্রযোজ্য.",
           "Unit A: Arts, Law, Social Science, Fine Arts ও IER; বিভাগভেদে বিষয়ভিত্তিক গ্রেড/ব্যবহারিক বা লিখিত পরীক্ষার শর্ত রয়েছে—official unit-conditions PDF দেখুন.",
-          "HSC 2026 পুনঃনিরীক্ষণ/পুনর্মূল্যায়ন বা সম্পূরক পরীক্ষার ফলের কারণে যোগ্যতা পূরণ হলে ফল প্রকাশের ৭ দিনের মধ্যে আবেদন করা যাবে।"
+          "HSC 2026 পুনঃনিরীক্ষণ/পুনর্মূল্যায়ন বা সম্পূরক পরীক্ষার ফলের কারণে যোগ্যতা পূরণ হলে ফল প্রকাশের ৭ দিনের মধ্যে আবেদন করা যাবে।",
+          "A Unit subject marks and practical/written requirements transcribed from official conditions."
         ],
         "supplementaryHsc2026": {
           "eligibleAfterResult": true,
@@ -1973,14 +2101,18 @@
         "durationMinutes": 60,
         "format": "MCQ; 80 questions; 100 marks; 0.25 negative mark per wrong answer; pass mark 40.",
         "venue": "Rajshahi, Dhaka, Chattogram, Khulna, Rangpur, Sylhet, Mymensingh and Barishal regional centres.",
-        "note": "Unit B test: 12 Feb 2027, two shifts 11:00–12:00 and 15:00–16:00. Choose one exam zone during application; selected zone cannot be changed. IBA has an additional written stage for the shortlisted 500."
+        "note": "B Unit: Commerce/non-Commerce tracks; 80 MCQ, 100 marks, 60 min. IBA needs English10/25; top 500 qualifying candidates sit written test.",
+        "questionCount": 80,
+        "totalMarks": 100,
+        "passMark": 40,
+        "negativeMarkPerWrongAnswer": 0.25
       },
       "circularIds": [
         "RU-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-06T16:00:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-ru-admission-notice",
@@ -1991,7 +2123,8 @@
           {
             "sourceId": "src-ru-unit-conditions",
             "supports": [
-              "2026–27 admission facts and latest update recorded in this record"
+              "2026–27 admission facts and latest update recorded in this record",
+              "official unit-wise conditions and subject requirements"
             ]
           },
           {
@@ -2007,7 +2140,7 @@
             ]
           }
         ],
-        "changeNote": "Unit/department subject-prerequisite transcription remains incomplete; general eligibility, supplementary exception, application counts and exam conditions are recorded."
+        "changeNote": "Official RU unit/department conditions PDF checked 15 Dec 2026; A/B/C patterns, pass marks, subject choices and department-specific conditions transcribed."
       },
       "seats": 544,
       "seatNote": "Business Studies 500 + IBA 44 = 544; all units total 3,956.",
@@ -2020,7 +2153,8 @@
           "HSC/সমমান ২০২৫ বা ২০২৬। মানবিক ও ব্যবসায় শিক্ষা: SSC ও HSC-তে পৃথকভাবে GPA 3.00 এবং মোট GPA 6.50; বিজ্ঞান: প্রতিটিতে GPA 3.50 এবং মোট GPA 7.50 (চতুর্থ বিষয়সহ)।",
           "GCE: O-Level-এ ৫টি বিষয় ও A-Level-এ অন্তত ২টি বিষয়; ৭ বিষয়ের মধ্যে কমপক্ষে ৪টি B এবং ৩টি C গ্রেড, কোনো E নয়। Diploma-in-Engineering, HSC Vocational, BFA preliminary ও সমমানের জন্য সংশ্লিষ্ট শর্ত প্রযোজ্য.",
           "Unit B: Business Studies ও IBA; Business এবং non-business প্রার্থীর বিষয়বিন্যাস আলাদা। IBA-তে English MCQ-তে অন্তত 10/25 পেতে হবে; শীর্ষ 500 জন লিখিত পরীক্ষায় যায়.",
-          "HSC 2026 পুনঃনিরীক্ষণ/পুনর্মূল্যায়ন বা সম্পূরক পরীক্ষার ফলের কারণে যোগ্যতা পূরণ হলে ফল প্রকাশের ৭ দিনের মধ্যে আবেদন করা যাবে।"
+          "HSC 2026 পুনঃনিরীক্ষণ/পুনর্মূল্যায়ন বা সম্পূরক পরীক্ষার ফলের কারণে যোগ্যতা পূরণ হলে ফল প্রকাশের ৭ দিনের মধ্যে আবেদন করা যাবে।",
+          "B Unit IBA English threshold and additional written stage transcribed from official conditions."
         ],
         "supplementaryHsc2026": {
           "eligibleAfterResult": true,
@@ -2048,14 +2182,18 @@
         "durationMinutes": 60,
         "format": "MCQ; 80 questions; 100 marks; 0.25 negative mark per wrong answer; pass mark 40.",
         "venue": "Rajshahi, Dhaka, Chattogram, Khulna, Rangpur, Sylhet, Mymensingh and Barishal regional centres.",
-        "note": "Unit C test: 13 Feb 2027, two shifts 11:00–12:00 and 14:00–15:00. Choose one exam zone during application; selected zone cannot be changed. Department-specific subject conditions remain in the official PDF."
+        "note": "C Unit: Science/non-Science tracks; 80 MCQ, 100 marks, 60 min, pass40, −0.25 wrong. Science requires Physics, Chemistry and ICT; Math/Biology choice controls department eligibility.",
+        "questionCount": 80,
+        "totalMarks": 100,
+        "passMark": 40,
+        "negativeMarkPerWrongAnswer": 0.25
       },
       "circularIds": [
         "RU-CIRCULAR-2026-27"
       ],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-06T16:00:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-ru-admission-notice",
@@ -2066,7 +2204,8 @@
           {
             "sourceId": "src-ru-unit-conditions",
             "supports": [
-              "2026–27 admission facts and latest update recorded in this record"
+              "2026–27 admission facts and latest update recorded in this record",
+              "official unit-wise conditions and subject requirements"
             ]
           },
           {
@@ -2082,7 +2221,7 @@
             ]
           }
         ],
-        "changeNote": "Unit/department subject-prerequisite transcription remains incomplete; general eligibility, supplementary exception, application counts and exam conditions are recorded."
+        "changeNote": "Official RU unit/department conditions PDF checked 15 Dec 2026; A/B/C patterns, pass marks, subject choices and department-specific conditions transcribed."
       },
       "seats": 1536,
       "seatNote": "Science 625 + Agriculture 120 + Engineering 256 + Life Sciences 295 + Geosciences 135 + Fisheries 50 + Veterinary 55 = 1,536; all units total 3,956.",
@@ -2095,7 +2234,8 @@
           "HSC/সমমান ২০২৫ বা ২০২৬। মানবিক ও ব্যবসায় শিক্ষা: SSC ও HSC-তে পৃথকভাবে GPA 3.00 এবং মোট GPA 6.50; বিজ্ঞান: প্রতিটিতে GPA 3.50 এবং মোট GPA 7.50 (চতুর্থ বিষয়সহ)।",
           "GCE: O-Level-এ ৫টি বিষয় ও A-Level-এ অন্তত ২টি বিষয়; ৭ বিষয়ের মধ্যে কমপক্ষে ৪টি B এবং ৩টি C গ্রেড, কোনো E নয়। Diploma-in-Engineering, HSC Vocational, BFA preliminary ও সমমানের জন্য সংশ্লিষ্ট শর্ত প্রযোজ্য.",
           "Unit C: Science, Biological Sciences, Agriculture, Engineering, Geosciences, Fisheries ও Veterinary; বিভাগভেদে বিষয়-প্রাক্‌শর্ত official unit-conditions PDF-এ নির্ধারিত.",
-          "HSC 2026 পুনঃনিরীক্ষণ/পুনর্মূল্যায়ন বা সম্পূরক পরীক্ষার ফলের কারণে যোগ্যতা পূরণ হলে ফল প্রকাশের ৭ দিনের মধ্যে আবেদন করা যাবে।"
+          "HSC 2026 পুনঃনিরীক্ষণ/পুনর্মূল্যায়ন বা সম্পূরক পরীক্ষার ফলের কারণে যোগ্যতা পূরণ হলে ফল প্রকাশের ৭ দিনের মধ্যে আবেদন করা যাবে।",
+          "C Unit science/non-science track and subject-choice rules transcribed from official conditions."
         ],
         "supplementaryHsc2026": {
           "eligibleAfterResult": true,
@@ -2663,7 +2803,12 @@
         "closesAt": "2026-12-10T23:59:00+06:00",
         "feeBDT": 1200,
         "feeNote": "মূল আবেদন ফি 1,200 টাকা; bKash/Rocket/RupaliCash payment-channel service charge অতিরিক্ত (পরিমাণ নির্দিষ্ট নয়)।",
-        "status": "pending_review"
+        "status": "pending_review",
+        "paymentExtension": {
+          "closesAt": "2026-12-11T23:59:00+06:00",
+          "eligibleApplicants": "Already registered but unpaid applicants only",
+          "note": "Official portal extension; new applications were not reopened."
+        }
       },
       "exam": {
         "startsAt": "2027-01-01T10:00:00+06:00",
@@ -2680,7 +2825,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-09T08:53:56+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -2710,6 +2855,12 @@
             "sourceId": "src-jnu-admission-portal",
             "supports": [
               "current official portal confirms unit GPA and admit-card window; application deadline time and quota process conflict with signed prospectus/circular"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-portal-payment-extension-2026-12-11",
+            "supports": [
+              "11 Dec 2026 23:59 extension for registered but unpaid applicants"
             ]
           }
         ],
@@ -2746,7 +2897,12 @@
         "closesAt": "2026-12-10T23:59:00+06:00",
         "feeBDT": 1500,
         "feeNote": "মূল আবেদন ফি 1,500 টাকা; bKash/Rocket/RupaliCash payment-channel service charge অতিরিক্ত (পরিমাণ নির্দিষ্ট নয়)।",
-        "status": "pending_review"
+        "status": "pending_review",
+        "paymentExtension": {
+          "closesAt": "2026-12-11T23:59:00+06:00",
+          "eligibleApplicants": "Already registered but unpaid applicants only",
+          "note": "Official portal extension; new applications were not reopened."
+        }
       },
       "exam": {
         "startsAt": "2027-01-08T10:00:00+06:00",
@@ -2763,7 +2919,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-09T08:53:56+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -2793,6 +2949,12 @@
             "sourceId": "src-jnu-admission-portal",
             "supports": [
               "current official portal confirms unit GPA and admit-card window; application deadline time and quota process conflict with signed prospectus/circular"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-portal-payment-extension-2026-12-11",
+            "supports": [
+              "11 Dec 2026 23:59 extension for registered but unpaid applicants"
             ]
           }
         ],
@@ -2829,7 +2991,12 @@
         "closesAt": "2026-12-10T23:59:00+06:00",
         "feeBDT": 1200,
         "feeNote": "মূল আবেদন ফি 1,200 টাকা; bKash/Rocket/RupaliCash payment-channel service charge অতিরিক্ত (পরিমাণ নির্দিষ্ট নয়)।",
-        "status": "pending_review"
+        "status": "pending_review",
+        "paymentExtension": {
+          "closesAt": "2026-12-11T23:59:00+06:00",
+          "eligibleApplicants": "Already registered but unpaid applicants only",
+          "note": "Official portal extension; new applications were not reopened."
+        }
       },
       "exam": {
         "startsAt": "2027-01-15T10:00:00+06:00",
@@ -2846,7 +3013,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-09T08:53:56+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -2876,6 +3043,12 @@
             "sourceId": "src-jnu-admission-portal",
             "supports": [
               "current official portal confirms unit GPA and admit-card window; application deadline time and quota process conflict with signed prospectus/circular"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-portal-payment-extension-2026-12-11",
+            "supports": [
+              "11 Dec 2026 23:59 extension for registered but unpaid applicants"
             ]
           }
         ],
@@ -2912,7 +3085,12 @@
         "closesAt": "2026-12-10T23:59:00+06:00",
         "feeBDT": 1200,
         "feeNote": "মূল আবেদন ফি 1,200 টাকা; bKash/Rocket/RupaliCash payment-channel service charge অতিরিক্ত (পরিমাণ নির্দিষ্ট নয়)।",
-        "status": "pending_review"
+        "status": "pending_review",
+        "paymentExtension": {
+          "closesAt": "2026-12-11T23:59:00+06:00",
+          "eligibleApplicants": "Already registered but unpaid applicants only",
+          "note": "Official portal extension; new applications were not reopened."
+        }
       },
       "exam": {
         "startsAt": "2027-01-22T10:00:00+06:00",
@@ -2929,7 +3107,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-09T08:53:56+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -2959,6 +3137,12 @@
             "sourceId": "src-jnu-admission-portal",
             "supports": [
               "current official portal confirms unit GPA and admit-card window; application deadline time and quota process conflict with signed prospectus/circular"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-portal-payment-extension-2026-12-11",
+            "supports": [
+              "11 Dec 2026 23:59 extension for registered but unpaid applicants"
             ]
           }
         ],
@@ -2995,7 +3179,12 @@
         "closesAt": "2026-12-10T23:59:00+06:00",
         "feeBDT": 1200,
         "feeNote": "মূল আবেদন ফি 1,200 টাকা; bKash/Rocket/RupaliCash payment-channel service charge অতিরিক্ত (পরিমাণ নির্দিষ্ট নয়)।",
-        "status": "pending_review"
+        "status": "pending_review",
+        "paymentExtension": {
+          "closesAt": "2026-12-11T23:59:00+06:00",
+          "eligibleApplicants": "Already registered but unpaid applicants only",
+          "note": "Official portal extension; new applications were not reopened."
+        }
       },
       "exam": {
         "startsAt": "2027-01-23T10:00:00+06:00",
@@ -3012,7 +3201,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-09T08:53:56+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -3042,6 +3231,12 @@
             "sourceId": "src-jnu-admission-portal",
             "supports": [
               "current official portal confirms unit GPA and admit-card window; application deadline time and quota process conflict with signed prospectus/circular"
+            ]
+          },
+          {
+            "sourceId": "src-jnu-portal-payment-extension-2026-12-11",
+            "supports": [
+              "11 Dec 2026 23:59 extension for registered but unpaid applicants"
             ]
           }
         ],
@@ -3301,7 +3496,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3329,9 +3524,15 @@
               "সংশ্লিষ্ট ইউনিটের GPA যোগ্যতা",
               "পোষ্য কোটা বহাল থাকার সিদ্ধান্ত"
             ]
+          },
+          {
+            "sourceId": "src-cu-admission-circular-index-2026-12-15",
+            "supports": [
+              "portal lists circular/prospectus links; direct PDF endpoint not exposed"
+            ]
           }
         ],
-        "changeNote": "৬ ডিসেম্বরের প্রতিবেদনে প্রকাশিত ইউনিটভিত্তিক GPA যোগ্যতা যুক্ত হয়েছে। পূর্ণাঙ্গ অফিসিয়াল বিজ্ঞপ্তি না পাওয়া পর্যন্ত GPA তথ্য authority-reported এবং verification Pending Review। আবেদন শুরুর তারিখ ১০ বনাম ২০ ডিসেম্বরের অমিলের কারণে application start Pending Review; আসনসংখ্যা ৮ ডিসেম্বরের সভায় চূড়ান্ত হবে।"
+        "changeNote": "Official portal confirms 10 Dec 16:00 opening, 10 Jan close, 12 Jan fee/correction deadline, unit exam dates/times and main-unit centres. Full PDF content endpoint was not exposed; GPA, quota and seat details remain Pending Review."
       },
       "eligibility": {
         "notes": [
@@ -3367,7 +3568,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3395,9 +3596,15 @@
               "সংশ্লিষ্ট ইউনিটের GPA যোগ্যতা",
               "পোষ্য কোটা বহাল থাকার সিদ্ধান্ত"
             ]
+          },
+          {
+            "sourceId": "src-cu-admission-circular-index-2026-12-15",
+            "supports": [
+              "portal lists circular/prospectus links; direct PDF endpoint not exposed"
+            ]
           }
         ],
-        "changeNote": "৬ ডিসেম্বরের প্রতিবেদনে প্রকাশিত ইউনিটভিত্তিক GPA যোগ্যতা যুক্ত হয়েছে। পূর্ণাঙ্গ অফিসিয়াল বিজ্ঞপ্তি না পাওয়া পর্যন্ত GPA তথ্য authority-reported এবং verification Pending Review। আবেদন শুরুর তারিখ ১০ বনাম ২০ ডিসেম্বরের অমিলের কারণে application start Pending Review; আসনসংখ্যা ৮ ডিসেম্বরের সভায় চূড়ান্ত হবে।"
+        "changeNote": "Official portal confirms 10 Dec 16:00 opening, 10 Jan close, 12 Jan fee/correction deadline, unit exam dates/times and main-unit centres. Full PDF content endpoint was not exposed; GPA, quota and seat details remain Pending Review."
       },
       "eligibility": {
         "notes": [
@@ -3434,7 +3641,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3462,9 +3669,15 @@
               "সংশ্লিষ্ট ইউনিটের GPA যোগ্যতা",
               "পোষ্য কোটা বহাল থাকার সিদ্ধান্ত"
             ]
+          },
+          {
+            "sourceId": "src-cu-admission-circular-index-2026-12-15",
+            "supports": [
+              "portal lists circular/prospectus links; direct PDF endpoint not exposed"
+            ]
           }
         ],
-        "changeNote": "৬ ডিসেম্বরের প্রতিবেদনে প্রকাশিত ইউনিটভিত্তিক GPA যোগ্যতা যুক্ত হয়েছে। পূর্ণাঙ্গ অফিসিয়াল বিজ্ঞপ্তি না পাওয়া পর্যন্ত GPA তথ্য authority-reported এবং verification Pending Review। আবেদন শুরুর তারিখ ১০ বনাম ২০ ডিসেম্বরের অমিলের কারণে application start Pending Review; আসনসংখ্যা ৮ ডিসেম্বরের সভায় চূড়ান্ত হবে।"
+        "changeNote": "Official portal confirms 10 Dec 16:00 opening, 10 Jan close, 12 Jan fee/correction deadline, unit exam dates/times and main-unit centres. Full PDF content endpoint was not exposed; GPA, quota and seat details remain Pending Review."
       },
       "eligibility": {
         "notes": [
@@ -3502,7 +3715,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3530,9 +3743,15 @@
               "সংশ্লিষ্ট ইউনিটের GPA যোগ্যতা",
               "পোষ্য কোটা বহাল থাকার সিদ্ধান্ত"
             ]
+          },
+          {
+            "sourceId": "src-cu-admission-circular-index-2026-12-15",
+            "supports": [
+              "portal lists circular/prospectus links; direct PDF endpoint not exposed"
+            ]
           }
         ],
-        "changeNote": "৬ ডিসেম্বরের প্রতিবেদনে প্রকাশিত ইউনিটভিত্তিক GPA যোগ্যতা যুক্ত হয়েছে। পূর্ণাঙ্গ অফিসিয়াল বিজ্ঞপ্তি না পাওয়া পর্যন্ত GPA তথ্য authority-reported এবং verification Pending Review। আবেদন শুরুর তারিখ ১০ বনাম ২০ ডিসেম্বরের অমিলের কারণে application start Pending Review; আসনসংখ্যা ৮ ডিসেম্বরের সভায় চূড়ান্ত হবে।"
+        "changeNote": "Official portal confirms 10 Dec 16:00 opening, 10 Jan close, 12 Jan fee/correction deadline, unit exam dates/times and main-unit centres. Full PDF content endpoint was not exposed; GPA, quota and seat details remain Pending Review."
       },
       "eligibility": {
         "notes": [
@@ -3569,7 +3788,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3590,9 +3809,15 @@
               "সংশ্লিষ্ট ইউনিটের GPA যোগ্যতা",
               "পোষ্য কোটা বহাল থাকার সিদ্ধান্ত"
             ]
+          },
+          {
+            "sourceId": "src-cu-admission-circular-index-2026-12-15",
+            "supports": [
+              "portal lists circular/prospectus links; direct PDF endpoint not exposed"
+            ]
           }
         ],
-        "changeNote": "৬ ডিসেম্বরের প্রতিবেদনে প্রকাশিত ইউনিটভিত্তিক GPA যোগ্যতা যুক্ত হয়েছে। পূর্ণাঙ্গ অফিসিয়াল বিজ্ঞপ্তি না পাওয়া পর্যন্ত GPA তথ্য authority-reported এবং verification Pending Review। আবেদন শুরুর তারিখ ১০ বনাম ২০ ডিসেম্বরের অমিলের কারণে application start Pending Review; আসনসংখ্যা ৮ ডিসেম্বরের সভায় চূড়ান্ত হবে।"
+        "changeNote": "Official portal confirms 10 Dec 16:00 opening, 10 Jan close, 12 Jan fee/correction deadline, unit exam dates/times and main-unit centres. Full PDF content endpoint was not exposed; GPA, quota and seat details remain Pending Review."
       },
       "eligibility": {
         "notes": [
@@ -3629,7 +3854,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3650,9 +3875,15 @@
               "সংশ্লিষ্ট ইউনিটের GPA যোগ্যতা",
               "পোষ্য কোটা বহাল থাকার সিদ্ধান্ত"
             ]
+          },
+          {
+            "sourceId": "src-cu-admission-circular-index-2026-12-15",
+            "supports": [
+              "portal lists circular/prospectus links; direct PDF endpoint not exposed"
+            ]
           }
         ],
-        "changeNote": "৬ ডিসেম্বরের প্রতিবেদনে প্রকাশিত ইউনিটভিত্তিক GPA যোগ্যতা যুক্ত হয়েছে। পূর্ণাঙ্গ অফিসিয়াল বিজ্ঞপ্তি না পাওয়া পর্যন্ত GPA তথ্য authority-reported এবং verification Pending Review। আবেদন শুরুর তারিখ ১০ বনাম ২০ ডিসেম্বরের অমিলের কারণে application start Pending Review; আসনসংখ্যা ৮ ডিসেম্বরের সভায় চূড়ান্ত হবে।"
+        "changeNote": "Official portal confirms 10 Dec 16:00 opening, 10 Jan close, 12 Jan fee/correction deadline, unit exam dates/times and main-unit centres. Full PDF content endpoint was not exposed; GPA, quota and seat details remain Pending Review."
       },
       "eligibility": {
         "notes": [
@@ -3689,7 +3920,7 @@
       "circularIds": [],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3710,9 +3941,15 @@
               "সংশ্লিষ্ট ইউনিটের GPA যোগ্যতা",
               "পোষ্য কোটা বহাল থাকার সিদ্ধান্ত"
             ]
+          },
+          {
+            "sourceId": "src-cu-admission-circular-index-2026-12-15",
+            "supports": [
+              "portal lists circular/prospectus links; direct PDF endpoint not exposed"
+            ]
           }
         ],
-        "changeNote": "৬ ডিসেম্বরের প্রতিবেদনে প্রকাশিত ইউনিটভিত্তিক GPA যোগ্যতা যুক্ত হয়েছে। পূর্ণাঙ্গ অফিসিয়াল বিজ্ঞপ্তি না পাওয়া পর্যন্ত GPA তথ্য authority-reported এবং verification Pending Review। আবেদন শুরুর তারিখ ১০ বনাম ২০ ডিসেম্বরের অমিলের কারণে application start Pending Review; আসনসংখ্যা ৮ ডিসেম্বরের সভায় চূড়ান্ত হবে।"
+        "changeNote": "Official portal confirms 10 Dec 16:00 opening, 10 Jan close, 12 Jan fee/correction deadline, unit exam dates/times and main-unit centres. Full PDF content endpoint was not exposed; GPA, quota and seat details remain Pending Review."
       },
       "eligibility": {
         "notes": [
@@ -3736,12 +3973,50 @@
         "dateOnly": "2027-02-04",
         "startsAt": "2027-02-04T10:00:00+06:00",
         "endsAt": "2027-02-04T11:30:00+06:00",
-        "venue": "Khulna, Dhaka and Rajshahi"
+        "venue": "Khulna, Dhaka and Rajshahi",
+        "reportAt": "2027-02-04T09:30:00+06:00",
+        "mcqSession": {
+          "startsAt": "2027-02-04T10:00:00+06:00",
+          "endsAt": "2027-02-04T10:45:00+06:00",
+          "marks": 60
+        },
+        "writtenSession": {
+          "startsAt": "2027-02-04T10:45:00+06:00",
+          "endsAt": "2027-02-04T11:30:00+06:00",
+          "marks": 40
+        },
+        "drawingSession": {
+          "startsAt": "2027-02-04T11:40:00+06:00",
+          "endsAt": "2027-02-04T12:40:00+06:00",
+          "marks": 50,
+          "onlyFor": "Architecture"
+        },
+        "negativeMarkPerWrongAnswer": 0.25,
+        "totalMarks": 100,
+        "format": "MCQ60+written40; Architecture extra 50-mark drawing.",
+        "durationMinutes": 90,
+        "drawingDurationMinutes": 60,
+        "subjectMarks": {
+          "mcq": {
+            "Mathematics": 20,
+            "Physics": 20,
+            "Chemistry": 20
+          },
+          "written": {
+            "Mathematics": 10,
+            "Physics": 10,
+            "Chemistry": 10,
+            "English": 5,
+            "ICT": 5
+          }
+        }
       },
-      "circularIds": [],
+      "circularIds": [
+        "KU-UNIT-A-CIRCULAR-2026-27"
+      ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -3752,7 +4027,8 @@
               "official portal final result date: 3 Mar 2027",
               "official portal merit-list admission: 24–25 Mar 2027",
               "official portal waiting-list admission starts 31 Mar 2027",
-              "official portal unit-wise test times and examination centres; application fee is dynamic"
+              "official portal unit-wise test times and examination centres; application fee is dynamic",
+              "official portal and unit circular index"
             ]
           },
           {
@@ -3761,9 +4037,95 @@
               "official KU news confirms application opening on 10 Dec 2026",
               "official KU news confirms A/B unit tests on 4 Feb 2027 and C/D unit tests on 5 Feb 2027"
             ]
+          },
+          {
+            "sourceId": "src-ku-exam-schedule-2026-12-11",
+            "supports": [
+              "exam schedule"
+            ]
+          },
+          {
+            "sourceId": "src-ku-seat-distribution-2026-12-11",
+            "supports": [
+              "unit seats"
+            ]
+          },
+          {
+            "sourceId": "src-ku-marks-pattern-2026-12-11",
+            "supports": [
+              "marks pattern"
+            ]
+          },
+          {
+            "sourceId": "src-ku-quota-2026-12-11",
+            "supports": [
+              "quota and BKSP seats"
+            ]
+          },
+          {
+            "sourceId": "src-ku-unit-a-circular-2026-12-14",
+            "supports": [
+              "official unit-specific circular: eligibility, programme seats and exam format"
+            ]
           }
         ],
-        "changeNote": "Official KU portal confirms the common application window and unit-specific test schedule; dynamic fee and detailed eligibility still require the complete signed circular."
+        "changeNote": "Official KU 11 Dec notices and 14 Dec unit circulars confirm eligibility, programmes, seats, exam patterns, centres and drawing requirements."
+      },
+      "seats": 327,
+      "seatNote": "327 incl. 311 general +8 tribal +8 FFQ; one additional BKSP seat.",
+      "programmes": [
+        {
+          "name": "Architecture",
+          "seats": 38
+        },
+        {
+          "name": "Urban and Rural Planning",
+          "seats": 41
+        },
+        {
+          "name": "Computer Science and Engineering",
+          "seats": 41
+        },
+        {
+          "name": "Electronics and Communication Engineering",
+          "seats": 38
+        },
+        {
+          "name": "Mathematics",
+          "seats": 46
+        },
+        {
+          "name": "Physics",
+          "seats": 41
+        },
+        {
+          "name": "Chemistry",
+          "seats": 41
+        },
+        {
+          "name": "Statistics",
+          "seats": 41
+        }
+      ],
+      "eligibility": {
+        "eligibleSscYears": [
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2026
+        ],
+        "requiredHscGroup": "Science",
+        "minimumCombinedGpa": 8,
+        "requiredHscSubjects": [
+          "Physics",
+          "Chemistry",
+          "Mathematics"
+        ],
+        "notes": [
+          "Science stream; combined SSC+HSC GPA 8.00; HSC Physics, Chemistry and Mathematics required.",
+          "The official A Unit circular extraction clearly identifies HSC 2026; OCR of the additional-year wording is ambiguous, so other HSC years are not asserted here."
+        ]
       }
     },
     {
@@ -3780,12 +4142,47 @@
         "dateOnly": "2027-02-04",
         "startsAt": "2027-02-04T14:30:00+06:00",
         "endsAt": "2027-02-04T16:30:00+06:00",
-        "venue": "Khulna, Dhaka and Rajshahi"
+        "venue": "Khulna, Dhaka and Rajshahi",
+        "reportAt": "2027-02-04T14:30:00+06:00",
+        "identityCheck": {
+          "startsAt": "2027-02-04T14:30:00+06:00",
+          "endsAt": "2027-02-04T15:00:00+06:00"
+        },
+        "mcqDurationMinutes": 50,
+        "writtenDurationMinutes": 40,
+        "mcqMarks": 64,
+        "writtenMarks": 36,
+        "negativeMarkPerWrongAnswer": 0.25,
+        "totalMarks": 100,
+        "format": "MCQ64+written36; 30-minute identity/OMR check first.",
+        "durationMinutes": 90,
+        "subjectMarks": {
+          "mcq": {
+            "Biology": 20,
+            "Chemistry": 12,
+            "Mathematics": 10,
+            "Physics": 12,
+            "English": 10
+          },
+          "written": {
+            "Biology": 10,
+            "Chemistry": 8,
+            "Mathematics": 5,
+            "Physics": 8,
+            "English": 5
+          }
+        },
+        "testSession": {
+          "startsAt": "2027-02-04T15:00:00+06:00",
+          "endsAt": "2027-02-04T16:30:00+06:00"
+        }
       },
-      "circularIds": [],
+      "circularIds": [
+        "KU-UNIT-B-CIRCULAR-2026-27"
+      ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -3796,7 +4193,8 @@
               "official portal final result date: 3 Mar 2027",
               "official portal merit-list admission: 24–25 Mar 2027",
               "official portal waiting-list admission starts 31 Mar 2027",
-              "official portal unit-wise test times and examination centres; application fee is dynamic"
+              "official portal unit-wise test times and examination centres; application fee is dynamic",
+              "official portal and unit circular index"
             ]
           },
           {
@@ -3805,9 +4203,92 @@
               "official KU news confirms application opening on 10 Dec 2026",
               "official KU news confirms A/B unit tests on 4 Feb 2027 and C/D unit tests on 5 Feb 2027"
             ]
+          },
+          {
+            "sourceId": "src-ku-exam-schedule-2026-12-11",
+            "supports": [
+              "exam schedule"
+            ]
+          },
+          {
+            "sourceId": "src-ku-seat-distribution-2026-12-11",
+            "supports": [
+              "unit seats"
+            ]
+          },
+          {
+            "sourceId": "src-ku-marks-pattern-2026-12-11",
+            "supports": [
+              "marks pattern"
+            ]
+          },
+          {
+            "sourceId": "src-ku-quota-2026-12-11",
+            "supports": [
+              "quota and BKSP seats"
+            ]
+          },
+          {
+            "sourceId": "src-ku-unit-b-circular-2026-12-14",
+            "supports": [
+              "official unit-specific circular: eligibility, programme seats and exam format"
+            ]
           }
         ],
-        "changeNote": "Official KU portal confirms the common application window and unit-specific test schedule; dynamic fee and detailed eligibility still require the complete signed circular."
+        "changeNote": "Official KU 11 Dec notices and 14 Dec unit circulars confirm eligibility, programmes, seats, exam patterns, centres and drawing requirements."
+      },
+      "seats": 280,
+      "seatNote": "280 incl. 266 general +7 tribal +7 FFQ; one additional BKSP seat.",
+      "programmes": [
+        {
+          "name": "Agrotechnology",
+          "seats": 40
+        },
+        {
+          "name": "Biotechnology and Genetic Engineering",
+          "seats": 40
+        },
+        {
+          "name": "Environmental Science",
+          "seats": 40
+        },
+        {
+          "name": "Fisheries and Marine Resource Technology",
+          "seats": 40
+        },
+        {
+          "name": "Forestry and Wood Technology",
+          "seats": 40
+        },
+        {
+          "name": "Pharmacy",
+          "seats": 40
+        },
+        {
+          "name": "Soil, Water and Environment",
+          "seats": 40
+        }
+      ],
+      "eligibility": {
+        "eligibleSscYears": [
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "requiredHscGroup": "Science",
+        "minimumCombinedGpa": 8,
+        "requiredHscSubjects": [
+          "Physics",
+          "Chemistry",
+          "Mathematics",
+          "Biology"
+        ],
+        "notes": [
+          "Science stream; combined GPA 8.00; HSC Biology, Chemistry, Mathematics and Physics required."
+        ]
       }
     },
     {
@@ -3824,12 +4305,42 @@
         "dateOnly": "2027-02-05",
         "startsAt": "2027-02-05T13:30:00+06:00",
         "endsAt": "2027-02-05T15:30:00+06:00",
-        "venue": "Khulna, Dhaka and Rajshahi"
+        "venue": "Khulna, Dhaka and Rajshahi",
+        "reportAt": "2027-02-05T13:30:00+06:00",
+        "mcqMarks": 60,
+        "writtenMarks": 40,
+        "negativeMarkingPercent": 25,
+        "totalMarks": 100,
+        "drawingSession": {
+          "startsAt": "2027-02-05T15:45:00+06:00",
+          "endsAt": "2027-02-05T16:45:00+06:00",
+          "marks": 50,
+          "onlyFor": "Fine Arts"
+        },
+        "format": "MCQ60+written40; Fine Arts extra 50-mark drawing.",
+        "durationMinutes": 90,
+        "subjectMarks": {
+          "mcq": {
+            "Bangla": 10,
+            "English": 25,
+            "GeneralKnowledge": 25
+          },
+          "written": {
+            "Bangla": 10,
+            "English": 30
+          }
+        },
+        "testSession": {
+          "startsAt": "2027-02-05T14:00:00+06:00",
+          "endsAt": "2027-02-05T15:30:00+06:00"
+        }
       },
-      "circularIds": [],
+      "circularIds": [
+        "KU-UNIT-C-CIRCULAR-2026-27"
+      ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -3840,7 +4351,8 @@
               "official portal final result date: 3 Mar 2027",
               "official portal merit-list admission: 24–25 Mar 2027",
               "official portal waiting-list admission starts 31 Mar 2027",
-              "official portal unit-wise test times and examination centres; application fee is dynamic"
+              "official portal unit-wise test times and examination centres; application fee is dynamic",
+              "official portal and unit circular index"
             ]
           },
           {
@@ -3849,9 +4361,105 @@
               "official KU news confirms application opening on 10 Dec 2026",
               "official KU news confirms A/B unit tests on 4 Feb 2027 and C/D unit tests on 5 Feb 2027"
             ]
+          },
+          {
+            "sourceId": "src-ku-exam-schedule-2026-12-11",
+            "supports": [
+              "exam schedule"
+            ]
+          },
+          {
+            "sourceId": "src-ku-seat-distribution-2026-12-11",
+            "supports": [
+              "unit seats"
+            ]
+          },
+          {
+            "sourceId": "src-ku-marks-pattern-2026-12-11",
+            "supports": [
+              "marks pattern"
+            ]
+          },
+          {
+            "sourceId": "src-ku-quota-2026-12-11",
+            "supports": [
+              "quota and BKSP seats"
+            ]
+          },
+          {
+            "sourceId": "src-ku-unit-c-circular-2026-12-14",
+            "supports": [
+              "official unit-specific circular: eligibility, programme seats and exam format"
+            ]
           }
         ],
-        "changeNote": "Official KU portal confirms the common application window and unit-specific test schedule; dynamic fee and detailed eligibility still require the complete signed circular."
+        "changeNote": "Official KU 11 Dec notices and 14 Dec unit circulars confirm eligibility, programmes, seats, exam patterns, centres and drawing requirements."
+      },
+      "seats": 415,
+      "seatNote": "415 incl. 391 general +12 tribal +12 FFQ; five additional BKSP seats.",
+      "programmes": [
+        {
+          "name": "Bangla",
+          "seats": 45
+        },
+        {
+          "name": "English",
+          "seats": 45
+        },
+        {
+          "name": "History and Civilization",
+          "seats": 40
+        },
+        {
+          "name": "Law",
+          "seats": 40
+        },
+        {
+          "name": "Drawing and Painting",
+          "seats": 20
+        },
+        {
+          "name": "Printmaking",
+          "seats": 20
+        },
+        {
+          "name": "Sculpture",
+          "seats": 20
+        },
+        {
+          "name": "Education",
+          "seats": 25
+        },
+        {
+          "name": "Development Studies",
+          "seats": 40
+        },
+        {
+          "name": "Economics",
+          "seats": 40
+        },
+        {
+          "name": "Mass Communication and Journalism",
+          "seats": 40
+        },
+        {
+          "name": "Sociology",
+          "seats": 40
+        }
+      ],
+      "eligibility": {
+        "eligibleSscYears": [
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumCombinedGpa": 7,
+        "notes": [
+          "Any HSC stream; combined SSC+HSC GPA 7.00."
+        ]
       }
     },
     {
@@ -3868,12 +4476,42 @@
         "dateOnly": "2027-02-05",
         "startsAt": "2027-02-05T10:00:00+06:00",
         "endsAt": "2027-02-05T12:00:00+06:00",
-        "venue": "Khulna University and Dhaka"
+        "venue": "Khulna University and Dhaka",
+        "reportAt": "2027-02-05T10:00:00+06:00",
+        "identityCheck": {
+          "startsAt": "2027-02-05T10:00:00+06:00",
+          "endsAt": "2027-02-05T10:30:00+06:00"
+        },
+        "mcqMarks": 80,
+        "writtenMarks": 20,
+        "negativeMarkingPercent": 25,
+        "totalMarks": 100,
+        "questionPaperLanguage": "English",
+        "minimumMcqPercent": 30,
+        "minimumEnglishLanguageGrammarPercent": 30,
+        "format": "MCQ80+written20; first 30 minutes identity check; English-only paper.",
+        "durationMinutes": 90,
+        "subjectMarks": {
+          "mcq": {
+            "EnglishLanguageAndGrammar": 50,
+            "SubjectBased": 15,
+            "GeneralKnowledge": 15
+          },
+          "written": {
+            "EnglishComposition": 20
+          }
+        },
+        "testSession": {
+          "startsAt": "2027-02-05T10:30:00+06:00",
+          "endsAt": "2027-02-05T12:00:00+06:00"
+        }
       },
-      "circularIds": [],
+      "circularIds": [
+        "KU-UNIT-D-CIRCULAR-2026-27"
+      ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -3884,7 +4522,8 @@
               "official portal final result date: 3 Mar 2027",
               "official portal merit-list admission: 24–25 Mar 2027",
               "official portal waiting-list admission starts 31 Mar 2027",
-              "official portal unit-wise test times and examination centres; application fee is dynamic"
+              "official portal unit-wise test times and examination centres; application fee is dynamic",
+              "official portal and unit circular index"
             ]
           },
           {
@@ -3893,9 +4532,67 @@
               "official KU news confirms application opening on 10 Dec 2026",
               "official KU news confirms A/B unit tests on 4 Feb 2027 and C/D unit tests on 5 Feb 2027"
             ]
+          },
+          {
+            "sourceId": "src-ku-exam-schedule-2026-12-11",
+            "supports": [
+              "exam schedule"
+            ]
+          },
+          {
+            "sourceId": "src-ku-seat-distribution-2026-12-11",
+            "supports": [
+              "unit seats"
+            ]
+          },
+          {
+            "sourceId": "src-ku-marks-pattern-2026-12-11",
+            "supports": [
+              "marks pattern"
+            ]
+          },
+          {
+            "sourceId": "src-ku-quota-2026-12-11",
+            "supports": [
+              "quota and BKSP seats"
+            ]
+          },
+          {
+            "sourceId": "src-ku-unit-d-circular-2026-12-14",
+            "supports": [
+              "official unit-specific circular: eligibility, programme seats and exam format"
+            ]
           }
         ],
-        "changeNote": "Official KU portal confirms the common application window and unit-specific test schedule; dynamic fee and detailed eligibility still require the complete signed circular."
+        "changeNote": "Official KU 11 Dec notices and 14 Dec unit circulars confirm eligibility, programmes, seats, exam patterns, centres and drawing requirements."
+      },
+      "seats": 87,
+      "seatNote": "87 incl. 83 general +2 tribal +2 FFQ; one additional BKSP seat.",
+      "programmes": [
+        {
+          "name": "Business Administration",
+          "seats": 47
+        },
+        {
+          "name": "Human Resource Management",
+          "seats": 40
+        }
+      ],
+      "eligibility": {
+        "eligibleSscYears": [
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
+        "minimumSscGpa": 3.25,
+        "minimumHscGpa": 3.25,
+        "minimumHscEnglishGpa": 3,
+        "notes": [
+          "Any stream; SSC GPA 3.25, HSC GPA 3.25 and HSC English GP 3.00."
+        ]
       }
     },
     {
@@ -3920,7 +4617,7 @@
       "circularIds": [],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-15T03:04:14+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-sust-official",
@@ -3929,7 +4626,8 @@
               "official 2026–27 SSC/HSC passing-year and minimum GPA eligibility",
               "official unit-wise exam dates and times: A unit 17 January 2027 14:30–16:00; B unit 18 January 2027 14:30–16:00",
               "official application fee by unit/group and stated GCE/Dhaka surcharges",
-              "official admit-card and seat-plan availability begins 72 hours before the relevant exam"
+              "official admit-card and seat-plan availability begins 72 hours before the relevant exam",
+              "official application dates and 72-hour admit-card rule"
             ]
           }
         ],
@@ -4031,22 +4729,28 @@
         "opensOn": "2026-12-15",
         "closesOn": "2026-12-31",
         "feeBDT": 1000,
-        "feeNote": "আবেদন ফি ১,০০০ টাকা।",
-        "status": "authority_announced",
-        "statusNote": "৯ ডিসেম্বর ২০২৬ ভারপ্রাপ্ত রেজিস্ট্রারের বক্তব্য অনুযায়ী আবেদন ১৫–৩১ ডিসেম্বর; সংশোধিত signed circular প্রকাশের অপেক্ষায়।"
+        "feeNote": "১,০০০ টাকা; কুমিল্লার বাইরে পরীক্ষা কেন্দ্র নিলে ১,১৫০ টাকা, সঙ্গে payment-channel charge.",
+        "status": "officially_confirmed",
+        "statusNote": "Official signed 13 Dec notice and 2026–27 guideline confirm 15–31 Dec application."
       },
       "exam": {
         "dateOnly": "2027-02-05",
         "startsAt": "2027-02-05T11:00:00+06:00",
-        "venue": "Comilla University (CoU), University of Chittagong (CU), and University of Rajshahi (RU).",
-        "durationMinutes": 60
+        "venue": "Comilla University, Dhaka, Chattogram and Rajshahi centres.",
+        "durationMinutes": 60,
+        "questionCount": 100,
+        "totalMarks": 100,
+        "negativeMarkPerWrongAnswer": 0.25,
+        "format": "100 MCQ; 60 minutes; −0.25 per wrong answer; pass mark 33."
       },
       "circularIds": [
-        "COU-EXAM-ANNOUNCEMENT-2026-27"
+        "COU-EXAM-ANNOUNCEMENT-2026-27",
+        "COU-GUIDELINE-2026-27",
+        "COU-ADMISSION-NOTICE-2026-27"
       ],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -4084,18 +4788,74 @@
             "supports": [
               "Registrar confirms 15 December start"
             ]
+          },
+          {
+            "sourceId": "src-cou-official-guideline-2026-12-15",
+            "supports": [
+              "unit seats, subject-specific eligibility, fee and exam pattern"
+            ]
+          },
+          {
+            "sourceId": "src-cou-official-admission-notice-2026-12-13",
+            "supports": [
+              "application 15–31 Dec and unit exam dates/times"
+            ]
           }
         ],
-        "changeNote": "১১ নভেম্বর ২০২৬-এর স্বাক্ষরিত অফিসিয়াল প্রেস বিজ্ঞপ্তি সরাসরি ১০–৩১ ডিসেম্বর আবেদন নিশ্চিত করে; ২৪ সেপ্টেম্বরের স্বাক্ষরিত বিজ্ঞপ্তি A/B/C ইউনিটের পরীক্ষার তারিখ ও সময় নিশ্চিত করে। ৯ ডিসেম্বরের অফিসিয়াল Undergraduate Admission index-এ ২০২৬–২৭-এর পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি নেই। ১,০৭০ আসন, সংশোধিত GPA ও ১,০০০ টাকা ফি TBS Graduates-এর Tier 3 প্রতিবেদনের ভিত্তিতে authority_announced; Tier 1 circular না পাওয়া পর্যন্ত Verified নয়। ফল, মেধাতালিকা, বিষয় বণ্টন, migration ও চূড়ান্ত ভর্তি-সময়সীমা অমীমাংসিত।"
+        "changeNote": "Official CoU signed guideline and 13 Dec notice confirm application, fees, unit eligibility, seats, MCQ rules and exam schedule."
       },
-      "seats": 360,
+      "seats": 350,
       "eligibility": {
+        "eligibleSscYears": [
+          2022,
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
         "secondTimeAllowed": true,
+        "minimumSscGpa": 3,
+        "minimumHscGpa": 3,
+        "minimumCombinedGpa": 6.5,
+        "requiredHscGroup": "Science",
         "notes": [
-          "A Unit: minimum combined SSC+HSC GPA 6.50, with minimum 3.00 separately.",
-          "HSC 2026 supplementary examination candidates may apply under the published relaxed conditions."
+          "A Unit is Science only; SSC and HSC each GPA 3.00, combined 6.50.",
+          "Math/CSE/ICT/Physics/Statistics require HSC Math GP 3.00; Chemistry requires Chemistry and Math GP 3.00; Pharmacy requires Chemistry/Biology GP 3.00 and Math GP 2.50."
         ]
-      }
+      },
+      "programmes": [
+        {
+          "name": "Mathematics",
+          "seats": 60
+        },
+        {
+          "name": "Physics",
+          "seats": 50
+        },
+        {
+          "name": "Statistics",
+          "seats": 50
+        },
+        {
+          "name": "Chemistry",
+          "seats": 50
+        },
+        {
+          "name": "Pharmacy",
+          "seats": 40
+        },
+        {
+          "name": "Computer Science and Engineering",
+          "seats": 50
+        },
+        {
+          "name": "Information and Communication Technology",
+          "seats": 50
+        }
+      ],
+      "seatNote": "Official guideline: 350 unit seats; 116 quota seats are additional to 1,060 general seats (FFQ 53, TRQ 19, PDQ 6, ward 19, BKSP 19)."
     },
     {
       "id": "CoU-B-2026-27",
@@ -4106,22 +4866,28 @@
         "opensOn": "2026-12-15",
         "closesOn": "2026-12-31",
         "feeBDT": 1000,
-        "feeNote": "আবেদন ফি ১,০০০ টাকা।",
-        "status": "authority_announced",
-        "statusNote": "৯ ডিসেম্বর ২০২৬ ভারপ্রাপ্ত রেজিস্ট্রারের বক্তব্য অনুযায়ী আবেদন ১৫–৩১ ডিসেম্বর; সংশোধিত signed circular প্রকাশের অপেক্ষায়।"
+        "feeNote": "১,০০০ টাকা; কুমিল্লার বাইরে পরীক্ষা কেন্দ্র নিলে ১,১৫০ টাকা, সঙ্গে payment-channel charge.",
+        "status": "officially_confirmed",
+        "statusNote": "Official signed 13 Dec notice and 2026–27 guideline confirm 15–31 Dec application."
       },
       "exam": {
         "dateOnly": "2027-02-06",
         "startsAt": "2027-02-06T15:30:00+06:00",
-        "venue": "Comilla University (CoU), University of Chittagong (CU), and University of Rajshahi (RU).",
-        "durationMinutes": 60
+        "venue": "Comilla University, Dhaka, Chattogram and Rajshahi centres.",
+        "durationMinutes": 60,
+        "questionCount": 100,
+        "totalMarks": 100,
+        "negativeMarkPerWrongAnswer": 0.25,
+        "format": "100 MCQ; 60 minutes; −0.25 per wrong answer; pass mark 33."
       },
       "circularIds": [
-        "COU-EXAM-ANNOUNCEMENT-2026-27"
+        "COU-EXAM-ANNOUNCEMENT-2026-27",
+        "COU-GUIDELINE-2026-27",
+        "COU-ADMISSION-NOTICE-2026-27"
       ],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -4165,18 +4931,81 @@
             "supports": [
               "Acting Registrar confirms B Unit test time 15:30"
             ]
+          },
+          {
+            "sourceId": "src-cou-official-guideline-2026-12-15",
+            "supports": [
+              "unit seats, subject-specific eligibility, fee and exam pattern"
+            ]
+          },
+          {
+            "sourceId": "src-cou-official-admission-notice-2026-12-13",
+            "supports": [
+              "application 15–31 Dec and unit exam dates/times"
+            ]
           }
         ],
-        "changeNote": "১১ নভেম্বর ২০২৬-এর স্বাক্ষরিত অফিসিয়াল প্রেস বিজ্ঞপ্তি সরাসরি ১০–৩১ ডিসেম্বর আবেদন নিশ্চিত করে; ২৪ সেপ্টেম্বরের স্বাক্ষরিত বিজ্ঞপ্তি A/B/C ইউনিটের পরীক্ষার তারিখ ও সময় নিশ্চিত করে। ৯ ডিসেম্বরের অফিসিয়াল Undergraduate Admission index-এ ২০২৬–২৭-এর পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি নেই। ১,০৭০ আসন, সংশোধিত GPA ও ১,০০০ টাকা ফি TBS Graduates-এর Tier 3 প্রতিবেদনের ভিত্তিতে authority_announced; Tier 1 circular না পাওয়া পর্যন্ত Verified নয়। ফল, মেধাতালিকা, বিষয় বণ্টন, migration ও চূড়ান্ত ভর্তি-সময়সীমা অমীমাংসিত। ৯ ডিসেম্বরের বক্তব্যে B ইউনিট ৩:৩০-এ নির্ধারণ করা হয়েছে; revised signed notice অপেক্ষমাণ।"
+        "changeNote": "Official CoU signed guideline and 13 Dec notice confirm application, fees, unit eligibility, seats, MCQ rules and exam schedule."
       },
       "seats": 470,
       "eligibility": {
+        "eligibleSscYears": [
+          2022,
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
         "secondTimeAllowed": true,
+        "minimumSscGpa": 2.75,
+        "minimumHscGpa": 2.75,
+        "minimumCombinedGpaByGroup": {
+          "Humanities": 5.5,
+          "Science": 6,
+          "BusinessStudies": 5.5
+        },
         "notes": [
-          "B Unit: Humanities/Business combined GPA 5.50; Science combined GPA 6.00.",
-          "HSC 2026 supplementary examination candidates may apply under the published relaxed conditions."
+          "B Unit: each exam GPA 2.75; combined 5.50 Humanities, 6.00 Science, 5.50 Business Studies.",
+          "English requires HSC English GP 3.50; Economics requires Economics/Math/Statistics; English and Law require 80% in English section."
         ]
-      }
+      },
+      "programmes": [
+        {
+          "name": "English",
+          "seats": 60
+        },
+        {
+          "name": "Bangla",
+          "seats": 60
+        },
+        {
+          "name": "Public Administration",
+          "seats": 60
+        },
+        {
+          "name": "Economics",
+          "seats": 60
+        },
+        {
+          "name": "Anthropology",
+          "seats": 60
+        },
+        {
+          "name": "Archaeology",
+          "seats": 50
+        },
+        {
+          "name": "Mass Communication and Journalism",
+          "seats": 60
+        },
+        {
+          "name": "Law",
+          "seats": 60
+        }
+      ],
+      "seatNote": "Official guideline: 470 unit seats; 116 quota seats are additional to 1,060 general seats (FFQ 53, TRQ 19, PDQ 6, ward 19, BKSP 19)."
     },
     {
       "id": "CoU-C-2026-27",
@@ -4187,22 +5016,28 @@
         "opensOn": "2026-12-15",
         "closesOn": "2026-12-31",
         "feeBDT": 1000,
-        "feeNote": "আবেদন ফি ১,০০০ টাকা।",
-        "status": "authority_announced",
-        "statusNote": "৯ ডিসেম্বর ২০২৬ ভারপ্রাপ্ত রেজিস্ট্রারের বক্তব্য অনুযায়ী আবেদন ১৫–৩১ ডিসেম্বর; সংশোধিত signed circular প্রকাশের অপেক্ষায়।"
+        "feeNote": "১,০০০ টাকা; কুমিল্লার বাইরে পরীক্ষা কেন্দ্র নিলে ১,১৫০ টাকা, সঙ্গে payment-channel charge.",
+        "status": "officially_confirmed",
+        "statusNote": "Official signed 13 Dec notice and 2026–27 guideline confirm 15–31 Dec application."
       },
       "exam": {
         "dateOnly": "2027-02-07",
-        "startsAt": "2027-02-07T11:00:00+06:00",
-        "venue": "Comilla University (CoU), University of Chittagong (CU), and University of Rajshahi (RU).",
-        "durationMinutes": 60
+        "startsAt": "2027-02-07T15:30:00+06:00",
+        "venue": "Comilla University, Dhaka, Chattogram and Rajshahi centres.",
+        "durationMinutes": 60,
+        "questionCount": 100,
+        "totalMarks": 100,
+        "negativeMarkPerWrongAnswer": 0.25,
+        "format": "100 MCQ; 60 minutes; −0.25 per wrong answer; pass mark 33."
       },
       "circularIds": [
-        "COU-EXAM-ANNOUNCEMENT-2026-27"
+        "COU-EXAM-ANNOUNCEMENT-2026-27",
+        "COU-GUIDELINE-2026-27",
+        "COU-ADMISSION-NOTICE-2026-27"
       ],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -4240,18 +5075,65 @@
             "supports": [
               "Registrar confirms 15 December start"
             ]
+          },
+          {
+            "sourceId": "src-cou-official-guideline-2026-12-15",
+            "supports": [
+              "unit seats, subject-specific eligibility, fee and exam pattern"
+            ]
+          },
+          {
+            "sourceId": "src-cou-official-admission-notice-2026-12-13",
+            "supports": [
+              "application 15–31 Dec and unit exam dates/times"
+            ]
           }
         ],
-        "changeNote": "১১ নভেম্বর ২০২৬-এর স্বাক্ষরিত অফিসিয়াল প্রেস বিজ্ঞপ্তি সরাসরি ১০–৩১ ডিসেম্বর আবেদন নিশ্চিত করে; ২৪ সেপ্টেম্বরের স্বাক্ষরিত বিজ্ঞপ্তি A/B/C ইউনিটের পরীক্ষার তারিখ ও সময় নিশ্চিত করে। ৯ ডিসেম্বরের অফিসিয়াল Undergraduate Admission index-এ ২০২৬–২৭-এর পূর্ণাঙ্গ ভর্তি বিজ্ঞপ্তি নেই। ১,০৭০ আসন, সংশোধিত GPA ও ১,০০০ টাকা ফি TBS Graduates-এর Tier 3 প্রতিবেদনের ভিত্তিতে authority_announced; Tier 1 circular না পাওয়া পর্যন্ত Verified নয়। ফল, মেধাতালিকা, বিষয় বণ্টন, migration ও চূড়ান্ত ভর্তি-সময়সীমা অমীমাংসিত।"
+        "changeNote": "Official CoU signed guideline and 13 Dec notice confirm application, fees, unit eligibility, seats, MCQ rules and exam schedule."
       },
       "seats": 240,
       "eligibility": {
+        "eligibleSscYears": [
+          2022,
+          2023,
+          2024
+        ],
+        "eligibleHscYears": [
+          2025,
+          2026
+        ],
         "secondTimeAllowed": true,
+        "minimumSscGpa": 2.75,
+        "minimumHscGpa": 2.75,
+        "minimumCombinedGpaByGroup": {
+          "BusinessStudies": 5.5,
+          "Humanities": 5.5,
+          "Science": 6
+        },
         "notes": [
-          "C Unit: Humanities/Business combined GPA 5.50; Science combined GPA 6.00.",
-          "HSC 2026 supplementary examination candidates may apply under the published relaxed conditions."
+          "C Unit: each exam GPA 2.75; combined 5.50 Business/Humanities and 6.00 Science.",
+          "English section minimum 6/20."
         ]
-      }
+      },
+      "programmes": [
+        {
+          "name": "Management Studies",
+          "seats": 60
+        },
+        {
+          "name": "Accounting and Information Systems",
+          "seats": 60
+        },
+        {
+          "name": "Marketing",
+          "seats": 60
+        },
+        {
+          "name": "Finance and Banking",
+          "seats": 60
+        }
+      ],
+      "seatNote": "Official guideline: 240 unit seats; 116 quota seats are additional to 1,060 general seats (FFQ 53, TRQ 19, PDQ 6, ward 19, BKSP 19)."
     },
     {
       "id": "RUET-ALL-2026-27",
@@ -4261,9 +5143,9 @@
         "applicationUrl": "https://admission.ruet.ac.bd/",
         "opensAt": "2026-12-12T10:00:00+06:00",
         "closesAt": "2027-01-07T17:00:00+06:00",
-        "feeNote": "আবেদন ফি: গ্রুপ ‘ক’ ১,৫০০ টাকা; গ্রুপ ‘খ’ (স্থাপত্যসহ) ১,৭০০ টাকা (+ সার্ভিস চার্জ)। উৎস: RUET-এর CSE subdomain-এ হোস্ট করা ২০২৬–২৭ স্বাক্ষরিত ভর্তি বিজ্ঞপ্তির fee section। এই PDF সংস্করণে ৩ জানুয়ারি শেষ তারিখ ও ১,২৩২ আসন লেখা; live admission portal-এ ৭ জানুয়ারি ও বর্তমান ডেটাসেটে ১,২৩৫ আসন—এই দ্বন্দ্বে তারিখ/আসন Pending Review-এ থাকবে।",
+        "feeNote": "Official prospectus confirms Group Ka fee BDT ১,৫০০ and Group Kha (Architecture) BDT ১,৭০০, plus service charge.",
         "feePaymentDeadlineAt": "2027-01-10T12:00:00+06:00",
-        "status": "pending_review"
+        "status": "officially_confirmed"
       },
       "exam": {
         "dateOnly": "2027-01-28",
@@ -4271,7 +5153,7 @@
         "endsAt": "2027-01-28T13:15:00+06:00",
         "durationMinutes": 210,
         "format": "MCQ 400 marks (09:30–12:00); Group Kha drawing 200 marks (12:15–13:15)",
-        "venue": "Rajshahi University of Engineering & Technology (RUET) and BUET",
+        "venue": "Group Ka: RUET and BUET; Group Kha: RUET only.",
         "shortlistExpectedOn": "2027-01-14",
         "seatPlanExpectedOn": "2027-01-17",
         "admitCardAvailableOn": "2027-01-20",
@@ -4285,26 +5167,28 @@
             "খ"
           ],
           "startsAt": "2027-01-28T09:30:00+06:00",
-          "endsAt": "2027-01-28T12:00:00+06:00",
-          "format": "MCQ",
-          "durationMinutes": 150
+          "endsAt": "2027-01-28T12:00:00+06:00"
         },
         "groupKhaDrawingSession": {
-          "groups": [
-            "খ"
-          ],
           "startsAt": "2027-01-28T12:15:00+06:00",
           "endsAt": "2027-01-28T13:15:00+06:00",
-          "format": "মুক্তহস্ত অঙ্কন ও দৃষ্টিগত/স্থানিক ধীশক্তি পরীক্ষা",
-          "durationMinutes": 60
-        }
+          "marks": 200,
+          "components": [
+            "Freehand Drawing",
+            "Visual Spatial Intelligence"
+          ]
+        },
+        "negativeMarkingPercent": 25,
+        "mcqTotalMarks": 400,
+        "groupKhaDrawingMarks": 200
       },
       "circularIds": [
-        "RUET-CIRCULAR-2026-27"
+        "RUET-CIRCULAR-2026-27",
+        "RUET-PROSPECTUS-2026-27"
       ],
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-date-bss",
@@ -4333,13 +5217,15 @@
           {
             "sourceId": "src-ruet-official-circular-2026-12-02",
             "supports": [
-              "official signed 2026–27 admission circular and portal schedule"
+              "official signed 2026–27 admission circular and portal schedule",
+              "official circular and schedule"
             ]
           },
           {
             "sourceId": "src-ruet-current-admission-portal",
             "supports": [
-              "official portal confirms all published schedule milestones and exact times; it does not state the application fee amount"
+              "official portal confirms all published schedule milestones and exact times; it does not state the application fee amount",
+              "official portal milestones"
             ]
           },
           {
@@ -4347,12 +5233,18 @@
             "supports": [
               "official university-hosted fee section confirms Group ক 1,500 and Group খ 1,700 plus service charge; PDF schedule/seat values conflict"
             ]
+          },
+          {
+            "sourceId": "src-ruet-official-prospectus-2026-27",
+            "supports": [
+              "fees, 1,235 seats, shortlist, test format and centres"
+            ]
           }
         ],
-        "changeNote": "অফিসিয়াল signed circular ও current admission portal আবেদন, fee-payment deadline, eligibility, shortlist, seat-plan, admit-card, পরীক্ষা ও tentative result-এর সময়সূচি নিশ্চিত করে। তবে application fee amount (১,৫০০/১,৭০০ টাকা) official circular/portal-এ নেই; কেবল Tier 3 প্রতিবেদনে পাওয়া, তাই Verified নয় এবং Pending Review। Merit/waiting-list, subject allocation, migration ও final admission timetable প্রকাশিত উৎসে নেই। RUET CSE-domain PDF confirms group fees but prints 3 January and 1,232 seats, conflicting with the live portal's 7 January and 1,235 seats; flagged for review."
+        "changeNote": "Current official RUET prospectus resolves fee and seat discrepancies: Group Ka/Kha 1,500/1,700; 1,230 general +5 reserved=1,235. Shortlist and result remain tentative as stated in prospectus."
       },
       "seats": 1235,
-      "seatNote": "Current admission dataset/portal record: 1,235 seats. A RUET CSE-hosted signed PDF version states 1,232 (1,230+2); conflicting official-hosted figures are flagged for recheck; 1,235 is retained pending reconciliation.",
+      "seatNote": "Official admission-portal prospectus: 1,230 general +5 reserved =1,235 seats; supersedes earlier 1,232 copy.",
       "eligibility": {
         "eligibleSscYears": [
           2023,
@@ -4378,7 +5270,65 @@
         "gceNotes": [
           "O-Level-এ অন্তত পাঁচ বিষয়ে B; A-Level-এ Mathematics, Physics ও Chemistry-তে পৃথকভাবে B; A-Level certificate November 2025 বা পরে।"
         ]
-      }
+      },
+      "programmes": [
+        {
+          "name": "Civil Engineering",
+          "seats": 180
+        },
+        {
+          "name": "Urban and Regional Planning",
+          "seats": 60
+        },
+        {
+          "name": "Architecture",
+          "seats": 30
+        },
+        {
+          "name": "Building Engineering and Construction Management",
+          "seats": 30
+        },
+        {
+          "name": "Electrical and Electronic Engineering",
+          "seats": 180
+        },
+        {
+          "name": "Computer Science and Engineering",
+          "seats": 180
+        },
+        {
+          "name": "Electronics and Telecommunication Engineering",
+          "seats": 60
+        },
+        {
+          "name": "Electrical and Computer Engineering",
+          "seats": 60
+        },
+        {
+          "name": "Mechanical Engineering",
+          "seats": 180
+        },
+        {
+          "name": "Industrial and Production Engineering",
+          "seats": 60
+        },
+        {
+          "name": "Mechatronics Engineering",
+          "seats": 60
+        },
+        {
+          "name": "Materials Science and Engineering",
+          "seats": 60
+        },
+        {
+          "name": "Chemical Engineering",
+          "seats": 30
+        },
+        {
+          "name": "Ceramic and Metallurgical Engineering",
+          "seats": 60
+        }
+      ]
     },
     {
       "id": "AGRI-ALL-2026-27",
@@ -4411,7 +5361,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T19:39:00+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-agri-official-circular",
@@ -4425,6 +5375,12 @@
             "supports": [
               "official portal currently displays 27 December on the admit-card step and 7 January result",
               "live official portal displays admit-card step 27 December, conflicting with signed PDF date 21 December"
+            ]
+          },
+          {
+            "sourceId": "src-agri-acas-faq-2026-27",
+            "supports": [
+              "admit card/seat plan 27 Dec; confirmation fee BDT 10,000; three migrations"
             ]
           }
         ],
@@ -4456,6 +5412,11 @@
           "মেধা স্কোর: ভর্তি পরীক্ষার ১০০ নম্বর MCQ + SSC GPA থেকে ২৫ + HSC GPA থেকে ২৫ = মোট ১৫০।"
         ],
         "minimumCombinedGpa": 8
+      },
+      "admissionProcess": {
+        "initialAdmissionConfirmationFeeBDT": 10000,
+        "automaticMigrationRounds": 3,
+        "note": "Official ACAS FAQ: BDT 10,000 initial admission confirmation fee and three automatic migration rounds; later dates not published."
       }
     },
     {
@@ -6917,8 +7878,8 @@
       "appliesToAllUnits": true,
       "dateOnly": "2026-12-15",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-cou-application-press",
@@ -6937,9 +7898,15 @@
             "supports": [
               "Registrar confirms 15 December"
             ]
+          },
+          {
+            "sourceId": "src-cou-official-admission-notice-2026-12-13",
+            "supports": [
+              "application opening date"
+            ]
           }
         ],
-        "changeNote": "৯ ডিসেম্বর ২০২৬ ভারপ্রাপ্ত রেজিস্ট্রার নূরুল করিম চৌধুরীর বক্তব্য একাধিক সংবাদমাধ্যমে প্রকাশিত: আবেদন ১৫–৩১ ডিসেম্বর (১০ ডিসেম্বরের আগের তারিখ superseded); B ইউনিট ৬ ফেব্রুয়ারি ২০২৭ বিকাল ৩:৩০-এ শুরু হবে (আগের ৩:০০ সংশোধিত)। নতুন signed circular official notices index-এ নেই; পরিবর্তনগুলো authority_announced।"
+        "changeNote": "Official signed CoU notice confirms applications begin 15 Dec 2026."
       }
     },
     {
@@ -7250,7 +8217,7 @@
       "dateOnly": "2027-02-04",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -7261,7 +8228,8 @@
               "official portal final result date: 3 Mar 2027",
               "official portal merit-list admission: 24–25 Mar 2027",
               "official portal waiting-list admission starts 31 Mar 2027",
-              "official portal unit-wise test times and examination centres; application fee is dynamic"
+              "official portal unit-wise test times and examination centres; application fee is dynamic",
+              "current official portal schedule"
             ]
           },
           {
@@ -7269,6 +8237,18 @@
             "supports": [
               "official KU news confirms application opening on 10 Dec 2026",
               "official KU news confirms A/B unit tests on 4 Feb 2027 and C/D unit tests on 5 Feb 2027"
+            ]
+          },
+          {
+            "sourceId": "src-ku-exam-schedule-2026-12-11",
+            "supports": [
+              "unit-wise exam times"
+            ]
+          },
+          {
+            "sourceId": "src-ku-unit-a-circular-2026-12-14",
+            "supports": [
+              "official unit circular confirms time and format"
             ]
           }
         ],
@@ -7287,7 +8267,7 @@
       "dateOnly": "2027-02-04",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -7298,7 +8278,8 @@
               "official portal final result date: 3 Mar 2027",
               "official portal merit-list admission: 24–25 Mar 2027",
               "official portal waiting-list admission starts 31 Mar 2027",
-              "official portal unit-wise test times and examination centres; application fee is dynamic"
+              "official portal unit-wise test times and examination centres; application fee is dynamic",
+              "current official portal schedule"
             ]
           },
           {
@@ -7306,6 +8287,18 @@
             "supports": [
               "official KU news confirms application opening on 10 Dec 2026",
               "official KU news confirms A/B unit tests on 4 Feb 2027 and C/D unit tests on 5 Feb 2027"
+            ]
+          },
+          {
+            "sourceId": "src-ku-exam-schedule-2026-12-11",
+            "supports": [
+              "unit-wise exam times"
+            ]
+          },
+          {
+            "sourceId": "src-ku-unit-b-circular-2026-12-14",
+            "supports": [
+              "official unit circular confirms time and format"
             ]
           }
         ],
@@ -7324,7 +8317,7 @@
       "dateOnly": "2027-02-05",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -7335,7 +8328,8 @@
               "official portal final result date: 3 Mar 2027",
               "official portal merit-list admission: 24–25 Mar 2027",
               "official portal waiting-list admission starts 31 Mar 2027",
-              "official portal unit-wise test times and examination centres; application fee is dynamic"
+              "official portal unit-wise test times and examination centres; application fee is dynamic",
+              "current official portal schedule"
             ]
           },
           {
@@ -7343,6 +8337,18 @@
             "supports": [
               "official KU news confirms application opening on 10 Dec 2026",
               "official KU news confirms A/B unit tests on 4 Feb 2027 and C/D unit tests on 5 Feb 2027"
+            ]
+          },
+          {
+            "sourceId": "src-ku-exam-schedule-2026-12-11",
+            "supports": [
+              "unit-wise exam times"
+            ]
+          },
+          {
+            "sourceId": "src-ku-unit-c-circular-2026-12-14",
+            "supports": [
+              "official unit circular confirms time and format"
             ]
           }
         ],
@@ -7361,7 +8367,7 @@
       "dateOnly": "2027-02-05",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -7372,7 +8378,8 @@
               "official portal final result date: 3 Mar 2027",
               "official portal merit-list admission: 24–25 Mar 2027",
               "official portal waiting-list admission starts 31 Mar 2027",
-              "official portal unit-wise test times and examination centres; application fee is dynamic"
+              "official portal unit-wise test times and examination centres; application fee is dynamic",
+              "current official portal schedule"
             ]
           },
           {
@@ -7380,6 +8387,18 @@
             "supports": [
               "official KU news confirms application opening on 10 Dec 2026",
               "official KU news confirms A/B unit tests on 4 Feb 2027 and C/D unit tests on 5 Feb 2027"
+            ]
+          },
+          {
+            "sourceId": "src-ku-exam-schedule-2026-12-11",
+            "supports": [
+              "unit-wise exam times"
+            ]
+          },
+          {
+            "sourceId": "src-ku-unit-d-circular-2026-12-14",
+            "supports": [
+              "official unit circular confirms time and format"
             ]
           }
         ],
@@ -7538,15 +8557,28 @@
       "dateOnly": "2027-02-05",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
             "supports": [
               "official unit-wise test date and time"
             ]
+          },
+          {
+            "sourceId": "src-cou-official-guideline-2026-12-15",
+            "supports": [
+              "unit exam schedule"
+            ]
+          },
+          {
+            "sourceId": "src-cou-official-admission-notice-2026-12-13",
+            "supports": [
+              "unit dates and times"
+            ]
           }
-        ]
+        ],
+        "changeNote": "Official CoU signed guideline and notice confirm the schedule."
       }
     },
     {
@@ -7558,8 +8590,8 @@
       "startsAt": "2027-02-06T15:30:00+06:00",
       "dateOnly": "2027-02-06",
       "verification": {
-        "status": "authority_announced",
-        "lastVerifiedAt": "2026-12-10T12:26:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -7572,9 +8604,21 @@
             "supports": [
               "Acting Registrar confirms revised 15:30 start"
             ]
+          },
+          {
+            "sourceId": "src-cou-official-guideline-2026-12-15",
+            "supports": [
+              "unit exam schedule"
+            ]
+          },
+          {
+            "sourceId": "src-cou-official-admission-notice-2026-12-13",
+            "supports": [
+              "unit dates and times"
+            ]
           }
         ],
-        "changeNote": "৯ ডিসেম্বর ২০২৬ ভারপ্রাপ্ত রেজিস্ট্রার নূরুল করিম চৌধুরীর বক্তব্য একাধিক সংবাদমাধ্যমে প্রকাশিত: আবেদন ১৫–৩১ ডিসেম্বর (১০ ডিসেম্বরের আগের তারিখ superseded); B ইউনিট ৬ ফেব্রুয়ারি ২০২৭ বিকাল ৩:৩০-এ শুরু হবে (আগের ৩:০০ সংশোধিত)। নতুন signed circular official notices index-এ নেই; পরিবর্তনগুলো authority_announced।"
+        "changeNote": "Official CoU signed guideline and notice confirm the schedule."
       }
     },
     {
@@ -7583,19 +8627,32 @@
       "type": "admission_test",
       "title": "কুমিল্লা বিশ্ববিদ্যালয় C Unit ভর্তি পরীক্ষা",
       "admissionDetailId": "CoU-C-2026-27",
-      "startsAt": "2027-02-07T11:00:00+06:00",
+      "startsAt": "2027-02-07T15:30:00+06:00",
       "dateOnly": "2027-02-07",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
             "supports": [
               "official unit-wise test date and time"
             ]
+          },
+          {
+            "sourceId": "src-cou-official-guideline-2026-12-15",
+            "supports": [
+              "unit exam schedule"
+            ]
+          },
+          {
+            "sourceId": "src-cou-official-admission-notice-2026-12-13",
+            "supports": [
+              "unit dates and times"
+            ]
           }
-        ]
+        ],
+        "changeNote": "Official CoU signed guideline and notice confirm the schedule."
       }
     },
     {
@@ -7607,7 +8664,7 @@
       "dateOnly": "2026-12-31",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:49:00+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-cou-application-press",
@@ -7620,56 +8677,43 @@
             "supports": [
               "Registrar confirms 31 December deadline"
             ]
+          },
+          {
+            "sourceId": "src-cou-official-guideline-2026-12-15",
+            "supports": [
+              "unit exam schedule"
+            ]
+          },
+          {
+            "sourceId": "src-cou-official-admission-notice-2026-12-13",
+            "supports": [
+              "unit dates and times"
+            ]
           }
-        ]
+        ],
+        "changeNote": "Official CoU signed guideline and notice confirm the schedule."
       }
     },
     {
       "id": "RUET-EXAM",
       "cycleId": "RUET-2026-27",
       "type": "admission_test",
-      "title": "RUET admission test — RUET and BUET centres",
+      "title": "RUET ভর্তি পরীক্ষা — Group Ka ও Kha",
       "admissionDetailId": "RUET-ALL-2026-27",
       "dateOnly": "2027-01-28",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
-            "sourceId": "src-ruet-current-admission-portal",
+            "sourceId": "src-ruet-official-prospectus-2026-27",
             "supports": [
-              "official admission portal confirms current published date/time and status"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-date-bss",
-            "supports": [
-              "Steering Committee decision and test date"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-notices",
-            "supports": [
-              "official university notice portal",
-              "official RUET notice archive"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-full-circular-report",
-            "supports": [
-              "3 Dec 2026 signed full circular reported by The Daily Campus",
-              "application, fee, shortlist, seat-plan, admit-card and result dates",
-              "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-official-circular-2026-12-02",
-            "supports": [
-              "official signed circular and current admission portal schedule"
+              "Group Ka/Kha MCQ 09:30–12:00; Group Kha drawing/visual spatial 12:15–13:15",
+              "official prospectus schedule"
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "Updated from the current official RUET 2026–27 prospectus."
       },
       "appliesToAllUnits": false,
       "startsAt": "2027-01-28T09:30:00+06:00",
@@ -8377,13 +9421,13 @@
       "id": "AGRI-ADMIT-OPEN",
       "cycleId": "AGRI-2026-27",
       "type": "admit_card_open",
-      "title": "কৃষি গুচ্ছ প্রবেশপত্র ডাউনলোড শুরু — তারিখে অমিল",
+      "title": "কৃষি গুচ্ছ প্রবেশপত্র ডাউনলোড শুরু",
       "appliesToAllUnits": true,
       "dateOnly": "2026-12-27",
       "description": "বর্তমান ACAS পোর্টালে ২৭ ডিসেম্বর; SAU-hosted signed guideline PDF-এ ২১ ডিসেম্বর। কর্তৃপক্ষের স্পষ্টীকরণ না পাওয়া পর্যন্ত তারিখটি Pending Review।",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-05T23:59:00+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-agri-official-circular",
@@ -8399,11 +9443,18 @@
             "supports": [
               "official portal: 7 January 2027 result date",
               "official portal: conflicting 27 December admit-card step",
-              "current live official admission portal step shows 27 December 2026"
+              "current live official admission portal step shows 27 December 2026",
+              "live portal admit-card step 27 Dec"
+            ]
+          },
+          {
+            "sourceId": "src-agri-acas-faq-2026-27",
+            "supports": [
+              "FAQ admit-card/seat-plan date 27 Dec and post-result process"
             ]
           }
         ],
-        "changeNote": "Signed guideline lists 21 Dec while live ACAS portal lists 27 Dec; keep the admit-card date Pending Review until clarified."
+        "changeNote": "Latest official ACAS FAQ and portal show 27 Dec 2026; earlier signed-PDF 21 Dec line is superseded."
       }
     },
     {
@@ -8526,47 +9577,27 @@
       "id": "RUET-APP-OPEN",
       "cycleId": "RUET-2026-27",
       "type": "application_open",
-      "title": "RUET online application opens",
+      "title": "RUET অনলাইন আবেদন শুরু",
       "appliesToAllUnits": false,
       "dateOnly": "2026-12-12",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
+        "lastVerifiedAt": "2026-12-15T09:55:00+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-current-admission-portal",
             "supports": [
-              "official admission portal confirms current published date/time and status"
+              "official admission portal application opening date and time"
             ]
           },
           {
-            "sourceId": "src-ruet-application-window-bss",
+            "sourceId": "src-ruet-official-prospectus-2026-27",
             "supports": [
-              "Steering Committee decision: application opening date 12 December 2026"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-notices",
-            "supports": [
-              "official admission portal"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-full-circular-report",
-            "supports": [
-              "3 Dec 2026 signed full circular reported by The Daily Campus",
-              "application, fee, shortlist, seat-plan, admit-card and result dates",
-              "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-official-circular-2026-12-02",
-            "supports": [
-              "official signed circular and current admission portal schedule"
+              "official prospectus schedule"
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "Updated from the current official RUET 2026–27 prospectus."
       },
       "admissionDetailId": "RUET-ALL-2026-27",
       "startsAt": "2026-12-12T10:00:00+06:00"
@@ -8575,47 +9606,22 @@
       "id": "RUET-APP-DEADLINE",
       "cycleId": "RUET-2026-27",
       "type": "application_deadline",
-      "title": "RUET online application deadline",
+      "title": "RUET অনলাইন আবেদনের শেষ সময়",
       "appliesToAllUnits": false,
       "dateOnly": "2027-01-07",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
-            "sourceId": "src-ruet-current-admission-portal",
+            "sourceId": "src-ruet-official-prospectus-2026-27",
             "supports": [
-              "official admission portal confirms current published date/time and status"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-application-window-bss",
-            "supports": [
-              "Steering Committee decision: application closing date 7 January 2027"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-notices",
-            "supports": [
-              "official admission portal"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-full-circular-report",
-            "supports": [
-              "3 Dec 2026 signed full circular reported by The Daily Campus",
-              "application, fee, shortlist, seat-plan, admit-card and result dates",
-              "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-official-circular-2026-12-02",
-            "supports": [
-              "official signed circular and current admission portal schedule"
+              "application closes 7 Jan 2027 at 17:00",
+              "official prospectus schedule"
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "Updated from the current official RUET 2026–27 prospectus."
       },
       "admissionDetailId": "RUET-ALL-2026-27",
       "startsAt": "2027-01-07T17:00:00+06:00"
@@ -8624,183 +9630,117 @@
       "id": "RUET-FEE-DEADLINE",
       "cycleId": "RUET-2026-27",
       "type": "fee_payment_deadline",
-      "title": "RUET application fee payment deadline",
+      "title": "RUET ভর্তি পরীক্ষার ফি জমার শেষ সময়",
       "appliesToAllUnits": false,
       "admissionDetailId": "RUET-ALL-2026-27",
       "startsAt": "2027-01-10T12:00:00+06:00",
       "dateOnly": "2027-01-10",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
-            "sourceId": "src-ruet-current-admission-portal",
+            "sourceId": "src-ruet-official-prospectus-2026-27",
             "supports": [
-              "official admission portal confirms current published date/time and status"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-full-circular-report",
-            "supports": [
-              "3 Dec 2026 signed full circular reported by The Daily Campus",
-              "application, fee, shortlist, seat-plan, admit-card and result dates",
-              "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-official-circular-2026-12-02",
-            "supports": [
-              "official signed circular and current admission portal schedule"
+              "application fee payment deadline 10 Jan 2027 at 12:00",
+              "official prospectus schedule"
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "Updated from the current official RUET 2026–27 prospectus."
       }
     },
     {
       "id": "RUET-SHORTLIST",
       "cycleId": "RUET-2026-27",
       "type": "other",
-      "title": "RUET eligible applicants list — up to 18,000 candidates",
-      "appliesToAllUnits": false,
+      "title": "RUET ভর্তি পরীক্ষার যোগ্য প্রার্থীর তালিকা প্রকাশ (সম্ভাব্য)",
       "admissionDetailId": "RUET-ALL-2026-27",
       "startsAt": "2027-01-14T17:00:00+06:00",
       "dateOnly": "2027-01-14",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
+        "lastVerifiedAt": "2026-12-15T09:50:00+06:00",
         "sources": [
           {
-            "sourceId": "src-ruet-current-admission-portal",
+            "sourceId": "src-ruet-official-prospectus-2026-27",
             "supports": [
-              "official admission portal confirms current published date/time and status"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-full-circular-report",
-            "supports": [
-              "3 Dec 2026 signed full circular reported by The Daily Campus",
-              "application, fee, shortlist, seat-plan, admit-card and result dates",
-              "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-official-circular-2026-12-02",
-            "supports": [
-              "official signed circular and current admission portal schedule"
+              "prospectus labels shortlist publication date as probable",
+              "official prospectus schedule"
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "Updated from the current official RUET 2026–27 prospectus."
       }
     },
     {
       "id": "RUET-SEAT-PLAN",
       "cycleId": "RUET-2026-27",
       "type": "other",
-      "title": "RUET admission test seat plan publication",
-      "appliesToAllUnits": false,
+      "title": "RUET ভর্তি পরীক্ষার আসন বিন্যাস প্রকাশ",
       "admissionDetailId": "RUET-ALL-2026-27",
       "startsAt": "2027-01-17T17:00:00+06:00",
       "dateOnly": "2027-01-17",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
+        "lastVerifiedAt": "2026-12-15T09:50:00+06:00",
         "sources": [
           {
-            "sourceId": "src-ruet-current-admission-portal",
+            "sourceId": "src-ruet-official-prospectus-2026-27",
             "supports": [
-              "official admission portal confirms current published date/time and status"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-full-circular-report",
-            "supports": [
-              "3 Dec 2026 signed full circular reported by The Daily Campus",
-              "application, fee, shortlist, seat-plan, admit-card and result dates",
-              "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-official-circular-2026-12-02",
-            "supports": [
-              "official signed circular and current admission portal schedule"
+              "seat plan publication 17 Jan 2027 at 17:00",
+              "official prospectus schedule"
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "Updated from the current official RUET 2026–27 prospectus."
       }
     },
     {
       "id": "RUET-ADMIT-OPEN",
       "cycleId": "RUET-2026-27",
       "type": "admit_card_open",
-      "title": "RUET admit card download opens",
+      "title": "RUET প্রবেশপত্র ডাউনলোড শুরু",
       "appliesToAllUnits": false,
       "admissionDetailId": "RUET-ALL-2026-27",
       "startsAt": "2027-01-20T17:00:00+06:00",
       "dateOnly": "2027-01-20",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
-            "sourceId": "src-ruet-current-admission-portal",
+            "sourceId": "src-ruet-official-prospectus-2026-27",
             "supports": [
-              "official admission portal confirms current published date/time and status"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-full-circular-report",
-            "supports": [
-              "3 Dec 2026 signed full circular reported by The Daily Campus",
-              "application, fee, shortlist, seat-plan, admit-card and result dates",
-              "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-official-circular-2026-12-02",
-            "supports": [
-              "official signed circular and current admission portal schedule"
+              "admit card download starts 20 Jan 2027 at 17:00",
+              "official prospectus schedule"
             ]
           }
         ],
-        "changeNote": "কর্তৃপক্ষের ঘোষণা/বিশ্বস্ত প্রকাশিত সূত্রে পাওয়া তথ্য যোগ করা হয়েছে; পূর্ণ বিজ্ঞপ্তি বা নতুন সংশোধনী এলে পুনরায় যাচাই করতে হবে।"
+        "changeNote": "Updated from the current official RUET 2026–27 prospectus."
       }
     },
     {
       "id": "RUET-RESULT",
       "cycleId": "RUET-2026-27",
       "type": "result_publication",
-      "title": "RUET merit list (tentative)",
+      "title": "RUET ভর্তি পরীক্ষার ফল প্রকাশ (সম্ভাব্য)",
       "appliesToAllUnits": true,
       "description": "সম্ভাব্য ফল প্রকাশের তারিখ; ফল প্রকাশের সরকারি নিশ্চিতকরণ অপেক্ষমাণ।",
       "dateOnly": "2027-02-08",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-12-09T08:59:46+06:00",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
         "sources": [
           {
-            "sourceId": "src-ruet-current-admission-portal",
+            "sourceId": "src-ruet-official-prospectus-2026-27",
             "supports": [
-              "official admission portal confirms current published date/time and status"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-full-circular-report",
-            "supports": [
-              "3 Dec 2026 signed full circular reported by The Daily Campus",
-              "application, fee, shortlist, seat-plan, admit-card and result dates",
-              "28 Jan exam schedule: 09:30–12:00 MCQ for groups ক/খ and 12:15–13:15 drawing only for group খ"
-            ]
-          },
-          {
-            "sourceId": "src-ruet-official-circular-2026-12-02",
-            "supports": [
-              "official signed circular and current admission portal schedule"
+              "prospectus labels result publication date as probable",
+              "official prospectus schedule"
             ]
           }
-        ]
+        ],
+        "changeNote": "Updated from the current official RUET 2026–27 prospectus."
       }
     },
     {
@@ -9120,7 +10060,7 @@
       "dateOnly": "2026-12-10",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -9131,7 +10071,8 @@
               "official portal final result date: 3 Mar 2027",
               "official portal merit-list admission: 24–25 Mar 2027",
               "official portal waiting-list admission starts 31 Mar 2027",
-              "official portal unit-wise test times and examination centres; application fee is dynamic"
+              "official portal unit-wise test times and examination centres; application fee is dynamic",
+              "current official portal schedule"
             ]
           }
         ],
@@ -9147,7 +10088,7 @@
       "dateOnly": "2027-01-10",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -9158,7 +10099,8 @@
               "official portal final result date: 3 Mar 2027",
               "official portal merit-list admission: 24–25 Mar 2027",
               "official portal waiting-list admission starts 31 Mar 2027",
-              "official portal unit-wise test times and examination centres; application fee is dynamic"
+              "official portal unit-wise test times and examination centres; application fee is dynamic",
+              "current official portal schedule"
             ]
           }
         ],
@@ -9174,7 +10116,7 @@
       "dateOnly": "2027-02-22",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -9185,7 +10127,8 @@
               "official portal final result date: 3 Mar 2027",
               "official portal merit-list admission: 24–25 Mar 2027",
               "official portal waiting-list admission starts 31 Mar 2027",
-              "official portal unit-wise test times and examination centres; application fee is dynamic"
+              "official portal unit-wise test times and examination centres; application fee is dynamic",
+              "current official portal schedule"
             ]
           }
         ],
@@ -9205,7 +10148,7 @@
       },
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -9216,7 +10159,8 @@
               "official portal final result date: 3 Mar 2027",
               "official portal merit-list admission: 24–25 Mar 2027",
               "official portal waiting-list admission starts 31 Mar 2027",
-              "official portal unit-wise test times and examination centres; application fee is dynamic"
+              "official portal unit-wise test times and examination centres; application fee is dynamic",
+              "current official portal schedule"
             ]
           }
         ],
@@ -9232,7 +10176,7 @@
       "dateOnly": "2027-03-03",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -9243,7 +10187,8 @@
               "official portal final result date: 3 Mar 2027",
               "official portal merit-list admission: 24–25 Mar 2027",
               "official portal waiting-list admission starts 31 Mar 2027",
-              "official portal unit-wise test times and examination centres; application fee is dynamic"
+              "official portal unit-wise test times and examination centres; application fee is dynamic",
+              "current official portal schedule"
             ]
           }
         ],
@@ -9263,7 +10208,7 @@
       },
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -9274,7 +10219,8 @@
               "official portal final result date: 3 Mar 2027",
               "official portal merit-list admission: 24–25 Mar 2027",
               "official portal waiting-list admission starts 31 Mar 2027",
-              "official portal unit-wise test times and examination centres; application fee is dynamic"
+              "official portal unit-wise test times and examination centres; application fee is dynamic",
+              "current official portal schedule"
             ]
           }
         ],
@@ -9290,7 +10236,7 @@
       "dateOnly": "2027-03-31",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-12T03:22:22+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -9301,12 +10247,143 @@
               "official portal final result date: 3 Mar 2027",
               "official portal merit-list admission: 24–25 Mar 2027",
               "official portal waiting-list admission starts 31 Mar 2027",
-              "official portal unit-wise test times and examination centres; application fee is dynamic"
+              "official portal unit-wise test times and examination centres; application fee is dynamic",
+              "current official portal schedule"
             ]
           }
         ],
         "changeNote": "Current official KU undergraduate admission portal."
       }
+    },
+    {
+      "id": "JnU-FEE-PAYMENT-EXTENSION",
+      "cycleId": "JnU-2026-27",
+      "type": "fee_payment_deadline",
+      "title": "নিবন্ধিত কিন্তু ফি না দেওয়া JnU আবেদনকারীদের বর্ধিত পেমেন্ট শেষ সময়",
+      "dateOnly": "2026-12-11",
+      "startsAt": "2026-12-11T23:59:00+06:00",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:50:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-jnu-portal-payment-extension-2026-12-11",
+            "supports": [
+              "registered but unpaid applicants only; payment through 11 Dec 23:59"
+            ]
+          }
+        ],
+        "changeNote": "Limited payment extension; did not reopen new applications."
+      },
+      "appliesToAllUnits": true
+    },
+    {
+      "id": "KU-CLASSES-START",
+      "cycleId": "KU-2026-27",
+      "type": "other",
+      "title": "খুলনা বিশ্ববিদ্যালয়ের ২০২৬–২৭ শিক্ষাবর্ষের ক্লাস শুরু",
+      "dateOnly": "2027-07-18",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:50:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-ku-admission-portal",
+            "supports": [
+              "official portal lists classes start 18 July 2027"
+            ]
+          }
+        ],
+        "changeNote": "Official KU portal lists 18 July 2027 as class start."
+      },
+      "appliesToAllUnits": true
+    },
+    {
+      "id": "SUST-APP-OPEN",
+      "cycleId": "SUST-2026-27",
+      "type": "application_open",
+      "title": "SUST ২০২৬–২৭ ভর্তি আবেদন শুরু",
+      "dateOnly": "2026-12-17",
+      "appliesToAllUnits": true,
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "sources": [
+          {
+            "sourceId": "src-sust-official",
+            "supports": [
+              "application opens 17 Dec 2026"
+            ]
+          }
+        ],
+        "changeNote": "Official SUST portal lists application opening 17 Dec."
+      }
+    },
+    {
+      "id": "SUST-APP-DEADLINE",
+      "cycleId": "SUST-2026-27",
+      "type": "application_deadline",
+      "title": "SUST ২০২৬–২৭ ভর্তি আবেদনের শেষ সময়",
+      "dateOnly": "2027-01-02",
+      "startsAt": "2027-01-02T23:59:00+06:00",
+      "appliesToAllUnits": true,
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "sources": [
+          {
+            "sourceId": "src-sust-official",
+            "supports": [
+              "application closes 2 Jan 2027 23:59"
+            ]
+          }
+        ],
+        "changeNote": "Official SUST portal deadline."
+      }
+    },
+    {
+      "id": "SUST-A-ADMIT-OPEN",
+      "cycleId": "SUST-2026-27",
+      "type": "admit_card_open",
+      "title": "SUST A Unit প্রবেশপত্র ও আসনবিন্যাস ডাউনলোড শুরু",
+      "dateOnly": "2027-01-14",
+      "startsAt": "2027-01-14T14:30:00+06:00",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:50:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-sust-official",
+            "supports": [
+              "admit card available 72 hours before A exam at 17 Jan 14:30"
+            ]
+          }
+        ],
+        "changeNote": "Calculated exactly 72 hours before A Unit exam per official portal rule."
+      },
+      "admissionDetailId": "SUST-ALL-2026-27"
+    },
+    {
+      "id": "SUST-B-ADMIT-OPEN",
+      "cycleId": "SUST-2026-27",
+      "type": "admit_card_open",
+      "title": "SUST B Unit প্রবেশপত্র ও আসনবিন্যাস ডাউনলোড শুরু",
+      "dateOnly": "2027-01-15",
+      "startsAt": "2027-01-15T14:30:00+06:00",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:50:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-sust-official",
+            "supports": [
+              "admit card available 72 hours before B exam at 18 Jan 14:30"
+            ]
+          }
+        ],
+        "changeNote": "Calculated exactly 72 hours before B Unit exam per official portal rule."
+      },
+      "admissionDetailId": "SUST-ALL-2026-27"
     }
   ],
   "examCenters": [],
@@ -9428,7 +10505,7 @@
       "publishedAt": "2026-11-25T00:00:00+06:00",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T19:39:00+06:00",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
         "sources": [
           {
             "sourceId": "src-agri-official-circular",
@@ -9445,9 +10522,15 @@
             "supports": [
               "live official ACAS portal displays admit-card step from 27 December and 7 January result; the 21 vs 27 December admit-card discrepancy remains under review"
             ]
+          },
+          {
+            "sourceId": "src-agri-acas-faq-2026-27",
+            "supports": [
+              "later official FAQ supersedes 21 Dec admit-card line"
+            ]
           }
         ],
-        "changeNote": "২৫ নভেম্বরের SAU-hosted স্বাক্ষরিত PDF-ই canonical circular হিসেবে ব্যবহৃত। ১৯ নভেম্বরের ACAS-hosted কপি এবং পুরোনো ১,৫০০ টাকা/৩,৭৬৫ আসনের তথ্য superseded; প্রবেশপত্রের ২১ বনাম ২৭ ডিসেম্বর অমিল আলাদা করে Pending Review-এ রাখা হয়েছে।"
+        "changeNote": "Later official ACAS FAQ and portal both show 27 Dec for admit-card/seat-plan, superseding earlier 21 Dec line in signed PDF."
       }
     },
     {
@@ -9639,6 +10722,163 @@
         ]
       },
       "sourceNote": "৫ ডিসেম্বর ২০২৬-এর সংশোধিত বিজ্ঞপ্তির সরাসরি PDF URL পোর্টালে উন্মুক্ত পাওয়া যায়নি; এটি অফিসিয়াল ভর্তি পোর্টালের ল্যান্ডিং লিংক।"
+    },
+    {
+      "id": "COU-GUIDELINE-2026-27",
+      "cycleId": "CoU-2026-27",
+      "title": "Comilla University 2026–27 undergraduate admission guideline",
+      "documentUrl": "https://www.cou.ac.bd/storage/app/public/upload/admission/1797235776.pdf",
+      "publishedAt": null,
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "sources": [
+          {
+            "sourceId": "src-cou-official-guideline-2026-12-15",
+            "supports": [
+              "official full guideline"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "COU-ADMISSION-NOTICE-2026-27",
+      "cycleId": "CoU-2026-27",
+      "title": "Comilla University 2026–27 admission notice (13 Dec 2026)",
+      "documentUrl": "https://www.cou.ac.bd/storage/app/public/upload/admission/1797226585.pdf",
+      "publishedAt": "2026-12-13T00:00:00+06:00",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "sources": [
+          {
+            "sourceId": "src-cou-official-admission-notice-2026-12-13",
+            "supports": [
+              "official signed notice"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "RUET-PROSPECTUS-2026-27",
+      "cycleId": "RUET-2026-27",
+      "title": "RUET 2026–27 undergraduate admission prospectus (Bangla, 9 Dec 2026)",
+      "documentUrl": "https://admission.ruet.ac.bd/notices/uploads/2026/Prospectus_Bangla_2026-2027-0337f8.pdf",
+      "publishedAt": "2026-12-09T00:00:00+06:00",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "sources": [
+          {
+            "sourceId": "src-ruet-official-prospectus-2026-27",
+            "supports": [
+              "official prospectus, eligibility, fees, seats and test format"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "KU-UNIT-A-CIRCULAR-2026-27",
+      "cycleId": "KU-2026-27",
+      "title": "KU Unit A 2026–27 admission circular (14 Dec 2026)",
+      "documentUrl": "https://admission.ku.ac.bd/api/public/circulars/A",
+      "publishedAt": "2026-12-14T00:00:00+06:00",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-ku-admission-portal",
+            "supports": [
+              "official unit circular listed in admission portal"
+            ]
+          },
+          {
+            "sourceId": "src-ku-unit-a-circular-2026-12-14",
+            "supports": [
+              "official unit-specific 2026–27 circular"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "KU-UNIT-B-CIRCULAR-2026-27",
+      "cycleId": "KU-2026-27",
+      "title": "KU Unit B 2026–27 admission circular (14 Dec 2026)",
+      "documentUrl": "https://admission.ku.ac.bd/api/public/circulars/B",
+      "publishedAt": "2026-12-14T00:00:00+06:00",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-ku-admission-portal",
+            "supports": [
+              "official unit circular listed in admission portal"
+            ]
+          },
+          {
+            "sourceId": "src-ku-unit-b-circular-2026-12-14",
+            "supports": [
+              "official unit-specific 2026–27 circular"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "KU-UNIT-C-CIRCULAR-2026-27",
+      "cycleId": "KU-2026-27",
+      "title": "KU Unit C 2026–27 admission circular (14 Dec 2026)",
+      "documentUrl": "https://admission.ku.ac.bd/api/public/circulars/C",
+      "publishedAt": "2026-12-14T00:00:00+06:00",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-ku-admission-portal",
+            "supports": [
+              "official unit circular listed in admission portal"
+            ]
+          },
+          {
+            "sourceId": "src-ku-unit-c-circular-2026-12-14",
+            "supports": [
+              "official unit-specific 2026–27 circular"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "KU-UNIT-D-CIRCULAR-2026-27",
+      "cycleId": "KU-2026-27",
+      "title": "KU Unit D 2026–27 admission circular (14 Dec 2026)",
+      "documentUrl": "https://admission.ku.ac.bd/api/public/circulars/D",
+      "publishedAt": "2026-12-14T00:00:00+06:00",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-ku-admission-portal",
+            "supports": [
+              "official unit circular listed in admission portal"
+            ]
+          },
+          {
+            "sourceId": "src-ku-unit-d-circular-2026-12-14",
+            "supports": [
+              "official unit-specific 2026–27 circular"
+            ]
+          }
+        ]
+      }
     }
   ],
   "notices": [
@@ -9836,27 +11076,27 @@
       "cycleId": "RU-2026-27",
       "sourceId": "src-ru-application-guideline",
       "title": "RU official portal views display different time/date values",
-      "summary": "The signed admission notice and official application portal confirm Unit B 12 Feb, C 13 Feb and A 20 Feb 2027, while the main admission homepage renders Feb 11/12/19 at 18:00 (a six-hour offset). The opening minute also differs: homepage 12:00 PM vs guideline 12:01 PM. Calendar dates remain from the signed notice and corroborating application portal; exact exam times and opening minute are not asserted.",
+      "summary": "Checked 15 Dec: RU official portal shows 15 Nov 12:00 PM while signed guideline shows 12:01 PM. One-minute discrepancy remains unresolved; no event start time stored.",
       "publishedAt": null,
       "reviewStatus": "needs_review"
     },
     {
       "id": "RU-POST-TEST-STAGES-2026-27",
       "cycleId": "RU-2026-27",
-      "sourceId": "src-ru-notices",
+      "sourceId": "src-ru-portal",
       "title": "RU result, merit/waiting list, migration and final-admission dates not listed yet",
-      "summary": "As of 1 Dec, the official notice register lists the admission notice, unit conditions, seat table and quota conditions, but no result, merit/waiting-list, subject allocation, migration or final-admission timetable. No post-test dates are inferred; recheck after the examinations.",
+      "summary": "Official RU portal checked 15 Dec: no result, merit/waiting-list, subject allocation, migration or final-admission dates published; no speculative events added.",
       "publishedAt": null,
-      "reviewStatus": "needs_review"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "RUET-POST-TEST-STAGES-2026-27",
       "cycleId": "RUET-2026-27",
-      "sourceId": "src-ruet-notices",
+      "sourceId": "src-ruet-official-prospectus-2026-27",
       "title": "RUET admit-card, seat-plan and result dates await official publication",
-      "summary": "২ ডিসেম্বরের signed circular ও current official portal eligible list (tentative), seat plan, admit-card, admission test এবং tentative result-এর তারিখ/সময় দিয়েছে। কিন্তু ফল প্রকাশের পর merit/waiting list, বিভাগ/বিষয় বণ্টন, migration rounds, চূড়ান্ত ভর্তি, কাগজপত্র যাচাই ও final fee deadline-এর তারিখ/নির্দেশনা প্রকাশিত উৎসে নেই; এসব Pending Review, কোনো তারিখ অনুমান করা হয়নি।",
+      "summary": "Official RUET prospectus and portal checked 15 Dec: pre-test milestones are transcribed; post-test merit/waiting-list, department allocation, migration and final-admission dates are not published.",
       "publishedAt": null,
-      "reviewStatus": "needs_review"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "DU-GUIDELINE-SCIENCE-2026-27",
@@ -9951,11 +11191,11 @@
     {
       "id": "COU-RELAXED-GPA-SEATS-2026-11-23",
       "cycleId": "CoU-2026-27",
-      "sourceId": "src-cou-seats-gpa-update",
-      "title": "Comilla University revised seats and GPA criteria — 23 November 2026",
-      "summary": "180 seats were added, taking the total to 1,070: A 360, B 470 and C 240. Application fee BDT 1,000; relaxed unit/group GPA thresholds, second-time and supplementary eligibility, and test centres at CoU, CU and RU are reported. The new allocation remains authority-announced pending a directly retrievable official circular.",
+      "sourceId": "src-cou-official-guideline-2026-12-15",
+      "title": "CoU official 2026–27 guideline resolves seat/GPA figures — 15 December",
+      "summary": "Official signed guideline confirms 1,060 general seats (A350, B470, C240) plus 116 quota seats; earlier 1,070 secondary-source total was incorrect. It confirms GPA thresholds, subject conditions and BDT 1,000 fee (BDT 1,150 outside centres, plus charges).",
       "publishedAt": "2026-11-23T00:00:00+06:00",
-      "reviewStatus": "needs_review"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "JnU-QUOTA-GUIDELINE-2026-11-29",
@@ -9969,9 +11209,9 @@
     {
       "id": "CU-APPLICATION-START-CONFLICT-2026-12-04",
       "cycleId": "CU-2026-27",
-      "sourceId": "src-cu-admission-portal",
+      "sourceId": "src-cu-admission-circular-index-2026-12-15",
       "title": "CU application start date conflict — 4 December 2026",
-      "summary": "The official live CU admission portal checked on 10 Dec 2026 resolves the earlier 10-vs-20 Dec conflict: applications open 10 Dec at 4:00 PM, close 10 Jan at 11:59 PM, payment/correction closes 12 Jan at 11:59 PM. Unit/sub-unit tests start at 10:30 AM. GPA, quota and final seat details remain Pending Review.",
+      "summary": "Official CU portal confirms 10 Dec 16:00 registration opening; earlier reported 20 Dec date superseded. Portal lists circular, prospectus, schedule and GCE guideline links; GPA, quota and seats remain pending until full PDF contents retrievable.",
       "publishedAt": "2026-12-04T00:00:00+06:00",
       "reviewStatus": "reviewed"
     },
@@ -10088,16 +11328,16 @@
       "cycleId": "JnU-2026-27",
       "sourceId": "src-jnu-admission-portal",
       "title": "JnU 2026–27 application deadline time conflict — 10 December",
-      "summary": "Signed 11 Nov circular states 10 Dec 2026 23:59; current official portal displays 11:00 AM under the same application period. The date is confirmed, but the exact closing time is Pending Review until an official clarification.",
+      "summary": "Signed circular says new applications closed 10 Dec at 23:59; portal displayed 11:00 AM. The 11 Dec extension applied only to registered unpaid applicants. Historical exact-time discrepancy remains unresolved.",
       "publishedAt": null,
       "reviewStatus": "needs_review"
     },
     {
       "id": "COU-B-UNIT-TIME-UPDATE-2026-12-09",
       "cycleId": "CoU-2026-27",
-      "sourceId": "src-cou-b-time-dailyadin-2026-12-09",
+      "sourceId": "src-cou-official-guideline-2026-12-15",
       "title": "CoU B Unit test time revised to 3:30 PM — Acting Registrar statement",
-      "summary": "Original university press release listed 6 February 2027 at 3:00 PM. A 9 December report quoting the Acting Registrar confirms 3:30 PM. Keep authority-announced until a revised signed university notice is available.",
+      "summary": "Official guideline confirms A 5 Feb 11:00–12:00, B 6 Feb 15:30–16:30 and C 7 Feb 15:30–16:30; earlier B time superseded.",
       "publishedAt": "2026-12-09T00:00:00+06:00",
       "reviewStatus": "reviewed"
     },
@@ -10115,7 +11355,7 @@
       "cycleId": "KU-2026-27",
       "sourceId": "src-ku-admission-portal",
       "title": "খুলনা বিশ্ববিদ্যালয় ২০২৬–২৭ স্নাতক ভর্তি পোর্টালে আবেদন ও নির্বাচন-ভর্তির সময়সূচি",
-      "summary": "আবেদন ১০ ডিসেম্বর ২০২৬–১০ জানুয়ারি ২০২৭; ফল ২২ ফেব্রুয়ারি; বিষয় পছন্দ ২৪–২৬ ফেব্রুয়ারি; চূড়ান্ত ফল ৩ মার্চ; মেধাতালিকা থেকে ভর্তি ২৪–২৫ মার্চ; অপেক্ষমাণ তালিকা থেকে ভর্তি ৩১ মার্চ থেকে। পোর্টালে আবেদন ফি dynamic দেখানো হয়েছে; নির্দিষ্ট অঙ্ক যোগ করা হয়নি।",
+      "summary": "Official KU portal: application 10 Dec–10 Jan; tests 4–5 Feb; result 22 Feb; choice 24–26 Feb; final result 3 Mar; merit admission 24–25 Mar; waiting list 31 Mar; classes start 18 Jul 2027. Dec 11 notices and Dec 14 A–D circulars checked.",
       "publishedAt": null,
       "reviewStatus": "reviewed"
     },
@@ -10126,6 +11366,69 @@
       "title": "PUST ২০২৬–২৭ GST প্রোগ্রামভিত্তিক আসন ও ভর্তি-শর্ত প্রকাশ",
       "summary": "২১টি স্নাতক প্রোগ্রামে ৮৩০ আসন; A/B/C ইউনিটভিত্তিক আসন এবং নির্দিষ্ট প্রোগ্রামের HSC বিষয়, GPA ও ভর্তি পরীক্ষার বিষয়ভিত্তিক নম্বরের শর্ত উল্লেখ আছে। GST-এর সাধারণ আবেদনযোগ্যতা এই বিজ্ঞপ্তির বিষয় নয়।",
       "publishedAt": "2026-12-07T00:00:00+06:00",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "COU-ADMIT-CARD-SCHEDULE-PENDING-2026-12-15",
+      "cycleId": "CoU-2026-27",
+      "sourceId": "src-cou-official-guideline-2026-12-15",
+      "title": "CoU admit-card download dates not yet published",
+      "summary": "Official guideline says admit-card dates will be announced later on the university website and by SMS. No dated event added.",
+      "publishedAt": null,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "JnU-APPLICATION-PAYMENT-EXTENSION-2026-12-11",
+      "cycleId": "JnU-2026-27",
+      "sourceId": "src-jnu-portal-payment-extension-2026-12-11",
+      "title": "JnU payment extension for registered unpaid applicants — 11 December 2026",
+      "summary": "Official portal allowed applicants who had registered but not paid to complete payment through 11 Dec 2026 at 23:59; it did not extend new-application registration.",
+      "publishedAt": "2026-12-11T00:00:00+06:00",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "AGRI-ADMIT-CARD-DATE-RESOLUTION-2026-12-15",
+      "cycleId": "AGRI-2026-27",
+      "sourceId": "src-agri-acas-faq-2026-27",
+      "title": "Agricultural Cluster FAQ resolves admit-card date and post-result process",
+      "summary": "Official FAQ and portal show admit-card/seat-plan 27 Dec, superseding older 21 Dec signed-guideline date. FAQ confirms BDT 10,000 initial admission confirmation fee and three automatic migration rounds.",
+      "publishedAt": null,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "KU-EXAM-SCHEDULE-2026-12-11",
+      "cycleId": "KU-2026-27",
+      "sourceId": "src-ku-exam-schedule-2026-12-11",
+      "title": "KU unit-wise admission test schedule and centres — 11 Dec 2026",
+      "summary": "A 4 Feb 10:00–11:30 plus Architecture drawing 11:40–12:40; B 4 Feb 14:30–16:30; D 5 Feb 10:00–12:00; C 5 Feb 13:30–15:30 plus Fine Arts drawing 15:45–16:45. A/B/C centres Khulna, Dhaka and Rajshahi; D Khulna and Dhaka.",
+      "publishedAt": "2026-12-11T00:00:00+06:00",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "KU-SEATS-QUOTA-2026-12-11",
+      "cycleId": "KU-2026-27",
+      "sourceId": "src-ku-seat-distribution-2026-12-11",
+      "title": "KU 1,109 seats and quota allocation — 11 Dec 2026",
+      "summary": "A327, B280, C415, D87; 1,051 general +58 reserved=1,109. BKSP seats additional.",
+      "publishedAt": "2026-12-11T00:00:00+06:00",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "KU-MARKS-PATTERN-2026-12-11",
+      "cycleId": "KU-2026-27",
+      "sourceId": "src-ku-marks-pattern-2026-12-11",
+      "title": "KU unit-wise marks and negative marking — 11 Dec 2026",
+      "summary": "A60 MCQ+40 written plus Architecture drawing; B64+36; C60+40 plus Fine Arts drawing; D80+20, English-only. Negative marking 0.25 per wrong MCQ in A/B and 25% of question marks in C/D.",
+      "publishedAt": "2026-12-11T00:00:00+06:00",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "KU-UNIT-CIRCULARS-2026-12-14",
+      "cycleId": "KU-2026-27",
+      "sourceId": "src-ku-admission-portal",
+      "title": "KU Unit A–D admission circulars published — 14 Dec 2026",
+      "summary": "Official portal lists separate A, B, C and D 2026–27 circulars; eligibility, programme list and unit seats transcribed into admission details.",
+      "publishedAt": "2026-12-14T00:00:00+06:00",
       "reviewStatus": "reviewed"
     }
   ],
@@ -10247,8 +11550,8 @@
       "label": "Khulna University official undergraduate admission portal",
       "sourceType": "official_admission_portal",
       "url": "https://admission.ku.ac.bd/",
-      "retrievedAt": "2026-12-12T03:22:22+06:00",
-      "documentReference": "Current official 2026–27 undergraduate admission portal: application 10 Dec 2026–10 Jan 2027; result 22 Feb 2027; choice submission 24–26 Feb; final result 3 Mar; merit-list admission 24–25 Mar; waiting-list admission starts 31 Mar; dynamic application fee; unit-wise test schedule and centres."
+      "retrievedAt": "2026-12-15T09:29:48+06:00",
+      "documentReference": "Official KU portal checked 15 Dec: application 10 Dec–10 Jan; tests 4–5 Feb; result 22 Feb; choice 24–26 Feb; final result 3 Mar; merit admission 24–25 Mar; waiting list 31 Mar; classes start 18 Jul 2027. Dec 11 notices and Dec 14 Unit A–D circulars checked."
     },
     {
       "id": "src-sust-reschedule",
@@ -10395,8 +11698,8 @@
       "label": "Jagannath University official 2026–27 admission portal",
       "sourceType": "official_admission_portal",
       "url": "https://admission.jnu.ac.bd/",
-      "retrievedAt": "2026-12-09T08:53:56+06:00",
-      "documentReference": "Official portal 9 Dec: application until 10 Dec (shows 11:00 AM, conflicting with signed circular 23:59); admit card 18–25 Dec (12:01 PM shown); unit GPAs; quota notice says apply after result, conflicting with prospectus."
+      "retrievedAt": "2026-12-15T09:29:48+06:00",
+      "documentReference": "Official portal checked 15 Dec: unit-wise GPA and admit-card 18–25 Dec; 11 Dec 23:59 extension only for applicants already registered but unpaid. New applications were not reopened."
     },
     {
       "id": "src-cuet-admission-page",
@@ -10419,8 +11722,8 @@
       "label": "Agricultural Cluster official admission portal — 2026–27 (live workflow)",
       "sourceType": "official_admission_portal",
       "url": "https://acas.edu.bd/",
-      "retrievedAt": "2026-12-04T22:30:00+06:00",
-      "documentReference": "Live portal workflow: application 25 Nov–15 Dec, admit-card step 27 Dec, exam 2 Jan, result 7 Jan; this conflicts with the signed guideline’s 21 Dec admit-card date."
+      "retrievedAt": "2026-12-15T09:29:48+06:00",
+      "documentReference": "Official ACAS portal and FAQ checked 15 Dec: admit-card/seat-plan 27 Dec, exam 2 Jan, result 7 Jan; FAQ supersedes signed-PDF 21 Dec admit-card line and confirms BDT 10,000 initial confirmation fee and three migrations."
     },
     {
       "id": "src-kuet-guidelines-2026-27",
@@ -10489,10 +11792,10 @@
     {
       "id": "src-ru-unit-conditions",
       "label": "Rajshahi University 2026–27 unit and department conditions (official PDF)",
-      "url": "https://admstorage.ru.ac.bd/storage/files/Lu3Ysp3rkZFxOzRhnqrSvx9n1jU6POIH_1795958906.pdf",
+      "url": "https://admstorage.ru.ac.bd/storage/files/tHfN8SU5LaA8Y4u3u5HS5XcHMa1E7uJR_1794901245.pdf",
       "sourceType": "official_university_notice",
-      "retrievedAt": "2026-12-02T04:19:28+06:00",
-      "documentReference": "Official unit/department/institute conditions document dated 16 Nov; detailed subject prerequisites and department-specific requirements remain to be fully transcribed."
+      "retrievedAt": "2026-12-15T09:29:48+06:00",
+      "documentReference": "Official RU 2026–27 unit/department conditions PDF checked 15 Dec; A/B/C subject requirements and test patterns."
     },
     {
       "id": "src-ru-department-seats",
@@ -10703,8 +12006,8 @@
       "label": "MIST official notice board — revised 2026–27 circular dated 2 December 2026",
       "sourceType": "official_notice_board",
       "url": "https://mist.ac.bd/",
-      "retrievedAt": "2026-12-06T14:10:00+06:00",
-      "documentReference": "MIST Admission Notice-2026-27_Deakin_03-12-26.pdf: application fees, SSC/HSC eligibility, A/B/D written and B drawing tests, C MCQ, 40% pass mark and 5% second-time written-mark deduction."
+      "retrievedAt": "2026-12-15T09:29:48+06:00",
+      "documentReference": "MIST official website checked 15 Dec still lists the 2 Dec notice; no separate official 14 Dec revision found."
     },
     {
       "id": "src-du-iba-attendance-official-2026-12-05",
@@ -10847,8 +12150,8 @@
       "label": "Comilla University official undergraduate admission index — checked 9 December 2026",
       "sourceType": "official_admission_portal",
       "url": "https://cou.ac.bd/admission",
-      "retrievedAt": "2026-12-09T08:49:00+06:00",
-      "documentReference": "Official undergraduate admission index checked 9 Dec 2026: listed undergraduate items remain 2025–26; no full 2026–27 undergraduate circular is listed. Separate signed 11 Nov press release confirms application dates."
+      "retrievedAt": "2026-12-15T09:29:48+06:00",
+      "documentReference": "Official CoU admission index checked 15 Dec now lists the 2026–27 guideline and signed admission notice."
     },
     {
       "id": "src-butex-admission-index",
@@ -10953,6 +12256,118 @@
       "url": "https://pust.ac.bd/includes/images/notices/PUST%20GST%20Admission%20Eligibility%20Criteria%202026-2027.pdf",
       "retrievedAt": "2026-12-12T03:22:22+06:00",
       "documentReference": "Signed Registrar notice dated 25 November 2026: 21 undergraduate programmes, 830 total seats, unit-wise seat allocation and programme-specific HSC subject/admission-test mark requirements."
+    },
+    {
+      "id": "src-cou-official-guideline-2026-12-15",
+      "label": "Comilla University official 2026–27 undergraduate admission guideline",
+      "sourceType": "official_university_notice",
+      "url": "https://www.cou.ac.bd/storage/app/public/upload/admission/1797235776.pdf",
+      "retrievedAt": "2026-12-15T09:45:00+06:00",
+      "documentReference": "Official guideline confirms 15–31 Dec application; unit GPA/subject eligibility; 1,060 general +116 quota seats; fee BDT 1,000/1,150; 100-MCQ test, 60 minutes, −0.25 per wrong answer; unit exam dates/times. No general pass mark is stated; admit-card dates to be announced."
+    },
+    {
+      "id": "src-cou-official-admission-notice-2026-12-13",
+      "label": "Comilla University official 2026–27 admission notice (13 Dec 2026)",
+      "sourceType": "official_university_notice",
+      "url": "https://www.cou.ac.bd/storage/app/public/upload/admission/1797226585.pdf",
+      "retrievedAt": "2026-12-15T09:29:48+06:00",
+      "documentReference": "Signed notice confirms 15–31 Dec application, eligibility and unit-wise exam schedule."
+    },
+    {
+      "id": "src-jnu-portal-payment-extension-2026-12-11",
+      "label": "JnU official portal payment extension for registered unpaid applicants",
+      "sourceType": "official_admission_portal",
+      "url": "https://admission.jnu.ac.bd/",
+      "retrievedAt": "2026-12-15T09:29:48+06:00",
+      "documentReference": "Already registered but unpaid applicants could pay through 11 Dec 2026 23:59; this did not reopen new applications."
+    },
+    {
+      "id": "src-agri-acas-faq-2026-27",
+      "label": "Agricultural Cluster official ACAS 2026–27 FAQ",
+      "sourceType": "official_admission_portal",
+      "url": "https://acas.edu.bd/assets/static/ACAS-FAQ.pdf",
+      "retrievedAt": "2026-12-15T09:29:48+06:00",
+      "documentReference": "Official FAQ confirms admit-card/seat-plan 27 Dec 2026, initial confirmation fee BDT 10,000 and three automatic migration rounds."
+    },
+    {
+      "id": "src-ruet-official-prospectus-2026-27",
+      "label": "RUET official 2026–27 undergraduate prospectus",
+      "sourceType": "official_university_notice",
+      "url": "https://admission.ruet.ac.bd/notices/uploads/2026/Prospectus_Bangla_2026-2027-0337f8.pdf",
+      "retrievedAt": "2026-12-15T09:50:00+06:00",
+      "documentReference": "RUET prospectus: 1,230 general +5 reserved seats; SSC 2023/24, HSC 2026; fees 1,500/1,700; apply 12 Dec–7 Jan; fee 10 Jan; shortlist 14 Jan probable; seat plan 17 Jan; admit card 20 Jan; exam 28 Jan; result 8 Feb probable; 400 MCQ +200 drawing; −25%."
+    },
+    {
+      "id": "src-cu-admission-circular-index-2026-12-15",
+      "label": "CU official 2026–27 admission portal circular/prospectus index",
+      "sourceType": "official_admission_portal",
+      "url": "https://admission.cu.ac.bd/",
+      "retrievedAt": "2026-12-15T09:29:48+06:00",
+      "documentReference": "Portal checked 15 Dec: links to Admission Circular, Prospectus, Schedule and GCE guideline; schedule confirms 10 Dec 16:00 opening, 10 Jan close and 12 Jan fee/correction deadline."
+    },
+    {
+      "id": "src-ku-exam-schedule-2026-12-11",
+      "label": "KU official unit-wise exam schedule (11 Dec 2026)",
+      "sourceType": "official_university_notice",
+      "url": "https://admission.ku.ac.bd/api/public/notices/5/document",
+      "retrievedAt": "2026-12-15T09:29:48+06:00",
+      "documentReference": "A 4 Feb 10:00–11:30 plus Architecture drawing; B 4 Feb 14:30–16:30; D 5 Feb 10:00–12:00; C 5 Feb 13:30–15:30 plus Fine Arts drawing."
+    },
+    {
+      "id": "src-ku-seat-distribution-2026-12-11",
+      "label": "KU official seat distribution (11 Dec 2026)",
+      "sourceType": "official_university_notice",
+      "url": "https://admission.ku.ac.bd/api/public/notices/4/document",
+      "retrievedAt": "2026-12-15T09:29:48+06:00",
+      "documentReference": "Official unit seats A327, B280, C415, D87; 1,109 seats across 29 disciplines."
+    },
+    {
+      "id": "src-ku-marks-pattern-2026-12-11",
+      "label": "KU official marks pattern (11 Dec 2026)",
+      "sourceType": "official_university_notice",
+      "url": "https://admission.ku.ac.bd/api/public/notices/3/document",
+      "retrievedAt": "2026-12-15T09:29:48+06:00",
+      "documentReference": "Official unit-wise MCQ/written marks, negative marking and additional drawing tests."
+    },
+    {
+      "id": "src-ku-quota-2026-12-11",
+      "label": "KU official quota notice (11 Dec 2026)",
+      "sourceType": "official_university_notice",
+      "url": "https://admission.ku.ac.bd/api/public/notices/6/document",
+      "retrievedAt": "2026-12-15T09:29:48+06:00",
+      "documentReference": "29 tribal and 29 freedom-fighter seats included in 1,109; BKSP seats additional."
+    },
+    {
+      "id": "src-ku-unit-a-circular-2026-12-14",
+      "label": "KU Science, Engineering and Technology School Unit A circular",
+      "sourceType": "official_university_notice",
+      "url": "https://admission.ku.ac.bd/api/public/circulars/A",
+      "retrievedAt": "2026-12-15T09:45:00+06:00",
+      "documentReference": "2023/2024 SSC; 2026 HSC line legible, while OCR of the alternative HSC year phrase is ambiguous. Combined SSC+HSC GPA 8.00; HSC Physics, Chemistry and Mathematics. 327 seats across 8 disciplines, plus 1 BKSP seat. MCQ 60 + written 40; Architecture extra 50 drawing; 0.25 negative MCQ."
+    },
+    {
+      "id": "src-ku-unit-b-circular-2026-12-14",
+      "label": "KU Life Science School Unit B circular",
+      "sourceType": "official_university_notice",
+      "url": "https://admission.ku.ac.bd/api/public/circulars/B",
+      "retrievedAt": "2026-12-15T09:45:00+06:00",
+      "documentReference": "2023/2024 SSC and 2025/2026 HSC; combined GPA 8.00; HSC Biology, Chemistry, Mathematics and Physics. 280 seats across 7 disciplines plus 1 additional BKSP seat. MCQ64 + written36; 50-min MCQ and 40-min written; 0.25 negative MCQ."
+    },
+    {
+      "id": "src-ku-unit-c-circular-2026-12-14",
+      "label": "KU Arts, Humanities, Social Science, Law, Education and Fine Arts Unit C circular",
+      "sourceType": "official_university_notice",
+      "url": "https://admission.ku.ac.bd/api/public/circulars/C",
+      "retrievedAt": "2026-12-15T09:45:00+06:00",
+      "documentReference": "2023/2024 SSC and 2025/2026 HSC; any stream; combined GPA 7.00. 415 seats across 12 disciplines; one additional BKSP seat per school. MCQ60 + written40; Fine Arts extra 50 drawing/design; 25% negative MCQ."
+    },
+    {
+      "id": "src-ku-unit-d-circular-2026-12-14",
+      "label": "KU Management and Business Administration School Unit D circular",
+      "sourceType": "official_university_notice",
+      "url": "https://admission.ku.ac.bd/api/public/circulars/D",
+      "retrievedAt": "2026-12-15T09:45:00+06:00",
+      "documentReference": "2023/2024 SSC and 2025/2026 HSC; any stream; each GPA 3.25; HSC English GP 3.00. 87 seats across 2 disciplines plus 1 additional BKSP seat. MCQ80 + written20; 90-min test, 25% negative marking, English-only paper."
     }
   ]
 }

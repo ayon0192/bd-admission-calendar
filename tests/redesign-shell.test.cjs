@@ -143,7 +143,7 @@ test("source reliability and updated BUET/MIST/SUST/JnU schedules are preserved"
  assert.deepEqual(ru.map(x=>x.application.feeBDT),[1320,1100,1320]);
  assert.deepEqual(ru.map(x=>x.seats),[1876,544,1536]);
  assert.equal(notice("RU-ADMIT-CARD-TO-BE-ANNOUNCED-2026-27").reviewStatus,"reviewed");
- assert.equal(notice("RU-POST-TEST-STAGES-2026-27").reviewStatus,"needs_review");
+ assert.equal(notice("RU-POST-TEST-STAGES-2026-27").reviewStatus,"reviewed");
 });
 test("programme lists render both string names and structured name/seat records without undefined labels",()=>{
  assert.match(app,/d\.programmes\.map\(p=>typeof p==="string"\?/);
