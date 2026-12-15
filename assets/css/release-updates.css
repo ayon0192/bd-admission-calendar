@@ -25,9 +25,9 @@
   cursor: pointer;
 }
 .release-update-primary {
-  background: var(--primary, #2F6B4F);
-  border-color: var(--primary, #2F6B4F) !important;
-  color: var(--on-primary, #ffffff);
+  background: #DC2626;
+  border-color: #DC2626 !important;
+  color: #FFFFFF;
 }
 .release-update-secondary {
   background: transparent;
