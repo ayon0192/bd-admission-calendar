@@ -9648,15 +9648,15 @@
     {
       "id": "RUET-SHORTLIST",
       "cycleId": "RUET-2026-27",
-      "type": "shortlist",
+      "type": "other",
       "title": "RUET ভর্তি পরীক্ষার যোগ্য প্রার্থীর তালিকা প্রকাশ (সম্ভাব্য)",
-      "appliesToAllUnits": false,
+      "appliesToAllUnits": true,
       "admissionDetailId": "RUET-ALL-2026-27",
       "startsAt": "2027-01-14T17:00:00+06:00",
       "dateOnly": "2027-01-14",
       "verification": {
         "status": "tentative",
-        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
+        "lastVerifiedAt": "2026-12-15T09:50:00+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-official-prospectus-2026-27",
@@ -9672,15 +9672,15 @@
     {
       "id": "RUET-SEAT-PLAN",
       "cycleId": "RUET-2026-27",
-      "type": "seat_plan",
+      "type": "other",
       "title": "RUET ভর্তি পরীক্ষার আসন বিন্যাস প্রকাশ",
-      "appliesToAllUnits": false,
+      "appliesToAllUnits": true,
       "admissionDetailId": "RUET-ALL-2026-27",
       "startsAt": "2027-01-17T17:00:00+06:00",
       "dateOnly": "2027-01-17",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-15T09:45:00+06:00",
+        "lastVerifiedAt": "2026-12-15T09:50:00+06:00",
         "sources": [
           {
             "sourceId": "src-ruet-official-prospectus-2026-27",
@@ -9720,7 +9720,7 @@
     {
       "id": "RUET-RESULT",
       "cycleId": "RUET-2026-27",
-      "type": "result",
+      "type": "result_publication",
       "title": "RUET ভর্তি পরীক্ষার ফল প্রকাশ (সম্ভাব্য)",
       "appliesToAllUnits": true,
       "description": "সম্ভাব্য ফল প্রকাশের তারিখ; ফল প্রকাশের সরকারি নিশ্চিতকরণ অপেক্ষমাণ।",
@@ -10261,7 +10261,7 @@
       "startsAt": "2026-12-11T23:59:00+06:00",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "lastVerifiedAt": "2026-12-15T09:50:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-portal-payment-extension-2026-12-11",
@@ -10271,7 +10271,8 @@
           }
         ],
         "changeNote": "Limited payment extension; did not reopen new applications."
-      }
+      },
+      "appliesToAllUnits": true
     },
     {
       "id": "KU-CLASSES-START",
@@ -10281,7 +10282,7 @@
       "dateOnly": "2027-07-18",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "lastVerifiedAt": "2026-12-15T09:50:00+06:00",
         "sources": [
           {
             "sourceId": "src-ku-admission-portal",
@@ -10291,7 +10292,8 @@
           }
         ],
         "changeNote": "Official KU portal lists 18 July 2027 as class start."
-      }
+      },
+      "appliesToAllUnits": true
     },
     {
       "id": "SUST-APP-OPEN",
@@ -10345,7 +10347,7 @@
       "startsAt": "2027-01-14T14:30:00+06:00",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "lastVerifiedAt": "2026-12-15T09:50:00+06:00",
         "sources": [
           {
             "sourceId": "src-sust-official",
@@ -10355,7 +10357,8 @@
           }
         ],
         "changeNote": "Calculated exactly 72 hours before A Unit exam per official portal rule."
-      }
+      },
+      "admissionDetailId": "SUST-ALL-2026-27"
     },
     {
       "id": "SUST-B-ADMIT-OPEN",
@@ -10366,7 +10369,7 @@
       "startsAt": "2027-01-15T14:30:00+06:00",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "lastVerifiedAt": "2026-12-15T09:50:00+06:00",
         "sources": [
           {
             "sourceId": "src-sust-official",
@@ -10376,7 +10379,8 @@
           }
         ],
         "changeNote": "Calculated exactly 72 hours before B Unit exam per official portal rule."
-      }
+      },
+      "admissionDetailId": "SUST-ALL-2026-27"
     }
   ],
   "examCenters": [],
@@ -11076,7 +11080,7 @@
     {
       "id": "RU-POST-TEST-STAGES-2026-27",
       "cycleId": "RU-2026-27",
-      "sourceId": "src-ru-admission-portal",
+      "sourceId": "src-ru-portal",
       "title": "RU result, merit/waiting list, migration and final-admission dates not listed yet",
       "summary": "Official RU portal checked 15 Dec: no result, merit/waiting-list, subject allocation, migration or final-admission dates published; no speculative events added.",
       "publishedAt": null,
@@ -12287,8 +12291,8 @@
       "label": "RUET official 2026–27 undergraduate prospectus",
       "sourceType": "official_university_notice",
       "url": "https://admission.ruet.ac.bd/notices/uploads/2026/Prospectus_Bangla_2026-2027-0337f8.pdf",
-      "retrievedAt": "2026-12-15T09:45:00+06:00",
-      "documentReference": "Official RUET prospectus: SSC 2023/24 GPA≥4.00; HSC 2026 Higher Math+Physics+Chemistry total GP≥13 and each≥4; 1,230 programme seats +5 reserved=1,235; Group Ka/Kha fees 1,500/1,700; top 18,000 shortlist; application 12 Dec 10:00–7 Jan 17:00; fee deadline 10 Jan 12:00; shortlist 14 Jan probable; seat plan 17 Jan 17:00; admit card 20 Jan 17:00; exam 28 Jan; result 8 Feb probable; MCQ 400 marks and Group Kha additional 200 drawing/visual-spatial; 25% negative marking."
+      "retrievedAt": "2026-12-15T09:50:00+06:00",
+      "documentReference": "Official RUET prospectus: 1,230 programme seats +5 reserved=1,235; SSC 2023/24, HSC 2026; fee 1,500/1,700; application 12 Dec–7 Jan; fee deadline 10 Jan; shortlist 14 Jan probable; seat plan 17 Jan; admit card 20 Jan; exam 28 Jan; result 8 Feb probable; 400 MCQ +200 Group Kha drawing; 25% negative marking."
     },
     {
       "id": "src-cu-admission-circular-index-2026-12-15",
