@@ -41,19 +41,21 @@ test("BUET's 22 November final circular confirms the revised exam and applicatio
 
 test("RUET official signed circular confirms published milestones while tentative dates stay provisional",()=>{
  assert.equal(by("admissionCycles","RUET-2026-27").verification.status,"officially_confirmed");
- assert.equal(detail("RUET-ALL-2026-27").verification.status,"authority_announced");
+ assert.equal(detail("RUET-ALL-2026-27").verification.status,"officially_confirmed");
  assert.equal(detail("RUET-ALL-2026-27").application.feeBDT,undefined);
- assert.match(detail("RUET-ALL-2026-27").application.feeNote,/Pending Review/);
+ assert.doesNotMatch(detail("RUET-ALL-2026-27").application.feeNote,/Pending Review/);
  assert.ok(detail("RUET-ALL-2026-27").application.feeNote.includes("১,৫০০")&&detail("RUET-ALL-2026-27").application.feeNote.includes("১,৭০০"));
  assert.ok(data.sources.some(x=>x.id==="src-ruet-official-fees-2026-12-02"&&x.sourceType==="official_university_notice"));
  assert.equal(by("notices","RUET-FULL-CIRCULAR-2026-12-03").reviewStatus,"reviewed");
- assert.equal(by("notices","RUET-POST-TEST-STAGES-2026-27").reviewStatus,"needs_review");
+ assert.equal(by("notices","RUET-POST-TEST-STAGES-2026-27").reviewStatus,"reviewed");
  assert.ok(data.sources.some(x=>x.id==="src-ruet-current-admission-portal"&&x.sourceType==="official_admission_portal"));
  assert.ok(data.sources.some(x=>x.id==="src-ruet-official-circular-2026-12-02" && x.sourceType==="official_university_notice"));
  assert.equal(data.circulars.find(x=>x.id==="RUET-CIRCULAR-2026-27").documentUrl,"https://admission.ruet.ac.bd/notices/uploads/2026/02-12-26_Admission_Notice-2026-27_compressed-1-6349d0.pdf");
  assert.equal(detail("RUET-ALL-2026-27").seats,1235);
  assert.equal(event("RUET-APP-OPEN").startsAt,"2026-12-12T10:00:00+06:00");
  assert.equal(event("RUET-APP-OPEN").verification.sources[0].sourceId,"src-ruet-current-admission-portal");
+  assert.equal(detail("RUET-ALL-2026-27").programmes.reduce((n,x)=>n+x.seats,0),1230);
+  assert.ok(detail("RUET-ALL-2026-27").programmes.some(x=>x.name==="Ceramic and Metallurgical Engineering"));
  assert.equal(event("RUET-FEE-DEADLINE").startsAt,"2027-01-10T12:00:00+06:00");
  assert.equal(event("RUET-SHORTLIST").startsAt,"2027-01-14T17:00:00+06:00");
  assert.equal(event("RUET-SEAT-PLAN").startsAt,"2027-01-17T17:00:00+06:00");
@@ -99,13 +101,14 @@ test("RU photo verification results and correction window include the late corre
 });
 
 test("CoU and JnU unit seat totals and updated fee/eligibility notes are consistent",()=>{
- assert.equal(["CoU-A-2026-27","CoU-B-2026-27","CoU-C-2026-27"].reduce((n,id)=>n+detail(id).seats,0),1070);
+ assert.equal(["CoU-A-2026-27","CoU-B-2026-27","CoU-C-2026-27"].reduce((n,id)=>n+detail(id).seats,0),1060);
  assert.equal(event("COU-APP-OPEN").dateOnly,"2026-12-15");
- assert.equal(event("COU-APP-OPEN").verification.status,"authority_announced");
+ assert.equal(event("COU-APP-OPEN").verification.status,"officially_confirmed");
  assert.equal(event("COU-B-EXAM").startsAt,"2027-02-06T15:30:00+06:00");
  assert.equal(event("COU-APP-DEADLINE").dateOnly,"2026-12-31");
  assert.ok(data.sources.some(x=>x.id==="src-cou-admission-index" && x.sourceType==="official_admission_portal"));
  assert.ok(["CoU-A-2026-27","CoU-B-2026-27","CoU-C-2026-27"].every(id=>detail(id).application.feeBDT===1000));
+  assert.equal(detail("CoU-A-2026-27").exam.passMark,undefined);
  assert.equal(["JnU-A-2026-27","JnU-E-2026-27","JnU-B-2026-27","JnU-C-2026-27","JnU-D-2026-27"].reduce((n,id)=>n+detail(id).seats,0),2957);
  assert.equal(event("JnU-CLASSES-START").dateOnly,"2027-04-04");
  assert.equal(by("admissionCycles","JnU-2026-27").verification.status,"pending_review");
@@ -165,7 +168,7 @@ test("KUET/BUTEX/GST/AGRI/medical/AFMC updates and source review safeguards are 
  assert.equal(detail("AGRI-ALL-2026-27").seats,3795);
  assert.equal(detail("AGRI-ALL-2026-27").application.feeBDT,1600);
  assert.equal(event("AGRI-ADMIT-OPEN").dateOnly,"2026-12-27");
- assert.equal(event("AGRI-ADMIT-OPEN").verification.status,"pending_review");
+ assert.equal(event("AGRI-ADMIT-OPEN").verification.status,"officially_confirmed");
  assert.equal(detail("MBBS-ALL-2026-27").seats,5270);
  assert.equal(detail("BDS-ALL-2026-27").seats,545);
  assert.match(detail("AFMC-ALL-2026-27").application.notes.join(" "),/আসন পূর্ণ/);
