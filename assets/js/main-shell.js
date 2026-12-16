@@ -12,7 +12,7 @@ const ADMISSION_SOURCES=[{"id":"src-du-portal","label":"University of Dhaka offi
 const TYPE_LABEL={fee_payment_deadline:"ফি জমার শেষ সময়",application_deadline:"আবেদনের শেষ সময়",admission_test:"ভর্তি পরীক্ষা",application_open:"আবেদন শুরু",admit_card_open:"প্রবেশপত্র ডাউনলোড শুরু",admit_card_deadline:"প্রবেশপত্র ডাউনলোডের শেষ সময়",result_publication:"ফলাফল প্রকাশ",other:"অন্যান্য ভর্তি কার্যক্রম"};
 const TYPE_ORDER={application_deadline:0,fee_payment_deadline:1,admission_test:1,application_open:2,admit_card_open:3,admit_card_deadline:4,result_publication:5,other:6};
 const todayKey=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Dhaka",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
-const state={targets:{groupIds:[],universityIds:[],unitIds:[],eventTypeIds:[]},draft:null,wizard:0,onboarding:{done:false,step:0},pruned:0,resetAsk:false,pfMessage:"",page:"dashboard",dataStatus:UNIVERSITIES.length?"ready":"empty",theme:"light",palette:"green",view:"list",onlyMyTargets:true,showPast:false,showTentative:false,filterSheetOpen:false,calLimit:20,uniLimit:20,noticeLimit:20,month:Number(todayKey.slice(5,7)),year:Number(todayKey.slice(0,4)),weekStart:todayKey,selectedDate:todayKey,expandedDates:new Set(),calendarFilters:{universityIds:[],unitIds:[],eventTypeIds:[]},reminderFilters:{institutionGroupIds:[],universityIds:[],cycleIds:[],unitIds:[],eventTypeIds:[]},openMultiFilter:"",filterSearch:{},universityView:"list",selectedUni:"",selectedUniUnit:"",uniTab:"overview",uniSearch:"",uniGroup:"all",uniScrollY:0,noticeSearch:"",noticeKind:"all",infoTopic:"eligibility",favouriteUniversity:"",favouriteUnit:"",targetExam:"",search:""};
+const state={targets:{groupIds:[],universityIds:[],unitIds:[],eventTypeIds:[]},draft:null,wizard:0,wizardOriginal:null,onboarding:{done:false,step:0},pruned:0,resetAsk:false,pfMessage:"",page:"dashboard",dataStatus:UNIVERSITIES.length?"ready":"empty",theme:"light",palette:"green",view:"list",onlyMyTargets:true,showPast:false,showTentative:false,filterSheetOpen:false,calLimit:20,uniLimit:20,noticeLimit:20,month:Number(todayKey.slice(5,7)),year:Number(todayKey.slice(0,4)),weekStart:todayKey,selectedDate:todayKey,expandedDates:new Set(),calendarFilters:{universityIds:[],unitIds:[],eventTypeIds:[]},reminderFilters:{institutionGroupIds:[],universityIds:[],cycleIds:[],unitIds:[],eventTypeIds:[]},openMultiFilter:"",filterSearch:{},universityView:"list",selectedUni:"",selectedUniUnit:"",uniTab:"overview",uniSearch:"",uniGroup:"all",uniScrollY:0,noticeSearch:"",noticeKind:"all",infoTopic:"eligibility",favouriteUniversity:"",favouriteUnit:"",targetExam:"",search:""};
 const PAGE_TITLES={dashboard:"আজ",calendar:"ক্যালেন্ডার",universities:"ভার্সিটি",info:"ভর্তি তথ্য",notices:"নোটিশ",profile:"আমি"};
 const ROUTES={today:"dashboard",calendar:"calendar",universities:"universities",notices:"notices",me:"profile",info:"info"};
 const PAGE_HASH=Object.fromEntries(Object.entries(ROUTES).map(([hash,page])=>[page,hash]));
@@ -497,6 +497,55 @@ function showStorageNote(){
 function flushV2(){clearTimeout(v2Timer);v2Timer=0;if(!v2Memory)return;try{localStorage.setItem(V2_KEY,JSON.stringify(v2Memory));state.storageBlocked=false;}catch(err){state.storageBlocked=true;}showStorageNote();}
 function getSavedPrefs(){const o=loadV2();return {theme:o.theme,calendarView:o.calendar.view,onlyMyTargets:o.calendar.onlyMyTargets,showPast:o.calendar.showPast,showTentative:o.calendar.showTentative,calendarSearch:o.calendar.search,calendarFilters:o.calendar.filters,reminderFilters:o.reminders.filters};}
 function persistPrefs(){const o=loadV2();o.theme=state.theme==="dark"?"dark":"light";o.targets=state.targets;o.onboarding=state.onboarding;o.calendar.view=["list","month"].includes(state.view)?state.view:"list";o.calendar.onlyMyTargets=state.onlyMyTargets!==false;o.calendar.showPast=state.showPast===true;o.calendar.showTentative=state.showTentative===true;o.calendar.search=String(state.search||"").normalize("NFKC").slice(0,120);o.calendar.filters={universityIds:state.calendarFilters.universityIds,unitIds:state.calendarFilters.unitIds,eventTypeIds:state.calendarFilters.eventTypeIds};o.reminders.filters=Object.assign({},state.reminderFilters);saveV2();}
+function syncTargetsFromCalendarFilters(){
+ const owners=unitOwners();
+ const selectedUniversities=safeFilterIds(state.calendarFilters.universityIds);
+ let selectedUnits=safeFilterIds(state.calendarFilters.unitIds);
+ if(selectedUniversities.length)selectedUnits=selectedUnits.filter(id=>selectedUniversities.includes(owners[id]));
+ state.calendarFilters.unitIds=selectedUnits;
+ const universityIds=selectedUniversities.length?selectedUniversities:Array.from(new Set(selectedUnits.map(id=>owners[id]).filter(Boolean)));
+ state.targets=cleanTargets({
+  groupIds:[],
+  universityIds,
+  unitIds:selectedUnits,
+  eventTypeIds:safeFilterIds(state.calendarFilters.eventTypeIds)
+ },storeCtx()).targets;
+}
+function syncCalendarFiltersFromTargets(targets){
+ const clean=cleanTargets(targets,storeCtx()).targets;
+ const owners=unitOwners();
+ const unitIds=clean.universityIds.length?clean.unitIds.filter(id=>clean.universityIds.includes(owners[id])):clean.unitIds;
+ const universityIds=clean.universityIds.length
+  ?clean.universityIds
+  :clean.groupIds.length
+   ?UNIVERSITIES.filter(item=>clean.groupIds.includes(item.institutionGroup)).map(item=>item.id)
+   :[];
+ state.calendarFilters={
+  universityIds:safeFilterIds(universityIds),
+  unitIds:safeFilterIds(unitIds),
+  eventTypeIds:safeFilterIds(clean.eventTypeIds)
+ };
+}
+function syncSelectionPreferencesOnLoad(){
+ const filters=state.calendarFilters;
+ const hasCalendarSelections=filters.universityIds.length||filters.unitIds.length||filters.eventTypeIds.length;
+ if(hasCalendarSelections)syncTargetsFromCalendarFilters();
+ else syncCalendarFiltersFromTargets(state.targets);
+}
+function applyWizardDraftPreview(){
+ const draft=cleanTargets(state.draft,storeCtx()).targets;
+ if(draft.groupIds.length)draft.universityIds=draft.universityIds.filter(id=>{
+  const university=UNIVERSITIES.find(item=>item.id===id);
+  return university&&draft.groupIds.includes(university.institutionGroup);
+ });
+ if(draft.universityIds.length){
+  const owners=unitOwners();
+  draft.unitIds=draft.unitIds.filter(id=>draft.universityIds.includes(owners[id]));
+ }
+ state.draft=draft;
+ state.targets=draft;
+ syncCalendarFiltersFromTargets(draft);
+}
 function applyStoredTargets(){
  const o=loadV2(),c=cleanTargets(o.targets,storeCtx());
  state.targets=c.targets;state.onboarding=o.onboarding;state.pruned=c.removed;
@@ -568,6 +617,7 @@ function wizardStep(n){
  const d=state.draft;
  if(n===2&&d.groupIds.length)d.universityIds=d.universityIds.filter(id=>{const u=UNIVERSITIES.find(x=>x.id===id);return u&&d.groupIds.includes(u.institutionGroup);});
  if(n===3){const owners=unitOwners();d.unitIds=d.unitIds.filter(id=>d.universityIds.includes(owners[id]));}
+ applyWizardDraftPreview();
  state.wizard=n;renderProfile();focusEl("wizTitle");
 }
 function getSharePreferenceCatalog(){
@@ -638,12 +688,19 @@ function bindProfile(){
  document.addEventListener("click",ev=>{
   const b=ev.target.closest&&ev.target.closest("[data-pf]");if(!b)return;
   const a=b.dataset.pf;
-  if(a==="wizard"){state.draft=cleanTargets(state.targets,{groups:null,universities:null,units:null,types:null}).targets;state.wizard=1;if(state.page!=="profile")goPage("profile");renderProfile();focusEl("wizTitle");}
+  if(a==="wizard"){state.wizardOriginal={
+   targets:cleanTargets(state.targets,storeCtx()).targets,
+   calendarFilters:{
+    universityIds:safeFilterIds(state.calendarFilters.universityIds),
+    unitIds:safeFilterIds(state.calendarFilters.unitIds),
+    eventTypeIds:safeFilterIds(state.calendarFilters.eventTypeIds)
+   }
+  };state.draft=cleanTargets(state.targets,storeCtx()).targets;state.wizard=1;if(state.page!=="profile")goPage("profile");renderProfile();focusEl("wizTitle");}
   else if(a==="wiz-next")wizardStep(Math.min(3,state.wizard+1));
   else if(a==="wiz-back")wizardStep(Math.max(1,state.wizard-1));
   else if(a==="wiz-skip"){if(state.wizard<3)wizardStep(state.wizard+1);else b.dispatchEvent(new Event("wizsave",{bubbles:true}));}
   else if(a==="wiz-save"){b.dispatchEvent(new Event("wizsave",{bubbles:true}));}
-  else if(a==="wiz-cancel"){state.wizard=0;renderProfile();focusEl("page-profile");}
+  else if(a==="wiz-cancel"){if(state.wizardOriginal){state.targets=state.wizardOriginal.targets;state.calendarFilters=state.wizardOriginal.calendarFilters;}state.wizardOriginal=null;state.wizard=0;renderProfile();focusEl("page-profile");}
   else if(a==="theme"){state.theme=state.theme==="dark"?"light":"dark";persistPrefs();applyTheme();renderProfile();const t=document.querySelector('[data-pf="theme"]');if(t)t.focus();}
   else if(a==="reset-ask"){state.resetAsk=true;renderProfile();}
   else if(a==="reset-no"){state.resetAsk=false;renderProfile();}
@@ -657,14 +714,14 @@ function bindProfile(){
   const next=emptyTargets();
   if(s==="science")next.groupIds=["engineering_university","medical_admission","general_public_university","specialized_public_institution","admission_cluster"];
   else next.universityIds=["DU","RU","CU","JU","JnU","KU","CoU","PUST","GST"].filter(id=>UNIVERSITIES.some(u=>u.id===id));
-  state.targets=cleanTargets(next,storeCtx()).targets;state.onboarding={done:true,step:3};state.pruned=0;persistPrefs();flushV2();if(loadV2().reminders?.push?.enabled)syncPushSubscription(true);renderAll();
+  state.targets=cleanTargets(next,storeCtx()).targets;syncCalendarFiltersFromTargets(state.targets);state.onboarding={done:true,step:3};state.pruned=0;persistPrefs();flushV2();if(loadV2().reminders?.push?.enabled)syncPushSubscription(true);renderAll();
  });
  document.addEventListener("wizsave",()=>{
-  state.targets=cleanTargets(state.draft,storeCtx()).targets;state.onboarding={done:true,step:3};state.pruned=0;state.wizard=0;persistPrefs();flushV2();if(loadV2().reminders?.push?.enabled)syncPushSubscription(true);renderAll();focusEl("page-profile");
+  state.targets=cleanTargets(state.draft,storeCtx()).targets;syncCalendarFiltersFromTargets(state.targets);state.wizardOriginal=null;state.onboarding={done:true,step:3};state.pruned=0;state.wizard=0;persistPrefs();flushV2();if(loadV2().reminders?.push?.enabled)syncPushSubscription(true);renderAll();focusEl("page-profile");
  });
  document.addEventListener("change",ev=>{
   const t=ev.target;
-  if(t.dataset&&t.dataset.wiz){const list=state.draft[t.dataset.wiz],i=list.indexOf(t.value);if(t.checked&&i<0)list.push(t.value);if(!t.checked&&i>=0)list.splice(i,1);}
+  if(t.dataset&&t.dataset.wiz){const list=state.draft[t.dataset.wiz],i=list.indexOf(t.value);if(t.checked&&i<0)list.push(t.value);if(!t.checked&&i>=0)list.splice(i,1);applyWizardDraftPreview();}
   else if(t.dataset&&t.dataset.offset){const o=loadV2(),n=Number(t.dataset.offset);o.reminders.offsetsMinutes=ALLOWED_OFFSETS.filter(x=>x===n?t.checked:o.reminders.offsetsMinutes.includes(x));saveV2();if(o.reminders?.push?.enabled)syncPushSubscription(true);}
  });
 }
@@ -720,14 +777,33 @@ function getUnitFilterOptions(events,selectedUniversityIds){
    return {value:detail.id,label:(university?(university.short||university.name)+" · ":"")+(detail.unit||detail.id)};
   })).sort((a,b)=>a.label.localeCompare(b.label,"bn"));
 }
+function keepSelectedFilterOptions(options,selectedIds,labelForId){
+ const merged=new Map(filterOptionList(options).map(item=>[item.value,item]));
+ safeFilterIds(selectedIds).forEach(id=>{
+  if(merged.has(id))return;
+  const label=labelForId(id);
+  if(label)merged.set(id,{value:id,label});
+ });
+ return Array.from(merged.values()).sort((a,b)=>a.label.localeCompare(b.label,"bn"));
+}
 function getCalendarFilterOptions(){
  const events=getFutureFilterEvents();
+ const selUnis=safeFilterIds(state.calendarFilters.universityIds);
  const universityIds=new Set(events.map(event=>event.universityId).filter(Boolean));
  const universities=UNIVERSITIES.filter(item=>universityIds.has(item.id))
-  .map(item=>({value:item.id,label:item.name})).sort((a,b)=>a.label.localeCompare(b.label,"bn"));
- const selUnis=safeFilterIds(state.calendarFilters.universityIds);
+  .map(item=>({value:item.id,label:item.name}));
  const matchingEvents=events.filter(e=>!selUnis.length||selUnis.includes(e.universityId));
- return {universityIds:universities,unitIds:getUnitFilterOptions(events,selUnis),eventTypeIds:getEventTypeOptions(matchingEvents)};
+ const unitLabelForId=id=>{
+  const detail=ADMISSION_DETAILS.find(item=>item.id===id);
+  if(!detail)return "";
+  const university=UNIVERSITIES.find(item=>item.id===detail.universityId);
+  return (university?university.name+" · ":"")+unitLabel(detail.unit||detail.id);
+ };
+ return {
+  universityIds:keepSelectedFilterOptions(universities,state.calendarFilters.universityIds,id=>UNIVERSITIES.find(item=>item.id===id)?.name||""),
+  unitIds:keepSelectedFilterOptions(getUnitFilterOptions(events,selUnis),state.calendarFilters.unitIds,unitLabelForId),
+  eventTypeIds:keepSelectedFilterOptions(getEventTypeOptions(matchingEvents),state.calendarFilters.eventTypeIds,id=>TYPE_LABEL[id]||"")
+ };
 }
 function getReminderFilterOptions(){
  const events=getFutureFilterEvents();
@@ -810,12 +886,12 @@ function updateMultiFilterFromContainer(container,mode){
  target[name]=safeFilterIds(values);
  if(name==="universityIds"){const validUnits=new Set(getUnitFilterOptions(getFutureFilterEvents(),target.universityIds).map(item=>item.value));target.unitIds=target.unitIds.filter(id=>validUnits.has(id));}
  state.openMultiFilter=key;
- persistPrefs();
- if(scope==="calendar")renderCalendar();else renderProfile();
+ if(scope==="calendar"){syncTargetsFromCalendarFilters();persistPrefs();renderCalendar();}
+ else{persistPrefs();renderProfile();}
  restoreMultiFilterScroll(key,scrollTop);
 }
 function resetMultiFilters(scope){
- if(scope==="calendar"){state.calendarFilters={universityIds:[],unitIds:[],eventTypeIds:[]};state.search="";state.showPast=false;state.showTentative=false;}
+ if(scope==="calendar"){state.calendarFilters={universityIds:[],unitIds:[],eventTypeIds:[]};syncTargetsFromCalendarFilters();state.search="";state.showPast=false;state.showTentative=false;}
  if(scope==="reminder")state.reminderFilters={institutionGroupIds:[],universityIds:[],cycleIds:[],unitIds:[],eventTypeIds:[]};
  state.openMultiFilter="";
  state.filterSearch={};
@@ -1382,7 +1458,7 @@ document.addEventListener("keydown",e=>{
   else if(k==="showTentative")state.showTentative=false;
   else if(k==="showPast")state.showPast=false;
   else if(k==="search")state.search="";
-  else if(state.calendarFilters[k]){state.calendarFilters[k]=state.calendarFilters[k].filter(x=>x!==v);}
+  else if(state.calendarFilters[k]){state.calendarFilters[k]=state.calendarFilters[k].filter(x=>x!==v);syncTargetsFromCalendarFilters();}
   persistPrefs();renderCalendar();return;
  }
  const ca=e.target.closest&&e.target.closest("[data-cal-action]");
@@ -1429,6 +1505,7 @@ function init(){
  const pref=getSavedPrefs();
  applyStoredTargets();
  Object.assign(state,{favouriteUniversity:typeof pref.favouriteUniversity==="string"?pref.favouriteUniversity:"",favouriteUnit:pref.favouriteUnit??"",targetExam:pref.targetExam??"",theme:pref.theme==="light"||pref.theme==="dark"?pref.theme:"light",view:["list","month"].includes(pref.calendarView)?pref.calendarView:"list",onlyMyTargets:pref.onlyMyTargets!==false,showPast:pref.showPast===true,showTentative:pref.showTentative===true,search:typeof pref.calendarSearch==="string"?pref.calendarSearch:"",calendarFilters:{universityIds:safeFilterIds(pref.calendarFilters&&pref.calendarFilters.universityIds),unitIds:safeFilterIds(pref.calendarFilters&&pref.calendarFilters.unitIds),eventTypeIds:safeFilterIds(pref.calendarFilters&&pref.calendarFilters.eventTypeIds)},reminderFilters:{institutionGroupIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.institutionGroupIds),universityIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.universityIds),cycleIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.cycleIds),unitIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.unitIds),eventTypeIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.eventTypeIds)},palette:"green"});
+ syncSelectionPreferencesOnLoad();persistPrefs();
  const date=new Date(todayKey+"T00:00:00Z");
  state.month=date.getUTCMonth()+1;state.year=date.getUTCFullYear();state.selectedDate=todayKey;
  state.weekStart=startOfWeekISO(todayKey,CALENDAR_WEEK_START);
