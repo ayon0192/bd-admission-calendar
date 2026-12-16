@@ -258,9 +258,9 @@ function eventSubtitle(e){
  if(title&&title.toLowerCase().includes(String(e.unit||"").toLowerCase()))return title;
  return kind+" · "+unit;
 }
-function checklistHtml(e){
- const key=appKey(e);
- return '<fieldset class="checklist" aria-label="আবেদনের ধাপ">'+checklistOf(e).map(s=>{const id="chk-"+key.replace(/[^A-Za-z0-9_-]/g,"_")+"-"+s.key+"-"+e.id.replace(/[^A-Za-z0-9_-]/g,"_");
+function checklistHtml(e,scope){
+ const key=appKey(e),prefix=scope==="profile"?"chk-profile-":"chk-";
+ return '<fieldset class="checklist" aria-label="আবেদনের ধাপ">'+checklistOf(e).map(s=>{const id=prefix+key.replace(/[^A-Za-z0-9_-]/g,"_")+"-"+s.key+"-"+e.id.replace(/[^A-Za-z0-9_-]/g,"_");
   return '<label class="check-chip" for="'+id+'"><input type="checkbox" id="'+id+'" data-check-key="'+esc(key)+'" data-check-step="'+s.key+'" data-event="'+esc(e.id)+'"'+(s.on?" checked":"")+'><span>'+esc(s.label)+'</span></label>';}).join("")+'<p class="cheer" data-cheer></p></fieldset>';
 }
 function deadlineCard(e){
@@ -271,7 +271,7 @@ function deadlineCard(e){
   '<div class="deadline-top"><div class="dl-date" aria-hidden="true"><strong>'+p.day.toLocaleString("bn-BD")+'</strong><span>'+esc(p.month)+'</span></div>'+
   '<div class="deadline-heading"><div class="deadline-title-line"><h3>'+esc(e.university)+'</h3>'+(sv.key==="confirmed"?status:"")+'<span class="count-chip" data-end-id="'+esc(e.id)+'">'+esc(c.text)+'</span></div>'+
   '<p class="dl-meta">'+esc(eventSubtitle(e))+' · <time datetime="'+iso+'">'+when+'</time></p><div class="deadline-status">'+(sv.key==="confirmed"?"":status)+'</div></div></div>'+
-  '<div class="deadline-actions">'+mainAction(e)+'</div>'+checklistHtml(e)+'</article>';
+  '<div class="deadline-actions">'+mainAction(e)+'</div>'+checklistHtml(e,"profile")+'</article>';
 }
 function miniMonthHtml(){
  const t=dhakaToday(),[y,m]=t.split("-").map(Number),first=new Date(Date.UTC(y,m-1,1)),days=new Date(Date.UTC(y,m,0)).getUTCDate();
@@ -591,6 +591,23 @@ function wizardHtml(){
  return '<section class="wizard card" aria-labelledby="wizTitle"><p class="micro">ধাপ '+step.toLocaleString("bn-BD")+'/৩</p><h2 id="wizTitle" tabindex="-1">'+WIZ_TITLES[step]+'</h2><p class="subtext">'+hint+'</p><fieldset class="chip-set"><legend class="sr-only">'+WIZ_TITLES[step]+'</legend>'+body+'</fieldset>'+extra+
   '<div class="wiz-actions">'+(step>1?'<button class="btn" type="button" data-pf="wiz-back">ফিরে যাও</button>':"")+'<button class="btn" type="button" data-pf="wiz-skip">পরে করব</button>'+(step<3?'<button class="btn btn-main" type="button" data-pf="wiz-next">পরের ধাপ</button>':'<button class="btn btn-main" type="button" data-pf="wiz-save">সংরক্ষণ করো</button>')+'</div><p><button class="text-button" type="button" data-pf="wiz-cancel">বাতিল</button></p></section>';
 }
+function progressTrackingHtml(){
+ const seen=new Map();
+ filteredCalendarEvents().filter(e=>DEADLINE_TYPES.includes(e.type)&&!e.conflict).forEach(e=>{
+  const key=appKey(e);
+  if(!seen.has(key))seen.set(key,e);
+ });
+ const entries=Array.from(seen.values()).sort((a,b)=>a.university.localeCompare(b.university,"bn")||unitLabel(a.unit).localeCompare(unitLabel(b.unit),"bn")||a.date.localeCompare(b.date));
+ if(!entries.length)return '<section class="rail-card profile-progress"><h2>ভর্তি অগ্রগতি</h2><p class="micro">বর্তমান ক্যালেন্ডার ফিল্টার অনুযায়ী কোনো আবেদন-ডেডলাইন পাওয়া যায়নি। ক্যালেন্ডারের ফিল্টার বদলালে এখানে সংশ্লিষ্ট বিশ্ববিদ্যালয়গুলো দেখাবে।</p></section>';
+ let total=0,done=0;
+ const rows=entries.map(e=>{
+  const steps=checklistOf(e),finished=steps.filter(s=>s.on).length,pct=steps.length?Math.round(finished/steps.length*100):0;
+  total+=steps.length;done+=finished;
+  return '<article class="profile-progress-item"><div class="profile-progress-head"><div><strong>'+esc(e.university)+'</strong><p class="dl-meta">'+esc(unitLabel(e.unit)||"সকল ইউনিট")+'</p></div><span class="count-chip">'+finished.toLocaleString("bn-BD")+'/'+steps.length.toLocaleString("bn-BD")+'</span></div><div class="profile-progress-track" role="progressbar" aria-label="'+esc(e.university)+' অগ্রগতি" aria-valuemin="0" aria-valuemax="'+steps.length+'" aria-valuenow="'+finished+'"><span style="width:'+pct+'%"></span></div>'+checklistHtml(e)+'</article>';
+ }).join("");
+ const pct=total?Math.round(done/total*100):0;
+ return '<section class="rail-card profile-progress"><div class="profile-progress-summary"><div><h2>ভর্তি অগ্রগতি</h2><p class="micro">বর্তমান ক্যালেন্ডার ফিল্টার অনুযায়ী</p></div><strong>'+done.toLocaleString("bn-BD")+'/'+total.toLocaleString("bn-BD")+' ধাপ</strong></div><div class="profile-progress-track profile-progress-total" role="progressbar" aria-label="সামগ্রিক ভর্তি অগ্রগতি" aria-valuemin="0" aria-valuemax="'+total+'" aria-valuenow="'+done+'"><span style="width:'+pct+'%"></span></div><div class="profile-progress-list">'+rows+'</div></section>';
+}
 function applicationsHtml(){
  const cl=loadV2().checklist,rows=[];
  Object.keys(cl).forEach(key=>{
@@ -620,7 +637,7 @@ function renderProfile(){
  if(state.wizard){root.innerHTML='<div class="me">'+wizardHtml()+'</div>';return;}
  const summary=targetSummary(state.targets),updated=dataUpdatedLabel();
  root.innerHTML='<header class="today-head"><h1>আমি</h1><p class="subtext">তোমার পছন্দ এই ডিভাইসে সেভ থাকে; শেয়ার লিংক দিয়ে অন্য ডিভাইসেও একই সেটআপ বসাতে পারো।</p></header>'+prunedNote()+
-  '<div class="me"><div class="me-col"><section class="rail-card"><h2>আমার লক্ষ্য</h2>'+(summary?'<p>'+esc(summary)+'</p>':'<p class="micro">এখনো লক্ষ্য ঠিক করা হয়নি।</p>')+'<button class="btn" type="button" data-pf="wizard">'+(summary?"বদলাও":"লক্ষ্য ঠিক করো")+'</button></section>'+applicationsHtml()+'</div>'+
+  '<div class="me"><div class="me-col"><section class="rail-card"><h2>আমার লক্ষ্য</h2>'+(summary?'<p>'+esc(summary)+'</p>':'<p class="micro">এখনো লক্ষ্য ঠিক করা হয়নি।</p>')+'<button class="btn" type="button" data-pf="wizard">'+(summary?"বদলাও":"লক্ষ্য ঠিক করো")+'</button></section>'+applicationsHtml()+progressTrackingHtml()+'</div>'+
   '<div class="me-col">'+notifyHtml()+dataHtml()+'</div></div>'+
   '<p class="micro today-foot">তথ্য হালনাগাদ: '+(updated?esc(updated):"প্রকাশিত হয়নি")+' · '+UNIVERSITIES.length.toLocaleString("bn-BD")+'টি প্রতিষ্ঠান · '+ADMISSION_EVENTS.length.toLocaleString("bn-BD")+'টি ইভেন্ট।</p>';
 }
@@ -733,6 +750,7 @@ function bindProfile(){
  });
  document.addEventListener("change",ev=>{
   const t=ev.target;
+  if(t.matches&&t.matches('[data-check-key]')&&t.closest('.profile-progress')){renderProfile();return;}
   if(t.dataset&&t.dataset.wiz){const list=state.draft[t.dataset.wiz],i=list.indexOf(t.value);if(t.checked&&i<0)list.push(t.value);if(!t.checked&&i>=0)list.splice(i,1);applyWizardDraftPreview();}
   else if(t.dataset&&t.dataset.offset){const o=loadV2(),n=Number(t.dataset.offset);o.reminders.offsetsMinutes=ALLOWED_OFFSETS.filter(x=>x===n?t.checked:o.reminders.offsetsMinutes.includes(x));saveV2();if(o.reminders?.push?.enabled)syncPushSubscription(true);}
  });
