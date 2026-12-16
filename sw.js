@@ -1,5 +1,5 @@
 "use strict";
-const CACHE_NAME = "admission-calendar-v46-profile-progress";
+const CACHE_NAME = "admission-calendar-v45-filter-goal-sync";
 const DATA_CACHE = "admission-data-v1";
 const APP_SHELL = [
   "./", "./index.html",
