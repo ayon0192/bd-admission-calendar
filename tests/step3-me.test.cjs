@@ -5,10 +5,10 @@ const path = require("node:path");
 const vm = require("node:vm");
 const js = fs.readFileSync(path.join(__dirname, "../assets/js/main-shell.js"), "utf8");
 const block = js.slice(js.indexOf("/* ==== STORE-LOGIC-START"), js.indexOf("/* ==== STORE-LOGIC-END ==== */"));
-const S = vm.runInNewContext(block + ";({defaultV2,migrateV1,validateStore,cleanTargets,matchesTargets,targetsEmpty,emptyTargets,cleanIds})", {});
 const J = x => JSON.parse(JSON.stringify(x));            // plain objects, same realm
-const ctx = { details: [{ id: "DU-A", universityId: "DU", unit: "A Unit" }, { id: "DU-B", universityId: "DU", unit: "B Unit" }] };
-const ev = (o = {}) => ({ universityId: "DU", institutionGroup: "general_public_university", unitId: "", type: "application_deadline", ...o });
+const ctx = { details: [{ id: "DU-A", universityId: "DU", unit: "A Unit", cycleId: "DU-2026-27" }, { id: "DU-B", universityId: "DU", unit: "B Unit", cycleId: "DU-2026-27" }] };
+const S = vm.runInNewContext(block + ";({defaultV2,migrateV1,validateStore,cleanTargets,matchesTargets,targetsEmpty,emptyTargets,cleanIds})", { ADMISSION_DETAILS: ctx.details });
+const ev = (o = {}) => ({ universityId: "DU", cycleId: "DU-2026-27", institutionGroup: "general_public_university", unitId: "", appliesToAllUnits: false, type: "application_deadline", ...o });
 const owners = { "DU-A": "DU", "DU-B": "DU" };
 
 test("migration: old favourites and exam become targets; old key stays untouched; flag is set", () => {
@@ -41,7 +41,7 @@ test("targets: university, group, unit and event-type rules", () => {
   const unitT = t({ universityIds: ["DU"], unitIds: ["DU-A"] });
   assert.equal(S.matchesTargets(ev({ unitId: "DU-A" }), unitT, owners), true);
   assert.equal(S.matchesTargets(ev({ unitId: "DU-B" }), unitT, owners), false);
-  assert.equal(S.matchesTargets(ev({ unitId: "" }), unitT, owners), true);        // applies to all units
+  assert.equal(S.matchesTargets(ev({ unitId: "", appliesToAllUnits: true }), unitT, owners), true);        // applies to all units
   assert.equal(S.matchesTargets(ev({ type: "admission_test" }), t({ eventTypeIds: ["application_deadline"] }), owners), false);
 });
 test("import validation: accepts v2, upgrades v1, rejects everything else", () => {
