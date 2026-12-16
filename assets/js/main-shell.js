@@ -1411,7 +1411,7 @@ if(typeof window!=="undefined"&&typeof window.matchMedia==="function"){const mq=
  }
 });
  $("mainContent").addEventListener("input",e=>{
-  if(e.target.id==="calendarSearch"){state.search=e.target.value;state.calLimit=20;clearTimeout(calSearchTimer);calSearchTimer=setTimeout(()=>{persistPrefs();updateCalendarResults();},150);}
+  if(e.target.id==="calendarSearch"){state.search=e.target.value;state.calLimit=20;persistPrefs();clearTimeout(calSearchTimer);calSearchTimer=setTimeout(updateCalendarResults,150);}
   if(e.target.id==="uniSearch"){state.uniSearch=e.target.value;state.uniLimit=20;clearTimeout(uniSearchTimer);uniSearchTimer=setTimeout(updateUniCardsOnly,150);}
   if(e.target.id==="noticeSearch"){state.noticeSearch=e.target.value;state.noticeLimit=20;clearTimeout(noticeSearchTimer);noticeSearchTimer=setTimeout(()=>{const f=buildNoticeFeed(ADMISSION_CIRCULARS,ADMISSION_NOTICES,ADMISSION_SOURCES);renderNoticeListOnly(f);},150);}
   if(e.target.dataset.filterSearch){const query=e.target.value;state.filterSearch[e.target.dataset.filterSearch]=query;const q=query.normalize("NFKC").toLocaleLowerCase("bn-BD");const panel=e.target.closest(".multi-filter-panel");if(panel)panel.querySelectorAll("[data-filter-option-row]").forEach(row=>{row.hidden=!row.textContent.normalize("NFKC").toLocaleLowerCase("bn-BD").includes(q);});}

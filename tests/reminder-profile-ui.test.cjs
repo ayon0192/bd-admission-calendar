@@ -35,5 +35,5 @@ test("preferences persist locally in v2 store with v1 migration, wizard, and res
   assert.match(app, /data-pf="wizard"/);
   assert.doesNotMatch(app, /data-pf="export"|data-pf="import"/);
   assert.match(app, /data-pf="reset-yes"/);
-  assert.match(app, /তোমার পছন্দ শুধু এই ফোনের ব্রাউজারে থাকে। কোনো লগইন নেই।/);
+  assert.match(app, /তোমার পছন্দ এই ডিভাইসে সেভ থাকে; শেয়ার লিংক দিয়ে অন্য ডিভাইসেও একই সেটআপ বসাতে পারো।/);
 });
