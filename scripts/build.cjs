@@ -44,7 +44,7 @@ function buildSite() {
   }
   fs.writeFileSync(htmlPath, htmlWithReleaseClient, "utf8");
 
-  const assetVersion = "20261216-url-mode-1";
+  const assetVersion = "20261216-filter-goal-sync-1";
   const updatedHtml = fs.readFileSync(htmlPath, "utf8")
     .replace(/assets\/js\/main-shell\.js\?v=[^"]+/g, "assets/js/main-shell.js?v=" + assetVersion)
     .replace(/assets\/css\/main-shell\.css\?v=[^"]+/g, "assets/css/main-shell.css?v=" + assetVersion);
@@ -52,7 +52,7 @@ function buildSite() {
   const workerPath = path.join(DIST, "sw.js");
   if (fs.existsSync(workerPath)) {
     const worker = fs.readFileSync(workerPath, "utf8")
-      .replace(/CACHE_NAME\s*=\s*["\'][^"\']+["\']/, 'CACHE_NAME = "admission-calendar-v44-share-filter-deadlines"')
+      .replace(/CACHE_NAME\s*=\s*["\'][^"\']+["\']/, 'CACHE_NAME = "admission-calendar-v45-filter-goal-sync"')
       .replace(/assets\/js\/main-shell\.js\?v=[^"\']+/g, "assets/js/main-shell.js?v=" + assetVersion)
       .replace(/assets\/css\/main-shell\.css\?v=[^"\']+/g, "assets/css/main-shell.css?v=" + assetVersion);
     fs.writeFileSync(workerPath, worker, "utf8");
