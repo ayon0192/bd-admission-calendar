@@ -335,16 +335,14 @@ function cleanTargets(t,ctx){
  for(const [k,set] of [["groupIds",ctx.groups],["universityIds",ctx.universities],["unitIds",ctx.units],["eventTypeIds",ctx.types]]){const r=cleanIds(src[k],set);out[k]=r.ids;removed+=r.removed;}
  return {targets:out,removed};
 }
-function matchesTargets(e,t,unitOwner){
+function matchesTargets(e,t){
  if(targetsEmpty(t))return false;
- const type=!t.eventTypeIds.length||t.eventTypeIds.includes(e.type);
- let scope=true;
- if(t.universityIds.length){
-  scope=t.universityIds.includes(e.universityId);
-  const mine=t.unitIds.filter(id=>unitOwner[id]===e.universityId);
-  if(scope&&mine.length&&e.unitId)scope=mine.includes(e.unitId);
- }else if(t.groupIds.length)scope=t.groupIds.includes(e.institutionGroup);
- return type&&scope;
+ return matchesAdmissionFilters(e,{
+  institutionGroupIds:t.groupIds,
+  universityIds:t.universityIds,
+  unitIds:t.unitIds,
+  eventTypeIds:t.eventTypeIds
+ });
 }
 function defaultV2(){return {version:2,theme:"light",onboarding:{done:false,step:0},targets:emptyTargets(),calendar:{view:"list",onlyMyTargets:true,showPast:false,showTentative:false,search:"",filters:{universityIds:[],unitIds:[],eventTypeIds:[]}},reminders:{offsetsMinutes:ALLOWED_OFFSETS.slice(),push:{enabled:false},filters:{institutionGroupIds:[],universityIds:[],cycleIds:[],unitIds:[],eventTypeIds:[]}},checklist:{}};}
 function migrateV1(v1,ctx){
@@ -510,6 +508,7 @@ function syncTargetsFromCalendarFilters(){
   unitIds:selectedUnits,
   eventTypeIds:safeFilterIds(state.calendarFilters.eventTypeIds)
  },storeCtx()).targets;
+ if(state.wizard>0&&state.draft)state.draft=cleanTargets(state.targets,storeCtx()).targets;
 }
 function syncCalendarFiltersFromTargets(targets){
  const clean=cleanTargets(targets,storeCtx()).targets;
