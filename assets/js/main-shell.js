@@ -1517,11 +1517,11 @@ function bindOwnerUrlMode(){
 
  const style=document.createElement("link");
  style.rel="stylesheet";
- style.href="assets/css/owner-select.css?v=20261216-owner-select-url-1";
+ style.href="assets/css/owner-select.css?v=20261216-owner-select-close-reopen-1";
  document.head.appendChild(style);
 
  const script=document.createElement("script");
- script.src="assets/js/owner-select.js?v=20261216-owner-select-url-1";
+ script.src="assets/js/owner-select.js?v=20261216-owner-select-close-reopen-1";
  script.onload=()=>document.dispatchEvent(new CustomEvent("bdac-owner-enable"));
  script.onerror=()=>console.error("BDAC Owner Selection Mode could not be loaded.");
  document.head.appendChild(script);
