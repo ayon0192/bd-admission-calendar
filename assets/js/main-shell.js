@@ -258,9 +258,9 @@ function eventSubtitle(e){
  if(title&&title.toLowerCase().includes(String(e.unit||"").toLowerCase()))return title;
  return kind+" · "+unit;
 }
-function checklistHtml(e){
- const key=appKey(e);
- return '<fieldset class="checklist" aria-label="আবেদনের ধাপ">'+checklistOf(e).map(s=>{const id="chk-"+key.replace(/[^A-Za-z0-9_-]/g,"_")+"-"+s.key+"-"+e.id.replace(/[^A-Za-z0-9_-]/g,"_");
+function checklistHtml(e,scope){
+ const key=appKey(e),prefix=scope==="profile"?"chk-profile-":"chk-";
+ return '<fieldset class="checklist" aria-label="আবেদনের ধাপ">'+checklistOf(e).map(s=>{const id=prefix+key.replace(/[^A-Za-z0-9_-]/g,"_")+"-"+s.key+"-"+e.id.replace(/[^A-Za-z0-9_-]/g,"_");
   return '<label class="check-chip" for="'+id+'"><input type="checkbox" id="'+id+'" data-check-key="'+esc(key)+'" data-check-step="'+s.key+'" data-event="'+esc(e.id)+'"'+(s.on?" checked":"")+'><span>'+esc(s.label)+'</span></label>';}).join("")+'<p class="cheer" data-cheer></p></fieldset>';
 }
 function deadlineCard(e){
@@ -271,7 +271,7 @@ function deadlineCard(e){
   '<div class="deadline-top"><div class="dl-date" aria-hidden="true"><strong>'+p.day.toLocaleString("bn-BD")+'</strong><span>'+esc(p.month)+'</span></div>'+
   '<div class="deadline-heading"><div class="deadline-title-line"><h3>'+esc(e.university)+'</h3>'+(sv.key==="confirmed"?status:"")+'<span class="count-chip" data-end-id="'+esc(e.id)+'">'+esc(c.text)+'</span></div>'+
   '<p class="dl-meta">'+esc(eventSubtitle(e))+' · <time datetime="'+iso+'">'+when+'</time></p><div class="deadline-status">'+(sv.key==="confirmed"?"":status)+'</div></div></div>'+
-  '<div class="deadline-actions">'+mainAction(e)+'</div>'+checklistHtml(e)+'</article>';
+  '<div class="deadline-actions">'+mainAction(e)+'</div>'+checklistHtml(e,"profile")+'</article>';
 }
 function miniMonthHtml(){
  const t=dhakaToday(),[y,m]=t.split("-").map(Number),first=new Date(Date.UTC(y,m-1,1)),days=new Date(Date.UTC(y,m,0)).getUTCDate();
