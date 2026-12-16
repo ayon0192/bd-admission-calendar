@@ -91,3 +91,22 @@ test("page source: forbidden words are absent from the Today copy", () => {
   const today = js.slice(js.indexOf("/* ==== TODAY-PAGE"), js.indexOf("function bindToday"));
   for (const bad of ["সর্বনাশ", "দেরি হয়ে গেল", "শেষ সুযোগ", "আসসালামু", "নমস্কার"]) assert.ok(!today.includes(bad), bad);
 });
+
+test("top3: tentative deadlines are included only when the calendar toggle is on", () => {
+  const events = [
+    ev("confirmed", "2026-11-28", "10:00"),
+    ev("tentative", "2026-11-27", "10:00", { status: "tentative", verified: false }),
+    ev("pending", "2026-11-29", "10:00", { status: "awaiting_official_notice", verified: false })
+  ];
+  assert.deepEqual(L.pickTop3(events, base).map(e => e.id), ["confirmed"]);
+  assert.deepEqual(L.pickTop3(events, { ...base, includeTentative: true }).map(e => e.id), ["tentative", "confirmed", "pending"]);
+});
+test("Today page calculates its three deadlines from filtered calendar events", () => {
+  const start = js.indexOf("function renderDashboard(){");
+  const end = js.indexOf("/* ==== STORE-LOGIC-START", start);
+  const dashboard = js.slice(start, end);
+  assert.match(dashboard, /const visibleEvents=filteredCalendarEvents\(\)/);
+  assert.match(dashboard, /pickTop3\(visibleEvents/);
+  assert.match(dashboard, /includeTentative:state\.showTentative/);
+  assert.match(dashboard, /const activePool=visibleEvents\.filter/);
+});

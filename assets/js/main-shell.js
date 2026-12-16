@@ -205,8 +205,11 @@ function stepsFor(e,events){
  return CHECK_STEPS.filter(s=>s[0]!=="admit"||hasAdmit);
 }
 function pickTop3(events,o){
- const list=events.filter(e=>DEADLINE_TYPES.includes(e.type)&&e.verified&&!e.conflict&&(e.status==="officially_confirmed"||e.status==="authority_announced")&&evEndMs(e)>=o.now&&!o.isDone(e))
-  .map(e=>({e,t:o.hasTarget&&o.targetScore(e)<2?0:1,end:evEndMs(e)}));
+ const list=events.filter(e=>{
+  const confirmed=e.verified&&(e.status==="officially_confirmed"||e.status==="authority_announced");
+  const tentative=!e.verified||e.status==="tentative"||e.status==="awaiting_official_notice";
+  return DEADLINE_TYPES.includes(e.type)&&!e.conflict&&(confirmed||(o.includeTentative===true&&tentative))&&evEndMs(e)>=o.now&&!o.isDone(e);
+ }).map(e=>({e,t:o.hasTarget&&o.targetScore(e)<2?0:1,end:evEndMs(e)}));
  list.sort((a,b)=>a.t-b.t||a.end-b.end||a.e.university.localeCompare(b.e.university,"bn")||a.e.id.localeCompare(b.e.id));
  return list.slice(0,3).map(x=>x.e);
 }
@@ -299,8 +302,9 @@ function dataUpdatedLabel(){
 function renderDashboard(){
  const root=$("page-dashboard"),now=Date.now();
  const hasTarget=!targetsEmpty(state.targets);
- const top=pickTop3(ADMISSION_EVENTS,{now,hasTarget,targetScore:preferenceGroup,isDone:isAppDone});
- const activePool=ADMISSION_EVENTS.filter(e=>DEADLINE_TYPES.includes(e.type)&&e.verified&&!e.conflict&&(e.status==="officially_confirmed"||e.status==="authority_announced")&&evEndMs(e)>=now&&(!hasTarget||preferenceGroup(e)<2));
+ const visibleEvents=filteredCalendarEvents();
+ const top=pickTop3(visibleEvents,{now,hasTarget:false,targetScore:preferenceGroup,isDone:isAppDone,includeTentative:state.showTentative});
+ const activePool=visibleEvents.filter(e=>DEADLINE_TYPES.includes(e.type)&&!e.conflict&&(e.verified&&(e.status==="officially_confirmed"||e.status==="authority_announced")||(state.showTentative&&isTentativeEvent(e)))&&evEndMs(e)>=now);
  const seenDone=new Set();
  const doneList=activePool.filter(e=>{if(!isAppDone(e))return false;const k=appKey(e);if(seenDone.has(k))return false;seenDone.add(k);return true;});
  const totalTracked=new Set(activePool.map(appKey)).size;
@@ -308,7 +312,7 @@ function renderDashboard(){
  const doneFold=doneList.length?'<details class="fold"><summary>সম্পন্ন হয়েছে ('+doneList.length.toLocaleString("bn-BD")+')</summary><div class="stack-sm">'+doneList.map(deadlineCard).join("")+'</div></details>':"";
  const updated=dataUpdatedLabel();
  root.innerHTML='<div class="today"><div class="today-main"><header class="today-head"><h1>'+esc(greetingText())+'</h1></header>'+goalHtml()+progressHtml+
-  '<section class="stack-sm today-deadlines" aria-labelledby="nearTitle"><h2 id="nearTitle">কাছের ৩টি ডেডলাইন</h2>'+(top.length?top.map(deadlineCard).join(""):emptyState("এই মুহূর্তে কোনো পাকা ডেডলাইন নেই","সম্ভাব্য তারিখ দেখো বা ফিল্টার বদলাও।",'<button class="btn" type="button" data-page="calendar">ক্যালেন্ডার দেখো</button>'))+'</section>'+
+  '<section class="stack-sm today-deadlines" aria-labelledby="nearTitle"><h2 id="nearTitle">কাছের ৩টি ডেডলাইন</h2><p class="micro">ক্যালেন্ডারের বর্তমান ফিল্টার অনুযায়ী</p>'+(top.length?top.map(deadlineCard).join(""):emptyState("এই মুহূর্তে কোনো পাকা ডেডলাইন নেই","সম্ভাব্য তারিখ দেখো বা ফিল্টার বদলাও।",'<button class="btn" type="button" data-page="calendar">ক্যালেন্ডার দেখো</button>'))+'</section>'+
   '<p><button class="text-button" type="button" data-page="calendar">সব ডেডলাইন দেখো</button></p>'+doneFold+'</div>'+
   '<aside class="today-rail" aria-label="আরও তথ্য">'+possibleHtml()+newNoticesHtml()+'</aside></div>'+
   '<p class="micro today-foot">তথ্য হালনাগাদ: '+(updated?esc(updated):"প্রকাশিত হয়নি")+' · সিদ্ধান্তের আগে অফিসিয়াল সাইটে মিলিয়ে নাও।</p>';
@@ -342,7 +346,7 @@ function matchesTargets(e,t,unitOwner){
  }else if(t.groupIds.length)scope=t.groupIds.includes(e.institutionGroup);
  return type&&scope;
 }
-function defaultV2(){return {version:2,theme:"light",onboarding:{done:false,step:0},targets:emptyTargets(),calendar:{view:"list",onlyMyTargets:true,filters:{universityIds:[],unitIds:[],eventTypeIds:[]}},reminders:{offsetsMinutes:ALLOWED_OFFSETS.slice(),push:{enabled:false},filters:{institutionGroupIds:[],universityIds:[],cycleIds:[],unitIds:[],eventTypeIds:[]}},checklist:{}};}
+function defaultV2(){return {version:2,theme:"light",onboarding:{done:false,step:0},targets:emptyTargets(),calendar:{view:"list",onlyMyTargets:true,showPast:false,showTentative:false,search:"",filters:{universityIds:[],unitIds:[],eventTypeIds:[]}},reminders:{offsetsMinutes:ALLOWED_OFFSETS.slice(),push:{enabled:false},filters:{institutionGroupIds:[],universityIds:[],cycleIds:[],unitIds:[],eventTypeIds:[]}},checklist:{}};}
 function migrateV1(v1,ctx){
  const o=defaultV2(),p=v1&&typeof v1==="object"?v1:{};
  if(p.theme==="dark")o.theme="dark";
@@ -365,6 +369,9 @@ function validateStore(raw,ctx){
  if(raw.calendar&&typeof raw.calendar==="object"){
   o.calendar.view=["list","month"].includes(raw.calendar.view)?raw.calendar.view:"list";
   o.calendar.onlyMyTargets=raw.calendar.onlyMyTargets!==false;
+  o.calendar.showPast=raw.calendar.showPast===true;
+  o.calendar.showTentative=raw.calendar.showTentative===true;
+  o.calendar.search=typeof raw.calendar.search==="string"?raw.calendar.search.normalize("NFKC").slice(0,120):"";
   const f=raw.calendar.filters;if(f&&typeof f==="object")for(const k of Object.keys(o.calendar.filters))o.calendar.filters[k]=cleanIds(f[k],null).ids;
  }
  if(raw.reminders&&typeof raw.reminders==="object"){
@@ -383,6 +390,87 @@ function validateStore(raw,ctx){
  if(raw.migratedFrom===1)o.migratedFrom=1;
  return o;
 }
+/* ==== SHARE-STATE-START ==== */
+function shareIdList(value,allowed){
+ if(!Array.isArray(value)||!(allowed instanceof Set))return [];
+ const out=[],seen=new Set();
+ for(const id of value.slice(0,500)){
+  if(typeof id!=="string"||!id.trim()||id.length>160||!allowed.has(id)||seen.has(id))continue;
+  seen.add(id);out.push(id);
+  if(out.length>=200)break;
+ }
+ return out;
+}
+function encodeShareToken(value){
+ const bytes=new TextEncoder().encode(JSON.stringify(value));
+ if(bytes.length>18000)throw new RangeError("Shared settings are too large for one link.");
+ let binary="";
+ for(let i=0;i<bytes.length;i+=0x8000)binary+=String.fromCharCode(...bytes.subarray(i,i+0x8000));
+ return btoa(binary).split("+").join("-").split("/").join("_").replace(/=+$/,"");
+}
+function decodeShareToken(token){
+ if(typeof token!=="string"||!token||token.length>24000||!/^[A-Za-z0-9_-]+$/.test(token))return null;
+ try{
+  const base64=token.replace(/-/g,"+").replace(/_/g,"/")+"=".repeat((4-token.length%4)%4);
+  const binary=atob(base64),bytes=new Uint8Array(binary.length);
+  for(let i=0;i<binary.length;i++)bytes[i]=binary.charCodeAt(i);
+  return JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(bytes));
+ }catch(_){return null;}
+}
+function normalizeSharedPreferences(raw,catalog){
+ if(!raw||typeof raw!=="object"||Array.isArray(raw)||raw.version!==1||!catalog||typeof catalog!=="object")return null;
+ const setOf=items=>new Set((Array.isArray(items)?items:[]).filter(x=>typeof x==="string"&&x.length>0&&x.length<=160));
+ const groups=setOf(catalog.groups);
+ const universities=setOf((Array.isArray(catalog.universities)?catalog.universities:[]).map(x=>typeof x==="string"?x:x&&x.id));
+ const cycles=setOf((Array.isArray(catalog.cycles)?catalog.cycles:[]).map(x=>typeof x==="string"?x:x&&x.id));
+ const units=setOf((Array.isArray(catalog.units)?catalog.units:[]).map(x=>typeof x==="string"?x:x&&x.id));
+ const types=setOf(catalog.eventTypes);
+ const calendar=raw.calendar&&typeof raw.calendar==="object"?raw.calendar:{};
+ const calendarFilters=calendar.filters&&typeof calendar.filters==="object"?calendar.filters:{};
+ const reminders=raw.reminders&&typeof raw.reminders==="object"?raw.reminders:{};
+ const reminderFilters=reminders.filters&&typeof reminders.filters==="object"?reminders.filters:{};
+ const allowedOffsets=new Set((Array.isArray(catalog.offsets)?catalog.offsets:[]).filter(Number.isFinite));
+ const offsets=Array.isArray(reminders.offsetsMinutes)
+  ?(Array.isArray(catalog.offsets)?catalog.offsets:[]).filter(n=>allowedOffsets.has(n)&&reminders.offsetsMinutes.includes(n))
+  :(Array.isArray(catalog.offsets)?catalog.offsets.slice():[]);
+ const search=typeof calendar.search==="string"?calendar.search.normalize("NFKC").slice(0,120):"";
+ const onboarding=raw.onboarding&&typeof raw.onboarding==="object"?raw.onboarding:{};
+ const targets=raw.targets&&typeof raw.targets==="object"?raw.targets:{};
+ return {
+  version:1,
+  theme:raw.theme==="dark"?"dark":"light",
+  onboarding:{done:onboarding.done===true,step:Number.isInteger(onboarding.step)&&onboarding.step>=0&&onboarding.step<=3?onboarding.step:0},
+  targets:{
+   groupIds:shareIdList(targets.groupIds,groups),
+   universityIds:shareIdList(targets.universityIds,universities),
+   unitIds:shareIdList(targets.unitIds,units),
+   eventTypeIds:shareIdList(targets.eventTypeIds,types)
+  },
+  calendar:{
+   view:calendar.view==="month"?"month":"list",
+   onlyMyTargets:calendar.onlyMyTargets!==false,
+   showPast:calendar.showPast===true,
+   showTentative:calendar.showTentative===true,
+   search,
+   filters:{
+    universityIds:shareIdList(calendarFilters.universityIds,universities),
+    unitIds:shareIdList(calendarFilters.unitIds,units),
+    eventTypeIds:shareIdList(calendarFilters.eventTypeIds,types)
+   }
+  },
+  reminders:{
+   offsetsMinutes:offsets,
+   filters:{
+    institutionGroupIds:shareIdList(reminderFilters.institutionGroupIds,groups),
+    universityIds:shareIdList(reminderFilters.universityIds,universities),
+    cycleIds:shareIdList(reminderFilters.cycleIds,cycles),
+    unitIds:shareIdList(reminderFilters.unitIds,units),
+    eventTypeIds:shareIdList(reminderFilters.eventTypeIds,types)
+   }
+  }
+ };
+}
+/* ==== SHARE-STATE-END ==== */
 /* ==== STORE-LOGIC-END ==== */
 /* ==== ME-PAGE (DOM): storage v2, target wizard, export/import/reset ==== */
 const WIZ_TITLES=["","কোন ধরনের ভর্তি?","কোন কোন প্রতিষ্ঠান?","কোন ধরনের তারিখ চাই?"];
@@ -407,8 +495,8 @@ function showStorageNote(){
  n.textContent="এই ব্রাউজারে পছন্দ সংরক্ষণ করা যাচ্ছে না (প্রাইভেট মোড বা জায়গা ভর্তি হতে পারে)। এখন সব কাজ করবে, কিন্তু পেজ বন্ধ করলে পছন্দ হারাবে।";n.hidden=false;
 }
 function flushV2(){clearTimeout(v2Timer);v2Timer=0;if(!v2Memory)return;try{localStorage.setItem(V2_KEY,JSON.stringify(v2Memory));state.storageBlocked=false;}catch(err){state.storageBlocked=true;}showStorageNote();}
-function getSavedPrefs(){const o=loadV2();return {theme:o.theme,calendarView:o.calendar.view,onlyMyTargets:o.calendar.onlyMyTargets,calendarFilters:o.calendar.filters,reminderFilters:o.reminders.filters};}
-function persistPrefs(){const o=loadV2();o.theme=state.theme==="dark"?"dark":"light";o.targets=state.targets;o.onboarding=state.onboarding;o.calendar.view=["list","month"].includes(state.view)?state.view:"list";o.calendar.onlyMyTargets=state.onlyMyTargets!==false;o.calendar.filters={universityIds:state.calendarFilters.universityIds,unitIds:state.calendarFilters.unitIds,eventTypeIds:state.calendarFilters.eventTypeIds};o.reminders.filters=Object.assign({},state.reminderFilters);saveV2();}
+function getSavedPrefs(){const o=loadV2();return {theme:o.theme,calendarView:o.calendar.view,onlyMyTargets:o.calendar.onlyMyTargets,showPast:o.calendar.showPast,showTentative:o.calendar.showTentative,calendarSearch:o.calendar.search,calendarFilters:o.calendar.filters,reminderFilters:o.reminders.filters};}
+function persistPrefs(){const o=loadV2();o.theme=state.theme==="dark"?"dark":"light";o.targets=state.targets;o.onboarding=state.onboarding;o.calendar.view=["list","month"].includes(state.view)?state.view:"list";o.calendar.onlyMyTargets=state.onlyMyTargets!==false;o.calendar.showPast=state.showPast===true;o.calendar.showTentative=state.showTentative===true;o.calendar.search=String(state.search||"").normalize("NFKC").slice(0,120);o.calendar.filters={universityIds:state.calendarFilters.universityIds,unitIds:state.calendarFilters.unitIds,eventTypeIds:state.calendarFilters.eventTypeIds};o.reminders.filters=Object.assign({},state.reminderFilters);saveV2();}
 function applyStoredTargets(){
  const o=loadV2(),c=cleanTargets(o.targets,storeCtx());
  state.targets=c.targets;state.onboarding=o.onboarding;state.pruned=c.removed;
@@ -461,7 +549,8 @@ function notifyHtml(){
  return '<section class="rail-card"><h2>নোটিফিকেশন রিমাইন্ডার</h2><p class="micro">চালু করলে বাছা সময়গুলোতে এবং নতুন কোনো তথ্য এলে সাথে সাথেই ফোনে নোটিফিকেশন যাবে (ব্রাউজার বন্ধ থাকলেও)।</p>'+checks+btn+'</section>';
 }
 function dataHtml(){
- return '<section class="rail-card"><h2>ডেটা নিয়ন্ত্রণ</h2><p class="micro">লক্ষ্য ও আবেদনের টিক শুধু আপনার ফোনের ব্রাউজারেই থাকে।</p><div class="stack-sm">'+
+ return '<section class="rail-card"><h2>ডেটা নিয়ন্ত্রণ</h2><p class="micro">লক্ষ্য, ফিল্টার, থিম ও সার্চ এই ডিভাইসে সেভ থাকে। শেয়ার লিংকে এই সেটআপ অন্য ডিভাইসেও বসানো যায়। আবেদন-চেকলিস্টের টিক ও notification permission শেয়ার হয় না।</p><div class="stack-sm">'+
+  '<button class="btn btn-main" type="button" data-pf="share-settings">আমার সেটআপ শেয়ার করো</button>'+
   (state.resetAsk?'<div class="confirm-box" role="alertdialog" aria-labelledby="resetTitle"><p id="resetTitle"><strong>নিশ্চিত?</strong> পছন্দ, লক্ষ্য আর চেকলিস্ট সব মুছে যাবে। এটা ফেরানো যাবে না।</p><div class="wiz-actions"><button class="btn" type="button" data-pf="reset-no">না, থাক</button><button class="btn btn-main" type="button" data-pf="reset-yes">হ্যাঁ, সব মুছো</button></div></div>':'<button class="btn" type="button" data-pf="reset-ask">সব পছন্দ মুছো</button>')+
   '<p class="micro" id="pfStatus" role="status">'+esc(state.pfMessage||"")+'</p></div></section>';
 }
@@ -469,7 +558,7 @@ function renderProfile(){
  const root=$("page-profile");
  if(state.wizard){root.innerHTML='<div class="me">'+wizardHtml()+'</div>';return;}
  const summary=targetSummary(state.targets),updated=dataUpdatedLabel();
- root.innerHTML='<header class="today-head"><h1>আমি</h1><p class="subtext">তোমার পছন্দ শুধু এই ফোনের ব্রাউজারে থাকে। কোনো লগইন নেই।</p></header>'+prunedNote()+
+ root.innerHTML='<header class="today-head"><h1>আমি</h1><p class="subtext">তোমার পছন্দ এই ডিভাইসে সেভ থাকে; শেয়ার লিংক দিয়ে অন্য ডিভাইসেও একই সেটআপ বসাতে পারো।</p></header>'+prunedNote()+
   '<div class="me"><div class="me-col"><section class="rail-card"><h2>আমার লক্ষ্য</h2>'+(summary?'<p>'+esc(summary)+'</p>':'<p class="micro">এখনো লক্ষ্য ঠিক করা হয়নি।</p>')+'<button class="btn" type="button" data-pf="wizard">'+(summary?"বদলাও":"লক্ষ্য ঠিক করো")+'</button></section>'+applicationsHtml()+'</div>'+
   '<div class="me-col">'+notifyHtml()+dataHtml()+'</div></div>'+
   '<p class="micro today-foot">তথ্য হালনাগাদ: '+(updated?esc(updated):"প্রকাশিত হয়নি")+' · '+UNIVERSITIES.length.toLocaleString("bn-BD")+'টি প্রতিষ্ঠান · '+ADMISSION_EVENTS.length.toLocaleString("bn-BD")+'টি ইভেন্ট।</p>';
@@ -480,6 +569,70 @@ function wizardStep(n){
  if(n===2&&d.groupIds.length)d.universityIds=d.universityIds.filter(id=>{const u=UNIVERSITIES.find(x=>x.id===id);return u&&d.groupIds.includes(u.institutionGroup);});
  if(n===3){const owners=unitOwners();d.unitIds=d.unitIds.filter(id=>d.universityIds.includes(owners[id]));}
  state.wizard=n;renderProfile();focusEl("wizTitle");
+}
+function getSharePreferenceCatalog(){
+ return {
+  groups:Array.from(new Set(UNIVERSITIES.map(item=>item.institutionGroup).filter(Boolean))),
+  universities:UNIVERSITIES.map(item=>item.id),
+  cycles:ADMISSION_CYCLES.map(item=>item.id),
+  units:ADMISSION_DETAILS.map(item=>item.id),
+  eventTypes:Object.keys(TYPE_LABEL),
+  offsets:ALLOWED_OFFSETS.slice()
+ };
+}
+function buildSharePreferences(){
+ const saved=loadV2();
+ return normalizeSharedPreferences({
+  version:1,theme:state.theme,onboarding:state.onboarding,targets:state.targets,
+  calendar:{view:state.view,onlyMyTargets:state.onlyMyTargets,showPast:state.showPast,showTentative:state.showTentative,search:state.search,filters:state.calendarFilters},
+  reminders:{offsetsMinutes:saved.reminders.offsetsMinutes,filters:state.reminderFilters}
+ },getSharePreferenceCatalog());
+}
+function applySharedPreferencesFromUrl(){
+ let url;
+ try{url=new URL(location.href);}catch(_){return false;}
+ const token=url.searchParams.get("bdac-share");
+ if(!token)return false;
+ const shared=normalizeSharedPreferences(decodeShareToken(token),getSharePreferenceCatalog());
+ if(shared){
+  const stored=loadV2();
+  stored.theme=shared.theme;
+  stored.onboarding=shared.onboarding;
+  stored.targets=shared.targets;
+  Object.assign(stored.calendar,{
+   view:shared.calendar.view,onlyMyTargets:shared.calendar.onlyMyTargets,
+   showPast:shared.calendar.showPast,showTentative:shared.calendar.showTentative,
+   search:shared.calendar.search,filters:shared.calendar.filters
+  });
+  stored.reminders.offsetsMinutes=shared.reminders.offsetsMinutes;
+  stored.reminders.filters=shared.reminders.filters;
+  v2Memory=stored;
+  flushV2();
+ }
+ url.searchParams.delete("bdac-share");
+ history.replaceState(history.state,"",url.pathname+(url.search?"?"+url.searchParams.toString():"")+url.hash);
+ return Boolean(shared);
+}
+async function sharePreferences(){
+ try{
+  const token=encodeShareToken(buildSharePreferences());
+  const url=new URL(location.href);
+  url.searchParams.delete("owner");
+  url.searchParams.set("bdac-share",token);
+  url.hash="#today";
+  const shareUrl=url.href;
+  const title="ভর্তি সহায়িকা — আমার ক্যালেন্ডার সেটআপ";
+  const textMessage="এই লিংক খুললে আমার নির্বাচিত লক্ষ্য ও ক্যালেন্ডার ফিল্টার তোমার ডিভাইসেও বসে যাবে।";
+  if(typeof navigator.share==="function"){
+   try{await navigator.share({title,text:textMessage,url:shareUrl});state.pfMessage="শেয়ার লিংক পাঠানো হয়েছে।";renderProfile();return;}
+   catch(error){if(error&&error.name==="AbortError")return;}
+  }
+  if(navigator.clipboard&&typeof navigator.clipboard.writeText==="function"){
+   await navigator.clipboard.writeText(shareUrl);
+   state.pfMessage="শেয়ার লিংক কপি হয়েছে।";
+  }else state.pfMessage="এই ব্রাউজারে সরাসরি শেয়ার বা কপি সমর্থিত নয়।";
+ }catch(_){state.pfMessage="শেয়ার লিংক তৈরি করা যায়নি; ফিল্টার সংখ্যা কমিয়ে আবার চেষ্টা করো।";}
+ renderProfile();
 }
 function bindProfile(){
  document.addEventListener("click",ev=>{
@@ -495,6 +648,7 @@ function bindProfile(){
   else if(a==="reset-ask"){state.resetAsk=true;renderProfile();}
   else if(a==="reset-no"){state.resetAsk=false;renderProfile();}
   else if(a==="notify-toggle"){toggleBrowserNotify();return;}
+  else if(a==="share-settings"){sharePreferences();return;}
   else if(a==="reset-yes"){clearTimeout(v2Timer);v2Timer=0;v2Memory=null;try{localStorage.removeItem(V2_KEY);localStorage.removeItem("bdac.preferences.v1");}catch(err){}location.reload();}
  });
  document.addEventListener("click",ev=>{
@@ -1232,15 +1386,15 @@ document.addEventListener("keydown",e=>{
   persistPrefs();renderCalendar();return;
  }
  const ca=e.target.closest&&e.target.closest("[data-cal-action]");
- if(ca){if(ca.dataset.calAction==="enable-tentative")state.showTentative=true;if(ca.dataset.calAction==="disable-targets"){state.onlyMyTargets=false;persistPrefs();}renderCalendar();}
+ if(ca){if(ca.dataset.calAction==="enable-tentative"){state.showTentative=true;persistPrefs();}if(ca.dataset.calAction==="disable-targets"){state.onlyMyTargets=false;persistPrefs();}renderCalendar();}
 });
 document.addEventListener("toggle",e=>{const details=e.target;if(details&&details.matches&&details.matches("details[data-multi-filter]"))state.openMultiFilter=details.open?details.dataset.multiFilter:"";},true);
 if(typeof window!=="undefined"&&typeof window.matchMedia==="function"){const mq=window.matchMedia("(min-width:1100px)");if(mq.addEventListener)mq.addEventListener("change",()=>{if(state.page==="calendar"){state.filterSheetOpen=false;renderCalendar();}});}
  $("mainContent").addEventListener("change",e=>{
  if(e.target.id==="infoUniversity"){state.selectedUni=e.target.value;renderInfo();return;}
  if(e.target.id==="onlyMyTargetsToggle"){state.onlyMyTargets=e.target.checked;persistPrefs();updateCalendarResults();return;}
- if(e.target.id==="showTentativeToggle"){state.showTentative=e.target.checked;updateCalendarResults();return;}
- if(e.target.id==="showPastToggle"){state.showPast=e.target.checked;updateCalendarResults();return;}
+ if(e.target.id==="showTentativeToggle"){state.showTentative=e.target.checked;persistPrefs();updateCalendarResults();return;}
+ if(e.target.id==="showPastToggle"){state.showPast=e.target.checked;persistPrefs();updateCalendarResults();return;}
  const option=e.target.closest&&e.target.closest("input[data-filter-option]");
  if(option){
   const scope=option.dataset.filterScope,name=option.dataset.filterName,container=option.closest("[data-multi-filter]");
@@ -1257,7 +1411,7 @@ if(typeof window!=="undefined"&&typeof window.matchMedia==="function"){const mq=
  }
 });
  $("mainContent").addEventListener("input",e=>{
-  if(e.target.id==="calendarSearch"){state.search=e.target.value;state.calLimit=20;clearTimeout(calSearchTimer);calSearchTimer=setTimeout(updateCalendarResults,150);}
+  if(e.target.id==="calendarSearch"){state.search=e.target.value;state.calLimit=20;clearTimeout(calSearchTimer);calSearchTimer=setTimeout(()=>{persistPrefs();updateCalendarResults();},150);}
   if(e.target.id==="uniSearch"){state.uniSearch=e.target.value;state.uniLimit=20;clearTimeout(uniSearchTimer);uniSearchTimer=setTimeout(updateUniCardsOnly,150);}
   if(e.target.id==="noticeSearch"){state.noticeSearch=e.target.value;state.noticeLimit=20;clearTimeout(noticeSearchTimer);noticeSearchTimer=setTimeout(()=>{const f=buildNoticeFeed(ADMISSION_CIRCULARS,ADMISSION_NOTICES,ADMISSION_SOURCES);renderNoticeListOnly(f);},150);}
   if(e.target.dataset.filterSearch){const query=e.target.value;state.filterSearch[e.target.dataset.filterSearch]=query;const q=query.normalize("NFKC").toLocaleLowerCase("bn-BD");const panel=e.target.closest(".multi-filter-panel");if(panel)panel.querySelectorAll("[data-filter-option-row]").forEach(row=>{row.hidden=!row.textContent.normalize("NFKC").toLocaleLowerCase("bn-BD").includes(q);});}
@@ -1271,9 +1425,10 @@ if(typeof window!=="undefined"&&typeof window.matchMedia==="function"){const mq=
 }
 function init(){
  bindToday();bindProfile();
+ applySharedPreferencesFromUrl();
  const pref=getSavedPrefs();
  applyStoredTargets();
- Object.assign(state,{favouriteUniversity:typeof pref.favouriteUniversity==="string"?pref.favouriteUniversity:"",favouriteUnit:pref.favouriteUnit??"",targetExam:pref.targetExam??"",theme:pref.theme==="light"||pref.theme==="dark"?pref.theme:"light",view:["list","month"].includes(pref.calendarView)?pref.calendarView:"list",onlyMyTargets:pref.onlyMyTargets!==false,calendarFilters:{universityIds:safeFilterIds(pref.calendarFilters&&pref.calendarFilters.universityIds),unitIds:safeFilterIds(pref.calendarFilters&&pref.calendarFilters.unitIds),eventTypeIds:safeFilterIds(pref.calendarFilters&&pref.calendarFilters.eventTypeIds)},reminderFilters:{institutionGroupIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.institutionGroupIds),universityIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.universityIds),cycleIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.cycleIds),unitIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.unitIds),eventTypeIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.eventTypeIds)},palette:"green"});
+ Object.assign(state,{favouriteUniversity:typeof pref.favouriteUniversity==="string"?pref.favouriteUniversity:"",favouriteUnit:pref.favouriteUnit??"",targetExam:pref.targetExam??"",theme:pref.theme==="light"||pref.theme==="dark"?pref.theme:"light",view:["list","month"].includes(pref.calendarView)?pref.calendarView:"list",onlyMyTargets:pref.onlyMyTargets!==false,showPast:pref.showPast===true,showTentative:pref.showTentative===true,search:typeof pref.calendarSearch==="string"?pref.calendarSearch:"",calendarFilters:{universityIds:safeFilterIds(pref.calendarFilters&&pref.calendarFilters.universityIds),unitIds:safeFilterIds(pref.calendarFilters&&pref.calendarFilters.unitIds),eventTypeIds:safeFilterIds(pref.calendarFilters&&pref.calendarFilters.eventTypeIds)},reminderFilters:{institutionGroupIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.institutionGroupIds),universityIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.universityIds),cycleIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.cycleIds),unitIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.unitIds),eventTypeIds:safeFilterIds(pref.reminderFilters&&pref.reminderFilters.eventTypeIds)},palette:"green"});
  const date=new Date(todayKey+"T00:00:00Z");
  state.month=date.getUTCMonth()+1;state.year=date.getUTCFullYear();state.selectedDate=todayKey;
  state.weekStart=startOfWeekISO(todayKey,CALENDAR_WEEK_START);

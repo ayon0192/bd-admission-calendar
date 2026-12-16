@@ -1,10 +1,10 @@
 "use strict";
-const CACHE_NAME = "admission-calendar-v43-step3-pwa";
+const CACHE_NAME = "admission-calendar-v44-share-filter-deadlines";
 const DATA_CACHE = "admission-data-v1";
 const APP_SHELL = [
   "./", "./index.html",
-  "./assets/css/main-shell.css?v=20261202-medical-fee-deadline-1",
-  "./assets/js/main-shell.js?v=20261202-medical-fee-deadline-1",
+  "./assets/css/main-shell.css?v=20261216-share-filter-deadlines-1",
+  "./assets/js/main-shell.js?v=20261216-share-filter-deadlines-1",
   "./assets/css/ai-assistant.css?v=20261129-ai-no-select-1",
   "./assets/js/ai-assistant.js?v=20261129-ai-no-select-1",
   "./assets/css/release-updates.css?v=20261215-red-update-1",
