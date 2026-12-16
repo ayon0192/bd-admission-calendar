@@ -469,6 +469,19 @@ function normalizeSharedPreferences(raw,catalog){
  };
 }
 /* ==== SHARE-STATE-END ==== */
+function matchesAdmissionFilters(event,filters){
+ const groups=filters&&filters.institutionGroupIds||[];
+ const universities=filters&&filters.universityIds||[];
+ const cycles=filters&&filters.cycleIds||[];
+ const units=filters&&filters.unitIds||[];
+ const types=filters&&filters.eventTypeIds||[];
+ if(groups.length&&!groups.includes(event.institutionGroup))return false;
+ if(universities.length&&!universities.includes(event.universityId))return false;
+ if(cycles.length&&!cycles.includes(event.cycleId))return false;
+ if(units.length){const selectedUnitCycles=new Set(ADMISSION_DETAILS.filter(detail=>units.includes(detail.id)).map(detail=>detail.cycleId));if(event.appliesToAllUnits===true){if(!selectedUnitCycles.has(event.cycleId))return false;}else if(!(event.unitId&&units.includes(event.unitId)))return false;}
+ if(types.length&&!types.includes(event.type))return false;
+ return true;
+}
 /* ==== STORE-LOGIC-END ==== */
 /* ==== ME-PAGE (DOM): storage v2, target wizard, export/import/reset ==== */
 const WIZ_TITLES=["","কোন ধরনের ভর্তি?","কোন কোন প্রতিষ্ঠান?","কোন ধরনের তারিখ চাই?"];
@@ -823,19 +836,6 @@ function getReminderFilterOptions(){
   unitIds:getUnitFilterOptions(events,state.reminderFilters.universityIds),
   eventTypeIds:getEventTypeOptions(events)
  };
-}
-function matchesAdmissionFilters(event,filters){
- const groups=filters&&filters.institutionGroupIds||[];
- const universities=filters&&filters.universityIds||[];
- const cycles=filters&&filters.cycleIds||[];
- const units=filters&&filters.unitIds||[];
- const types=filters&&filters.eventTypeIds||[];
- if(groups.length&&!groups.includes(event.institutionGroup))return false;
- if(universities.length&&!universities.includes(event.universityId))return false;
- if(cycles.length&&!cycles.includes(event.cycleId))return false;
- if(units.length){const selectedUnitCycles=new Set(ADMISSION_DETAILS.filter(detail=>units.includes(detail.id)).map(detail=>detail.cycleId));if(event.appliesToAllUnits===true){if(!selectedUnitCycles.has(event.cycleId))return false;}else if(!(event.unitId&&units.includes(event.unitId)))return false;}
- if(types.length&&!types.includes(event.type))return false;
- return true;
 }
 function renderMultiFilter(scope,name,label,options,selected){
  const key=scope+":"+name,query=state.filterSearch[key]||"";
