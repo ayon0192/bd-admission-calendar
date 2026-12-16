@@ -7,7 +7,6 @@
 .bdac-owner-select__actions,.bdac-owner-select__prompt-actions{display:flex;gap:6px;flex-wrap:wrap}
 .bdac-owner-select__actions button,.bdac-owner-select__prompt-actions button{min-height:36px;padding:6px 9px;border:1px solid var(--border,#d7dfd9);border-radius:9px;background:var(--soft,#f4f7f4);color:var(--text,#17211c);font:inherit;font-size:12px;cursor:pointer}
 .bdac-owner-select__actions button:disabled,.bdac-owner-select__prompt-actions button:disabled{opacity:.45;cursor:not-allowed}
-.bdac-owner-select__actions .bdac-owner-select__close{margin-left:auto;background:var(--now-bg,#fff0f0);border-color:var(--now-fg,#ad2525);color:var(--now-fg,#ad2525)}
 .bdac-owner-select__status{font-size:12px;line-height:1.5;color:var(--text-2,#526157);overflow-wrap:anywhere}
 .bdac-owner-select__output{padding:8px;border-radius:9px;background:var(--soft,#f4f7f4);font-size:12px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere;max-height:180px;overflow:auto}
 .bdac-owner-select__prompt{display:grid;gap:7px}
