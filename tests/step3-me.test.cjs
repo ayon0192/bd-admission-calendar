@@ -62,7 +62,7 @@ test("page source: storage, wizard, reset and privacy copy are wired (export/imp
   assert.match(js, /localStorage\.setItem\(V2_KEY/); assert.match(js, /localStorage\.removeItem\("bdac\.preferences\.v1"\)/);
   assert.doesNotMatch(js, /data-pf="export"|data-pf="import"|function downloadPrefs|function importPrefs/);
   assert.match(js, /সব পছন্দ মুছো/); assert.match(js, /নিশ্চিত\?/); assert.match(js, /পরে করব/);
-  assert.match(js, /তোমার পছন্দ শুধু এই ফোনের ব্রাউজারে থাকে। কোনো লগইন নেই।/);
+  assert.match(js, /তোমার পছন্দ এই ডিভাইসে সেভ থাকে; শেয়ার লিংক দিয়ে অন্য ডিভাইসেও একই সেটআপ বসাতে পারো।/);
   assert.match(js, /showStorageNote/); assert.match(js, /pagehide/);
   const theme = fs.readFileSync(path.join(__dirname, "../assets/js/theme-init.js"), "utf8");
   assert.match(theme, /bdac\.preferences\.v2/); assert.match(theme, /bdac\.preferences\.v1/);
