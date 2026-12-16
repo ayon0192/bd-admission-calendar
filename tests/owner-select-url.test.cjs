@@ -24,10 +24,14 @@ test("the exact ?owner=1 query automatically starts selection mode without a vis
   assert.doesNotMatch(activation, /createElement\("button"\)|textContent\s*=\s*"বাছাই"/);
 });
 
-test("the selection toolbar has no exit control", () => {
-  assert.doesNotMatch(ownerSelect, /data-action="close"/);
-  assert.doesNotMatch(ownerSelect, /function disable\(/);
-  assert.doesNotMatch(ownerSelect, /action === "close"/);
+test("the owner selection panel can close and be reopened without leaving owner mode", () => {
+  assert.match(ownerSelect, /data-action="close"/);
+  assert.match(ownerSelect, /data-action="reopen"/);
+  assert.match(ownerSelect, /function disable\(/);
+  assert.match(ownerSelect, /function enable\(/);
+  assert.match(ownerSelect, /action === "close"/);
+  assert.match(ownerSelect, /action === "reopen"/);
+  assert.match(ownerSelect, /bdac-owner-select-active/);
 });
 
 test("the normal HTML shell does not expose or preload the owner selection tool", () => {

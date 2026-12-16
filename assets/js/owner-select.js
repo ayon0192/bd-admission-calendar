@@ -33,6 +33,7 @@
       <div class="bdac-owner-select__heading">
         <strong>নির্বাচন মোড</strong>
         <small>পৃষ্ঠার কোনো উপাদানে ট্যাপ করো</small>
+        <button type="button" class="bdac-owner-select__close" data-action="close" aria-label="নির্বাচন মোড বন্ধ করো" title="বন্ধ করো">×</button>
       </div>
       <div class="bdac-owner-select__actions">
         <button type="button" data-action="previous" aria-label="আগের পাশের উপাদান" title="আগের পাশের উপাদান (←)" aria-keyshortcuts="ArrowLeft" disabled>←</button>
@@ -54,10 +55,12 @@
         </div>
         <textarea data-role="prompt-output" rows="8" readonly aria-label="তৈরি করা ChatGPT নির্দেশ" hidden></textarea>
       </section>
-    </section>`;
+    </section>
+    <button type="button" class="bdac-owner-select__launcher" data-action="reopen" hidden>আবার বাছাই</button>`;
   document.body.appendChild(root);
 
   const toolbar = root.querySelector(".bdac-owner-select__toolbar");
+  const launcher = root.querySelector(".bdac-owner-select__launcher");
   const status = root.querySelector('[data-role="status"]');
   const output = root.querySelector('[data-role="output"]');
   const promptPanel = root.querySelector('[data-role="prompt"]');
@@ -390,9 +393,23 @@
     if (enabled) return;
     enabled = true;
     root.hidden = false;
+    toolbar.hidden = false;
+    launcher.hidden = true;
     document.body.classList.add("bdac-owner-select-active");
     clearSelection();
+    promptPanel.hidden = true;
     setOutput("নির্বাচন মোড চালু। উপাদান বেছে নাও; ←/→ পাশের উপাদান, ↑ বাইরের স্তর, ↓ ভেতরের স্তর।");
+  }
+
+  function disable() {
+    if (!enabled) return;
+    enabled = false;
+    clearSelection();
+    document.body.classList.remove("bdac-owner-select-active");
+    toolbar.hidden = true;
+    launcher.hidden = false;
+    output.hidden = true;
+    promptPanel.hidden = true;
   }
 
   async function explainWithAI() {
@@ -456,7 +473,8 @@
     const button = event.target.closest("button[data-action]");
     if (!button) return;
     const action = button.dataset.action;
-    if (action === "previous") goPreviousSibling();
+    if (action === "close") disable();
+    else if (action === "previous") goPreviousSibling();
     else if (action === "outer") goOuter();
     else if (action === "inner") goInner();
     else if (action === "next") goNextSibling();
@@ -480,6 +498,7 @@
     } else if (action === "copy") copyPrompt();
   });
 
+  launcher.addEventListener("click", enable);
   document.addEventListener("bdac-owner-enable", enable);
   document.addEventListener("keydown", handleSelectionArrowKeys, true);
   document.addEventListener("click", captureSelectionClick, true);
