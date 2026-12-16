@@ -739,3 +739,21 @@ body{overflow-wrap:break-word}
 .stream-chip:hover{background:var(--soft)}
 .today-progress{padding:8px 12px;border-radius:10px;background:var(--ok-bg);color:var(--ok-fg);font-size:14px;font-weight:600}
 .cal-clash-badge{background:var(--soon-bg);color:var(--soon-fg)}
+
+
+/* Profile-only admission progress tracking */
+.profile-progress-summary,.profile-progress-head{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0}
+.profile-progress-summary>div{min-width:0}
+.profile-progress-summary h2{margin:0}
+.profile-progress-summary>strong{font-size:13px;white-space:nowrap}
+.profile-progress-list{display:grid;gap:14px}
+.profile-progress-item{display:grid;gap:8px;padding-top:12px;border-top:1px solid var(--border);min-width:0}
+.profile-progress-item:first-child{border-top:0;padding-top:0}
+.profile-progress-head>div{min-width:0}
+.profile-progress-head strong{overflow-wrap:anywhere}
+.profile-progress-track{height:7px;overflow:hidden;border-radius:999px;background:var(--soft)}
+.profile-progress-track>span{display:block;height:100%;border-radius:inherit;background:var(--primary);transition:width .18s ease}
+.profile-progress-total{margin:2px 0 4px}
+.profile-progress .checklist{padding-top:6px}
+.profile-progress .check-chip{max-width:100%}
+.profile-progress .check-chip span{white-space:normal;text-align:center}
