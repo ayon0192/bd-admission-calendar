@@ -60,3 +60,12 @@ test("existing saved preferences are normalized to one shared selection on start
   const init = section("function init(){", "\nfunction bindOwnerUrlMode");
   assert.match(init, /syncSelectionPreferencesOnLoad\(\)/);
 });
+
+test("target matching uses the same exact university, unit and event-type rules as calendar filters", () => {
+  const matcher = section("function matchesTargets(", "function defaultV2()");
+  assert.match(matcher, /matchesAdmissionFilters\(e,/);
+  assert.match(matcher, /institutionGroupIds:t\.groupIds/);
+  assert.match(matcher, /universityIds:t\.universityIds/);
+  assert.match(matcher, /unitIds:t\.unitIds/);
+  assert.match(matcher, /eventTypeIds:t\.eventTypeIds/);
+});
