@@ -21,13 +21,14 @@ function fixture(scope,scrollTop){
  const end=shell.indexOf("\nfunction resetMultiFilters(scope){",start);
  assert.ok(start>=0&&end>start,"multi-filter helper functions should be present after source restoration");
  const helpers=shell.slice(start,end);
- const api=new Function("state","safeFilterIds","getUnitFilterOptions","getFutureFilterEvents","persistPrefs","renderCalendar","renderProfile","document","window",helpers+"\nreturn {getMultiFilterSelectedValues,updateMultiFilterFromContainer,restoreMultiFilterScroll};")(
+ let syncs=0;
+ const api=new Function("state","safeFilterIds","getUnitFilterOptions","getFutureFilterEvents","persistPrefs","renderCalendar","renderProfile","document","window","syncTargetsFromCalendarFilters",helpers+"\nreturn {getMultiFilterSelectedValues,updateMultiFilterFromContainer,restoreMultiFilterScroll};")(
   state,values=>Array.from(new Set(values)),()=>[{value:"unit-1"}],()=>[],()=>{persists++;},
-  ()=>{renders++;list.scrollTop=0;},()=>{renders++;list.scrollTop=0;},document,window);
- return {api,state,targetKey,container,list,frames,get renders(){return renders;},get persists(){return persists;}};
+  ()=>{renders++;list.scrollTop=0;},()=>{renders++;list.scrollTop=0;},document,window,()=>{syncs++;});
+ return {api,state,targetKey,container,list,frames,get renders(){return renders;},get persists(){return persists;},get syncs(){return syncs;}};
 }
 test("সব বাদ clears every selected calendar and reminder value",()=>{
- for(const scope of ["calendar","reminder"]){const f=fixture(scope,84);f.api.updateMultiFilterFromContainer(f.container,"none");assert.deepEqual(f.state[f.targetKey].universityIds,[]);assert.deepEqual(f.state[f.targetKey].unitIds,["unit-1"]);assert.equal(f.state.openMultiFilter,scope+":universityIds");assert.equal(f.renders,1);assert.equal(f.persists,1);assert.equal(f.list.scrollTop,84);}
+ for(const scope of ["calendar","reminder"]){const f=fixture(scope,84);f.api.updateMultiFilterFromContainer(f.container,"none");assert.deepEqual(f.state[f.targetKey].universityIds,[]);assert.deepEqual(f.state[f.targetKey].unitIds,["unit-1"]);assert.equal(f.state.openMultiFilter,scope+":universityIds");assert.equal(f.renders,1);assert.equal(f.persists,1);assert.equal(f.syncs,scope==="calendar"?1:0);assert.equal(f.list.scrollTop,84);}
 });
 test("সব নির্বাচন includes each available option",()=>{const f=fixture("calendar",0);f.api.updateMultiFilterFromContainer(f.container,"all");assert.deepEqual(f.state.calendarFilters.universityIds,["u1","u2","u3"]);});
 test("checkbox change handler records and restores the list scroll position",()=>{
