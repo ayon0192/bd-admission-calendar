@@ -2,8 +2,6 @@
   "use strict";
 
   const ASSISTANT_API_URL = "https://bdac.ayon0192.workers.dev/api/chat";
-  const ACTIVATION_TAPS = 7;
-  const ACTIVATION_WINDOW_MS = 2500;
   const HIGHLIGHT_CLASS = "bdac-owner-select-highlight";
   const PRIVATE_TEXT_SELECTOR = "input, textarea, select, option, [contenteditable], [data-private], [data-owner-select-ignore], .note, .notes, .user-note, script, style, noscript";
   const TAG_EXPLANATIONS = {
@@ -44,7 +42,6 @@
         <button type="button" data-action="explain">এটা কী?</button>
         <button type="button" data-action="ai">AI দিয়ে ব্যাখ্যা</button>
         <button type="button" data-action="change">বদলাতে চাই</button>
-        <button type="button" data-action="close" class="bdac-owner-select__close">বন্ধ</button>
       </div>
       <p class="bdac-owner-select__status" data-role="status" aria-live="polite">এখনো কোনো উপাদান নির্বাচন করা হয়নি।</p>
       <div class="bdac-owner-select__output" data-role="output" hidden></div>
@@ -71,11 +68,7 @@
   const outerButton = root.querySelector('[data-action="outer"]');
   const innerButton = root.querySelector('[data-action="inner"]');
   const nextButton = root.querySelector('[data-action="next"]');
-  const triggers = document.querySelectorAll("[data-owner-select-trigger]");
-
   let enabled = false;
-  let activationCount = 0;
-  let activationStartedAt = 0;
   let selectedElement = null;
   let selectedInfo = null;
   let aiPending = false;
@@ -402,30 +395,6 @@
     setOutput("নির্বাচন মোড চালু। উপাদান বেছে নাও; ←/→ পাশের উপাদান, ↑ বাইরের স্তর, ↓ ভেতরের স্তর।");
   }
 
-  function disable() {
-    enabled = false;
-    document.body.classList.remove("bdac-owner-select-active");
-    clearSelection();
-    root.hidden = true;
-    promptPanel.hidden = true;
-    output.hidden = true;
-    promptOutput.hidden = true;
-    promptOutput.value = "";
-    intentInput.value = "";
-    copyButton.disabled = true;
-  }
-
-  function handleLogoActivation() {
-    const now = Date.now();
-    if (now - activationStartedAt > ACTIVATION_WINDOW_MS) activationCount = 0;
-    if (!activationCount) activationStartedAt = now;
-    activationCount++;
-    if (activationCount >= ACTIVATION_TAPS) {
-      activationCount = 0;
-      enable();
-    }
-  }
-
   async function explainWithAI() {
     if (!selectedElement || !selectedInfo || aiPending) return;
     aiPending = true;
@@ -509,19 +478,9 @@
       copyButton.disabled = false;
       status.textContent = "নির্দেশটি এই ব্রাউজারেই তৈরি হয়েছে; AI ব্যবহার করা হয়নি।";
     } else if (action === "copy") copyPrompt();
-    else if (action === "close") disable();
   });
 
   document.addEventListener("bdac-owner-enable", enable);
-  triggers.forEach((trigger) => {
-    trigger.addEventListener("click", handleLogoActivation);
-    trigger.addEventListener("keydown", (event) => {
-      if (event.key !== "Enter" && event.key !== " ") return;
-      event.preventDefault();
-      handleLogoActivation();
-    });
-  });
-
   document.addEventListener("keydown", handleSelectionArrowKeys, true);
   document.addEventListener("click", captureSelectionClick, true);
   document.addEventListener("submit", captureSelectionSubmit, true);
