@@ -44,7 +44,7 @@ function buildSite() {
   }
   fs.writeFileSync(htmlPath, htmlWithReleaseClient, "utf8");
 
-  const assetVersion = "20261216-filter-goal-sync-1";
+  const assetVersion = "20261216-profile-progress-1";
   const updatedHtml = fs.readFileSync(htmlPath, "utf8")
     .replace(/assets\/js\/main-shell\.js\?v=[^"]+/g, "assets/js/main-shell.js?v=" + assetVersion)
     .replace(/assets\/css\/main-shell\.css\?v=[^"]+/g, "assets/css/main-shell.css?v=" + assetVersion);
