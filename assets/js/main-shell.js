@@ -1437,20 +1437,18 @@ function init(){
 }
 function bindOwnerUrlMode(){
  const params=new URLSearchParams(location.search||"");
- const hasHashOwner=String(location.hash||"").includes("owner=1");
- if(params.get("owner")!=="1"&&!hasHashOwner)return;
- const actions=document.querySelector(".topbar-actions");if(!actions)return;
- let loaded=false;
- const launch=()=>{
-  if(loaded){document.dispatchEvent(new CustomEvent("bdac-owner-enable"));return;}
-  loaded=true;
-  if(!document.querySelector('link[href*="owner-select.css"]')){const l=document.createElement("link");l.rel="stylesheet";l.href="assets/css/owner-select.css";document.head.appendChild(l);}
-  if(!document.querySelector('script[src*="owner-select.js"]')){const s=document.createElement("script");s.src="assets/js/owner-select.js";s.onload=()=>document.dispatchEvent(new CustomEvent("bdac-owner-enable"));document.head.appendChild(s);}
- };
- const btn=document.createElement("button");
- btn.type="button";btn.className="btn small";btn.textContent="বাছাই";btn.setAttribute("aria-label","উপাদান নির্বাচন মোড চালু করো");
- btn.addEventListener("click",launch);
- actions.prepend(btn);
+ if(params.get("owner")!=="1")return;
+
+ const style=document.createElement("link");
+ style.rel="stylesheet";
+ style.href="assets/css/owner-select.css?v=20261216-owner-select-url-1";
+ document.head.appendChild(style);
+
+ const script=document.createElement("script");
+ script.src="assets/js/owner-select.js?v=20261216-owner-select-url-1";
+ script.onload=()=>document.dispatchEvent(new CustomEvent("bdac-owner-enable"));
+ script.onerror=()=>console.error("BDAC Owner Selection Mode could not be loaded.");
+ document.head.appendChild(script);
 }
 function b64UrlToUint8(b64){const s=b64.replace(/-/g,"+").replace(/_/g,"/"),p=s+"=".repeat((4-s.length%4)%4),bin=atob(p),a=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);return a;}
 async function syncPushSubscription(enable){
