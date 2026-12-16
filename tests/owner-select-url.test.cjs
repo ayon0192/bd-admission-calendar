@@ -30,7 +30,7 @@ test("the owner selection panel can close and be reopened without leaving owner 
   assert.match(ownerSelect, /function disable\(/);
   assert.match(ownerSelect, /function enable\(/);
   assert.match(ownerSelect, /action === "close"/);
-  assert.match(ownerSelect, /action === "reopen"/);
+  assert.match(ownerSelect, /launcher\.addEventListener\("click", enable\)/);
   assert.match(ownerSelect, /bdac-owner-select-active/);
 });
 
