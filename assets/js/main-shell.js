@@ -504,7 +504,7 @@ function syncTargetsFromCalendarFilters(){
  const universityIds=selectedUniversities.length?selectedUniversities:Array.from(new Set(selectedUnits.map(id=>owners[id]).filter(Boolean)));
  state.targets=cleanTargets({
   groupIds:[],
-  universityIds,
+  universityIds:universityIds,
   unitIds:selectedUnits,
   eventTypeIds:safeFilterIds(state.calendarFilters.eventTypeIds)
  },storeCtx()).targets;
