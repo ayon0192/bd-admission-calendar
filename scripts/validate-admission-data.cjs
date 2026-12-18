@@ -73,7 +73,7 @@ if (!kuetDetail?.application?.feeNote?.includes("১,৫০০") || !kuetDetail?
 const agriDetail = data.admissionDetails.find(x => x.id === "AGRI-ALL-2026-27");
 const bauDetail = data.admissionDetails.find(x => x.id === "BAU-AGRI-2026-27");
 if (agriDetail?.application?.feeBDT !== 1600 || agriDetail?.seats !== 3795 || bauDetail?.application?.feeBDT !== 1600 || bauDetail?.seats !== 1066) throw new Error("Agricultural Cluster fee or seat totals are incorrect.");
-if (event("AGRI-ADMIT-OPEN")?.dateOnly !== "2026-12-27" || event("AGRI-ADMIT-OPEN")?.verification?.status !== "pending_review" || !event("AGRI-ADMIT-OPEN")?.verification?.changeNote?.includes("২১ ডিসেম্বর")) throw new Error("Agricultural Cluster FAQ-resolved admit-card date or verification status is incorrect.");
+if (event("AGRI-ADMIT-OPEN")?.dateOnly !== "2026-12-27" || event("AGRI-ADMIT-OPEN")?.verification?.status !== "pending_review" || !event("AGRI-ADMIT-OPEN")?.verification?.changeNote?.includes("২১ ডিসেম্বর")) throw new Error("Agricultural Cluster admit-card date conflict must remain pending review.");
 if (event("AGRI-SEAT-PLAN")?.dateOnly !== "2026-12-27" || event("AGRI-RESULT")?.dateOnly !== "2027-01-07") throw new Error("Agricultural Cluster seat-plan or result milestone is missing.");
 
 if (event("BUTEX-ADMIT-PERIOD")?.dateRange?.startsOn !== "2027-01-17" || event("BUTEX-ADMIT-PERIOD")?.dateRange?.endsOn !== "2027-01-24") throw new Error("BUTEX official admit-card window is missing.");
@@ -195,7 +195,7 @@ if(JSON.stringify(butex.eligibility.eligibleSscYears)!=="[2023,2024]" || JSON.st
 if(requiredSource("src-gst-24-varsity-window")?.sourceType!=="third_party_discovery_only" || requiredSource("src-gst-revised-notice-2026-12-05")?.sourceType!=="official_authority_announcement" || requiredSource("src-gst-pstu-official-notice-2026-12-09")?.sourceType!=="official_university_notice" || requiredSource("src-gst-neu-signed-circular-2026-27")?.sourceType!=="official_university_notice" || byEventId("GST-APP-OPEN")?.startsAt!=="2026-12-15T12:00:00+06:00" || byEventId("GST-APP-OPEN")?.verification?.status!=="officially_confirmed" || byEventId("GST-APP-DEADLINE")?.startsAt!=="2027-01-15T23:59:00+06:00" || byEventId("GST-APP-DEADLINE")?.verification?.status!=="officially_confirmed" || requiredDetail("GST-A-2026-27")?.exam?.dateOnly!=="2027-03-27" || requiredDetail("GST-D-2026-27")?.exam?.startsAt!=="2027-03-27T15:00:00+06:00") throw new Error("GST PSTU notice window and signed exam schedule are missing.");
 if(requiredDetail("AGRI-ALL-2026-27")?.eligibility?.minimumCombinedGpa!==8 ||
    byEventId("AGRI-ADMIT-OPEN")?.dateOnly!=="2026-12-27" ||
-   byEventId("AGRI-ADMIT-OPEN")?.verification?.status!=="officially_confirmed") throw new Error("AGRI revised GPA/result workflow or live-vs-PDF admit-card conflict is missing.");
+   byEventId("AGRI-ADMIT-OPEN")?.verification?.status!=="pending_review") throw new Error("AGRI revised GPA/result workflow or live-vs-PDF admit-card conflict is missing.");
 const duCycleStats=data.admissionCycles.find(x=>x.id==="DU-2026-27")?.applicationStats;
 if(duCycleStats?.totalApplicants!==248224 || duCycleStats?.totalSeats!==6125 || data.admissionDetails.find(x=>x.id==="DU-IBA-2026-27")?.exam?.candidatesAppeared!==10580) throw new Error("DU final application totals or completed IBA attendance count are missing.");
 const ruCycleStats=data.admissionCycles.find(x=>x.id==="RU-2026-27")?.applicationStats;
