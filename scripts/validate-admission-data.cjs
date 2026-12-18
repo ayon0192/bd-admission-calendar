@@ -73,7 +73,7 @@ if (!kuetDetail?.application?.feeNote?.includes("১,৫০০") || !kuetDetail?
 const agriDetail = data.admissionDetails.find(x => x.id === "AGRI-ALL-2026-27");
 const bauDetail = data.admissionDetails.find(x => x.id === "BAU-AGRI-2026-27");
 if (agriDetail?.application?.feeBDT !== 1600 || agriDetail?.seats !== 3795 || bauDetail?.application?.feeBDT !== 1600 || bauDetail?.seats !== 1066) throw new Error("Agricultural Cluster fee or seat totals are incorrect.");
-if (event("AGRI-ADMIT-OPEN")?.dateOnly !== "2026-12-27" || event("AGRI-ADMIT-OPEN")?.verification?.status !== "officially_confirmed" || !event("AGRI-ADMIT-OPEN")?.verification?.changeNote?.includes("27 Dec")) throw new Error("Agricultural Cluster FAQ-resolved admit-card date or verification status is incorrect.");
+if (event("AGRI-ADMIT-OPEN")?.dateOnly !== "2026-12-27" || event("AGRI-ADMIT-OPEN")?.verification?.status !== "pending_review" || !event("AGRI-ADMIT-OPEN")?.verification?.changeNote?.includes("২১ ডিসেম্বর")) throw new Error("Agricultural Cluster FAQ-resolved admit-card date or verification status is incorrect.");
 if (event("AGRI-SEAT-PLAN")?.dateOnly !== "2026-12-27" || event("AGRI-RESULT")?.dateOnly !== "2027-01-07") throw new Error("Agricultural Cluster seat-plan or result milestone is missing.");
 
 if (event("BUTEX-ADMIT-PERIOD")?.dateRange?.startsOn !== "2027-01-17" || event("BUTEX-ADMIT-PERIOD")?.dateRange?.endsOn !== "2027-01-24") throw new Error("BUTEX official admit-card window is missing.");
