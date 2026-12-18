@@ -9424,10 +9424,10 @@
       "title": "কৃষি গুচ্ছ প্রবেশপত্র ডাউনলোড শুরু",
       "appliesToAllUnits": true,
       "dateOnly": "2026-12-27",
-      "description": "বর্তমান ACAS পোর্টালে ২৭ ডিসেম্বর; SAU-hosted signed guideline PDF-এ ২১ ডিসেম্বর। কর্তৃপক্ষের স্পষ্টীকরণ না পাওয়া পর্যন্ত তারিখটি Pending Review।",
+      "description": "স্বাক্ষরিত ACAS ভর্তি নির্দেশিকা: ২১ ডিসেম্বর; বর্তমান ACAS FAQ/পোর্টাল: ২৭ ডিসেম্বর। অফিসিয়াল উৎসের অমিল নিষ্পত্তি হয়নি—তারিখ Pending Review।",
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-19T03:16:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-official-circular",
@@ -9454,7 +9454,7 @@
             ]
           }
         ],
-        "changeNote": "Latest official ACAS FAQ and portal show 27 Dec 2026; earlier signed-PDF 21 Dec line is superseded."
+        "changeNote": "দুটি বর্তমান-চক্রের Tier 1 উৎসে তারিখের অমিল: ২৫ নভেম্বরের স্বাক্ষরিত ACAS ভর্তি নির্দেশিকায় প্রবেশপত্র ডাউনলোড ২১ ডিসেম্বর; ACAS-এর FAQ ও লাইভ পোর্টালে ২৭ ডিসেম্বর। কর্তৃপক্ষের স্পষ্টীকরণ ছাড়া কোনো একটিকে চূড়ান্ত ধরা যাবে না। ২৭ ডিসেম্বরের আসন বিন্যাস প্রকাশের তারিখ আলাদা ইভেন্টে রাখা হয়েছে।"
       }
     },
     {

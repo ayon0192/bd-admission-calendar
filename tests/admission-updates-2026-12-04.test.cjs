@@ -168,7 +168,7 @@ test("KUET/BUTEX/GST/AGRI/medical/AFMC updates and source review safeguards are 
  assert.equal(detail("AGRI-ALL-2026-27").seats,3795);
  assert.equal(detail("AGRI-ALL-2026-27").application.feeBDT,1600);
  assert.equal(event("AGRI-ADMIT-OPEN").dateOnly,"2026-12-27");
- assert.equal(event("AGRI-ADMIT-OPEN").verification.status,"officially_confirmed");
+ assert.equal(event("AGRI-ADMIT-OPEN").verification.status,"pending_review");
  assert.equal(detail("MBBS-ALL-2026-27").seats,5270);
  assert.equal(detail("BDS-ALL-2026-27").seats,545);
  assert.match(detail("AFMC-ALL-2026-27").application.notes.join(" "),/আসন পূর্ণ/);
