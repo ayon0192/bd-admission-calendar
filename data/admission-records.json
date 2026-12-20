@@ -2816,7 +2816,7 @@
         "dateOnly": "2027-01-01",
         "admitCard": {
           "availableFrom": "2026-12-18T00:00:00+06:00",
-          "availableUntil": "2026-12-25T12:01:00+06:00",
+          "availableUntil": "2026-12-26T00:01:00+06:00",
           "url": "https://admission.jnu.ac.bd"
         }
       },
@@ -2825,7 +2825,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "lastVerifiedAt": "2026-12-21T03:18:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -2864,7 +2864,7 @@
             ]
           }
         ],
-        "changeNote": "৯ ডিসেম্বর ২০২৬-এর অফিসিয়াল prospectus ও live portal পুনরায় যাচাই: B/D unit-এর পৃথক GPA minimum ৩.০০ (আগের ২.৭৫ ভুল), E unit minimum ২.৭৫ (আগের ২.৫০ ভুল); A–D base application fee ১,২০০ টাকা এবং E ১,৫০০ টাকা, payment-channel service charge অতিরিক্ত—আগের ১,২১২/১,৫১৫ টাকা মোট ধরে নেওয়া হয়েছিল। Signed circular deadline ১০ ডিসেম্বর ২৩:৫৯, কিন্তু live portal ১১:০০ AM দেখায়; deadline time Pending Review। Prospectus quota আবেদন initial application-এ উল্লেখ করতে বলে, live portal ফলের পর subject choice-এ আবেদন করতে বলে; quota process Pending Review। Subject choice ও auto-migration process prospectus-এ আছে, কিন্তু result/merit/waiting-list/migration/final admission dates নেই।"
+        "changeNote": "৯ ডিসেম্বর ২০২৬-এর অফিসিয়াল prospectus ও live portal পুনরায় যাচাই: B/D unit-এর পৃথক GPA minimum ৩.০০ (আগের ২.৭৫ ভুল), E unit minimum ২.৭৫ (আগের ২.৫০ ভুল); A–D base application fee ১,২০০ টাকা এবং E ১,৫০০ টাকা, payment-channel service charge অতিরিক্ত—আগের ১,২১২/১,৫১৫ টাকা মোট ধরে নেওয়া হয়েছিল। Signed circular deadline ১০ ডিসেম্বর ২৩:৫৯, কিন্তু live portal ১১:০০ AM দেখায়; deadline time Pending Review। Prospectus quota আবেদন initial application-এ উল্লেখ করতে বলে, live portal ফলের পর subject choice-এ আবেদন করতে বলে; quota process Pending Review। Subject choice ও auto-migration process prospectus-এ আছে, কিন্তু result/merit/waiting-list/migration/final admission dates নেই। ২১ ডিসেম্বরের অফিসিয়াল portal recheck অনুযায়ী admit-card download window ২৬ ডিসেম্বর ২০২৬ রাত ১২:০১ AM পর্যন্ত; আবেদন-শেষ সময় ও quota-process দ্বন্দ্ব আলাদা Pending Review-তেই আছে."
       },
       "eligibility": {
         "eligibleSscYears": [
@@ -2910,7 +2910,7 @@
         "dateOnly": "2027-01-08",
         "admitCard": {
           "availableFrom": "2026-12-18T00:00:00+06:00",
-          "availableUntil": "2026-12-25T12:01:00+06:00",
+          "availableUntil": "2026-12-26T00:01:00+06:00",
           "url": "https://admission.jnu.ac.bd"
         }
       },
@@ -2919,7 +2919,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "lastVerifiedAt": "2026-12-21T03:18:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -2958,7 +2958,7 @@
             ]
           }
         ],
-        "changeNote": "৯ ডিসেম্বর ২০২৬-এর অফিসিয়াল prospectus ও live portal পুনরায় যাচাই: B/D unit-এর পৃথক GPA minimum ৩.০০ (আগের ২.৭৫ ভুল), E unit minimum ২.৭৫ (আগের ২.৫০ ভুল); A–D base application fee ১,২০০ টাকা এবং E ১,৫০০ টাকা, payment-channel service charge অতিরিক্ত—আগের ১,২১২/১,৫১৫ টাকা মোট ধরে নেওয়া হয়েছিল। Signed circular deadline ১০ ডিসেম্বর ২৩:৫৯, কিন্তু live portal ১১:০০ AM দেখায়; deadline time Pending Review। Prospectus quota আবেদন initial application-এ উল্লেখ করতে বলে, live portal ফলের পর subject choice-এ আবেদন করতে বলে; quota process Pending Review। Subject choice ও auto-migration process prospectus-এ আছে, কিন্তু result/merit/waiting-list/migration/final admission dates নেই।"
+        "changeNote": "৯ ডিসেম্বর ২০২৬-এর অফিসিয়াল prospectus ও live portal পুনরায় যাচাই: B/D unit-এর পৃথক GPA minimum ৩.০০ (আগের ২.৭৫ ভুল), E unit minimum ২.৭৫ (আগের ২.৫০ ভুল); A–D base application fee ১,২০০ টাকা এবং E ১,৫০০ টাকা, payment-channel service charge অতিরিক্ত—আগের ১,২১২/১,৫১৫ টাকা মোট ধরে নেওয়া হয়েছিল। Signed circular deadline ১০ ডিসেম্বর ২৩:৫৯, কিন্তু live portal ১১:০০ AM দেখায়; deadline time Pending Review। Prospectus quota আবেদন initial application-এ উল্লেখ করতে বলে, live portal ফলের পর subject choice-এ আবেদন করতে বলে; quota process Pending Review। Subject choice ও auto-migration process prospectus-এ আছে, কিন্তু result/merit/waiting-list/migration/final admission dates নেই। ২১ ডিসেম্বরের অফিসিয়াল portal recheck অনুযায়ী admit-card download window ২৬ ডিসেম্বর ২০২৬ রাত ১২:০১ AM পর্যন্ত; আবেদন-শেষ সময় ও quota-process দ্বন্দ্ব আলাদা Pending Review-তেই আছে."
       },
       "eligibility": {
         "eligibleSscYears": [
@@ -3004,7 +3004,7 @@
         "dateOnly": "2027-01-15",
         "admitCard": {
           "availableFrom": "2026-12-18T00:00:00+06:00",
-          "availableUntil": "2026-12-25T12:01:00+06:00",
+          "availableUntil": "2026-12-26T00:01:00+06:00",
           "url": "https://admission.jnu.ac.bd"
         }
       },
@@ -3013,7 +3013,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "lastVerifiedAt": "2026-12-21T03:18:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -3052,7 +3052,7 @@
             ]
           }
         ],
-        "changeNote": "৯ ডিসেম্বর ২০২৬-এর অফিসিয়াল prospectus ও live portal পুনরায় যাচাই: B/D unit-এর পৃথক GPA minimum ৩.০০ (আগের ২.৭৫ ভুল), E unit minimum ২.৭৫ (আগের ২.৫০ ভুল); A–D base application fee ১,২০০ টাকা এবং E ১,৫০০ টাকা, payment-channel service charge অতিরিক্ত—আগের ১,২১২/১,৫১৫ টাকা মোট ধরে নেওয়া হয়েছিল। Signed circular deadline ১০ ডিসেম্বর ২৩:৫৯, কিন্তু live portal ১১:০০ AM দেখায়; deadline time Pending Review। Prospectus quota আবেদন initial application-এ উল্লেখ করতে বলে, live portal ফলের পর subject choice-এ আবেদন করতে বলে; quota process Pending Review। Subject choice ও auto-migration process prospectus-এ আছে, কিন্তু result/merit/waiting-list/migration/final admission dates নেই।"
+        "changeNote": "৯ ডিসেম্বর ২০২৬-এর অফিসিয়াল prospectus ও live portal পুনরায় যাচাই: B/D unit-এর পৃথক GPA minimum ৩.০০ (আগের ২.৭৫ ভুল), E unit minimum ২.৭৫ (আগের ২.৫০ ভুল); A–D base application fee ১,২০০ টাকা এবং E ১,৫০০ টাকা, payment-channel service charge অতিরিক্ত—আগের ১,২১২/১,৫১৫ টাকা মোট ধরে নেওয়া হয়েছিল। Signed circular deadline ১০ ডিসেম্বর ২৩:৫৯, কিন্তু live portal ১১:০০ AM দেখায়; deadline time Pending Review। Prospectus quota আবেদন initial application-এ উল্লেখ করতে বলে, live portal ফলের পর subject choice-এ আবেদন করতে বলে; quota process Pending Review। Subject choice ও auto-migration process prospectus-এ আছে, কিন্তু result/merit/waiting-list/migration/final admission dates নেই। ২১ ডিসেম্বরের অফিসিয়াল portal recheck অনুযায়ী admit-card download window ২৬ ডিসেম্বর ২০২৬ রাত ১২:০১ AM পর্যন্ত; আবেদন-শেষ সময় ও quota-process দ্বন্দ্ব আলাদা Pending Review-তেই আছে."
       },
       "eligibility": {
         "eligibleSscYears": [
@@ -3098,7 +3098,7 @@
         "dateOnly": "2027-01-22",
         "admitCard": {
           "availableFrom": "2026-12-18T00:00:00+06:00",
-          "availableUntil": "2026-12-25T12:01:00+06:00",
+          "availableUntil": "2026-12-26T00:01:00+06:00",
           "url": "https://admission.jnu.ac.bd"
         }
       },
@@ -3107,7 +3107,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "lastVerifiedAt": "2026-12-21T03:18:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -3146,7 +3146,7 @@
             ]
           }
         ],
-        "changeNote": "৯ ডিসেম্বর ২০২৬-এর অফিসিয়াল prospectus ও live portal পুনরায় যাচাই: B/D unit-এর পৃথক GPA minimum ৩.০০ (আগের ২.৭৫ ভুল), E unit minimum ২.৭৫ (আগের ২.৫০ ভুল); A–D base application fee ১,২০০ টাকা এবং E ১,৫০০ টাকা, payment-channel service charge অতিরিক্ত—আগের ১,২১২/১,৫১৫ টাকা মোট ধরে নেওয়া হয়েছিল। Signed circular deadline ১০ ডিসেম্বর ২৩:৫৯, কিন্তু live portal ১১:০০ AM দেখায়; deadline time Pending Review। Prospectus quota আবেদন initial application-এ উল্লেখ করতে বলে, live portal ফলের পর subject choice-এ আবেদন করতে বলে; quota process Pending Review। Subject choice ও auto-migration process prospectus-এ আছে, কিন্তু result/merit/waiting-list/migration/final admission dates নেই।"
+        "changeNote": "৯ ডিসেম্বর ২০২৬-এর অফিসিয়াল prospectus ও live portal পুনরায় যাচাই: B/D unit-এর পৃথক GPA minimum ৩.০০ (আগের ২.৭৫ ভুল), E unit minimum ২.৭৫ (আগের ২.৫০ ভুল); A–D base application fee ১,২০০ টাকা এবং E ১,৫০০ টাকা, payment-channel service charge অতিরিক্ত—আগের ১,২১২/১,৫১৫ টাকা মোট ধরে নেওয়া হয়েছিল। Signed circular deadline ১০ ডিসেম্বর ২৩:৫৯, কিন্তু live portal ১১:০০ AM দেখায়; deadline time Pending Review। Prospectus quota আবেদন initial application-এ উল্লেখ করতে বলে, live portal ফলের পর subject choice-এ আবেদন করতে বলে; quota process Pending Review। Subject choice ও auto-migration process prospectus-এ আছে, কিন্তু result/merit/waiting-list/migration/final admission dates নেই। ২১ ডিসেম্বরের অফিসিয়াল portal recheck অনুযায়ী admit-card download window ২৬ ডিসেম্বর ২০২৬ রাত ১২:০১ AM পর্যন্ত; আবেদন-শেষ সময় ও quota-process দ্বন্দ্ব আলাদা Pending Review-তেই আছে."
       },
       "eligibility": {
         "eligibleSscYears": [
@@ -3192,7 +3192,7 @@
         "dateOnly": "2027-01-23",
         "admitCard": {
           "availableFrom": "2026-12-18T00:00:00+06:00",
-          "availableUntil": "2026-12-25T12:01:00+06:00",
+          "availableUntil": "2026-12-26T00:01:00+06:00",
           "url": "https://admission.jnu.ac.bd"
         }
       },
@@ -3201,7 +3201,7 @@
       ],
       "verification": {
         "status": "pending_review",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "lastVerifiedAt": "2026-12-21T03:18:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -3240,7 +3240,7 @@
             ]
           }
         ],
-        "changeNote": "৯ ডিসেম্বর ২০২৬-এর অফিসিয়াল prospectus ও live portal পুনরায় যাচাই: B/D unit-এর পৃথক GPA minimum ৩.০০ (আগের ২.৭৫ ভুল), E unit minimum ২.৭৫ (আগের ২.৫০ ভুল); A–D base application fee ১,২০০ টাকা এবং E ১,৫০০ টাকা, payment-channel service charge অতিরিক্ত—আগের ১,২১২/১,৫১৫ টাকা মোট ধরে নেওয়া হয়েছিল। Signed circular deadline ১০ ডিসেম্বর ২৩:৫৯, কিন্তু live portal ১১:০০ AM দেখায়; deadline time Pending Review। Prospectus quota আবেদন initial application-এ উল্লেখ করতে বলে, live portal ফলের পর subject choice-এ আবেদন করতে বলে; quota process Pending Review। Subject choice ও auto-migration process prospectus-এ আছে, কিন্তু result/merit/waiting-list/migration/final admission dates নেই।"
+        "changeNote": "৯ ডিসেম্বর ২০২৬-এর অফিসিয়াল prospectus ও live portal পুনরায় যাচাই: B/D unit-এর পৃথক GPA minimum ৩.০০ (আগের ২.৭৫ ভুল), E unit minimum ২.৭৫ (আগের ২.৫০ ভুল); A–D base application fee ১,২০০ টাকা এবং E ১,৫০০ টাকা, payment-channel service charge অতিরিক্ত—আগের ১,২১২/১,৫১৫ টাকা মোট ধরে নেওয়া হয়েছিল। Signed circular deadline ১০ ডিসেম্বর ২৩:৫৯, কিন্তু live portal ১১:০০ AM দেখায়; deadline time Pending Review। Prospectus quota আবেদন initial application-এ উল্লেখ করতে বলে, live portal ফলের পর subject choice-এ আবেদন করতে বলে; quota process Pending Review। Subject choice ও auto-migration process prospectus-এ আছে, কিন্তু result/merit/waiting-list/migration/final admission dates নেই। ২১ ডিসেম্বরের অফিসিয়াল portal recheck অনুযায়ী admit-card download window ২৬ ডিসেম্বর ২০২৬ রাত ১২:০১ AM পর্যন্ত; আবেদন-শেষ সময় ও quota-process দ্বন্দ্ব আলাদা Pending Review-তেই আছে."
       },
       "eligibility": {
         "eligibleSscYears": [
@@ -9972,12 +9972,12 @@
       "dateOnly": "2026-12-18",
       "dateRange": {
         "startsOn": "2026-12-18",
-        "endsOn": "2026-12-25"
+        "endsOn": "2026-12-26"
       },
       "appliesToAllUnits": true,
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:53:56+06:00",
+        "lastVerifiedAt": "2026-12-21T03:18:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-official-application-inauguration-2026-11-29",
@@ -9999,7 +9999,7 @@
           }
         ]
       },
-      "description": "অফিসিয়াল portal: ১৮–২৫ ডিসেম্বর ২০২৬; portal-এ ২৫ ডিসেম্বর ১২:০১ PM সময় দেখানো হয়েছে।"
+      "description": "অফিসিয়াল JnU admission portal: ১৮–২৬ ডিসেম্বর ২০২৬; শেষ সময় ২৬ ডিসেম্বর রাত ১২:০১ AM (অর্থাৎ ২৬ ডিসেম্বরের শুরুতে)।"
     },
     {
       "id": "MBBS-ATTENDANCE-SHEET",
@@ -11698,8 +11698,8 @@
       "label": "Jagannath University official 2026–27 admission portal",
       "sourceType": "official_admission_portal",
       "url": "https://admission.jnu.ac.bd/",
-      "retrievedAt": "2026-12-15T09:29:48+06:00",
-      "documentReference": "Official portal checked 15 Dec: unit-wise GPA and admit-card 18–25 Dec; 11 Dec 23:59 extension only for applicants already registered but unpaid. New applications were not reopened."
+      "retrievedAt": "2026-12-21T03:18:00+06:00",
+      "documentReference": "Official JnU admission portal, checked 21 Dec 2026: admit-card window is 18–26 Dec 2026, ending at 12:01 AM on 26 Dec. Portal footer identifies the Central Admission Committee, JnU."
     },
     {
       "id": "src-cuet-admission-page",
