@@ -56,8 +56,8 @@ jobs:
             git add assets/js/main-shell.js
           fi
           if ! git diff --cached --quiet; then
-            git pull --rebase origin main
             git commit -m "chore(data): auto-update verified admission notice"
+            git pull --rebase origin main
             git push origin main
           else
             echo "No validated changes to commit."
