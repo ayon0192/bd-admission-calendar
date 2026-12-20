@@ -88,3 +88,23 @@ test("monitor checks fail clearly when required validation or build scripts are 
   assert.equal(result.step, "validate-admission-data");
   assert.match(result.error, /missing/i);
 });
+
+test("source monitor commits validated changes before rebasing main", () => {
+  const workflow = fs.readFileSync(
+    path.join(process.cwd(), ".github/workflows/source-monitor.yml"),
+    "utf8"
+  );
+  const commitIndex = workflow.indexOf(
+    'git commit -m "chore(data): auto-update verified admission notice"'
+  );
+  const rebaseIndex = workflow.indexOf("git pull --rebase origin main");
+  const pushIndex = workflow.indexOf("git push origin main");
+
+  assert.notEqual(commitIndex, -1, "the validated update commit command must exist");
+  assert.notEqual(rebaseIndex, -1, "the main-branch rebase command must exist");
+  assert.notEqual(pushIndex, -1, "the main-branch push command must exist");
+  assert.ok(
+    commitIndex < rebaseIndex && rebaseIndex < pushIndex,
+    "commit staged updates before pulling/rebasing, then push the rebased commit"
+  );
+});
