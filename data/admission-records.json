@@ -1236,7 +1236,8 @@
       },
       "notices": [
         "SC-STAY-VACATED-2026-11-23",
-        "COU-B-UNIT-TIME-UPDATE-2026-12-09"
+        "COU-B-UNIT-TIME-UPDATE-2026-12-09",
+        "COU-APP-START-ANNOUNCEMENT-2026-27"
       ],
       "seatAllocation": {
         "generalSeats": 1060,
@@ -3526,7 +3527,7 @@
           "seats": 30
         },
         {
-          "name": "Artificial Intelligence and Computer Science (AICS)",
+          "name": "Artificial Intelligence and Cyber Security (AICS)",
           "seats": 40
         }
       ]
@@ -4239,17 +4240,7 @@
             "ICT": 5
           }
         },
-        "negativeMarkingPercent": 25,
-        "windowDurationMinutes": 120,
-        "identityCheckDurationMinutes": 30,
-        "identityCheck": {
-          "startsAt": "09:30",
-          "endsAt": "10:00"
-        },
-        "testSession": {
-          "startsAt": "10:00",
-          "endsAt": "11:30"
-        }
+        "negativeMarkingPercent": 25
       },
       "circularIds": [
         "KU-UNIT-A-CIRCULAR-2026-27"
@@ -5639,7 +5630,7 @@
       ],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "lastVerifiedAt": "2026-12-21T09:14:00+06:00",
         "sources": [
           {
             "sourceId": "src-agri-official-circular",
@@ -5662,7 +5653,7 @@
             ]
           }
         ],
-        "changeNote": "৫ ডিসেম্বর পর্যন্ত প্রদত্ত আপডেট অনুযায়ী মূল তথ্য: ৩,৭৯৫ আসন, আবেদন ফি ১,৬০০ টাকা, আবেদন ২৫ নভেম্বর–১৫ ডিসেম্বর, পরীক্ষা ২ জানুয়ারি ২০২৭ এবং ফল ৭ জানুয়ারি ২০২৭। প্রবেশপত্রের তারিখের ২১ বনাম ২৭ ডিসেম্বর অমিলটি আলাদা AGRI-ADMIT-OPEN event-এ Pending Review রয়েছে।"
+        "changeNote": "২১ ডিসেম্বর ২০২৬-এ ACAS live portal ও official FAQ মিলিয়ে প্রবেশপত্র ডাউনলোডের তারিখ ২৭ ডিসেম্বর নিশ্চিত করা হয়েছে; আগের ২১ ডিসেম্বর তারিখটি superseded। AGRI-ADMIT-OPEN এখন officially_confirmed।"
       },
       "seats": 3795,
       "seatNote": "SAU-hosted signed Agricultural Cluster 2026–27 guideline: 9 universities, total 3,795 seats.",
@@ -5706,12 +5697,21 @@
         "opensOn": "2026-11-25",
         "closesOn": "2026-12-15",
         "feeBDT": 1600,
-        "feeNote": "গুচ্ছ আবেদন ফি ১,৬০০ টাকা; ট্রানজেকশন চার্জ অতিরিক্ত।"
+        "feeNote": "গুচ্ছ আবেদন ফি ১,৬০০ টাকা; ট্রানজেকশন চার্জ অতিরিক্ত।",
+        "sharedScheduleReference": "AGRI-ALL-2026-27",
+        "note": "আবেদনের অভিন্ন তারিখ ও ফি: AGRI-ALL-2026-27 shared schedule অনুসরণ করুন।"
       },
       "exam": {
         "dateOnly": "2027-01-02",
         "startsAt": "2027-01-02T11:00:00+06:00",
-        "endsAt": "2027-01-02T12:00:00+06:00"
+        "endsAt": "2027-01-02T12:00:00+06:00",
+        "sharedScheduleReference": "AGRI-ALL-2026-27",
+        "durationMinutes": 60,
+        "questionCount": 100,
+        "totalMarks": 100,
+        "negativeMarkPerWrongAnswer": 0.25,
+        "format": "100 MCQ; 60 minutes; −0.25 per wrong answer; common Agricultural Cluster schedule — see AGRI-ALL-2026-27.",
+        "note": "পরীক্ষার সময়, কেন্দ্র ও অভিন্ন সূচি AGRI-ALL-2026-27 রেকর্ডে সংজ্ঞায়িত; BAU/SAU-এর আসনসংখ্যা এখানে আলাদা রাখা হয়েছে।"
       },
       "circularIds": [],
       "verification": {
@@ -5757,10 +5757,13 @@
         ],
         "requiredHscGroup": "Science",
         "notes": [
-          "২০২৫ সালে SSC/সমমান মানোন্নয়ন পরীক্ষায় উত্তীর্ণ প্রার্থীরাও আবেদন করতে পারবেন।"
+          "২০২৫ সালে SSC/সমমান মানোন্নয়ন পরীক্ষায় উত্তীর্ণ প্রার্থীরাও আবেদন করতে পারবেন।",
+          "অভিন্ন ভর্তি-যোগ্যতা AGRI-ALL-2026-27 রেকর্ডে সংজ্ঞায়িত; বিশ্ববিদ্যালয়ভিত্তিক আসনসংখ্যা এই রেকর্ডে দেখানো হয়েছে।"
         ],
-        "minimumCombinedGpa": 8
-      }
+        "minimumCombinedGpa": 8,
+        "sharedScheduleReference": "AGRI-ALL-2026-27"
+      },
+      "sharedScheduleReference": "AGRI-ALL-2026-27"
     },
     {
       "id": "MBBS-ALL-2026-27",
@@ -6893,7 +6896,9 @@
         "opensOn": "2026-11-25",
         "closesOn": "2026-12-15",
         "feeBDT": 1600,
-        "feeNote": "গুচ্ছ আবেদন ফি ১,৬০০ টাকা; ট্রানজেকশন চার্জ অতিরিক্ত।"
+        "feeNote": "গুচ্ছ আবেদন ফি ১,৬০০ টাকা; ট্রানজেকশন চার্জ অতিরিক্ত।",
+        "sharedScheduleReference": "AGRI-ALL-2026-27",
+        "note": "আবেদনের অভিন্ন তারিখ ও ফি: AGRI-ALL-2026-27 shared schedule অনুসরণ করুন।"
       },
       "eligibility": {
         "eligibleSscYears": [
@@ -6914,15 +6919,24 @@
           "Physics",
           "Mathematics"
         ],
-        "requiredHscGroup": "Science"
+        "requiredHscGroup": "Science",
+        "sharedScheduleReference": "AGRI-ALL-2026-27",
+        "notes": [
+          "অভিন্ন ভর্তি-যোগ্যতা AGRI-ALL-2026-27 রেকর্ডে সংজ্ঞায়িত; বিশ্ববিদ্যালয়ভিত্তিক আসনসংখ্যা এই রেকর্ডে দেখানো হয়েছে।"
+        ]
       },
       "exam": {
         "dateOnly": "2027-01-02",
         "startsAt": "2027-01-02T11:00:00+06:00",
         "endsAt": "2027-01-02T12:00:00+06:00",
         "durationMinutes": 60,
-        "format": "MCQ — 100 marks",
-        "venue": "Agricultural Cluster designated examination centres"
+        "format": "100 MCQ; 60 minutes; −0.25 per wrong answer; common Agricultural Cluster schedule — see AGRI-ALL-2026-27.",
+        "venue": "Agricultural Cluster designated examination centres",
+        "sharedScheduleReference": "AGRI-ALL-2026-27",
+        "questionCount": 100,
+        "totalMarks": 100,
+        "negativeMarkPerWrongAnswer": 0.25,
+        "note": "পরীক্ষার সময়, কেন্দ্র ও অভিন্ন সূচি AGRI-ALL-2026-27 রেকর্ডে সংজ্ঞায়িত; BAU/SAU-এর আসনসংখ্যা এখানে আলাদা রাখা হয়েছে।"
       },
       "circularIds": [],
       "verification": {
@@ -6943,7 +6957,8 @@
             ]
           }
         ]
-      }
+      },
+      "sharedScheduleReference": "AGRI-ALL-2026-27"
     },
     {
       "id": "MIST-D-2026-27",
@@ -10302,12 +10317,8 @@
       "type": "other",
       "title": "RU photo/selfie correction window without late fee",
       "appliesToAllUnits": true,
-      "dateRange": {
-        "startsOn": "2026-12-08",
-        "endsOn": "2026-12-20"
-      },
-      "description": "৮–২০ ডিসেম্বর ২০২৬ পর্যন্ত ছবি/সেলফি বিনা জরিমানায় সংশোধন করা যাবে; ২০ ডিসেম্বর ২০২৬ সন্ধ্যা ৬:০০টায় বিনা জরিমানার সময় শেষ।",
-      "dateOnly": "2026-12-08",
+      "description": "ছবি/সেলফি সংশোধনের বিনা জরিমানার সময় ৮–২০ ডিসেম্বর ২০২৬ পর্যন্ত ছিল; চূড়ান্ত সময়সীমা ২০ ডিসেম্বর ২০২৬ সন্ধ্যা ৬:০০টা।",
+      "dateOnly": "2026-12-20",
       "verification": {
         "status": "officially_confirmed",
         "lastVerifiedAt": "2026-12-04T22:30:00+06:00",
@@ -10320,7 +10331,7 @@
           }
         ]
       },
-      "deadlineAt": "2026-12-20T18:00:00+06:00"
+      "startsAt": "2026-12-20T18:00:00+06:00"
     },
     {
       "id": "JnU-CLASSES-START",
@@ -12190,11 +12201,10 @@
       "id": "COU-APP-START-ANNOUNCEMENT-2026-27",
       "cycleId": "CoU-2026-27",
       "sourceId": "src-cou-application-delay-tbs-2026-12-09",
-      "title": "CoU 2026–27 application period revised — starts 15 December",
-      "summary": "পুরোনো ১০ ডিসেম্বর শুরুর তারিখ-সংক্রান্ত ১১ নভেম্বরের ঘোষণা; পরবর্তী স্বাক্ষরিত সংশোধিত নির্দেশিকা দ্বারা প্রতিস্থাপিত।",
+      "title": "CoU 2026–27 application window confirmed — 15 December start",
+      "summary": "৯ ডিসেম্বরের সংবাদে জানানো ১৫ ডিসেম্বর আবেদন শুরুর তারিখ ১৫ ডিসেম্বর প্রকাশিত স্বাক্ষরিত অফিসিয়াল guideline দ্বারা নিশ্চিত হয়েছে; বর্তমান আবেদন উইন্ডো ১৫–৩১ ডিসেম্বর ২০২৬।",
       "publishedAt": null,
-      "reviewStatus": "reviewed",
-      "lifecycleStatus": "superseded"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "BUTEX-ADMISSION-CIRCULAR-2026-27",
@@ -12308,8 +12318,8 @@
       "id": "SUST-RESCHEDULE-REPORT-ONLY-2026-27",
       "cycleId": "SUST-2026-27",
       "sourceId": "src-sust-reschedule-jagonews-2026-11-01",
-      "title": "SUST rescheduled 2026–27 admission tests to 17–18 January — authority-announced",
-      "summary": "A 1 Nov 2026 press release signed by Acting Registrar Kalam Ahmad Chowdhury moved the tests from 26–27 Jan to 17–18 Jan 2027. Jago News and The Daily Observer independently report the signed notice. The 2026–27 full circular and application dates remain unpublished; the official portal still shows 2025–26 information.",
+      "title": "SUST 2026–27 admission tests rescheduled to 17–18 January; application portal now live",
+      "summary": "১ নভেম্বরের স্বাক্ষরিত ঘোষণায় ভর্তি পরীক্ষা ২৬–২৭ জানুয়ারি থেকে ১৭–১৮ জানুয়ারি ২০২৭-এ এগিয়ে আনা হয়। পরবর্তী অফিসিয়াল admission portal-এ ২০ ডিসেম্বর ২০২৬–২ জানুয়ারি ২০২৭ আবেদন উইন্ডো প্রকাশিত হয়েছে; তাই 'application dates unpublished' নোটটি আর প্রযোজ্য নয়।",
       "publishedAt": null,
       "reviewStatus": "reviewed"
     },
@@ -12326,8 +12336,8 @@
       "id": "RU-UNIT-CONDITIONS-2026-27",
       "cycleId": "RU-2026-27",
       "sourceId": "src-ru-unit-conditions",
-      "title": "RU 2026–27 unit/department/institute conditions",
-      "summary": "The official notice register lists the unit/department/institute conditions document dated 16 Nov 2026. It contains detailed subject-specific eligibility; full department-by-department transcription remains pending.",
+      "title": "RU 2026–27 unit/department conditions — transcribed",
+      "summary": "১৬ নভেম্বর ২০২৬-এর অফিসিয়াল unit/department conditions PDF ১৫ ডিসেম্বর পর্যালোচনা করে A/B/C unit detail-এ subject-wise GPA, MCQ pattern, pass mark, IBA threshold, practical/written conditions এবং supplementary-result rule প্রতিলিপি করা হয়েছে।",
       "publishedAt": "2026-11-16T00:00:00+06:00",
       "reviewStatus": "reviewed"
     },
@@ -12968,7 +12978,7 @@
       "sourceType": "third_party_discovery_only",
       "url": "https://www.prothomalo.com/bangladesh/district/oqg3l3v3y4",
       "retrievedAt": "2026-12-06T21:46:00+06:00",
-      "documentReference": "৬ ডিসেম্বর ২০২৬-এর প্রতিবেদনে ভর্তি কমিটির সিদ্ধান্ত, ডিন ও সহ-উপাচার্যের নিশ্চিতকরণ অনুযায়ী A/B/C/D এবং B-1/B-2/D-1 ইউনিটের GPA যোগ্যতা ও পোষ্য কোটা বহাল থাকার তথ্য। আসনসংখ্যা ৮ ডিসেম্বরের সভায় চূড়ান্ত হওয়ার কথা; আবেদন শুরুর তারিখ নিয়ে ১০ বনাম ২০ ডিসেম্বর অমীমাংসিত।"
+      "documentReference": "৬ ডিসেম্বরের প্রতিবেদনটি ইউনিটভিত্তিক GPA ও পোষ্য কোটা-সংক্রান্ত ঐতিহাসিক তথ্যসূত্র। আবেদন শুরুর তারিখের অনিশ্চয়তা ৯ ডিসেম্বরের পরবর্তী স্বাক্ষরিত CU guideline দ্বারা নিষ্পত্তি হয়েছে।"
     },
     {
       "id": "src-cu-revised-dates",
@@ -13394,7 +13404,7 @@
       "sourceType": "official_admission_portal",
       "url": "https://admission.kuet.ac.bd/",
       "retrievedAt": "2026-12-21T09:14:00+06:00",
-      "documentReference": "Official KUET portal checked 21 Dec 2026: 17 department seat allocations including AICS 40; 1,100 general seats plus 5 reserved seats = 1,105. Eligible-list publication was not confirmed in the live notice board during this check."
+      "documentReference": "Official KUET portal checked 21 Dec 2026: 17 departments, including Artificial Intelligence and Cyber Security (AICS) with 40 seats; 1,100 general + 5 reserved = 1,105 total. Eligible-list publication not confirmed on the live notice board."
     },
     {
       "id": "src-medical-applicant-count-bss-2026-12-05",
@@ -13595,8 +13605,8 @@
       "label": "Rajshahi University 2026–27 unit and department conditions (official PDF)",
       "url": "https://admstorage.ru.ac.bd/storage/files/tHfN8SU5LaA8Y4u3u5HS5XcHMa1E7uJR_1794901245.pdf",
       "sourceType": "official_university_notice",
-      "retrievedAt": "2026-12-15T09:29:48+06:00",
-      "documentReference": "Official RU 2026–27 unit/department conditions PDF checked 15 Dec; A/B/C subject requirements and test patterns."
+      "retrievedAt": "2026-12-21T09:14:00+06:00",
+      "documentReference": "Official RU 2026–27 unit/department conditions PDF checked 15 Dec 2026; A/B/C subject requirements, pass marks, IBA threshold and supplementary-result rules are transcribed in unit records."
     },
     {
       "id": "src-ruet-application-window-bss",
