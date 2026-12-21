@@ -239,7 +239,7 @@ if (juCycleUpdated?.applicationStats?.totalApplications !== 284338 ||
 const duPlayer = requiredDetail("DU-PLAYER-2026-27");
 if (!duPlayer || duPlayer.application?.feeBDT !== 1200 || byEventId("DU-PLAYER-APP-OPEN")?.dateOnly !== "2026-12-15" ||
     byEventId("DU-PLAYER-APP-DEADLINE")?.dateOnly !== "2026-12-30") throw new Error("DU National Player Unit schedule is missing.");
-if (duCycle?.applicationStats?.totalApplicants !== undefined || requiredDetail("DU-IBA-2026-27")?.exam?.attendanceCount !== undefined) throw new Error("DU duplicate applicant/attendance fields remain.");
+if (duCycleStats?.totalApplicants !== undefined || requiredDetail("DU-IBA-2026-27")?.exam?.attendanceCount !== undefined) throw new Error("DU duplicate applicant/attendance fields remain.");
 if (requiredDetail("PUST-GST-2026-27")?.application?.opensOn !== "2026-12-15" ||
     requiredDetail("PUST-GST-2026-27")?.application?.closesOn !== "2027-01-15") throw new Error("PUST GST application window is stale.");
 if (requiredDetail("MIST-B-2026-27")?.exam?.startsAt !== "2027-02-06T09:00:00+06:00" ||
