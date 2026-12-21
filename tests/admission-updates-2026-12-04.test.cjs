@@ -4,18 +4,31 @@ const assert=require("node:assert/strict");
 const fs=require("node:fs");
 const path=require("node:path");
 const data=JSON.parse(fs.readFileSync(path.join(__dirname,"../data/admission-records.json"),"utf8"));
+const {buildEmbeddedData}=require("../scripts/integrate-admission-data.cjs");
+const embedded=buildEmbeddedData(data);
+const embeddedDetail=id=>embedded.ADMISSION_DETAILS.find(x=>x.id===id);
+const embeddedCycle=id=>embedded.ADMISSION_CYCLES.find(x=>x.id===id);
 const by=(collection,id)=>data[collection].find(x=>x.id===id);
 const event=id=>by("events",id);
 const detail=id=>by("admissionDetails",id);
 
-test("SAU gets its own confirmed 2026–27 route without cross-cycle circular links",()=>{
+test("BAU and SAU retain their seats while sharing the canonical Agricultural Cluster schedule",()=>{
  assert.equal(by("universities","SAU").institutionGroup,"specialized_public_institution");
  assert.equal(by("admissionCycles","SAU-2026-27").universityId,"SAU");
- assert.equal(detail("SAU-AGRI-2026-27").seats,705);
- assert.equal(detail("SAU-AGRI-2026-27").application.feeBDT,1600);
- assert.deepEqual(detail("SAU-AGRI-2026-27").circularIds,[]);
- assert.deepEqual(detail("BAU-AGRI-2026-27").circularIds,[]);
- assert.equal(detail("BAU-AGRI-2026-27").application.feeBDT,1600);
+ for(const [id,seats] of [["BAU-AGRI-2026-27",1066],["SAU-AGRI-2026-27",705]]) {
+  const raw=detail(id);
+  assert.equal(raw.seats,seats);
+  assert.equal(raw.sharedScheduleId,"AGRI-ALL-2026-27");
+  for(const key of ["application","exam","eligibility","circularIds"])assert.equal(Object.hasOwn(raw,key),false);
+  const rendered=embeddedDetail(id);
+  assert.equal(rendered.seats,seats);
+  assert.equal(rendered.application.feeBDT,1600);
+  assert.equal(rendered.application.opensOn,"2026-11-25");
+  assert.equal(rendered.exam.startsAt,"2027-01-02T11:00:00+06:00");
+  assert.equal(rendered.exam.format,"100 MCQ; 60 minutes; −0.25 per wrong answer");
+  assert.equal(rendered.eligibility.minimumCombinedGpa,8);
+  assert.deepEqual(rendered.circularIds,["AGRI-CIRCULAR-2026-27"]);
+ }
 });
 
 test("BUET's 22 November final circular confirms the revised exam and application milestones",()=>{
@@ -77,7 +90,11 @@ test("MIST 2 December official revised notice records fees, eligibility and exam
  assert.ok(data.sources.some(x=>x.id==="src-mist-official-revised-circular-2026-12-02"));
  for(const id of ["MIST-A-2026-27","MIST-B-2026-27","MIST-C-2026-27"])assert.deepEqual(detail(id).circularIds,["MIST-CIRCULAR-2026-27"]);
  assert.ok(data.events.filter(x=>x.cycleId==="MIST-2026-27").every(x=>x.verification.status==="officially_confirmed"));
- assert.deepEqual(detail("MIST-C-2026-27").application.feeOptions.map(x=>x.feeBDT),[1300,1500,1100,1300,1500,1700]);
+ assert.deepEqual(by("admissionCycles","MIST-2026-27").applicationFeeOptions.map(x=>x.feeBDT),[1300,1500,1100,1300,1500,1700]);
+ for(const id of ["MIST-A-2026-27","MIST-B-2026-27","MIST-C-2026-27","MIST-D-2026-27"]) {
+  assert.equal(Object.hasOwn(detail(id).application,"feeOptions"),false);
+  assert.deepEqual(embeddedDetail(id).application.feeOptions.map(x=>x.feeBDT),[1300,1500,1100,1300,1500,1700]);
+ }
  assert.equal(detail("MIST-C-2026-27").exam.marks,80);
  assert.equal(detail("MIST-A-2026-27").exam.marks,200);
  assert.equal(detail("MIST-A-2026-27").eligibility.secondTimeWrittenMarksDeductionPercent,5);
@@ -196,4 +213,27 @@ test("all authority-announced and pending-review records retain a change note an
    }
   }
  }
+});
+test("previously normalized CoU, DU and examination-centre records remain clean",()=>{
+ const cou=by("admissionCycles","CoU-2026-27");
+ assert.equal(Object.hasOwn(cou,"seats"),false);
+ assert.equal(Object.hasOwn(cou,"seatNote"),false);
+ assert.equal(cou.seatAllocation.generalSeats,1060);
+ assert.equal(cou.seatAllocation.quotaSeatsAdditional,116);
+ assert.equal(cou.seatAllocation.totalIncludingQuota,1176);
+ for(const id of ["COU-APP-CIRCULAR-2026-27","COU-EXAM-ANNOUNCEMENT-2026-27"]) {
+  const c=by("circulars",id);
+  assert.equal(c.lifecycleStatus,"superseded");
+  assert.equal(c.supersededBy,"COU-GUIDELINE-2026-27");
+ }
+ const couStart=by("notices","COU-APP-START-ANNOUNCEMENT-2026-27");
+ assert.equal(couStart.reviewStatus,"reviewed");
+ assert.match(couStart.summary,/১৫–৩১ ডিসেম্বর ২০২৬/);
+ const du=by("admissionCycles","DU-2026-27");
+ assert.equal(du.applicationStats.totalApplications,248224);
+ assert.equal(Object.hasOwn(du.applicationStats,"totalApplicants"),false);
+ const iba=detail("DU-IBA-2026-27");
+ assert.equal(iba.exam.candidatesAppeared,10580);
+ assert.equal(Object.hasOwn(iba.exam,"attendanceCount"),false);
+ assert.equal(data.examCenters.length,25);
 });

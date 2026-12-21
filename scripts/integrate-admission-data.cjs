@@ -71,12 +71,22 @@ function buildEmbeddedData(data) {
     officialWebsite:university.officialWebsite||"",admissionWebsite:university.admissionWebsite||"",
     sources:sourceUrls(university,sourcesById)
   }));
-  const cycles = data.admissionCycles.map(cycle => ({id:cycle.id,universityId:cycle.universityId,session:cycle.session||"",label:cycle.cycleLabel||cycle.session||cycle.id,...(cycle.applicationStats?{applicationStats:cycle.applicationStats}:{})}));
+  const cycles = data.admissionCycles.map(cycle => ({id:cycle.id,universityId:cycle.universityId,session:cycle.session||"",label:cycle.cycleLabel||cycle.session||cycle.id,...(cycle.applicationStats?{applicationStats:cycle.applicationStats}:{}),...(cycle.applicationFeeOptions?{applicationFeeOptions:cycle.applicationFeeOptions}:{})}));
   const details = data.admissionDetails.map(detail => {
     const cycle=cyclesById.get(detail.cycleId);
+    const shared=detail.sharedScheduleId?detailsById.get(detail.sharedScheduleId):null;
+    if(detail.sharedScheduleId && (!shared || shared.sharedScheduleId)) {
+      throw new Error("Invalid shared admission schedule reference on " + detail.id + ": " + detail.sharedScheduleId);
+    }
+    const application={...(shared&&shared.application||{}),...(detail.application||{})};
+    if(cycle&&cycle.applicationFeeOptions&&!application.feeOptions) application.feeOptions=cycle.applicationFeeOptions;
+    const exam={...(shared&&shared.exam||{}),...(detail.exam||{})};
+    const eligibility={...(shared&&shared.eligibility||{}),...(detail.eligibility||{})};
+    const circularIds=detail.circularIds!==undefined?detail.circularIds:(shared&&shared.circularIds||[]);
     return {id:detail.id,cycleId:detail.cycleId,universityId:cycle?cycle.universityId:"",unit:detail.unitGroup,
-      seats:detail.seats??null,...(detail.seatNote?{seatNote:detail.seatNote}:{}),programmes:detail.programmes||[],eligibility:detail.eligibility||{},
-      application:detail.application||{},exam:detail.exam||{},circularIds:detail.circularIds||[],
+      ...(detail.sharedScheduleId?{sharedScheduleId:detail.sharedScheduleId}:{}),
+      seats:detail.seats??null,...(detail.seatNote?{seatNote:detail.seatNote}:{}),programmes:detail.programmes||[],eligibility,
+      application,exam,circularIds,
       status:detail.verification.status,statusLabel:statusLabel(detail.verification.status),
       sources:sourceUrls(detail,sourcesById)};
   });

@@ -1621,6 +1621,54 @@
       },
       "notices": [
         "SC-STAY-VACATED-2026-11-23"
+      ],
+      "applicationFeeOptions": [
+        {
+          "units": [
+            "A"
+          ],
+          "feeBDT": 1300,
+          "label": "Unit A"
+        },
+        {
+          "units": [
+            "A",
+            "B"
+          ],
+          "feeBDT": 1500,
+          "label": "Unit A + B"
+        },
+        {
+          "units": [
+            "C"
+          ],
+          "feeBDT": 1100,
+          "label": "Unit C"
+        },
+        {
+          "units": [
+            "D"
+          ],
+          "feeBDT": 1300,
+          "label": "Unit D"
+        },
+        {
+          "units": [
+            "A",
+            "D"
+          ],
+          "feeBDT": 1500,
+          "label": "Unit A + D"
+        },
+        {
+          "units": [
+            "A",
+            "B",
+            "D"
+          ],
+          "feeBDT": 1700,
+          "label": "Unit A + B + D"
+        }
       ]
     },
     {
@@ -5623,7 +5671,8 @@
         "questionCount": 100,
         "negativeMarkPerWrongAnswer": 0.25,
         "format": "100 MCQ; 60 minutes; −0.25 per wrong answer",
-        "resultExpectedOn": "2027-01-07"
+        "resultExpectedOn": "2027-01-07",
+        "venue": "Agricultural Cluster designated examination centres"
       },
       "circularIds": [
         "AGRI-CIRCULAR-2026-27"
@@ -5692,26 +5741,6 @@
       "id": "BAU-AGRI-2026-27",
       "cycleId": "BAU-2026-27",
       "unitGroup": "কৃষি গুচ্ছের মাধ্যমে ভর্তি (AGRI)",
-      "application": {
-        "applicationUrl": "https://acas.edu.bd/",
-        "opensOn": "2026-11-25",
-        "closesOn": "2026-12-15",
-        "feeBDT": 1600,
-        "feeNote": "গুচ্ছ আবেদন ফি ১,৬০০ টাকা; ট্রানজেকশন চার্জ অতিরিক্ত।",
-        "note": "আবেদনের অভিন্ন তারিখ ও ফি: AGRI-ALL-2026-27 shared schedule অনুসরণ করুন।"
-      },
-      "exam": {
-        "dateOnly": "2027-01-02",
-        "startsAt": "2027-01-02T11:00:00+06:00",
-        "endsAt": "2027-01-02T12:00:00+06:00",
-        "durationMinutes": 60,
-        "questionCount": 100,
-        "totalMarks": 100,
-        "negativeMarkPerWrongAnswer": 0.25,
-        "format": "100 MCQ; 60 minutes; −0.25 per wrong answer; common Agricultural Cluster schedule — see AGRI-ALL-2026-27.",
-        "note": "পরীক্ষার সময়, কেন্দ্র ও অভিন্ন সূচি AGRI-ALL-2026-27 রেকর্ডে সংজ্ঞায়িত; BAU/SAU-এর আসনসংখ্যা এখানে আলাদা রাখা হয়েছে।"
-      },
-      "circularIds": [],
       "verification": {
         "status": "officially_confirmed",
         "lastVerifiedAt": "2026-12-06T19:39:00+06:00",
@@ -5731,35 +5760,11 @@
             ]
           }
         ],
-        "changeNote": "BAU কৃষি গুচ্ছের অংশ; SAU-hosted signed 2026–27 guideline অনুযায়ী অভিন্ন আবেদন ফি ১,৬০০ টাকা এবং BAU আসন ১,০৬৬। AGRI-2026-27 চক্রের circular এই BAU বা SAU detail-এ link করা হয়নি।"
+        "changeNote": "BAU-এর আবেদন, পরীক্ষা ও অভিন্ন যোগ্যতা AGRI-ALL-2026-27 shared schedule-এ রাখা হয়েছে; এই রেকর্ডে BAU-এর ১,০৬৬ আসন সংরক্ষিত।"
       },
       "seats": 1066,
       "seatNote": "কৃষি গুচ্ছের ২০২৬–২৭ নির্দেশিকায় বাংলাদেশ কৃষি বিশ্ববিদ্যালয়ের মোট আসন ১,০৬৬।",
-      "eligibility": {
-        "eligibleSscYears": [
-          2022,
-          2023,
-          2024
-        ],
-        "eligibleHscYears": [
-          2025,
-          2026
-        ],
-        "minimumSscGpa": 4,
-        "minimumHscGpa": 4,
-        "requiredHscSubjects": [
-          "Biology",
-          "Chemistry",
-          "Physics",
-          "Mathematics"
-        ],
-        "requiredHscGroup": "Science",
-        "notes": [
-          "২০২৫ সালে SSC/সমমান মানোন্নয়ন পরীক্ষায় উত্তীর্ণ প্রার্থীরাও আবেদন করতে পারবেন।",
-          "অভিন্ন ভর্তি-যোগ্যতা AGRI-ALL-2026-27 রেকর্ডে সংজ্ঞায়িত; বিশ্ববিদ্যালয়ভিত্তিক আসনসংখ্যা এই রেকর্ডে দেখানো হয়েছে।"
-        ],
-        "minimumCombinedGpa": 8
-      }
+      "sharedScheduleId": "AGRI-ALL-2026-27"
     },
     {
       "id": "MBBS-ALL-2026-27",
@@ -5987,54 +5992,6 @@
         "closesAt": "2027-01-14T23:59:00+06:00",
         "secondTimeAllowed": true,
         "status": "officially_confirmed",
-        "feeOptions": [
-          {
-            "units": [
-              "A"
-            ],
-            "feeBDT": 1300,
-            "label": "Unit A"
-          },
-          {
-            "units": [
-              "A",
-              "B"
-            ],
-            "feeBDT": 1500,
-            "label": "Unit A + B"
-          },
-          {
-            "units": [
-              "C"
-            ],
-            "feeBDT": 1100,
-            "label": "Unit C"
-          },
-          {
-            "units": [
-              "D"
-            ],
-            "feeBDT": 1300,
-            "label": "Unit D"
-          },
-          {
-            "units": [
-              "A",
-              "D"
-            ],
-            "feeBDT": 1500,
-            "label": "Unit A + D"
-          },
-          {
-            "units": [
-              "A",
-              "B",
-              "D"
-            ],
-            "feeBDT": 1700,
-            "label": "Unit A + B + D"
-          }
-        ],
         "feeBDT": 1300
       },
       "exam": {
@@ -6100,54 +6057,6 @@
         "closesAt": "2027-01-14T23:59:00+06:00",
         "secondTimeAllowed": true,
         "status": "officially_confirmed",
-        "feeOptions": [
-          {
-            "units": [
-              "A"
-            ],
-            "feeBDT": 1300,
-            "label": "Unit A"
-          },
-          {
-            "units": [
-              "A",
-              "B"
-            ],
-            "feeBDT": 1500,
-            "label": "Unit A + B"
-          },
-          {
-            "units": [
-              "C"
-            ],
-            "feeBDT": 1100,
-            "label": "Unit C"
-          },
-          {
-            "units": [
-              "D"
-            ],
-            "feeBDT": 1300,
-            "label": "Unit D"
-          },
-          {
-            "units": [
-              "A",
-              "D"
-            ],
-            "feeBDT": 1500,
-            "label": "Unit A + D"
-          },
-          {
-            "units": [
-              "A",
-              "B",
-              "D"
-            ],
-            "feeBDT": 1700,
-            "label": "Unit A + B + D"
-          }
-        ],
         "feeBDT": 1500
       },
       "exam": {
@@ -6222,54 +6131,6 @@
         "closesAt": "2027-01-14T23:59:00+06:00",
         "secondTimeAllowed": true,
         "status": "officially_confirmed",
-        "feeOptions": [
-          {
-            "units": [
-              "A"
-            ],
-            "feeBDT": 1300,
-            "label": "Unit A"
-          },
-          {
-            "units": [
-              "A",
-              "B"
-            ],
-            "feeBDT": 1500,
-            "label": "Unit A + B"
-          },
-          {
-            "units": [
-              "C"
-            ],
-            "feeBDT": 1100,
-            "label": "Unit C"
-          },
-          {
-            "units": [
-              "D"
-            ],
-            "feeBDT": 1300,
-            "label": "Unit D"
-          },
-          {
-            "units": [
-              "A",
-              "D"
-            ],
-            "feeBDT": 1500,
-            "label": "Unit A + D"
-          },
-          {
-            "units": [
-              "A",
-              "B",
-              "D"
-            ],
-            "feeBDT": 1700,
-            "label": "Unit A + B + D"
-          }
-        ],
         "feeBDT": 1100
       },
       "exam": {
@@ -6895,51 +6756,6 @@
       "unitGroup": "কৃষি গুচ্ছ — SAU",
       "seats": 705,
       "seatNote": "Agricultural Cluster 2026–27 signed guideline: Sher-e-Bangla Agricultural University total 705 seats.",
-      "application": {
-        "applicationUrl": "https://acas.edu.bd/",
-        "opensOn": "2026-11-25",
-        "closesOn": "2026-12-15",
-        "feeBDT": 1600,
-        "feeNote": "গুচ্ছ আবেদন ফি ১,৬০০ টাকা; ট্রানজেকশন চার্জ অতিরিক্ত।",
-        "note": "আবেদনের অভিন্ন তারিখ ও ফি: AGRI-ALL-2026-27 shared schedule অনুসরণ করুন।"
-      },
-      "eligibility": {
-        "eligibleSscYears": [
-          2022,
-          2023,
-          2024
-        ],
-        "eligibleHscYears": [
-          2025,
-          2026
-        ],
-        "minimumSscGpa": 4,
-        "minimumHscGpa": 4,
-        "minimumCombinedGpa": 8,
-        "requiredHscSubjects": [
-          "Biology",
-          "Chemistry",
-          "Physics",
-          "Mathematics"
-        ],
-        "requiredHscGroup": "Science",
-        "notes": [
-          "অভিন্ন ভর্তি-যোগ্যতা AGRI-ALL-2026-27 রেকর্ডে সংজ্ঞায়িত; বিশ্ববিদ্যালয়ভিত্তিক আসনসংখ্যা এই রেকর্ডে দেখানো হয়েছে।"
-        ]
-      },
-      "exam": {
-        "dateOnly": "2027-01-02",
-        "startsAt": "2027-01-02T11:00:00+06:00",
-        "endsAt": "2027-01-02T12:00:00+06:00",
-        "durationMinutes": 60,
-        "format": "100 MCQ; 60 minutes; −0.25 per wrong answer; common Agricultural Cluster schedule — see AGRI-ALL-2026-27.",
-        "venue": "Agricultural Cluster designated examination centres",
-        "questionCount": 100,
-        "totalMarks": 100,
-        "negativeMarkPerWrongAnswer": 0.25,
-        "note": "পরীক্ষার সময়, কেন্দ্র ও অভিন্ন সূচি AGRI-ALL-2026-27 রেকর্ডে সংজ্ঞায়িত; BAU/SAU-এর আসনসংখ্যা এখানে আলাদা রাখা হয়েছে।"
-      },
-      "circularIds": [],
       "verification": {
         "status": "officially_confirmed",
         "lastVerifiedAt": "2026-12-06T19:39:00+06:00",
@@ -6958,7 +6774,8 @@
             ]
           }
         ]
-      }
+      },
+      "sharedScheduleId": "AGRI-ALL-2026-27"
     },
     {
       "id": "MIST-D-2026-27",
@@ -6990,54 +6807,6 @@
         "closesAt": "2027-01-14T23:59:00+06:00",
         "secondTimeAllowed": true,
         "status": "officially_confirmed",
-        "feeOptions": [
-          {
-            "units": [
-              "A"
-            ],
-            "feeBDT": 1300,
-            "label": "Unit A"
-          },
-          {
-            "units": [
-              "A",
-              "B"
-            ],
-            "feeBDT": 1500,
-            "label": "Unit A + B"
-          },
-          {
-            "units": [
-              "C"
-            ],
-            "feeBDT": 1100,
-            "label": "Unit C"
-          },
-          {
-            "units": [
-              "D"
-            ],
-            "feeBDT": 1300,
-            "label": "Unit D"
-          },
-          {
-            "units": [
-              "A",
-              "D"
-            ],
-            "feeBDT": 1500,
-            "label": "Unit A + D"
-          },
-          {
-            "units": [
-              "A",
-              "B",
-              "D"
-            ],
-            "feeBDT": 1700,
-            "label": "Unit A + B + D"
-          }
-        ],
         "feeBDT": 1300
       },
       "eligibility": {
