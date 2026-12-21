@@ -771,7 +771,7 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T16:00:00+06:00",
+        "lastVerifiedAt": "2026-12-21T09:14:00+06:00",
         "sources": [
           {
             "sourceId": "src-du-portal",
@@ -790,9 +790,21 @@
             "supports": [
               "2026–27 admission facts and latest update recorded in this record"
             ]
+          },
+          {
+            "sourceId": "src-du-player-official-portal-2026-12-21",
+            "supports": [
+              "2026–27 National Player Unit portal dates and admit-card schedule"
+            ]
+          },
+          {
+            "sourceId": "src-du-player-guideline-report-2026-12-16",
+            "supports": [
+              "Player Unit fee and exam schedule"
+            ]
           }
         ],
-        "changeNote": "৫ ডিসেম্বর IBA পরীক্ষা সম্পন্ন। পাঁচ ইউনিটে মোট আবেদন ২,৪৮,২২৪; মোট আসন ৬,১২৫।"
+        "changeNote": "৫ ডিসেম্বর IBA পরীক্ষা সম্পন্ন। পাঁচ ইউনিটে মোট আবেদন ২,৪৮,২২৪; মোট আসন ৬,১২৫। National Player Unit application and exam milestones were added as a separate special admission route; the five regular units' application totals are unchanged."
       },
       "applicationStats": {
         "totalSeats": 6125,
@@ -7064,6 +7076,63 @@
           }
         ]
       }
+    },
+    {
+      "id": "DU-PLAYER-2026-27",
+      "cycleId": "DU-2026-27",
+      "unitGroup": "National Player Unit — জাতীয় পর্যায়ের খেলোয়াড়",
+      "application": {
+        "applicationUrl": "https://admission.eis.du.ac.bd/",
+        "opensOn": "2026-12-15",
+        "opensAt": "2026-12-15T12:00:00+06:00",
+        "closesOn": "2026-12-30",
+        "closesAt": "2026-12-30T23:59:00+06:00",
+        "feeBDT": 1200,
+        "status": "officially_confirmed",
+        "feeNote": "জাতীয় পর্যায়ের খেলোয়াড় ইউনিটের আবেদন ফি ১,২০০ টাকা।"
+      },
+      "exam": {
+        "dateRange": {
+          "startsOn": "2027-01-19",
+          "endsOn": "2027-01-20"
+        },
+        "scheduleNote": "ব্যবসায় শিক্ষা এবং কলা, আইন ও সামাজিক বিজ্ঞান শাখার পরীক্ষা ১৯ জানুয়ারি ২০২৭; বিজ্ঞান শাখার পরীক্ষা ২০ জানুয়ারি ২০২৭।",
+        "admitCard": {
+          "availableFrom": "2027-01-06T16:00:00+06:00",
+          "availableUntil": "2027-04-05T10:00:00+06:00",
+          "url": "https://admission.eis.du.ac.bd/"
+        },
+        "venue": "ঢাকা বিশ্ববিদ্যালয়; নির্দিষ্ট কেন্দ্র/সময় admit card অনুযায়ী।"
+      },
+      "eligibility": {
+        "notes": [
+          "জাতীয় পর্যায়ের স্বীকৃত ক্রীড়া প্রতিযোগিতায় অংশগ্রহণ/অর্জনের প্রমাণসহ DU portal-এর player category eligibility পূরণ করতে হবে; portal-এর circular চূড়ান্ত।",
+          "আবেদনকারীর বয়স ৩০ ডিসেম্বর ২০২৬ তারিখে ২৩ বছরের কম হতে হবে।",
+          "প্রযোজ্য ইউনিট/শিক্ষাগত যোগ্যতা এবং ক্রীড়া সনদ যাচাইয়ের শর্ত DU-এর player-unit guideline অনুযায়ী।"
+        ],
+        "maximumAgeYears": 22,
+        "ageAsOfDate": "2026-12-30",
+        "specialUnit": true
+      },
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-21T09:14:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-du-player-official-portal-2026-12-21",
+            "supports": [
+              "official DU portal lists Player Unit application period and admit-card download window"
+            ]
+          },
+          {
+            "sourceId": "src-du-player-guideline-report-2026-12-16",
+            "supports": [
+              "BDT 1,200 fee, age/athlete requirements and unit-wise exam dates"
+            ]
+          }
+        ],
+        "changeNote": "জাতীয় পর্যায়ের খেলোয়াড় ইউনিটের আলাদা আবেদন, প্রবেশপত্র ও পরীক্ষা-সময়সূচি ২০২৬–২৭ ডেটাসেটে যোগ করা হয়েছে।"
+      }
     }
   ],
   "events": [
@@ -10844,6 +10913,143 @@
           }
         ],
         "changeNote": "Expected date from the circular; publication itself remains tentative."
+      }
+    },
+    {
+      "id": "DU-PLAYER-APP-OPEN",
+      "cycleId": "DU-2026-27",
+      "type": "application_open",
+      "title": "ঢাবি জাতীয় খেলোয়াড় ইউনিটের আবেদন শুরু",
+      "dateOnly": "2026-12-15",
+      "appliesToAllUnits": false,
+      "admissionDetailId": "DU-PLAYER-2026-27",
+      "description": "আবেদন শুরু ১৫ ডিসেম্বর ২০২৬ দুপুর ১২:০০।",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-21T09:14:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-du-player-official-portal-2026-12-21",
+            "supports": [
+              "official application opening date and time"
+            ]
+          },
+          {
+            "sourceId": "src-du-player-guideline-report-2026-12-16",
+            "supports": [
+              "BDT 1,200 Player Unit fee"
+            ]
+          }
+        ],
+        "changeNote": "DU National Player Unit schedule verified from official portal and published guideline."
+      },
+      "startsAt": "2026-12-15T12:00:00+06:00"
+    },
+    {
+      "id": "DU-PLAYER-APP-DEADLINE",
+      "cycleId": "DU-2026-27",
+      "type": "application_deadline",
+      "title": "ঢাবি জাতীয় খেলোয়াড় ইউনিটের আবেদনের শেষ সময়",
+      "dateOnly": "2026-12-30",
+      "appliesToAllUnits": false,
+      "admissionDetailId": "DU-PLAYER-2026-27",
+      "description": "আবেদন শেষ ৩০ ডিসেম্বর ২০২৬ রাত ১১:৫৯।",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-21T09:14:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-du-player-official-portal-2026-12-21",
+            "supports": [
+              "official application closing date and time"
+            ]
+          }
+        ],
+        "changeNote": "DU National Player Unit schedule verified from official portal and published guideline."
+      },
+      "startsAt": "2026-12-30T23:59:00+06:00"
+    },
+    {
+      "id": "DU-PLAYER-ADMIT-PERIOD",
+      "cycleId": "DU-2026-27",
+      "type": "admit_card_open",
+      "title": "ঢাবি জাতীয় খেলোয়াড় ইউনিটের প্রবেশপত্র ডাউনলোড",
+      "dateOnly": "2027-01-06",
+      "appliesToAllUnits": false,
+      "admissionDetailId": "DU-PLAYER-2026-27",
+      "description": "প্রবেশপত্র ডাউনলোড ৬ জানুয়ারি ২০২৭ বিকাল ৪:০০ থেকে ৫ এপ্রিল সকাল ১০:০০ পর্যন্ত।",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-21T09:14:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-du-player-official-portal-2026-12-21",
+            "supports": [
+              "official admit-card download window"
+            ]
+          }
+        ],
+        "changeNote": "DU National Player Unit schedule verified from official portal and published guideline."
+      },
+      "startsAt": "2027-01-06T16:00:00+06:00",
+      "endsAt": "2027-04-05T10:00:00+06:00"
+    },
+    {
+      "id": "DU-PLAYER-ARTS-BUSINESS-EXAM",
+      "cycleId": "DU-2026-27",
+      "type": "admission_test",
+      "title": "ঢাবি জাতীয় খেলোয়াড় ইউনিট — ব্যবসায় শিক্ষা ও কলা/আইন/সামাজিক বিজ্ঞান পরীক্ষা",
+      "dateOnly": "2027-01-19",
+      "appliesToAllUnits": false,
+      "admissionDetailId": "DU-PLAYER-2026-27",
+      "description": "জাতীয় খেলোয়াড় ইউনিটের ব্যবসায় শিক্ষা এবং কলা, আইন ও সামাজিক বিজ্ঞান শাখার পরীক্ষা ১৯ জানুয়ারি ২০২৭।",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-21T09:14:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-du-player-official-portal-2026-12-21",
+            "supports": [
+              "official portal test date"
+            ]
+          },
+          {
+            "sourceId": "src-du-player-guideline-report-2026-12-16",
+            "supports": [
+              "published Player Unit exam schedule"
+            ]
+          }
+        ],
+        "changeNote": "DU National Player Unit schedule verified from official portal and published guideline."
+      }
+    },
+    {
+      "id": "DU-PLAYER-SCIENCE-EXAM",
+      "cycleId": "DU-2026-27",
+      "type": "admission_test",
+      "title": "ঢাবি জাতীয় খেলোয়াড় ইউনিট — বিজ্ঞান পরীক্ষা",
+      "dateOnly": "2027-01-20",
+      "appliesToAllUnits": false,
+      "admissionDetailId": "DU-PLAYER-2026-27",
+      "description": "জাতীয় খেলোয়াড় ইউনিটের বিজ্ঞান শাখার পরীক্ষা ২০ জানুয়ারি ২০২৭।",
+      "verification": {
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-21T09:14:00+06:00",
+        "sources": [
+          {
+            "sourceId": "src-du-player-official-portal-2026-12-21",
+            "supports": [
+              "official portal test date"
+            ]
+          },
+          {
+            "sourceId": "src-du-player-guideline-report-2026-12-16",
+            "supports": [
+              "published Player Unit exam schedule"
+            ]
+          }
+        ],
+        "changeNote": "DU National Player Unit schedule verified from official portal and published guideline."
       }
     }
   ],
