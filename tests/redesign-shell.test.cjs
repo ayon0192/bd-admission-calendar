@@ -127,7 +127,7 @@ test("source reliability and updated BUET/MIST/SUST/JnU schedules are preserved"
  assert.ok(data.events.filter(x=>x.cycleId==="SUST-2026-27"&&x.type==="admission_test").every(x=>x.verification.status==="officially_confirmed"));
  const sust=data.admissionDetails.find(x=>x.id==="SUST-ALL-2026-27");
  assert.equal(sust.application.status,"officially_confirmed");
- assert.equal(sust.application.opensOn,"2026-12-17");
+ assert.equal(sust.application.opensOn,"2026-12-20");
  assert.equal(sust.application.closesAt,"2027-01-02T23:59:00+06:00");
  assert.equal(event("SUST-EXAM-DAY-1").startsAt,"2027-01-17T14:30:00+06:00");
  assert.equal(event("SUST-EXAM-DAY-2").startsAt,"2027-01-18T14:30:00+06:00");

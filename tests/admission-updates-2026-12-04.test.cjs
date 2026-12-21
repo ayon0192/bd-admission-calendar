@@ -34,7 +34,8 @@ test("BUET's 22 November final circular confirms the revised exam and applicatio
  assert.equal(event("BUET-EXAM").dateOnly,"2027-02-01");
  assert.equal(event("BUET-EXAM").verification.status,"officially_confirmed");
  assert.equal(event("BUET-EXAM").startsAt,undefined);
- assert.equal(event("BUET-SHORTLIST"),undefined);
+ assert.equal(event("BUET-SHORTLIST").dateOnly,"2027-01-16");
+ assert.equal(event("BUET-SHORTLIST").verification.status,"tentative");
  assert.equal(event("BUET-RESULT"),undefined);
  assert.equal(by("notices","BUET-FINAL-CIRCULAR-2026-11-22").reviewStatus,"reviewed");
 });
@@ -83,7 +84,7 @@ test("MIST 2 December official revised notice records fees, eligibility and exam
 });
 
 test("DU five official unit guidelines have complete seats, passing years, GPA and exam formats",()=>{
- const units=data.admissionDetails.filter(x=>x.cycleId==="DU-2026-27");
+ const units=data.admissionDetails.filter(x=>x.cycleId==="DU-2026-27"&&x.id!=="DU-PLAYER-2026-27");
  assert.equal(units.length,5);
  assert.equal(units.reduce((n,x)=>n+x.seats,0),6125);
  assert.ok(units.every(x=>x.verification.status==="officially_confirmed"));
@@ -96,7 +97,8 @@ test("DU five official unit guidelines have complete seats, passing years, GPA a
 
 test("RU photo verification results and correction window include the late correction penalty",()=>{
  assert.equal(event("RU-PHOTO-VERIFY-RESULT").dateOnly,"2026-12-08");
- assert.deepEqual(event("RU-PHOTO-CORRECTION-WINDOW").dateRange,{startsOn:"2026-12-08",endsOn:"2026-12-20"});
+ assert.equal(event("RU-PHOTO-CORRECTION-WINDOW").dateOnly,"2026-12-20");
+ assert.equal(event("RU-PHOTO-CORRECTION-WINDOW").startsAt,"2026-12-20T18:00:00+06:00");
  assert.match(by("notices","RU-PHOTO-SELFIE-CORRECTION-2026-12-02").summary,/220/);
 });
 
@@ -123,7 +125,8 @@ test("CoU and JnU unit seat totals and updated fee/eligibility notes are consist
  assert.equal(event("JnU-APP-DEADLINE").verification.status,"pending_review");
  assert.equal(detail("JnU-A-2026-27").exam.admitCard.availableUntil,"2026-12-26T00:01:00+06:00");
  assert.deepEqual(event("JnU-ADMIT-PERIOD").dateRange,{startsOn:"2026-12-18",endsOn:"2026-12-26"});
- assert.ok(["JnU-A-2026-27","JnU-E-2026-27","JnU-B-2026-27","JnU-C-2026-27","JnU-D-2026-27"].every(id=>detail(id).exam.admitCard.availableUntil==="2026-12-26T00:01:00+06:00"));
+ assert.equal(detail("JnU-A-2026-27").exam.admitCard.availableUntil,"2026-12-26T00:01:00+06:00");
+  assert.ok(["JnU-E-2026-27","JnU-B-2026-27","JnU-C-2026-27","JnU-D-2026-27"].every(id=>!detail(id).exam.admitCard));
  assert.equal(by("notices","JnU-QUOTA-GUIDELINE-2026-11-29").reviewStatus,"needs_review");
  assert.equal(by("notices","JnU-APPLICATION-DEADLINE-TIME-CONFLICT-2026-12-09").reviewStatus,"needs_review");
  assert.ok(data.sources.some(x=>x.id==="src-jnu-prospectus-2026-11-25"));
@@ -170,7 +173,7 @@ test("KUET/BUTEX/GST/AGRI/medical/AFMC updates and source review safeguards are 
  assert.equal(detail("AGRI-ALL-2026-27").seats,3795);
  assert.equal(detail("AGRI-ALL-2026-27").application.feeBDT,1600);
  assert.equal(event("AGRI-ADMIT-OPEN").dateOnly,"2026-12-27");
- assert.equal(event("AGRI-ADMIT-OPEN").verification.status,"pending_review");
+ assert.equal(event("AGRI-ADMIT-OPEN").verification.status,"officially_confirmed");
  assert.equal(detail("MBBS-ALL-2026-27").seats,5270);
  assert.equal(detail("BDS-ALL-2026-27").seats,545);
  assert.match(detail("AFMC-ALL-2026-27").application.notes.join(" "),/আসন পূর্ণ/);
