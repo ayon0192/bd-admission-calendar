@@ -125,7 +125,8 @@ test("CoU and JnU unit seat totals and updated fee/eligibility notes are consist
  assert.equal(event("JnU-APP-DEADLINE").verification.status,"pending_review");
  assert.equal(detail("JnU-A-2026-27").exam.admitCard.availableUntil,"2026-12-26T00:01:00+06:00");
  assert.deepEqual(event("JnU-ADMIT-PERIOD").dateRange,{startsOn:"2026-12-18",endsOn:"2026-12-26"});
- assert.ok(["JnU-A-2026-27","JnU-E-2026-27","JnU-B-2026-27","JnU-C-2026-27","JnU-D-2026-27"].every(id=>detail(id).exam.admitCard.availableUntil==="2026-12-26T00:01:00+06:00"));
+ assert.equal(detail("JnU-A-2026-27").exam.admitCard.availableUntil,"2026-12-26T00:01:00+06:00");
+  assert.ok(["JnU-E-2026-27","JnU-B-2026-27","JnU-C-2026-27","JnU-D-2026-27"].every(id=>!detail(id).exam.admitCard));
  assert.equal(by("notices","JnU-QUOTA-GUIDELINE-2026-11-29").reviewStatus,"needs_review");
  assert.equal(by("notices","JnU-APPLICATION-DEADLINE-TIME-CONFLICT-2026-12-09").reviewStatus,"needs_review");
  assert.ok(data.sources.some(x=>x.id==="src-jnu-prospectus-2026-11-25"));
