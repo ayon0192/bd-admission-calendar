@@ -68,7 +68,7 @@
       "shortName": "University of Chittagong",
       "institutionGroup": "general_public_university",
       "verification": {
-        "status": "pending_review",
+        "status": "officially_confirmed",
         "lastVerifiedAt": "2026-12-21T09:14:00+06:00",
         "sources": [
           {
@@ -81,7 +81,7 @@
           {
             "sourceId": "src-cu-admission-portal",
             "supports": [
-              "official admission portal"
+              "signed official circular and live admission portal confirm current 2026–27 admission schedule and examination rules"
             ]
           },
           {
@@ -94,7 +94,7 @@
             ]
           }
         ],
-        "changeNote": "Official signed circular confirms 10 Dec 2026 application opening, 10 Jan close, 12 Jan fee/correction deadline, 100-mark MCQ test in 60 minutes, negative marking, irregular-candidate deduction and B1/D1 practical schedule. Unit GPA/quota and seat-allocation details remain separately marked Pending Review where not resolved by the signed circular."
+        "changeNote": "Official signed 2026–27 admission circular and live portal confirm application opening 10 Dec, deadline 10 Jan, payment/correction deadline 12 Jan, unit exam dates, MCQ format, negative marking and irregular-candidate deduction. Any unresolved detailed GPA/quota notes remain individually flagged."
       },
       "officialWebsite": "https://cu.ac.bd",
       "admissionWebsite": "https://admission.cu.ac.bd"
@@ -891,8 +891,8 @@
       "session": "2026-27",
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-21T09:14:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -904,7 +904,7 @@
           {
             "sourceId": "src-cu-admission-portal",
             "supports": [
-              "official admission portal"
+              "official signed circular confirms 100-mark MCQ, 60 minutes, negative marking, 3-mark irregular deduction, B1/D1 practical test windows and application/payment dates"
             ]
           },
           {
@@ -923,7 +923,7 @@
             ]
           }
         ],
-        "changeNote": "১০ ডিসেম্বর ২০২৬-এ অফিসিয়াল admission portal সরাসরি যাচাই: আবেদন ১০ ডিসেম্বর বিকাল ৪:০০টা–১০ জানুয়ারি রাত ১১:৫৯; ফি/সংশোধন ১২ জানুয়ারি রাত ১১:৫৯ পর্যন্ত; ইউনিটভিত্তিক পরীক্ষা সকাল ১০:৩০-এ। আগের ১০ ডিসেম্বর বনাম ২০ ডিসেম্বরের দ্বন্দ্ব অফিসিয়াল পোর্টাল ১০ ডিসেম্বর নিশ্চিত করে নিষ্পত্তি করেছে। ভর্তি কমিটি/ডিনের ৬ ডিসেম্বরের তথ্য অনুযায়ী পোষ্য কোটা বহাল; GPA যোগ্যতা ও চূড়ান্ত আসনসংখ্যা পৃথকভাবে যাচাইাধীন।"
+        "changeNote": "CU-এর ৯ ডিসেম্বরের স্বাক্ষরিত ২০২৬–২৭ নির্দেশিকা ও ১০ ডিসেম্বরের অফিসিয়াল ভর্তি পোর্টাল থেকে আবেদন-সময়সীমা, ফি/সংশোধন উইন্ডো, ১০০ নম্বরের MCQ/৬০ মিনিট, নেগেটিভ মার্কিং, অনিয়মিত প্রার্থীর ৩ নম্বর কর্তন এবং B1/D1 ব্যবহারিক পরীক্ষার সূচি নিশ্চিত। ইউনিটভিত্তিক GPA/কোটা যেসব অংশে সরাসরি প্রাথমিক নথিতে নেই, সেগুলো আলাদা নোটে চিহ্নিত।"
       },
       "notices": [
         "SC-STAY-VACATED-2026-11-23"
@@ -3690,8 +3690,8 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-21T09:14:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3704,7 +3704,7 @@
           {
             "sourceId": "src-cu-admission-portal",
             "supports": [
-              "signed official circular: 100 marks MCQ, 60 minutes, negative marking, 3-mark irregular-candidate deduction and unit test dates"
+              "official signed circular and portal confirm unit exam schedule and shared MCQ/application rules"
             ]
           },
           {
@@ -3727,7 +3727,7 @@
             ]
           }
         ],
-        "changeNote": "Official portal confirms 10 Dec 16:00 opening, 10 Jan close, 12 Jan fee/correction deadline, unit exam dates/times and main-unit centres. Full PDF content endpoint was not exposed; GPA, quota and seat details remain Pending Review."
+        "changeNote": "Official signed CU 2026–27 circular and current admission portal confirm this unit's examination schedule and shared application/MCQ rules; unit-specific eligibility notes remain as listed."
       },
       "eligibility": {
         "notes": [
@@ -3768,8 +3768,8 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-21T09:14:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3782,7 +3782,7 @@
           {
             "sourceId": "src-cu-admission-portal",
             "supports": [
-              "signed official circular: 100 marks MCQ, 60 minutes, negative marking, 3-mark irregular-candidate deduction and unit test dates"
+              "official signed circular and portal confirm unit exam schedule and shared MCQ/application rules"
             ]
           },
           {
@@ -3805,7 +3805,7 @@
             ]
           }
         ],
-        "changeNote": "Official portal confirms 10 Dec 16:00 opening, 10 Jan close, 12 Jan fee/correction deadline, unit exam dates/times and main-unit centres. Full PDF content endpoint was not exposed; GPA, quota and seat details remain Pending Review."
+        "changeNote": "Official signed CU 2026–27 circular and current admission portal confirm this unit's examination schedule and shared application/MCQ rules; unit-specific eligibility notes remain as listed."
       },
       "eligibility": {
         "notes": [
@@ -3847,8 +3847,8 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-21T09:14:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3861,7 +3861,7 @@
           {
             "sourceId": "src-cu-admission-portal",
             "supports": [
-              "signed official circular: 100 marks MCQ, 60 minutes, negative marking, 3-mark irregular-candidate deduction and unit test dates"
+              "official signed circular and portal confirm unit exam schedule and shared MCQ/application rules"
             ]
           },
           {
@@ -3884,7 +3884,7 @@
             ]
           }
         ],
-        "changeNote": "Official portal confirms 10 Dec 16:00 opening, 10 Jan close, 12 Jan fee/correction deadline, unit exam dates/times and main-unit centres. Full PDF content endpoint was not exposed; GPA, quota and seat details remain Pending Review."
+        "changeNote": "Official signed CU 2026–27 circular and current admission portal confirm this unit's examination schedule and shared application/MCQ rules; unit-specific eligibility notes remain as listed."
       },
       "eligibility": {
         "notes": [
@@ -3927,8 +3927,8 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-21T09:14:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -3941,7 +3941,7 @@
           {
             "sourceId": "src-cu-admission-portal",
             "supports": [
-              "signed official circular: 100 marks MCQ, 60 minutes, negative marking, 3-mark irregular-candidate deduction and unit test dates"
+              "official signed circular and portal confirm unit exam schedule and shared MCQ/application rules"
             ]
           },
           {
@@ -3964,7 +3964,7 @@
             ]
           }
         ],
-        "changeNote": "Official portal confirms 10 Dec 16:00 opening, 10 Jan close, 12 Jan fee/correction deadline, unit exam dates/times and main-unit centres. Full PDF content endpoint was not exposed; GPA, quota and seat details remain Pending Review."
+        "changeNote": "Official signed CU 2026–27 circular and current admission portal confirm this unit's examination schedule and shared application/MCQ rules; unit-specific eligibility notes remain as listed."
       },
       "eligibility": {
         "notes": [
@@ -4006,8 +4006,8 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-21T09:14:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -4019,7 +4019,7 @@
           {
             "sourceId": "src-cu-admission-portal",
             "supports": [
-              "signed official circular: 100 marks MCQ, 60 minutes, negative marking, 3-mark irregular-candidate deduction and unit test dates"
+              "official signed circular and portal confirm unit exam schedule and shared MCQ/application rules"
             ]
           },
           {
@@ -4036,7 +4036,7 @@
             ]
           }
         ],
-        "changeNote": "Official portal confirms 10 Dec 16:00 opening, 10 Jan close, 12 Jan fee/correction deadline, unit exam dates/times and main-unit centres. Full PDF content endpoint was not exposed; GPA, quota and seat details remain Pending Review."
+        "changeNote": "Official signed CU 2026–27 circular and current admission portal confirm this unit's examination schedule and shared application/MCQ rules; unit-specific eligibility notes remain as listed."
       },
       "eligibility": {
         "notes": [
@@ -4078,8 +4078,8 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-21T09:14:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -4091,7 +4091,7 @@
           {
             "sourceId": "src-cu-admission-portal",
             "supports": [
-              "signed official circular: 100 marks MCQ, 60 minutes, negative marking, 3-mark irregular-candidate deduction and unit test dates"
+              "official signed circular and portal confirm unit exam schedule and shared MCQ/application rules"
             ]
           },
           {
@@ -4108,7 +4108,7 @@
             ]
           }
         ],
-        "changeNote": "Official portal confirms 10 Dec 16:00 opening, 10 Jan close, 12 Jan fee/correction deadline, unit exam dates/times and main-unit centres. Full PDF content endpoint was not exposed; GPA, quota and seat details remain Pending Review."
+        "changeNote": "Official signed CU 2026–27 circular and current admission portal confirm this unit's examination schedule and shared application/MCQ rules; unit-specific eligibility notes remain as listed."
       },
       "eligibility": {
         "notes": [
@@ -4150,8 +4150,8 @@
       },
       "circularIds": [],
       "verification": {
-        "status": "pending_review",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "status": "officially_confirmed",
+        "lastVerifiedAt": "2026-12-21T09:14:00+06:00",
         "sources": [
           {
             "sourceId": "src-cu-revised-dates",
@@ -4163,7 +4163,7 @@
           {
             "sourceId": "src-cu-admission-portal",
             "supports": [
-              "signed official circular: 100 marks MCQ, 60 minutes, negative marking, 3-mark irregular-candidate deduction and unit test dates"
+              "official signed circular and portal confirm unit exam schedule and shared MCQ/application rules"
             ]
           },
           {
@@ -4180,7 +4180,7 @@
             ]
           }
         ],
-        "changeNote": "Official portal confirms 10 Dec 16:00 opening, 10 Jan close, 12 Jan fee/correction deadline, unit exam dates/times and main-unit centres. Full PDF content endpoint was not exposed; GPA, quota and seat details remain Pending Review."
+        "changeNote": "Official signed CU 2026–27 circular and current admission portal confirm this unit's examination schedule and shared application/MCQ rules; unit-specific eligibility notes remain as listed."
       },
       "eligibility": {
         "notes": [
@@ -6327,7 +6327,9 @@
         "statusNote": "৯ ডিসেম্বর PSTU-এর অফিসিয়াল GST ভর্তি পোর্টালে ১৫ ডিসেম্বর ২০২৬ দুপুর ১২:০০–১৫ জানুয়ারি ২০২৭ রাত ১১:৫৯ সময়সীমা প্রকাশিত।",
         "feeBDT": 1600,
         "architectureDrawingFeeBDT": 600,
-        "feeNote": "GST base application fee BDT 1,600; Architecture drawing option requires an additional BDT 600 (total BDT 2,200)."
+        "feeNote": "GST base application fee BDT 1,600; Architecture drawing option requires an additional BDT 600 (total BDT 2,200).",
+        "note": "একজন আবেদনকারী কেবল একটি ইউনিটে আবেদন করতে পারবেন। GST base application fee BDT 1,600; Architecture drawing option requires an additional BDT 600.",
+        "applicationRule": "one_unit_only"
       },
       "exam": {
         "dateOnly": "2027-03-20",
@@ -6411,7 +6413,9 @@
         "statusNote": "৯ ডিসেম্বর PSTU-এর অফিসিয়াল GST ভর্তি পোর্টালে ১৫ ডিসেম্বর ২০২৬ দুপুর ১২:০০–১৫ জানুয়ারি ২০২৭ রাত ১১:৫৯ সময়সীমা প্রকাশিত।",
         "feeBDT": 1600,
         "architectureDrawingFeeBDT": 600,
-        "feeNote": "GST base application fee BDT 1,600; Architecture drawing option requires an additional BDT 600 (total BDT 2,200)."
+        "feeNote": "GST base application fee BDT 1,600; Architecture drawing option requires an additional BDT 600 (total BDT 2,200).",
+        "note": "একজন আবেদনকারী কেবল একটি ইউনিটে আবেদন করতে পারবেন। GST base application fee BDT 1,600; Architecture drawing option requires an additional BDT 600.",
+        "applicationRule": "one_unit_only"
       },
       "exam": {
         "dateOnly": "2027-03-19",
@@ -6495,7 +6499,9 @@
         "statusNote": "৯ ডিসেম্বর PSTU-এর অফিসিয়াল GST ভর্তি পোর্টালে ১৫ ডিসেম্বর ২০২৬ দুপুর ১২:০০–১৫ জানুয়ারি ২০২৭ রাত ১১:৫৯ সময়সীমা প্রকাশিত।",
         "feeBDT": 1600,
         "architectureDrawingFeeBDT": 600,
-        "feeNote": "GST base application fee BDT 1,600; Architecture drawing option requires an additional BDT 600 (total BDT 2,200)."
+        "feeNote": "GST base application fee BDT 1,600; Architecture drawing option requires an additional BDT 600 (total BDT 2,200).",
+        "note": "একজন আবেদনকারী কেবল একটি ইউনিটে আবেদন করতে পারবেন। GST base application fee BDT 1,600; Architecture drawing option requires an additional BDT 600.",
+        "applicationRule": "one_unit_only"
       },
       "exam": {
         "dateOnly": "2027-03-27",
@@ -6577,7 +6583,9 @@
         "statusNote": "৯ ডিসেম্বর PSTU-এর অফিসিয়াল GST ভর্তি পোর্টালে ১৫ ডিসেম্বর ২০২৬ দুপুর ১২:০০–১৫ জানুয়ারি ২০২৭ রাত ১১:৫৯ সময়সীমা প্রকাশিত।",
         "feeBDT": 1600,
         "architectureDrawingFeeBDT": 600,
-        "feeNote": "GST base application fee BDT 1,600; Architecture drawing option requires an additional BDT 600 (total BDT 2,200)."
+        "feeNote": "GST base application fee BDT 1,600; Architecture drawing option requires an additional BDT 600 (total BDT 2,200).",
+        "note": "একজন আবেদনকারী কেবল একটি ইউনিটে আবেদন করতে পারবেন। GST base application fee BDT 1,600; Architecture drawing option requires an additional BDT 600.",
+        "applicationRule": "one_unit_only"
       },
       "exam": {
         "dateOnly": "2027-03-27",
