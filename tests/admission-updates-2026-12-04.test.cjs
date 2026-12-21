@@ -237,4 +237,3 @@ test("previously normalized CoU, DU and examination-centre records remain clean"
  assert.equal(Object.hasOwn(iba.exam,"attendanceCount"),false);
  assert.equal(data.examCenters.length,25);
 });
-
