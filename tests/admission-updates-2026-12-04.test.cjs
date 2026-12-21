@@ -341,4 +341,3 @@ test("JnU overall status is pending review and BUET's expected shortlist event i
  assert.equal(event("BUET-SHORTLIST").dateOnly,"2027-01-16");
  assert.equal(event("BUET-SHORTLIST").verification.status,"tentative");
 });
-
