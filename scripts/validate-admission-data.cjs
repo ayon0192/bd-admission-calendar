@@ -244,6 +244,8 @@ if (requiredDetail("PUST-GST-2026-27")?.application?.opensOn !== "2026-12-15" ||
     requiredDetail("PUST-GST-2026-27")?.application?.closesOn !== "2027-01-15") throw new Error("PUST GST application window is stale.");
 if (requiredDetail("MIST-B-2026-27")?.exam?.startsAt !== "2027-02-06T09:00:00+06:00" ||
     requiredDetail("MIST-B-2026-27")?.exam?.architectureDrawingTest?.startsAt !== "2027-02-06T14:00:00+06:00") throw new Error("MIST Unit B written/drawing times are not separated.");
+if (data.admissionCycles.find(x=>x.id==="CU-2026-27")?.verification?.status!=="officially_confirmed" || data.admissionDetails.filter(x=>x.cycleId==="CU-2026-27").some(x=>x.verification?.status!=="officially_confirmed")) throw new Error("CU current official circular/portal status is not synchronized.");
+if (["GST-A-2026-27","GST-B-2026-27","GST-C-2026-27","GST-D-2026-27"].some(id=>requiredDetail(id)?.application?.applicationRule!=="one_unit_only")) throw new Error("GST one-unit-only application rule is missing.");
 if (["GST-A-2026-27","GST-B-2026-27","GST-C-2026-27"].some(id => requiredDetail(id)?.application?.feeBDT !== 1600 ||
     requiredDetail(id)?.exam?.questionCount !== 100 || requiredDetail(id)?.exam?.durationMinutes !== 60)) throw new Error("GST fee or exam format fields are incomplete.");
 if (event("MBBS-RESULT")?.dateOnly !== "2026-12-20" || event("BDS-RESULT")?.dateOnly !== "2026-12-20" ||
