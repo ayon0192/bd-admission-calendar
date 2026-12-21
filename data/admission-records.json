@@ -4901,8 +4901,7 @@
         "minimumCombinedGpa": 6,
         "secondTimeMarksDeduction": 0
       },
-      "additionalSeats": 120,
-      "newProgrammes": [
+      "programmes": [
         {
           "name": "Artificial Intelligence and Data Engineering (ADE)",
           "unit": "A",
@@ -4918,7 +4917,8 @@
           "unit": "B",
           "seats": 40
         }
-      ]
+      ],
+      "seatNote": "১৮৬তম একাডেমিক কাউন্সিলের ১৭ ডিসেম্বর ২০২৬-এর সিদ্ধান্তে ADE, CYE ও AIS বিভাগে ৪০টি করে মোট ১২০টি নতুন আসন যোগ হয়েছে; নিচের programmes তালিকায় নতুন বিভাগগুলো দেখানো হয়েছে।"
     },
     {
       "id": "BUET-ALL-2026-27",
@@ -5698,14 +5698,12 @@
         "closesOn": "2026-12-15",
         "feeBDT": 1600,
         "feeNote": "গুচ্ছ আবেদন ফি ১,৬০০ টাকা; ট্রানজেকশন চার্জ অতিরিক্ত।",
-        "sharedScheduleReference": "AGRI-ALL-2026-27",
         "note": "আবেদনের অভিন্ন তারিখ ও ফি: AGRI-ALL-2026-27 shared schedule অনুসরণ করুন।"
       },
       "exam": {
         "dateOnly": "2027-01-02",
         "startsAt": "2027-01-02T11:00:00+06:00",
         "endsAt": "2027-01-02T12:00:00+06:00",
-        "sharedScheduleReference": "AGRI-ALL-2026-27",
         "durationMinutes": 60,
         "questionCount": 100,
         "totalMarks": 100,
@@ -5760,10 +5758,8 @@
           "২০২৫ সালে SSC/সমমান মানোন্নয়ন পরীক্ষায় উত্তীর্ণ প্রার্থীরাও আবেদন করতে পারবেন।",
           "অভিন্ন ভর্তি-যোগ্যতা AGRI-ALL-2026-27 রেকর্ডে সংজ্ঞায়িত; বিশ্ববিদ্যালয়ভিত্তিক আসনসংখ্যা এই রেকর্ডে দেখানো হয়েছে।"
         ],
-        "minimumCombinedGpa": 8,
-        "sharedScheduleReference": "AGRI-ALL-2026-27"
-      },
-      "sharedScheduleReference": "AGRI-ALL-2026-27"
+        "minimumCombinedGpa": 8
+      }
     },
     {
       "id": "MBBS-ALL-2026-27",
@@ -6897,7 +6893,6 @@
         "closesOn": "2026-12-15",
         "feeBDT": 1600,
         "feeNote": "গুচ্ছ আবেদন ফি ১,৬০০ টাকা; ট্রানজেকশন চার্জ অতিরিক্ত।",
-        "sharedScheduleReference": "AGRI-ALL-2026-27",
         "note": "আবেদনের অভিন্ন তারিখ ও ফি: AGRI-ALL-2026-27 shared schedule অনুসরণ করুন।"
       },
       "eligibility": {
@@ -6920,7 +6915,6 @@
           "Mathematics"
         ],
         "requiredHscGroup": "Science",
-        "sharedScheduleReference": "AGRI-ALL-2026-27",
         "notes": [
           "অভিন্ন ভর্তি-যোগ্যতা AGRI-ALL-2026-27 রেকর্ডে সংজ্ঞায়িত; বিশ্ববিদ্যালয়ভিত্তিক আসনসংখ্যা এই রেকর্ডে দেখানো হয়েছে।"
         ]
@@ -6932,7 +6926,6 @@
         "durationMinutes": 60,
         "format": "100 MCQ; 60 minutes; −0.25 per wrong answer; common Agricultural Cluster schedule — see AGRI-ALL-2026-27.",
         "venue": "Agricultural Cluster designated examination centres",
-        "sharedScheduleReference": "AGRI-ALL-2026-27",
         "questionCount": 100,
         "totalMarks": 100,
         "negativeMarkPerWrongAnswer": 0.25,
@@ -6957,8 +6950,7 @@
             ]
           }
         ]
-      },
-      "sharedScheduleReference": "AGRI-ALL-2026-27"
+      }
     },
     {
       "id": "MIST-D-2026-27",
