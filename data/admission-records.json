@@ -4904,7 +4904,8 @@
           "১৮৬তম একাডেমিক কাউন্সিলের ১৭ ডিসেম্বর ২০২৬-এর সিদ্ধান্ত অনুযায়ী A Unit-এর সম্মিলিত GPA ন্যূনতম ৬.০০; SSC ও HSC-তে পৃথকভাবে কমপক্ষে ৩.০০।",
           "২০২৬–২৭ শিক্ষাবর্ষে দ্বিতীয়বার পরীক্ষার্থীদের কোনো নম্বর কর্তন হবে না।",
           "নতুন বিভাগ: A Unit-এ Artificial Intelligence and Data Engineering (ADE) ৪০টি এবং Cyber Security Engineering (CYE) ৪০টি; B Unit-এ Accounting and Information Systems (AIS) ৪০টি — মোট নতুন ১২০টি আসন।",
-          "GCE/DIE equivalence documents: ২৫ ডিসেম্বর ২০২৬-এর মধ্যে ইমেইল; foreign students ও international olympiad medalists: ৩১ জানুয়ারি ২০২৭ পর্যন্ত।"
+          "GCE/DIE equivalence documents: ২৫ ডিসেম্বর ২০২৬-এর মধ্যে ইমেইল; foreign students ও international olympiad medalists: ৩১ জানুয়ারি ২০২৭ পর্যন্ত।",
+          "বিদেশি শিক্ষার্থীদের ভর্তির সময় আগের ৫,০০০ টাকা জামানত ২০২৬–২৭ শিক্ষাবর্ষে মওকুফ করা হয়েছে।"
         ],
         "minimumCombinedGpa": 6,
         "secondTimeMarksDeduction": 0
@@ -11734,8 +11735,8 @@
       "documentUrl": "https://www.cou.ac.bd/public/upload/news/20260924_1790270649.pdf",
       "publishedAt": "2026-09-24T00:00:00+06:00",
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "changed",
+        "lastVerifiedAt": "2026-12-21T09:14:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-exam-press",
@@ -11743,10 +11744,12 @@
               "official university press release"
             ]
           }
-        ]
+        ],
+        "changeNote": "Superseded by COU-GUIDELINE-2026-27; do not use its old application or exam timetable."
       },
       "lifecycleStatus": "superseded",
-      "supersededBy": "src-cou-official-guideline-2026-12-15"
+      "supersededBy": "COU-GUIDELINE-2026-27",
+      "sourceNote": "SUPERSEDED: পরবর্তী স্বাক্ষরিত CoU ২০২৬–২৭ ভর্তি নির্দেশিকা (১৫ ডিসেম্বর) দ্বারা প্রতিস্থাপিত; বর্তমান আবেদন/পরীক্ষার সময়সূচি হিসেবে ব্যবহার করবেন না।"
     },
     {
       "id": "COU-APP-CIRCULAR-2026-27",
@@ -11755,8 +11758,8 @@
       "documentUrl": "https://cou.ac.bd/public/upload/news/20261111_1794403520.pdf",
       "publishedAt": "2026-11-11T00:00:00+06:00",
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-11-23T21:23:00+06:00",
+        "status": "changed",
+        "lastVerifiedAt": "2026-12-21T09:14:00+06:00",
         "sources": [
           {
             "sourceId": "src-cou-application-press",
@@ -11764,10 +11767,12 @@
               "official university press release"
             ]
           }
-        ]
+        ],
+        "changeNote": "Superseded by COU-GUIDELINE-2026-27; do not use its old application or exam timetable."
       },
       "lifecycleStatus": "superseded",
-      "supersededBy": "src-cou-official-guideline-2026-12-15"
+      "supersededBy": "COU-GUIDELINE-2026-27",
+      "sourceNote": "SUPERSEDED: পরবর্তী স্বাক্ষরিত CoU ২০২৬–২৭ ভর্তি নির্দেশিকা (১৫ ডিসেম্বর) দ্বারা প্রতিস্থাপিত; বর্তমান আবেদন/পরীক্ষার সময়সূচি হিসেবে ব্যবহার করবেন না।"
     },
     {
       "id": "AGRI-CIRCULAR-2026-27",
@@ -13676,11 +13681,11 @@
     },
     {
       "id": "src-sust-council-update-2026-12-17",
-      "label": "SUST 186th Academic Council update — 17 December 2026 (reported)",
+      "label": "Dhaka Post — SUST 186th Academic Council admission-policy changes (17 Dec 2026)",
       "sourceType": "third_party_discovery_only",
-      "url": "https://myresult.bd/sust-admission-2026-27-applications-open-19017/",
+      "url": "https://www.dhakapost.com/campus/506090",
       "retrievedAt": "2026-12-21T09:14:00+06:00",
-      "documentReference": "Report of the 17 Dec 2026 186th Academic Council decision: Unit A combined GPA lowered to 6.00 (minimum 3.00 each), no second-time mark deduction, and ADE/CYE/AIS added with 40 seats each (120 total). The official portal itself confirms the application opening date and departmental listing."
+      "documentReference": "Dhaka Post report quoting the SUST admission committee secretary on the 17 Dec 2026 186th Academic Council decisions: new three departments with 40 seats each; Unit A combined GPA lowered to 6.00 with minimum 3.00 each; no second-time mark deduction; foreign students' BDT 5,000 security deposit waived."
     },
     {
       "id": "src-sust-official",
