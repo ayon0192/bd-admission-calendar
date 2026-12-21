@@ -23,7 +23,7 @@ if (data.universities.some(x => !/^https?:\/\//.test(x.officialWebsite || "") ||
 }
 for (const detail of data.admissionDetails) {
   const app = detail.application || {};
-  if ((!app.opensAt && !app.opensOn || !app.closesAt && !app.closesOn) && !app.status) {
+  if (!detail.sharedScheduleId && (!app.opensAt && !app.opensOn || !app.closesAt && !app.closesOn) && !app.status) {
     throw new Error("Application window must have an explicit status when an opening or closing date is missing: " + detail.id);
   }
   if (!Array.isArray(detail.programmes)) continue;
@@ -32,6 +32,14 @@ for (const detail of data.admissionDetails) {
     if (!programme || typeof programme !== "object" || typeof programme.name !== "string" || !programme.name.trim() || (programme.seats != null && (!Number.isInteger(programme.seats) || programme.seats < 0))) {
       throw new Error("Invalid programme entry at " + detail.id + ".programmes[" + index + "].");
     }
+  }
+}
+for (const detail of data.admissionDetails) {
+  if (!detail.sharedScheduleId) continue;
+  const shared = data.admissionDetails.find(x => x.id === detail.sharedScheduleId);
+  if (!shared || shared.id === detail.id || shared.sharedScheduleId ||
+      !shared.application || !shared.exam || !shared.eligibility) {
+    throw new Error("Invalid or incomplete shared admission schedule reference: " + detail.id + " -> " + detail.sharedScheduleId);
   }
 }
 const event = id => data.events.find(x => x.id === id);
@@ -72,7 +80,13 @@ const kuetDetail = data.admissionDetails.find(x => x.id === "KUET-ALL-2026-27");
 if (!kuetDetail?.application?.feeNote?.includes("১,৫০০") || !kuetDetail?.application?.feeNote?.includes("১,৮০০") || kuetDetail?.seats !== 1105 || !kuetDetail?.eligibility) throw new Error("KUET center-wise fees, seats or eligibility are incomplete.");
 const agriDetail = data.admissionDetails.find(x => x.id === "AGRI-ALL-2026-27");
 const bauDetail = data.admissionDetails.find(x => x.id === "BAU-AGRI-2026-27");
-if (agriDetail?.application?.feeBDT !== 1600 || agriDetail?.seats !== 3795 || bauDetail?.application?.feeBDT !== 1600 || bauDetail?.seats !== 1066) throw new Error("Agricultural Cluster fee or seat totals are incorrect.");
+const sauDetail = data.admissionDetails.find(x => x.id === "SAU-AGRI-2026-27");
+if (agriDetail?.application?.feeBDT !== 1600 || agriDetail?.seats !== 3795 ||
+    bauDetail?.seats !== 1066 || sauDetail?.seats !== 705 ||
+    bauDetail?.sharedScheduleId !== agriDetail?.id || sauDetail?.sharedScheduleId !== agriDetail?.id ||
+    [bauDetail, sauDetail].some(x => ["application", "exam", "eligibility", "circularIds"].some(k => Object.hasOwn(x || {}, k)))) {
+  throw new Error("Agricultural Cluster shared schedule references or university seat totals are incorrect.");
+}
 if (event("AGRI-ADMIT-OPEN")?.dateOnly !== "2026-12-27" || event("AGRI-ADMIT-OPEN")?.verification?.status !== "officially_confirmed" || !event("AGRI-ADMIT-OPEN")?.verification?.changeNote?.includes("27 December")) throw new Error("Agricultural Cluster admit-card date conflict must remain pending review.");
 if (event("AGRI-SEAT-PLAN")?.dateOnly !== "2026-12-27" || event("AGRI-RESULT")?.dateOnly !== "2027-01-07") throw new Error("Agricultural Cluster seat-plan or result milestone is missing.");
 
@@ -89,6 +103,13 @@ if (data.admissionDetails.filter(x => x.cycleId === "RU-2026-27").some(x => x.ve
 
 
 if (data.universities.find(x => x.id === "MIST")?.verification?.status !== "officially_confirmed" || data.admissionCycles.find(x => x.id === "MIST-2026-27")?.verification?.status !== "officially_confirmed") throw new Error("MIST official revised notice must be officially confirmed.");
+const mistCycle = data.admissionCycles.find(x => x.id === "MIST-2026-27");
+const expectedMistFees = [1300, 1500, 1100, 1300, 1500, 1700];
+if (!Array.isArray(mistCycle?.applicationFeeOptions) ||
+    JSON.stringify(mistCycle.applicationFeeOptions.map(x => x.feeBDT)) !== JSON.stringify(expectedMistFees) ||
+    data.admissionDetails.filter(x => x.cycleId === "MIST-2026-27").some(x => x.application?.feeOptions !== undefined)) {
+  throw new Error("MIST shared application fee options must be stored once on its admission cycle.");
+}
 if (data.admissionDetails.filter(x => x.cycleId === "MIST-2026-27").some(x => x.verification?.status !== "officially_confirmed") || data.events.filter(x => x.cycleId === "MIST-2026-27").some(x => x.verification?.status !== "officially_confirmed")) throw new Error("All MIST revised 2026–27 details and events must be officially confirmed.");
 if (data.universities.find(x => x.id === "BAU")?.verification?.status !== "officially_confirmed") throw new Error("BAU cluster participation must be supported by the direct ACAS circular.");
 
@@ -147,9 +168,11 @@ const requiredNotice = id => data.notices.find(x=>x.id===id);
 const requiredSource = id => data.sources.find(x=>x.id===id);
 if (!data.universities.find(x=>x.id==="SAU") || data.universities.find(x=>x.id==="SAU").institutionGroup!=="specialized_public_institution" ||
     !data.admissionCycles.find(x=>x.id==="SAU-2026-27") || requiredDetail("SAU-AGRI-2026-27")?.seats!==705 ||
-    requiredDetail("SAU-AGRI-2026-27")?.application?.feeBDT!==1600 ||
-    JSON.stringify(requiredDetail("SAU-AGRI-2026-27")?.circularIds)!=="[]") throw new Error("SAU 2026–27 specialized route, cluster unit, seats, fee or empty circularIds are incomplete.");
-if (JSON.stringify(requiredDetail("BAU-AGRI-2026-27")?.circularIds)!=="[]") throw new Error("BAU agricultural shared-cluster detail must not link the AGRI-cycle circular.");
+    requiredDetail("SAU-AGRI-2026-27")?.sharedScheduleId!=="AGRI-ALL-2026-27" ||
+    requiredDetail("BAU-AGRI-2026-27")?.seats!==1066 ||
+    requiredDetail("BAU-AGRI-2026-27")?.sharedScheduleId!=="AGRI-ALL-2026-27") {
+  throw new Error("SAU/BAU 2026–27 cluster routes must retain their seat counts and reference the shared AGRI schedule.");
+}
 if (requiredDetail("BUET-ALL-2026-27")?.seats!==1309 || requiredDetail("BUET-ALL-2026-27")?.exam?.format?.length>=120 ||
     byEventId("BUET-FEE-DEADLINE")?.startsAt!=="2027-01-08T15:00:00+06:00" ||
     byEventId("BUET-SHORTLIST")?.dateOnly !== "2027-01-16" || byEventId("BUET-SHORTLIST")?.verification?.status !== "tentative" || byEventId("BUET-RESULT")) throw new Error("BUET 2026–27 reported seat, payment, expected shortlist or result details are incomplete.");
@@ -239,7 +262,10 @@ if (juCycleUpdated?.applicationStats?.totalApplications !== 284338 ||
 const duPlayer = requiredDetail("DU-PLAYER-2026-27");
 if (!duPlayer || duPlayer.application?.feeBDT !== 1200 || byEventId("DU-PLAYER-APP-OPEN")?.dateOnly !== "2026-12-15" ||
     byEventId("DU-PLAYER-APP-DEADLINE")?.dateOnly !== "2026-12-30") throw new Error("DU National Player Unit schedule is missing.");
-if (duCycleStats?.totalApplicants !== undefined || requiredDetail("DU-IBA-2026-27")?.exam?.attendanceCount !== undefined) throw new Error("DU duplicate applicant/attendance fields remain.");
+if (duCycleStats?.totalApplicants !== undefined || requiredDetail("DU-IBA-2026-27")?.exam?.attendanceCount !== undefined ||
+    duCycleStats?.totalApplications !== 248224 || requiredDetail("DU-IBA-2026-27")?.exam?.candidatesAppeared !== 10580) {
+  throw new Error("DU applicant/attendance counts must use the single canonical fields.");
+}
 if (requiredDetail("PUST-GST-2026-27")?.application?.opensOn !== "2026-12-15" ||
     requiredDetail("PUST-GST-2026-27")?.application?.closesOn !== "2027-01-15") throw new Error("PUST GST application window is stale.");
 if (requiredDetail("MIST-B-2026-27")?.exam?.startsAt !== "2027-02-06T09:00:00+06:00" ||
