@@ -209,7 +209,7 @@ if(byEventId("CU-APP-OPEN")?.verification?.status!=="officially_confirmed" ||
    !requiredDetail("CU-A-2026-27")?.exam?.venue?.includes("University of Dhaka")) throw new Error("CU portal start-date conflict resolution or exam-centre detail missing.");
 const cuDetails=data.admissionDetails.filter(x=>x.cycleId==="CU-2026-27");
 if(cuDetails.length!==7 || cuDetails.some(x=>x.application?.feeBDT!==1000 || x.application?.status!=="officially_confirmed" || x.application?.opensOn!=="2026-12-10" || x.application?.opensAt!=="2026-12-10T16:00:00+06:00" || x.exam?.startsAt?.slice(11,16)!=="10:30" || !x.eligibility?.notes?.some(n=>/মোট.*কমপক্ষে/.test(n)) || x.eligibility?.notes?.some(n=>n.includes("যোগ্যতার শর্ত এখনো JSON-এ যুক্ত করা হয়নি"))) || !requiredSource("src-cu-gpa-update-2026-12-06") || !data.admissionCycles.find(x=>x.id==="CU-2026-27")?.verification?.changeNote?.includes("পোষ্য কোটা বহাল") || data.admissionCycles.find(x=>x.id==="CU-2026-27")?.seats!==undefined) throw new Error("CU GPA criteria, confirmed portal window and pending seats are incomplete.");
-if(data.admissionCycles.find(x=>x.id==="CoU-2026-27")?.verification?.status!=="officially_confirmed" || data.universities.find(x=>x.id==="CoU")?.verification?.status!=="officially_confirmed") throw new Error("CoU revised seats and relaxed GPA must remain authority-announced until the revised full circular is uploaded.");
+if(data.admissionCycles.find(x=>x.id==="CoU-2026-27")?.verification?.status!=="officially_confirmed" || data.universities.find(x=>x.id==="CoU")?.verification?.status!=="officially_confirmed") throw new Error("CoU official guideline and revised seat allocation must remain officially confirmed.");
 if(data.admissionCycles.find(x=>x.id==="IUT-2026-27")?.verification?.status!=="awaiting_official_notice" || data.admissionCycles.find(x=>x.id==="CUET-2026-27")?.verification?.status!=="tentative") throw new Error("IUT notice-pending or CUET tentative status is incorrect.");
 if(agriDetail?.verification?.status!=="officially_confirmed" || event("AGRI-ADMIT-OPEN")?.verification?.status!=="officially_confirmed") throw new Error("AGRI core schedule confirmation and separate admit-card conflict statuses are incorrect.");
 if(kuet.eligibility.minimumSubjectGradePointsTotal!==16 || kuet.eligibility.minimumGradePointPerRequiredSubject!==3 ||
@@ -280,3 +280,82 @@ if (event("MBBS-RESULT")?.dateOnly !== "2026-12-20" || event("BDS-RESULT")?.date
 if (data.examCenters.filter(x => x.cycleId === "GST-2026-27").length !== 25) throw new Error("GST exam centre list must contain 25 centres.");
 
 process.stdout.write("Admission data valid: " + data.universities.length + " routes, " + data.admissionDetails.length + " unit records, " + data.events.length + " events.\n");
+
+const couBDetail=requiredDetail("CoU-B-2026-27");
+const couGuideline=requiredSource("src-cou-official-guideline-2026-12-15");
+if (!couBDetail?.eligibility?.notes?.some(x=>/English and Law require 40%/.test(x)) ||
+    couBDetail.eligibility.notes.join(" ").includes("80%") ||
+    !couGuideline?.documentReference?.includes("at least 40%") ||
+    !couGuideline.documentReference.includes("pass mark at 33") ||
+    ["CoU-A-2026-27","CoU-B-2026-27","CoU-C-2026-27"].some(id=>!requiredDetail(id)?.exam?.format?.includes("pass mark 33"))) {
+  throw new Error("CoU English/Law threshold must be 40%, and its official all-unit pass mark must remain 33.");
+}
+if (requiredDetail("MIST-B-2026-27")?.exam?.startsAt!=="2027-02-06T09:00:00+06:00" ||
+    requiredDetail("MIST-B-2026-27")?.exam?.endsAt!=="2027-02-06T12:00:00+06:00" ||
+    requiredDetail("MIST-B-2026-27")?.exam?.architectureDrawingTest?.startsAt!=="2027-02-06T14:00:00+06:00" ||
+    requiredDetail("PUST-GST-2026-27")?.application?.opensOn!=="2026-12-15" ||
+    requiredDetail("PUST-GST-2026-27")?.application?.closesOn!=="2027-01-15") {
+  throw new Error("MIST B written/drawing schedule or PUST GST application window has regressed.");
+}
+const gstUnits=["GST-A-2026-27","GST-B-2026-27","GST-C-2026-27","GST-D-2026-27"];
+if (gstUnits.some(id=>requiredDetail(id)?.application?.feeBDT!==1600 ||
+    requiredDetail(id)?.application?.architectureDrawingFeeBDT!==600 ||
+    requiredDetail(id)?.application?.applicationRule!=="one_unit_only") ||
+    ["GST-A-2026-27","GST-B-2026-27","GST-C-2026-27"].some(id=>requiredDetail(id)?.exam?.questionCount!==100 || requiredDetail(id)?.exam?.durationMinutes!==60) ||
+    !requiredSource("src-gst-official-guideline-2026-27")?.documentReference?.includes("23 GST public universities") ||
+    !requiredSource("src-gst-official-prospectus-2026-27")?.documentReference?.includes("100-mark MCQ in 60 minutes") ||
+    ["GST-APP-OPEN","GST-APP-DEADLINE"].some(id=>!byEventId(id)?.description?.includes("২৩টি পাবলিক বিশ্ববিদ্যালয়") || /preliminary|full circular প্রকাশিত হলে যাচাই/.test(byEventId(id)?.description||"")) ||
+    ["GST-B-EXAM","GST-C-EXAM"].some(id=>byEventId(id)?.verification?.lastVerifiedAt!=="2026-12-21T09:14:00+06:00" || !byEventId(id)?.verification?.sources?.some(s=>s.sourceId==="src-gst-neu-signed-circular-2026-27")) ||
+    !data.circulars.find(x=>x.id==="GST-CIRCULAR-2026-27")?.verification?.sources?.some(s=>s.sourceId==="src-gst-neu-signed-circular-2026-27") ||
+    requiredSource("src-gst-24-varsity-window")?.lifecycleStatus!=="archive_superseded") {
+  throw new Error("GST final 23-university count, fee, MCQ conditions, revised event descriptions or signed exam source is incomplete.");
+}
+if (["KU-A-2026-27","KU-B-2026-27","KU-C-2026-27","KU-D-2026-27"].some(id=>requiredDetail(id)?.exam?.negativeMarkingPercent!==25 || Object.hasOwn(requiredDetail(id)?.exam||{},"negativeMarkPerWrongAnswer")) ||
+    ["KU-B-2026-27","KU-C-2026-27","KU-D-2026-27"].some(id=>requiredDetail(id)?.exam?.durationMinutes!==90 || requiredDetail(id)?.exam?.windowDurationMinutes!==120 || requiredDetail(id)?.exam?.identityCheckDurationMinutes!==30 || !requiredDetail(id)?.exam?.identityCheck || !requiredDetail(id)?.exam?.note)) {
+  throw new Error("KU negative marking must use one percentage field and its 90-minute test/120-minute window distinction must be explicit.");
+}
+if (data.universities.find(x=>x.id==="SUST")?.verification?.status!=="officially_confirmed" ||
+    byNoticeId("SUST-RESCHEDULE-REPORT-ONLY-2026-27")?.reviewStatus!=="reviewed" ||
+    /application dates remain unpublished|তারিখ এখনো প্রকাশিত হয়নি/.test(byNoticeId("SUST-RESCHEDULE-REPORT-ONLY-2026-27")?.summary||"")) {
+  throw new Error("SUST official portal confirmation and reviewed notice must not retain stale unpublished-date wording.");
+}
+const ruetUniversity=data.universities.find(x=>x.id==="RUET");
+if (!ruetUniversity?.verification?.changeNote?.includes("fees") ||
+    !ruetUniversity.verification.changeNote.includes("1,235") ||
+    /fee.*not.*mention|ফি-র পরিমাণ.*উল্লেখ নেই/.test(ruetUniversity.verification.changeNote) ||
+    !/post-test merit/.test(byNoticeId("RUET-POST-TEST-STAGES-2026-27")?.title||"") ||
+    /admit-card.*await|seat-plan.*await|result.*await/i.test(byNoticeId("RUET-POST-TEST-STAGES-2026-27")?.title||"")) {
+  throw new Error("RUET university and lifecycle notes must reflect resolved fees/seats and only pending post-test stages.");
+}
+const cuUniversity=data.universities.find(x=>x.id==="CU");
+if (byEventId("CU-APP-OPEN")?.verification?.status!=="officially_confirmed" ||
+    /Pending Review|অমীমাংসিত/.test(byEventId("CU-APP-OPEN")?.description||"") ||
+    cuUniversity?.verification?.sources?.some(s=>s.sourceId==="src-cu-gpa-update-2026-12-06" && s.supports?.some(t=>/আবেদন শুরুর তারিখ.*অমীমাংসিত/.test(t)))) {
+  throw new Error("CU confirmed application opening must not retain unresolved-start-date wording.");
+}
+if (["A","B","C"].some(unit=>{
+ const ev=byEventId("RU-"+unit+"-EXAM");
+ return !ev?.startsAt?.endsWith("T11:00:00+06:00") || !ev?.endsAt?.endsWith("T12:00:00+06:00") || ev.shifts?.length!==2;
+}) || /times.*unannounced|সময়.*ঘোষণা হয়নি/i.test(requiredSource("src-ru-application-portal")?.documentReference||"") ||
+    byNoticeId("RU-UNIT-CONDITIONS-2026-27")?.reviewStatus!=="reviewed" ||
+    /transcription remains pending|প্রতিলিপি.*বাকি/i.test(byNoticeId("RU-UNIT-CONDITIONS-2026-27")?.summary||"")) {
+  throw new Error("RU unit shift times or reviewed unit-condition transcription remain incomplete.");
+}
+const afmcNotes=[...(requiredDetail("AFMC-ALL-2026-27")?.application?.notes||[]),...(requiredDetail("AFMC-ALL-2026-27")?.eligibility?.notes||[])].join(" ");
+if (afmcNotes.includes("8 December") || afmcNotes.includes("৮ ডিসেম্বর") ||
+    !afmcNotes.includes("৪ জানুয়ারি ২০২৭") ||
+    /8 Dec.*deadline|8 December.*deadline/i.test(requiredSource("src-afmc-instructions-2026-27")?.documentReference||"")) {
+  throw new Error("AFMC operative Teletalk deadline must be clear and the obsolete date must not appear as current.");
+}
+if (byEventId("AGRI-ADMIT-OPEN")?.verification?.status!=="officially_confirmed" ||
+    byEventId("AGRI-ADMIT-OPEN")?.dateOnly!=="2026-12-27" ||
+    byNoticeId("AGRI-ADMIT-CARD-DATE-RESOLUTION-2026-12-15")?.reviewStatus!=="reviewed" ||
+    ["MBBS-ATTENDANCE-SHEET","BDS-ATTENDANCE-SHEET"].some(id=>byEventId(id)?.verification?.status!=="officially_confirmed" || byEventId(id)?.verification?.sources?.[0]?.sourceId!=="src-medical-dgme")) {
+  throw new Error("AGRI admit-card resolution or DGME attendance-sheet event verification has regressed.");
+}
+if (data.universities.find(x=>x.id==="JnU")?.verification?.status!=="pending_review" ||
+    data.admissionCycles.find(x=>x.id==="JnU-2026-27")?.verification?.status!=="pending_review" ||
+    !byEventId("BUET-SHORTLIST") || byEventId("BUET-SHORTLIST")?.dateOnly!=="2027-01-16") {
+  throw new Error("JnU university/cycle status or BUET shortlist event is missing or inconsistent.");
+}
+
