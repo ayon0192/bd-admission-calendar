@@ -174,7 +174,7 @@ if(duUnits.length!==5 || duUnits.reduce((n,x)=>n+(x.seats||0),0)!==6125 ||
    duUnits.some(x=>x.verification?.status!=="officially_confirmed" || x.eligibility?.secondTimeAllowed!==false || !x.eligibility?.eligibleHscYears?.includes(2026) || !x.exam?.durationMinutes || !x.exam?.format)) throw new Error("DU five-unit seat, eligibility or exam-format details are incomplete.");
 if(byEventId("DU-CLASSES-START")?.dateOnly!=="2027-03-28" || byEventId("DU-CLASSES-START")?.verification?.status!=="authority_announced") throw new Error("DU expected class-start event is missing.");
 if(byEventId("RU-PHOTO-VERIFY-RESULT")?.dateOnly!=="2026-12-08" ||
-   byEventId("RU-PHOTO-CORRECTION-WINDOW")?.dateRange?.endsOn!=="2026-12-20" ||
+   byEventId("RU-PHOTO-CORRECTION-WINDOW")?.dateOnly!=="2026-12-20" || byEventId("RU-PHOTO-CORRECTION-WINDOW")?.startsAt!=="2026-12-20T18:00:00+06:00" ||
    !requiredNotice("RU-PHOTO-SELFIE-CORRECTION-2026-12-02")?.summary?.includes("220")) throw new Error("RU photo/selfie verification and correction window is incomplete.");
 if(["CoU-A-2026-27","CoU-B-2026-27","CoU-C-2026-27"].reduce((n,id)=>n+(requiredDetail(id)?.seats||0),0)!==1060 ||
    ["CoU-A-2026-27","CoU-B-2026-27","CoU-C-2026-27"].some(id=>requiredDetail(id)?.application?.feeBDT!==1000)) throw new Error("CoU revised seat allocation or application fee is incomplete.");
