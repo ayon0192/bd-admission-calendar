@@ -328,10 +328,15 @@ if (!ruetUniversity?.verification?.changeNote?.includes("fees") ||
   throw new Error("RUET university and lifecycle notes must reflect resolved fees/seats and only pending post-test stages.");
 }
 const cuUniversity=data.universities.find(x=>x.id==="CU");
+const cuCycle=data.admissionCycles.find(x=>x.id==="CU-2026-27");
+const hasStaleCuApplicationClaim=record=>record?.verification?.sources?.some(s=>
+  s.sourceId==="src-cu-gpa-update-2026-12-06" && s.supports?.some(t=>/আবেদন শুরুর তারিখ.*অমীমাংসিত/.test(t))
+);
 if (byEventId("CU-APP-OPEN")?.verification?.status!=="officially_confirmed" ||
     /Pending Review|অমীমাংসিত/.test(byEventId("CU-APP-OPEN")?.description||"") ||
-    cuUniversity?.verification?.sources?.some(s=>s.sourceId==="src-cu-gpa-update-2026-12-06" && s.supports?.some(t=>/আবেদন শুরুর তারিখ.*অমীমাংসিত/.test(t)))) {
-  throw new Error("CU confirmed application opening must not retain unresolved-start-date wording.");
+    hasStaleCuApplicationClaim(cuUniversity) ||
+    hasStaleCuApplicationClaim(cuCycle)) {
+  throw new Error("CU confirmed application opening must not retain unresolved-start-date wording at university or cycle level.");
 }
 if (["A","B","C"].some(unit=>{
  const ev=byEventId("RU-"+unit+"-EXAM");
