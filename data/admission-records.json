@@ -89,8 +89,7 @@
             "supports": [
               "৬ ডিসেম্বরের প্রতিবেদনে প্রকাশিত ইউনিটভিত্তিক GPA যোগ্যতা",
               "পোষ্য কোটা বহাল থাকার তথ্য",
-              "৮ ডিসেম্বরের সভায় আসনসংখ্যা চূড়ান্ত হওয়ার কথা",
-              "আবেদন শুরুর তারিখ এখনো অমীমাংসিত"
+              "৮ ডিসেম্বরের সভায় আসনসংখ্যা চূড়ান্ত হওয়ার কথা"
             ]
           }
         ],
@@ -138,8 +137,8 @@
       "officialWebsite": "https://jnu.ac.bd",
       "admissionWebsite": "https://admission.jnu.ac.bd",
       "verification": {
-        "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-09T08:53:56+06:00",
+        "status": "pending_review",
+        "lastVerifiedAt": "2026-12-21T09:14:00+06:00",
         "sources": [
           {
             "sourceId": "src-jnu-circular",
@@ -161,7 +160,7 @@
             ]
           }
         ],
-        "changeNote": "৯ ডিসেম্বর ২০২৬-এর অফিসিয়াল prospectus ও live portal পুনরায় যাচাই: B/D unit-এর পৃথক GPA minimum ৩.০০ (আগের ২.৭৫ ভুল), E unit minimum ২.৭৫ (আগের ২.৫০ ভুল); A–D base application fee ১,২০০ টাকা এবং E ১,৫০০ টাকা, payment-channel service charge অতিরিক্ত—আগের ১,২১২/১,৫১৫ টাকা মোট ধরে নেওয়া হয়েছিল। Signed circular deadline ১০ ডিসেম্বর ২৩:৫৯, কিন্তু live portal ১১:০০ AM দেখায়; deadline time Pending Review। Prospectus quota আবেদন initial application-এ উল্লেখ করতে বলে, live portal ফলের পর subject choice-এ আবেদন করতে বলে; quota process Pending Review। Subject choice ও auto-migration process prospectus-এ আছে, কিন্তু result/merit/waiting-list/migration/final admission dates নেই।"
+        "changeNote": "অফিসিয়াল circular ও prospectus-এ সাধারণ আবেদন, ইউনিটভিত্তিক আসন, যোগ্যতা ও পরীক্ষা-সময়সূচি যাচাই করা হয়েছে। তবে quota আবেদন কখন করতে হবে—prospectus ও live portal-এর নির্দেশনায় বিরোধ, এবং আবেদনের deadline-এর সময়সংক্রান্ত ঐতিহাসিক অমিল ও post-result admission stages এখনো সম্পূর্ণ নিষ্পত্তি হয়নি; তাই বিশ্ববিদ্যালয়-রুটের সার্বিক status pending_review রাখা হয়েছে।"
       }
     },
     {
@@ -445,7 +444,7 @@
             ]
           }
         ],
-        "changeNote": "Official RUET prospectus and portal resolve the previous discrepancy: total seats 1,235 (including 5 reserved seats); application fee KA BDT 1,500 and KHA BDT 1,700."
+        "changeNote": "Official RUET prospectus and portal resolve the previous discrepancy: total seats 1,235 (including 5 reserved seats); application fees are Group KA BDT 1,500 and Group KHA BDT 1,700."
       },
       "officialWebsite": "https://ruet.ac.bd",
       "admissionWebsite": "https://admission.ruet.ac.bd"
@@ -1220,7 +1219,7 @@
           {
             "sourceId": "src-cou-official-guideline-2026-12-15",
             "supports": [
-              "official guideline page 1: English and Law applicants must score at least 80% in the English section",
+              "official guideline page 1: English and Law applicants must score at least 40% in the English section",
               "official guideline page 5: general pass mark is 33 for all units",
               "revised general seat allocation: 1,060; quota seats are additional and separately recorded"
             ]
@@ -4456,7 +4455,8 @@
         },
         "negativeMarkingPercent": 25,
         "windowDurationMinutes": 120,
-        "identityCheckDurationMinutes": 30
+        "identityCheckDurationMinutes": 30,
+        "note": "পরীক্ষার মোট সময় ৯০ মিনিট; এর আগে ৩০ মিনিট পরিচয়/OMR যাচাইসহ মোট পরীক্ষা-উইন্ডো ১২০ মিনিট (14:30–16:30)।"
       },
       "circularIds": [
         "KU-UNIT-B-CIRCULAR-2026-27"
@@ -4616,7 +4616,12 @@
           "endsAt": "2027-02-05T15:30:00+06:00"
         },
         "windowDurationMinutes": 120,
-        "identityCheckDurationMinutes": 30
+        "identityCheckDurationMinutes": 30,
+        "identityCheck": {
+          "startsAt": "2027-02-05T13:30:00+06:00",
+          "endsAt": "2027-02-05T14:00:00+06:00"
+        },
+        "note": "পরীক্ষার মোট সময় ৯০ মিনিট; এর আগে ৩০ মিনিট পরিচয়/OMR যাচাইসহ মোট পরীক্ষা-উইন্ডো ১২০ মিনিট (13:30–15:30)।"
       },
       "circularIds": [
         "KU-UNIT-C-CIRCULAR-2026-27"
@@ -4789,7 +4794,8 @@
           "endsAt": "2027-02-05T12:00:00+06:00"
         },
         "windowDurationMinutes": 120,
-        "identityCheckDurationMinutes": 30
+        "identityCheckDurationMinutes": 30,
+        "note": "পরীক্ষার মোট সময় ৯০ মিনিট; এর আগে ৩০ মিনিট পরিচয়/OMR যাচাইসহ মোট পরীক্ষা-উইন্ডো ১২০ মিনিট (10:00–12:00)।"
       },
       "circularIds": [
         "KU-UNIT-D-CIRCULAR-2026-27"
@@ -5285,7 +5291,7 @@
         },
         "notes": [
           "B Unit: each exam GPA 2.75; combined 5.50 Humanities, 6.00 Science, 5.50 Business Studies.",
-          "English requires HSC English GP 3.50; Economics requires Economics/Math/Statistics; English and Law require 80% in English section."
+          "English requires HSC English GP 3.50; Economics requires Economics/Math/Statistics; English and Law require 40% in English section."
         ]
       },
       "programmes": [
@@ -6675,7 +6681,7 @@
         "notes": [
           "কোনো পরীক্ষাকেন্দ্রের আসন পূর্ণ হয়ে গেলে ৪ জানুয়ারি ২০২৭-এর আগেই ওই কেন্দ্রের জন্য আবেদন বন্ধ হতে পারে; কেন্দ্র নির্বাচন করার আগে portal-এর availability দেখুন।",
           "ছবি: ৩০০×৩০০ পিক্সেল, সর্বোচ্চ ১০০ KB, JPG/JPEG; স্বাক্ষর: ৩০০×৮০ পিক্সেল, সর্বোচ্চ ৬০ KB, JPG/JPEG। আবেদন কপি ও User ID সংরক্ষণ করতে হবে।",
-          "AFMC.edu.bd-hosted PDF separately prints 8 December 2026, while the Teletalk-hosted official instruction allows applications through 4 January 2027 23:59; this conflicting official-copy date is retained as a warning, not as the operative deadline."
+          "AFMC.edu.bd-hosted older PDF copy-তে ভিন্ন deadline ছিল; Teletalk-hosted official instruction অনুযায়ী কার্যকর deadline ৪ জানুয়ারি ২০২৭ রাত ১১:৫৯। আগের কপির deadline ব্যবহার করবেন না।"
         ]
       },
       "eligibility": {
@@ -6695,7 +6701,7 @@
         "notes": [
           "AFMC-এর ক্ষেত্রে শারীরিক যোগ্যতা, দৃষ্টিশক্তি ও ডোপ টেস্টের পৃথক শর্ত প্রযোজ্য।",
           "Army/Navy Medical College-এ ভর্তি হওয়া ক্যাডেটদের AFMC-তে migration-এর সুযোগ নেই।",
-          "The AFMC.edu.bd-hosted PDF prints 8 December 2026, while the Teletalk-hosted official instruction permits applications through 4 January 2027; the conflicting date remains noted pending an explicit authority clarification."
+          "AFMC.edu.bd-hosted older PDF copy-তে ভিন্ন deadline ছিল; Teletalk-hosted official instruction অনুযায়ী আবেদন ৪ জানুয়ারি ২০২৭ রাত ১১:৫৯ পর্যন্ত। আগের কপির deadline superseded।"
         ]
       },
       "exam": {
@@ -6747,7 +6753,7 @@
             ]
           }
         ],
-        "changeNote": "Teletalk-হোস্টেড অফিসিয়াল ২০২৬–২৭ নির্দেশিকায় আবেদন ৪ জানুয়ারি ২০২৭ রাত ১১:৫৯ পর্যন্ত। কিন্তু AFMC.edu.bd-হোস্টেড official PDF copy-র schedule block-এ ৮ ডিসেম্বর লেখা; সরকারি কপির অমিলের কারণে ৪ জানুয়ারির তারিখ authority_announced রাখা হয়েছে।"
+        "changeNote": "Teletalk-hosted official 2026–27 instruction অনুযায়ী আবেদন ৪ জানুয়ারি ২০২৭ রাত ১১:৫৯ পর্যন্ত। AFMC.edu.bd-hosted older PDF copy-র ভিন্ন deadline-কে superseded হিসেবে ধরা হয়েছে; Teletalk schedule-ই operative deadline।"
       }
     },
     {
@@ -7424,7 +7430,9 @@
           "startsAt": "13:00",
           "endsAt": "14:00"
         }
-      ]
+      ],
+      "startsAt": "2027-02-20T11:00:00+06:00",
+      "endsAt": "2027-02-20T12:00:00+06:00"
     },
     {
       "id": "RU-B-EXAM",
@@ -7469,7 +7477,9 @@
           "startsAt": "15:00",
           "endsAt": "16:00"
         }
-      ]
+      ],
+      "startsAt": "2027-02-12T11:00:00+06:00",
+      "endsAt": "2027-02-12T12:00:00+06:00"
     },
     {
       "id": "RU-C-EXAM",
@@ -7514,7 +7524,9 @@
           "startsAt": "13:00",
           "endsAt": "14:00"
         }
-      ]
+      ],
+      "startsAt": "2027-02-13T11:00:00+06:00",
+      "endsAt": "2027-02-13T12:00:00+06:00"
     },
     {
       "id": "JU-APP-OPEN",
@@ -10130,7 +10142,7 @@
       "type": "application_open",
       "title": "GST গুচ্ছের ২০২৬–২৭ আবেদন শুরু",
       "appliesToAllUnits": true,
-      "description": "২৩টি বিশ্ববিদ্যালয়ের GST গুচ্ছের প্রাথমিক আবেদন window; পূর্ণ circular প্রকাশিত হলে যাচাই করতে হবে।",
+      "description": "২০২৬–২৭ GST গুচ্ছের ২৩টি পাবলিক বিশ্ববিদ্যালয়ে আবেদন ১৫ ডিসেম্বর ২০২৬ দুপুর ১২টায় শুরু হয়েছে; এক আবেদনকারী একটি ইউনিটে আবেদন করতে পারবেন।",
       "dateOnly": "2026-12-15",
       "verification": {
         "status": "officially_confirmed",
@@ -10147,6 +10159,12 @@
             "supports": [
               "PSTU official portal confirms new application window"
             ]
+          },
+          {
+            "sourceId": "src-gst-official-guideline-2026-27",
+            "supports": [
+              "final official guideline confirms 23 GST public universities"
+            ]
           }
         ],
         "changeNote": "৯ ডিসেম্বর ২০২৬ PSTU-এর অফিসিয়াল GST ভর্তি পোর্টালে আবেদন ১৫ ডিসেম্বর দুপুর ১২টা–১৫ জানুয়ারি রাত ১১:৫৯ প্রকাশিত। GST কমিটির স্বাক্ষরিত, Netrokona University-তে হোস্ট করা বিজ্ঞপ্তিতে C ১৯ মার্চ, B ২০ মার্চ, A ২৭ মার্চ এবং আর্কিটেকচার ড্রয়িং ২৭ মার্চ বিকাল ৩টা–৪টা নিশ্চিত। ৫ ডিসেম্বরের পুরোনো সূচি superseded।"
@@ -10159,7 +10177,7 @@
       "type": "application_deadline",
       "title": "GST গুচ্ছের ২০২৬–২৭ আবেদনের শেষ সময়",
       "appliesToAllUnits": true,
-      "description": "২৩টি বিশ্ববিদ্যালয়ের GST গুচ্ছের প্রাথমিক আবেদনের শেষ তারিখ; পূর্ণ circular প্রকাশিত হলে যাচাই করতে হবে।",
+      "description": "২০২৬–২৭ GST গুচ্ছের ২৩টি পাবলিক বিশ্ববিদ্যালয়ে আবেদনের শেষ সময় ১৫ জানুয়ারি ২০২৭ রাত ১১:৫৯; একজন আবেদনকারী একটি ইউনিটে আবেদন করতে পারবেন।",
       "dateOnly": "2027-01-15",
       "verification": {
         "status": "officially_confirmed",
@@ -10175,6 +10193,12 @@
             "sourceId": "src-gst-pstu-official-notice-2026-12-09",
             "supports": [
               "PSTU official portal confirms new application window"
+            ]
+          },
+          {
+            "sourceId": "src-gst-official-guideline-2026-27",
+            "supports": [
+              "final official guideline confirms 23 GST public universities"
             ]
           }
         ],
@@ -11768,17 +11792,35 @@
       "publishedAt": "2026-12-05T00:00:00+06:00",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-06T14:10:00+06:00",
+        "lastVerifiedAt": "2026-12-21T09:14:00+06:00",
         "sources": [
           {
             "sourceId": "src-gst-revised-notice-2026-12-05",
             "supports": [
               "committee-secretary-signed revised admission notice and schedule"
             ]
+          },
+          {
+            "sourceId": "src-gst-neu-signed-circular-2026-27",
+            "supports": [
+              "signed committee notice confirms C, B and A unit exam dates and Architecture drawing time"
+            ]
+          },
+          {
+            "sourceId": "src-gst-official-guideline-2026-27",
+            "supports": [
+              "23 GST universities, 25 exam centres, BDT 1,600 fee and additional BDT 600 for Architecture"
+            ]
+          },
+          {
+            "sourceId": "src-gst-official-prospectus-2026-27",
+            "supports": [
+              "100-mark MCQ format, 60-minute duration, negative marking and pass mark"
+            ]
           }
         ]
       },
-      "sourceNote": "৫ ডিসেম্বর ২০২৬-এর সংশোধিত বিজ্ঞপ্তির সরাসরি PDF URL পোর্টালে উন্মুক্ত পাওয়া যায়নি; এটি অফিসিয়াল ভর্তি পোর্টালের ল্যান্ডিং লিংক।"
+      "sourceNote": "৫ ডিসেম্বরের সংশোধিত ভর্তি বিজ্ঞপ্তির পাশাপাশি NEU-তে হোস্ট করা কমিটির স্বাক্ষরিত নোটিশ ইউনিটভিত্তিক পরীক্ষার তারিখ নিশ্চিত করে; অফিসিয়াল guideline/prospectus ২৩টি বিশ্ববিদ্যালয়, ২৫টি কেন্দ্র, ফি ও MCQ পদ্ধতি নিশ্চিত করে। আগের ২৪-ইউনিভার্সিটি সংবাদটি চূড়ান্ত তালিকার জন্য প্রযোজ্য নয়।"
     },
     {
       "id": "COU-GUIDELINE-2026-27",
@@ -12088,7 +12130,7 @@
       "cycleId": "SUST-2026-27",
       "sourceId": "src-sust-reschedule-jagonews-2026-11-01",
       "title": "SUST 2026–27 admission tests rescheduled to 17–18 January; application portal now live",
-      "summary": "১ নভেম্বরের স্বাক্ষরিত ঘোষণায় ভর্তি পরীক্ষা ২৬–২৭ জানুয়ারি থেকে ১৭–১৮ জানুয়ারি ২০২৭-এ এগিয়ে আনা হয়। পরবর্তী অফিসিয়াল admission portal-এ ২০ ডিসেম্বর ২০২৬–২ জানুয়ারি ২০২৭ আবেদন উইন্ডো প্রকাশিত হয়েছে; তাই 'application dates unpublished' নোটটি আর প্রযোজ্য নয়।",
+      "summary": "১ নভেম্বরের স্বাক্ষরিত ঘোষণায় ভর্তি পরীক্ষা ২৬–২৭ জানুয়ারি থেকে ১৭–১৮ জানুয়ারি ২০২৭-এ এগিয়ে আনা হয়। পরবর্তী অফিসিয়াল admission portal-এ আবেদন ২০ ডিসেম্বর ২০২৬–২ জানুয়ারি ২০২৭ নির্ধারিত হয়েছে; সময়সূচি এখন সরকারি পোর্টালে প্রকাশিত ও যাচাইকৃত।",
       "publishedAt": null,
       "reviewStatus": "reviewed"
     },
@@ -12276,8 +12318,8 @@
       "id": "GST-24-VARSITY-APP-WINDOW-2026-12-01",
       "cycleId": "GST-2026-27",
       "sourceId": "src-gst-24-varsity-window",
-      "title": "GST preliminary application window — 1 December announcement superseded by 5 December notice",
-      "summary": "The earlier 1 Dec report gave 9–30 Dec. The 5 Dec committee-secretary-signed revised notice supersedes it: application 9 Dec 12:00 to 10 Jan 23:59, with revised unit-wise test dates.",
+      "title": "GST preliminary 24-university report — superseded by the final 23-university guideline",
+      "summary": "১ ডিসেম্বরের সংবাদ-প্রতিবেদনে প্রাথমিকভাবে ২৪টি বিশ্ববিদ্যালয়ের কথা বলা হয়েছিল। পরবর্তী অফিসিয়াল ২০২৬–২৭ guideline গুচ্ছভুক্ত বিশ্ববিদ্যালয় ২৩টি নিশ্চিত করেছে; আবেদনকাল ১৫ ডিসেম্বর ২০২৬–১৫ জানুয়ারি ২০২৭। আগের সংবাদটি কেবল ঐতিহাসিক রেকর্ড।",
       "publishedAt": "2026-12-01T00:00:00+06:00",
       "reviewStatus": "reviewed"
     },
@@ -12504,7 +12546,7 @@
       "sourceType": "official_university_notice",
       "url": "https://afmc.edu.bd/upload/FileUpload/1795701854.pdf",
       "retrievedAt": "2026-12-10T12:26:00+06:00",
-      "documentReference": "AFMC.edu.bd-hosted official PDF copy dated 26 Nov lists 8 Dec 2026 23:59 in its schedule block. Teletalk-hosted official instructions list 4 Jan 2027 23:59; current record retains this conflict."
+      "documentReference": "AFMC.edu.bd-hosted official PDF copy dated 26 Nov includes the circular's academic/physical eligibility and exam instructions, but its earlier application deadline is superseded by the current Teletalk-hosted official instruction."
     },
     {
       "id": "src-afmc-teletalk-instruction-2026-27",
@@ -12512,7 +12554,7 @@
       "sourceType": "official_university_notice",
       "url": "https://afmc.teletalk.com.bd/docs/AFMC%20Admission%20Instruction.pdf",
       "retrievedAt": "2026-12-10T12:26:00+06:00",
-      "documentReference": "Teletalk-hosted official instructions: applications 29 Nov 2026 12:00–4 Jan 2027 23:59; BDT 1,000 within 24 hours; admit card 12–15 Jan; test 15 Jan 10:00–11:15. AFMC.edu.bd-hosted PDF copy displays 8 Dec in its schedule block; official-source discrepancy retained."
+      "documentReference": "Teletalk-hosted official instructions: applications 29 Nov 2026 12:00–4 Jan 2027 23:59; BDT 1,000 within 24 hours; admit card 12–15 Jan; test 15 Jan 10:00–11:15. Its 4 January deadline is the operative schedule; the older AFMC-hosted copy's deadline is superseded."
     },
     {
       "id": "src-agri-acas-faq-2026-27",
@@ -12707,7 +12749,7 @@
       "sourceType": "official_university_notice",
       "url": "https://www.cou.ac.bd/storage/app/public/upload/admission/1797235776.pdf",
       "retrievedAt": "2026-12-15T09:45:00+06:00",
-      "documentReference": "Official CoU guideline PDF: page 1 requires at least 80% in the English section for English and Law departments; page 5 states general pass mark 33 for all units. The earlier 'no general pass mark' note was inaccurate."
+      "documentReference": "Official CoU guideline PDF: page 1 requires at least 40% in the English section for English and Law departments; page 5 sets the general admission-test pass mark at 33 for all units."
     },
     {
       "id": "src-cou-seats-gpa-update",
@@ -12891,7 +12933,8 @@
       "sourceType": "third_party_discovery_only",
       "url": "https://www.jagonews24.com/en/education/news/99038",
       "retrievedAt": "2026-12-04T22:30:00+06:00",
-      "documentReference": "1 December 2026 report quotes a vice-chancellor: preliminary application 9–30 December for 24 universities; the formal circular is to follow."
+      "documentReference": "Historical 1 December 2026 secondary report quoting a preliminary 24-university count and 9–30 December window. The final official 2026–27 guideline confirms 23 GST universities, and the final application window is 15 Dec 2026–15 Jan 2027; do not use this report for current count or dates.",
+      "lifecycleStatus": "archive_superseded"
     },
     {
       "id": "src-gst-dates-observer",
@@ -12916,7 +12959,7 @@
       "sourceType": "official_university_notice",
       "url": "https://www.ub.ac.bd/portal/files/3/GST_Admission_Guideline_2026_2027.pdf",
       "retrievedAt": "2026-12-21T09:14:00+06:00",
-      "documentReference": "Official member-university guideline: 23 GST public universities; 25 examination centres; application fee BDT 1,600; architecture drawing option adds BDT 600. Its printed application-opening date conflicts with the later revised PSTU official notice, so it is not used for the application window."
+      "documentReference": "Official member-university guideline: 23 GST public universities; 25 examination centres; application fee BDT 1,600; Architecture drawing option adds BDT 600; application window 15 Dec 2026 12:00–15 Jan 2027 23:59."
     },
     {
       "id": "src-gst-official-prospectus-2026-27",
@@ -12924,7 +12967,7 @@
       "sourceType": "official_university_notice",
       "url": "https://neu.ac.bd/wp-content/uploads/2026/12/GST_Admission_Prospectus_2026_27.pdf",
       "retrievedAt": "2026-12-21T09:14:00+06:00",
-      "documentReference": "Official member-university prospectus states 100-mark MCQ in 60 minutes and −0.25 per wrong answer. Its printed application window conflicts with the revised PSTU official portal notice; that older date is not used."
+      "documentReference": "Official member-university prospectus: 23 GST public universities; 100-mark MCQ in 60 minutes; −0.25 per wrong answer; pass mark 30; Architecture drawing practical on 27 March 2027. Application window matches the final official guideline."
     },
     {
       "id": "src-gst-pstu-official-notice-2026-12-09",
@@ -13327,7 +13370,7 @@
       "sourceType": "official_admission_portal",
       "url": "https://application.ru.ac.bd/",
       "retrievedAt": "2026-12-21T09:14:00+06:00",
-      "documentReference": "Portal and 12 Nov 2026 signed admission notice checked 21 Dec: Unit A 20 Feb 2027 11:00–12:00 and 13:00–14:00; Unit B 12 Feb 11:00–12:00 and 15:00–16:00; Unit C 13 Feb 11:00–12:00 and 13:00–14:00. Examination times are not pending."
+      "documentReference": "Portal and 12 Nov 2026 signed admission notice checked 21 Dec: Unit A 20 Feb 2027 11:00–12:00 and 13:00–14:00; Unit B 12 Feb 2027 11:00–12:00 and 15:00–16:00; Unit C 13 Feb 2027 11:00–12:00 and 13:00–14:00. Examination times are published and not pending."
     },
     {
       "id": "src-ru-department-seats",
