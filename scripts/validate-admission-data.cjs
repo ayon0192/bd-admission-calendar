@@ -197,7 +197,7 @@ if(requiredDetail("AGRI-ALL-2026-27")?.eligibility?.minimumCombinedGpa!==8 ||
    byEventId("AGRI-ADMIT-OPEN")?.dateOnly!=="2026-12-27" ||
    byEventId("AGRI-ADMIT-OPEN")?.verification?.status!=="pending_review") throw new Error("AGRI revised GPA/result workflow or live-vs-PDF admit-card conflict is missing.");
 const duCycleStats=data.admissionCycles.find(x=>x.id==="DU-2026-27")?.applicationStats;
-if(duCycleStats?.totalApplicants!==248224 || duCycleStats?.totalSeats!==6125 || data.admissionDetails.find(x=>x.id==="DU-IBA-2026-27")?.exam?.candidatesAppeared!==10580) throw new Error("DU final application totals or completed IBA attendance count are missing.");
+if(duCycleStats?.totalApplications!==248224 || duCycleStats?.totalSeats!==6125 || data.admissionDetails.find(x=>x.id==="DU-IBA-2026-27")?.exam?.candidatesAppeared!==10580) throw new Error("DU final application totals or completed IBA attendance count are missing.");
 const ruCycleStats=data.admissionCycles.find(x=>x.id==="RU-2026-27")?.applicationStats;
 if(ruCycleStats?.totalApplications!==271474 || JSON.stringify(ruCycleStats?.byUnit)!==JSON.stringify({A:122952,B:32166,C:116356}) || data.admissionDetails.filter(x=>x.cycleId==="RU-2026-27").some(x=>x.eligibility?.supplementaryHsc2026?.applyWithinDaysAfterResult!==7)) throw new Error("RU unit-wise application totals or seven-day supplementary/re-scrutiny rule are missing.");
 const ruetEligibility=requiredDetail("RUET-ALL-2026-27")?.eligibility;
