@@ -358,4 +358,3 @@ if (data.universities.find(x=>x.id==="JnU")?.verification?.status!=="pending_rev
     !byEventId("BUET-SHORTLIST") || byEventId("BUET-SHORTLIST")?.dateOnly!=="2027-01-16") {
   throw new Error("JnU university/cycle status or BUET shortlist event is missing or inconsistent.");
 }
-
