@@ -1138,12 +1138,12 @@
       "cycleLabel": "২০২৬–২০২৭ শিক্ষাবর্ষ",
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-21T09:14:00+06:00",
+        "lastVerifiedAt": "2026-12-22T03:51:00+06:00",
         "sources": [
           {
             "sourceId": "src-sust-official",
             "supports": [
-              "official 2026–27 application window: 17 December 2026 to 2 January 2027 23:59",
+              "official 2026–27 application window: 20 December 2026 to 2 January 2027 23:59",
               "official 2026–27 SSC/HSC passing-year and minimum GPA eligibility",
               "official unit-wise exam dates and times: A unit 17 January 2027 14:30–16:00; B unit 18 January 2027 14:30–16:00",
               "official application fee by unit/group and stated GCE/Dhaka surcharges",
@@ -1158,7 +1158,7 @@
             ]
           }
         ],
-        "changeNote": "SUST-এর নিজস্ব ২০২৬–২৭ ভর্তি পোর্টাল সরাসরি পরীক্ষা করে আবেদন, যোগ্যতা ও ইউনিটভিত্তিক পরীক্ষার সময়সূচি নিশ্চিত করা হয়েছে। ফলাফল, মেধা/অপেক্ষমাণ তালিকা, বিষয় বণ্টন, মাইগ্রেশন ও চূড়ান্ত ভর্তির তারিখ এখনো এই পোর্টালে দেখা যায়নি।"
+        "changeNote": "SUST-এর নিজস্ব ২০২৬–২৭ ভর্তি পোর্টাল ২২ ডিসেম্বর ২০২৬-এ পুনরায় পরীক্ষা করে আবেদন শুরুর তারিখ ২০ ডিসেম্বর ২০২৬, শেষ সময় ২ জানুয়ারি ২০২৭ রাত ১১:৫৯, যোগ্যতা, ফি ও ইউনিটভিত্তিক পরীক্ষার সময়সূচি নিশ্চিত করা হয়েছে। আগের ১৭ ডিসেম্বর শুরুর তারিখটি superseded; exact opening hour official portal থেকে নিশ্চিত করা যায়নি। ফলাফল ও পরবর্তী ভর্তি ধাপের তারিখ এখনো পোর্টালে পাওয়া যায়নি।"
       },
       "notices": [
         "SC-STAY-VACATED-2026-11-23"
@@ -4908,12 +4908,12 @@
       "circularIds": [],
       "verification": {
         "status": "officially_confirmed",
-        "lastVerifiedAt": "2026-12-15T09:29:48+06:00",
+        "lastVerifiedAt": "2026-12-22T03:51:00+06:00",
         "sources": [
           {
             "sourceId": "src-sust-official",
             "supports": [
-              "official 2026–27 application window: 17 December 2026 to 2 January 2027 23:59",
+              "official 2026–27 application window: 20 December 2026 to 2 January 2027 23:59",
               "official 2026–27 SSC/HSC passing-year and minimum GPA eligibility",
               "official unit-wise exam dates and times: A unit 17 January 2027 14:30–16:00; B unit 18 January 2027 14:30–16:00",
               "official application fee by unit/group and stated GCE/Dhaka surcharges",
@@ -4928,7 +4928,7 @@
             ]
           }
         ],
-        "changeNote": "সরাসরি অফিসিয়াল পোর্টাল থেকে আবেদন সময়, যোগ্যতা, গ্রুপভিত্তিক পরীক্ষা, ফি ও admit-card availability যাচাই করা হয়েছে; ফলাফল ও পরবর্তী ভর্তি-জীবনচক্রের সময়সূচি এখনো পোর্টালে নেই।"
+        "changeNote": "SUST-এর নিজস্ব ২০২৬–২৭ ভর্তি পোর্টাল ২২ ডিসেম্বর ২০২৬-এ পুনরায় পরীক্ষা করে আবেদন ২০ ডিসেম্বর–২ জানুয়ারি, যোগ্যতা, ইউনিটভিত্তিক ফি, পরীক্ষার সময় এবং পরীক্ষার ৭২ ঘণ্টা আগে প্রবেশপত্র/আসনবিন্যাস ডাউনলোডের নিয়ম নিশ্চিত করা হয়েছে। আগের ১৭ ডিসেম্বর শুরুর তারিখটি superseded; সুনির্দিষ্ট opening hour দাবি করা হয়নি। ফলাফল ও পরবর্তী ভর্তি-জীবনচক্রের তারিখ পোর্টালে পাওয়া যায়নি।"
       },
       "eligibility": {
         "eligibleSscYears": [
@@ -13513,8 +13513,8 @@
       "label": "SUST official 2026–27 admission portal — current application, eligibility and unit-wise exam schedule",
       "sourceType": "official_admission_portal",
       "url": "https://admission.sust.edu.bd/",
-      "retrievedAt": "2026-12-21T09:14:00+06:00",
-      "documentReference": "Official portal rechecked 21 Dec 2026: application 20 Dec 2026–2 Jan 2027 23:59; GPA 3.00 per SSC/HSC; A Unit 17 Jan and B Unit 18 Jan (14:30–16:00); fees BDT 1,250/1,400 plus stated GCE/Dhaka surcharges; admit card and seat plan 72 hours before exam."
+      "retrievedAt": "2026-12-22T03:51:00+06:00",
+      "documentReference": "SUST portal rechecked 22 Dec 2026: application 20 Dec–2 Jan 23:59; SSC/HSC GPA 3.00; A/B tests 17/18 Jan 14:30–16:00; fees BDT 1,250/1,400 plus stated surcharges; admit card/seat plan 72 hours before tests. Exact opening hour not stated."
     },
     {
       "id": "src-sust-reschedule",
